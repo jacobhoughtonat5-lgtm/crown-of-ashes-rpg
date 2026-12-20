@@ -21,7 +21,7 @@
   "last_verified_github_turn": 8,
   "sync_status": "consolidated_checkpoint_supporting_files_pending",
   "player_id": "azra_franks",
-  "location": "blackstone_keep",
+  "location": "royal_moonveil_plantation",
   "current_scene": "Royal Moonveil Plantation; Marcelle recommends urgent grain purchase for 540 G.",
   "awaiting_player_action": true,
   "kingdom_summary": {
@@ -55,7 +55,10 @@
     "military": "military.json",
     "government": "government.json",
     "chronology": "chronology.json",
-    "world": "world.json"
+    "world": "world.json",
+    "royal_moonveil_plantation": "assets/royal_moonveil_plantation.json",
+    "royal_moonveil_location": "locations/royal_moonveil_plantation.json",
+    "royal_moonveil": "items/royal_moonveil.json"
   },
   "pending_turns": [],
   "session_checkpoint": {
