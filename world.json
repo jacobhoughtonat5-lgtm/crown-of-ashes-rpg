@@ -54,5 +54,13 @@
     },
     "next_review": "At meaningful elapsed time and daily boundary",
     "notes": "Foreign powers develop independently rather than freeze between encounters; private actions recorded in appropriate records."
+  },
+  "locations": {
+    "royal_moonveil_plantation": {
+      "name": "Royal Moonveil Plantation",
+      "record": "locations/royal_moonveil_plantation.json",
+      "parent_location": "blackstone_keep",
+      "confidential": true
+    }
   }
 }
