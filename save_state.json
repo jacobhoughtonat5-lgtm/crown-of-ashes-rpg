@@ -4,26 +4,26 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 805,
+    "day": 815,
     "year": 849,
-    "month": "Snowmelt",
-    "month_name": "Snowmelt",
-    "day_of_month": 25,
-    "season": "Winter",
-    "time": "16:00",
+    "month": "Rainmere",
+    "month_name": "Rainmere",
+    "day_of_month": 5,
+    "season": "Spring",
+    "time": "20:25",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1158240,
-    "date": "25 Snowmelt 849 CC"
+    "elapsed_minutes": 1172905,
+    "date": "5 Rainmere 849 CC"
   },
-  "completed_turn": 320,
-  "next_turn": 321,
+  "completed_turn": 328,
+  "next_turn": 329,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 328,
-  "last_verified_github_turn": 320,
+  "next_autosave_turn": 336,
+  "last_verified_github_turn": 328,
   "sync_status": "Consolidated checkpoint current; supporting individual files and manifest pending reconciliation",
   "player_id": "azra_franks",
-  "location": "Blackstone Keep",
-  "current_scene": "National project inspection complete; Marcelle preparing consolidated financial report",
+  "location": "The Silver Crown — Private Balcony, Varkenthall",
+  "current_scene": "Anastasia asks if Edric would consider courting a princess; awaiting player reply.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 25316,
@@ -1750,6 +1750,46 @@
         "turn": 320,
         "day": 805,
         "action": "Inspected water network, completed industrial district, hospital, academy, unfinished Lifebloom plantation; returned castle16:00."
+      },
+      {
+        "turn": 321,
+        "day": 806,
+        "action": "Returned academy; Aldric offered independent examinations, exceptional merit exemption or ordinary Elite examinations."
+      },
+      {
+        "turn": 322,
+        "day": 815,
+        "action": "Accepted independent exams; nine days preparing four nonconfidential papers totaling320 pages; submitted papers and passed both practical exams Temporal669/700 and Soul787/800. Lifebloom plantation completed811."
+      },
+      {
+        "turn": 323,
+        "day": 815,
+        "action": "Asked about future enrollment; standard programmes five years, Anastasia/Evelyne year3, Victoria/Celestine year1; offered indefinite research fellowship."
+      },
+      {
+        "turn": 324,
+        "day": 815,
+        "action": "Accepted Distinguished Independent Research Fellowship, charter granted effective830, indefinite free Suite307 and research privileges, no allegiance or obligations."
+      },
+      {
+        "turn": 325,
+        "day": 815,
+        "action": "Discussed princesses and lack of fights with Aldric; learned next academic year voluntary inter-academy combat tournament, not registered."
+      },
+      {
+        "turn": 326,
+        "day": 815,
+        "action": "Told Anastasia fellowship; she embraced him spontaneously, delighted, invited private dinner; all six relationship metrics100, crush concealed."
+      },
+      {
+        "turn": 327,
+        "day": 815,
+        "action": "Accepted Anastasia dinner, Victoria news deferred tomorrow; Silver Crown private balcony dinner28G paid by Anastasia; she asked about courting."
+      },
+      {
+        "turn": 328,
+        "day": 815,
+        "action": "Said common birth limits courtship options, perhaps merchant daughter; Anastasia rejects birth as measure of worth and asks whether he would consider higher-born woman, even princess. Awaiting response."
       }
     ],
     "plantation": {
@@ -2383,7 +2423,9 @@
       "Beyond the Master's Teachings",
       "Independently Validated",
       "A Castle Worthy of a Sovereign",
-      "Foundations of Prosperity"
+      "Foundations of Prosperity",
+      "Master of the Soul",
+      "Beyond Academia"
     ],
     "agriculture": {
       "villages": [
@@ -6163,6 +6205,102 @@
         "research_m2": 1660
       },
       "finance": "Reconciliation pending; 840G panacea expenditure and 1250G plantation commitment plus310G monthly once operational."
+    },
+    "day815": {
+      "examinations": {
+        "temporal": {
+          "score": 669,
+          "max": 700,
+          "rank": "Adept — Refined",
+          "perception": "Expert",
+          "measurement": "Expert",
+          "stabilisation": "Advanced",
+          "acceleration": "Intermediate",
+          "deceleration": "Intermediate"
+        },
+        "soul": {
+          "score": 787,
+          "max": 800,
+          "rank": "Master",
+          "perception": "Expert",
+          "identification": "Expert",
+          "examination": "Advanced",
+          "reinforcement": "Advanced",
+          "protection": "Expert",
+          "synchronisation": "Master — Refined",
+          "preservation": "Master — Refined"
+        },
+        "papers": [
+          {
+            "title": "Integrated Cellular Restoration and Biological Mana Circulation",
+            "pages": 86
+          },
+          {
+            "title": "Adaptive Biological Architecture and Hereditary Stability",
+            "pages": 72
+          },
+          {
+            "title": "Advanced Reagent Purification and Medicinal Compound Stabilisation",
+            "pages": 94
+          },
+          {
+            "title": "Cooperative Restorative Compound Architecture",
+            "pages": 68
+          }
+        ],
+        "portfolio_status": "Pending; confidential proprietary research excluded",
+        "final_review_day": 825,
+        "graduation_day": 830
+      },
+      "fellowship": {
+        "title": "Distinguished Independent Research Fellow",
+        "registered_identity": "Edric Turnwell",
+        "granted_day": 815,
+        "effective_day": 830,
+        "duration": "Indefinite",
+        "annual_cost_gold": 0,
+        "accommodation": "Exclusive Suite307 including holidays",
+        "privileges": "Voluntary instruction, existing restricted library access, laboratories subject to safety, independent IP ownership, freedom of movement, existing sovereign confidentiality writ; no compulsory exams, teaching, employment, renewal or allegiance",
+        "item": "Distinguished Independent Research Fellowship Charter"
+      },
+      "academic_years": {
+        "anastasia": 3,
+        "evelyne": 3,
+        "victoria": 1,
+        "celestine": 1,
+        "standard_length": 5
+      },
+      "plantation": {
+        "completed_day": 811,
+        "initial_planting_underway": true,
+        "industrial_panacea_manufacturing": false
+      },
+      "tournament": {
+        "name": "Imperial Inter-Academy Combat Tournament",
+        "host": "Imperial War Academy",
+        "period": "Next academic year",
+        "registered": false
+      },
+      "anastasia": {
+        "friendship": 100,
+        "trust": 100,
+        "respect": 100,
+        "closeness": 100,
+        "attraction": 100,
+        "affection": 100,
+        "knows_fellowship": true,
+        "knows_identity": false,
+        "confession": false,
+        "courtship": false,
+        "latest": "Silver Crown private balcony; asks if Edric would consider courting higher-born woman, even princess; awaiting reply",
+        "dinner_paid_by_anastasia_gold": 28
+      },
+      "victoria": {
+        "knows_fellowship": false,
+        "news_deferred_until_tomorrow": true,
+        "favour_unclaimed": true
+      },
+      "player_romantic_commitments": "None"
     }
   }
 }
