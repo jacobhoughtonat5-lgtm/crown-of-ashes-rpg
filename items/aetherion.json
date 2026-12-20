@@ -1,0 +1,75 @@
+{
+  "name": "Aetherion — Sovereign Longsword",
+  "unique": true,
+  "creator": "Azra Franks",
+  "owner": "Azra Franks",
+  "day": 198,
+  "turn": 22,
+  "classification": "Legendary Arcane Weapon",
+  "type": "Straight single-edged guardless longsword",
+  "material": "Thirteenfold Aetherium",
+  "folds": 13,
+  "dimensions": {
+    "overall_cm": 135,
+    "blade_cm": 100,
+    "handle_cm": 35,
+    "width_cm": 3.8,
+    "thickness_mm": 6.5,
+    "weight_kg": 2.1,
+    "scabbard_kg": 0.65
+  },
+  "design": "Straight spine, angular tip, polished graphite-black blade with violet-silver veins and overlapping crystalline patterns; no guard or protruding fittings; elongated black leather two-handed grip, dark Aetherium fittings, seamless transition, flat pommel engraved royal crest.",
+  "scabbard": "Matte black straight profile, dark Aetherium mouthpiece and end cap, subtle silver royal crest, preservation and mana containment enchantments.",
+  "reservoir": {
+    "mage_reserves": 480,
+    "initial_charge_percent": 100,
+    "active_material_kg": 2
+  },
+  "enchantments": [
+    {
+      "name": "Absolute Edge",
+      "status": "validated",
+      "effect": "Passive perpetual edge preservation and restoration using stored mana; no sharpening."
+    },
+    {
+      "name": "Absolute Preservation",
+      "status": "validated",
+      "effect": "Preserves appearance and magical integrity against ordinary deterioration."
+    },
+    {
+      "name": "Arcane Restoration",
+      "status": "validated",
+      "effect": "Gradually repairs structural damage with stored mana."
+    },
+    {
+      "name": "Sovereign Resonance",
+      "status": "validated",
+      "effect": "Exclusive attunement to Azra."
+    },
+    {
+      "name": "Absolute Mana Regulation",
+      "status": "validated",
+      "effect": "Regulates absorption, storage, circulation and release."
+    },
+    {
+      "name": "Dimensional Recall",
+      "status": "dormant",
+      "effect": "Recall directly into Azra's hand subject to dimensional restrictions; requires spatial magic research."
+    },
+    {
+      "name": "Arcane Reinforcement",
+      "status": "validated",
+      "effect": "Temporarily reinforces material integrity without visual alteration."
+    },
+    {
+      "name": "Enchantment Stabilisation",
+      "status": "validated",
+      "effect": "Prevents interference and preserves long-term functionality."
+    }
+  ],
+  "architecture": "Unified internal reservoir powered; all natural Aetherium properties preserved.",
+  "visual_response": "Inactive graphite black with faint violet-silver veins; infused violet luminescence; high concentration subtle violet-silver aura; no operating modes.",
+  "cost_gold": 75,
+  "material_consumed_kg": 2.3,
+  "restrictions": "Do not duplicate or alter design, material or enchantments without player authorization. Proposed new abilities require validation."
+}
