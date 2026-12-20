@@ -4,26 +4,26 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 692,
+    "day": 696,
     "year": 848,
-    "month": "Mistveil",
-    "month_name": "Mistveil",
-    "day_of_month": 16,
+    "month": "Darkwane",
+    "month_name": "Darkwane",
+    "day_of_month": 6,
     "season": "Autumn",
-    "time": "08:00",
+    "time": "17:05",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 995040,
-    "date": "2 Darkwane 848 CC"
+    "elapsed_minutes": 1001345,
+    "date": "6 Darkwane 848 CC"
   },
-  "completed_turn": 264,
-  "next_turn": 265,
+  "completed_turn": 272,
+  "next_turn": 273,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 272,
-  "last_verified_github_turn": 264,
+  "next_autosave_turn": 280,
+  "last_verified_github_turn": 272,
   "sync_status": "Consolidated checkpoint current; supporting files and manifest pending reconciliation",
   "player_id": "azra_franks",
-  "location": "Ancestral Flame Valley — Guest Lodge",
-  "current_scene": "Morning Day692 rested; Winter Oath at10:00, Communion of Wild16:00, no commitments made. Kingdom finances and construction since last report unreconciled.",
+  "location": "Blackstone Keep — Royal Council Chamber",
+  "current_scene": "Day69617:05 council assembled, Garran rejuvenated first Warseer, courtship joke concluded; kingdom reports ready but not delivered.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 25316,
@@ -1470,6 +1470,46 @@
         "turn": 264,
         "day": 692,
         "action": "Requested no matchmaking, joked about older warriors drinking, retired before midnight. Hrogar acknowledged wishes. Day69208:00 woke rested, sober, full mana, no injuries. Winter Oath10:00 Communion16:00 closing feast18:30."
+      },
+      {
+        "turn": 265,
+        "day": 692,
+        "action": "Day692 attended breakfast, Winter Oath alongside elders without additional oath, lunch, Communion of Wild in naturally mana-rich protected grove, closing feast. Runa confirmed pelt preservation begun. Received nonmagical Mantle of Northern Friend charcoal wool silver knotwork black iron clasp. All six events attended. No cost."
+      },
+      {
+        "turn": 266,
+        "day": 695,
+        "action": "Teleported Blackstone Keep Day69222:00; three days research through Day69522:00 cost320G. Sovereign Eternal Youth Architecture finalised, biological age regression, cellular longevity, regenerative circulation, optional hereditary longevity, soul-body preservation. Tissue and SAHV-01 non-destructive tests successful, indefinite longevity theoretical, no self enhancement."
+      },
+      {
+        "turn": 267,
+        "day": 696,
+        "action": "Day696 Garran consented to rejuvenation to24 and lifespan extension25 years, nonhereditary. Procedure09:00–11:30 cost75G, successful conscious human soul and memory preservation, chronological48, biological24, 30 years military experience. Potential49 additional remaining years vs prior condition, not guaranteed."
+      },
+      {
+        "turn": 268,
+        "day": 696,
+        "action": "Garran consented hereditary Warseer Eyes integration11:30–14:00 cost145G, transformed natural eyes, all six established abilities, voluntary activation, no adverse effects, first Warseer House Voss. Magical aptitude not assessed, hereditary transmission untested."
+      },
+      {
+        "turn": 269,
+        "day": 696,
+        "action": "Congratulated Garran, physical assessment and drills, restored youthful physical prime, visual response faster than body; proposed wooden sword spar first10, no offensive magic or reinforcement, eyes permitted."
+      },
+      {
+        "turn": 270,
+        "day": 696,
+        "action": "Four sparring matches Azra won10–2 inactive eyes,10–4,10–5,10–6 active. No injury. Garran ocular ranks advanced through practice; requested month training but no formal programme authorised."
+      },
+      {
+        "turn": 271,
+        "day": 696,
+        "action": "Thanked Garran for service and friendship, introduced rejuvenated first Warseer to assembled council. All six councillors know results not technical formulas. No public or foreign disclosure. Council reports ready, not yet delivered."
+      },
+      {
+        "turn": 272,
+        "day": 696,
+        "action": "Joked about sending Garran on dates. Garran open to meeting someone and genuine mutual affection, Elin offered introductions if desired. No partner selected, arranged marriage or expenditure."
       }
     ],
     "plantation": {
@@ -1919,7 +1959,15 @@
       },
       "treasury_gold": 815248.18,
       "committed_gold": 469450,
-      "uncommitted_gold": 345798.18
+      "uncommitted_gold": 345798.18,
+      "day696_research": {
+        "finalisation": 320,
+        "rejuvenation": 75,
+        "warseer": 145,
+        "total": 540,
+        "ordinary_flows_pending": true,
+        "treasury_after_known_costs_only": 814708.18
+      }
     },
     "accord": {
       "name": "Varkessian–Dravenhold Defensive Accord",
@@ -2069,7 +2117,13 @@
       "Sovereign Beast Hunter",
       "Legend of the Frostwood",
       "Generosity of the Northern King",
-      "Brother Among the Northern Clans"
+      "Brother Among the Northern Clans",
+      "King of the Northern Hearth",
+      "Conqueror of Biological Ageing",
+      "Restorer of Youth",
+      "Founder of an Artificial Bloodline",
+      "The First Warseer",
+      "A Lifetime of Loyalty"
     ],
     "agriculture": {
       "villages": [
@@ -4661,15 +4715,63 @@
       "heraldry": null,
       "motto": null,
       "designated_inheritance": "Warseer Eyes",
-      "implanted": false,
-      "rejuvenated": false,
+      "implanted": true,
+      "rejuvenated": true,
       "obligations": [
         "Hereditary oath of fealty at adulthood",
         "Crown protection",
         "Responsible preservation of Warseer bloodline",
         "Confidentiality of creation",
         "Royal supremacy"
-      ]
+      ],
+      "chronological_age": 48,
+      "biological_age": 24,
+      "lifespan_extension_years": 25,
+      "longevity_hereditary": false,
+      "warseer_hereditary": true,
+      "warseer_transmission_tested": false,
+      "first_warseer": "Garran Voss",
+      "military_experience_years": 30,
+      "loyalty": 100,
+      "trust": 100,
+      "friendship": 100,
+      "respect": 100,
+      "gratitude": "Profound",
+      "marital_status": "Unmarried",
+      "courtship": "Open to genuine mutual affection; Elin offered introductions if desired; no arrangements",
+      "magical_aptitude": "Not assessed",
+      "ocular_proficiencies": {
+        "Warseer Eyes Control": "Advanced",
+        "Enhanced Visual Tracking": "Advanced Refined",
+        "Accelerated Visual Processing": "Advanced",
+        "Arcane Perception": "Intermediate",
+        "Magical Structural Analysis": "Novice",
+        "Predictive Combat Perception": "Advanced Refined",
+        "Ocular Combat Integration": "Advanced"
+      },
+      "sparring": {
+        "azra": [
+          10,
+          10,
+          10,
+          10
+        ],
+        "garran": [
+          2,
+          4,
+          5,
+          6
+        ],
+        "eyes": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "injuries": 0
+      },
+      "council_disclosure": "All six councillors know transformation and eyes, no formulas or public disclosure",
+      "cost_gold": 220
     },
     "day676_academy": {
       "identity": "Edric Turnwell",
@@ -4762,7 +4864,7 @@
       ],
       "architecture": {
         "name": "Sovereign Eternal Youth Architecture",
-        "status": "Grandmaster theoretical, practical pending",
+        "status": "Grandmaster practical, conscious human rejuvenation validated; indefinite maintenance theoretical",
         "components": [
           "Biological Age Regression",
           "Sovereign Cellular Longevity",
@@ -4776,7 +4878,11 @@
           "sovereign": "Several thousand",
           "perfected": "Indefinite theoretical maintenance, not invulnerability"
         },
-        "no_modifications": true
+        "no_modifications": false,
+        "first_recipient": "Garran Voss",
+        "self_enhancement": false,
+        "hereditary_transmission": "Cellular models only",
+        "soul_preservation": "Successful conscious human test"
       },
       "proficiencies": {
         "grandmaster_theoretical": [
@@ -4794,6 +4900,21 @@
           "Soul–Body Synchronisation"
         ],
         "soul_magic": "Expert Refined"
+      },
+      "finalisation": {
+        "day": 695,
+        "cost_gold": 320,
+        "days": 3,
+        "rare_samples_consumed": false,
+        "proficiencies": {
+          "biological_age_regression": "Grandmaster Practical",
+          "cellular_rejuvenation": "Grandmaster Practical",
+          "cellular_longevity_engineering": "Grandmaster Practical",
+          "biological_age_regulation": "Grandmaster Practical",
+          "hereditary_longevity_engineering": "Grandmaster",
+          "regenerative_mana_architecture": "Grandmaster Practical",
+          "soul_body_preservation": "Master Practical"
+        }
       }
     },
     "day677_academy": {
@@ -5016,7 +5137,7 @@
       },
       "rug": {
         "name": "Northern Frostback Bear Rug",
-        "status": "Preparation pending",
+        "status": "Pelt removed, preliminary preservation begun",
         "craftsperson": "Runa Hideweaver",
         "length_m": 3.4,
         "width_m": 2.8,
@@ -5031,8 +5152,12 @@
       },
       "relations": "Exceptional respect, gratitude and camaraderie",
       "matchmaking": "Declined, Hrogar acknowledged",
-      "winter_oath": "Invited, not accepted or undertaken",
-      "current_condition": "Rested, sober, full mana, no injury"
+      "winter_oath": "Attended alongside elders, no new oath or obligations",
+      "current_condition": "Rested, sober, full mana, no injury",
+      "concluded_day": 692,
+      "events_attended": 6,
+      "communion": "Attended protected grove, natural ambient mana elevated, no artificial enchantment or hostility",
+      "parting_gift": "Mantle of the Northern Friend, nonmagical charcoal wool, silver ancestral knotwork, black iron clasp"
     }
   }
 }
