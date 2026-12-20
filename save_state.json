@@ -10,19 +10,19 @@
     "month_name": "Seedrise",
     "day_of_month": 10,
     "season": "Spring",
-    "time": "12:00",
+    "time": "12:55",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 704400
+    "elapsed_minutes": 704455
   },
-  "completed_turn": 88,
-  "next_turn": 89,
+  "completed_turn": 96,
+  "next_turn": 97,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 96,
-  "last_verified_github_turn": 88,
+  "next_autosave_turn": 104,
+  "last_verified_github_turn": 96,
   "sync_status": "consolidated_checkpoint_supporting_files_pending",
   "player_id": "azra_franks",
   "location": "Imperial Grand Arcane Academy, Varkenthall",
-  "current_scene": "Day490 12:00 imperial dining hall; Celestine introduced Princess Victoria von Varkess beside Evelyne; Victoria greeted Edric, awaiting player response.",
+  "current_scene": "Day490 12:55 Academy dining hall; lunch conversation concluding, orientation at 13:00; awaiting player action.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 18842,
@@ -526,6 +526,46 @@
         "turn": 88,
         "day": 490,
         "action": "Attended opening ceremony and Elite introductions; public top-ten ranking and appearance attract attention; Darius skeptical, Vivienne defended merit; at lunch met Princess Victoria beside Evelyne and Celestine."
+      },
+      {
+        "turn": 89,
+        "day": 490,
+        "action": "Greeted Victoria with charm and courtly etiquette; she invited Edric to join lunch and asked about manners."
+      },
+      {
+        "turn": 90,
+        "day": 490,
+        "action": "Attributed manners to Royal Guard and village mothers; Victoria proposed sword practice."
+      },
+      {
+        "turn": 91,
+        "day": 490,
+        "action": "Expressed willingness to spar properly while avoiding injury; Victoria proposed Day491 16:30 Eastern Training Courtyard with sisters, unconfirmed."
+      },
+      {
+        "turn": 92,
+        "day": 490,
+        "action": "Complimented imperial family's beauty and expressed interest in observing Anastasia's magic; Victoria introduced Anastasia."
+      },
+      {
+        "turn": 93,
+        "day": 490,
+        "action": "Greeted Anastasia charmingly, said beauty stories understated; she discussed gravitational influence on spatial distortion."
+      },
+      {
+        "turn": 94,
+        "day": 490,
+        "action": "Said Spatial Magic seemed cool to learn and use; Anastasia offered mutual instruction."
+      },
+      {
+        "turn": 95,
+        "day": 490,
+        "action": "Accepted informal academic collaboration with Anastasia; no fixed schedule; she offered personal gravity research journals."
+      },
+      {
+        "turn": 96,
+        "day": 490,
+        "action": "Stated primary interests Spatial and Gravity Magic and Biological Engineering; discussed research connections, Evelyne offered introduction to Professor Ashbourne; orientation approaches."
       }
     ],
     "plantation": {
@@ -1822,7 +1862,33 @@
             "Gravity",
             "Lightning"
           ],
-          "personality": "confident competitive ambitious, dislikes flattery"
+          "personality": "confident competitive ambitious, dislikes flattery",
+          "height_cm": 173,
+          "appearance": "Long straight platinum-blonde hair, deep violet eyes, elegant composed",
+          "relationship": {
+            "friendliness": 85,
+            "respect": 80,
+            "curiosity": 100,
+            "trust": 40
+          },
+          "proficiencies": {
+            "gravity": "Expert",
+            "lightning": "Expert",
+            "mana_manipulation": "Expert",
+            "barrier": "Advanced",
+            "spatial": "Adept",
+            "concurrent": "Advanced",
+            "theory": "Expert",
+            "combat": "Expert"
+          },
+          "memories": [
+            "Complimented imperial family's beauty and expressed interest in observing Anastasia's magic; Victoria introduced Anastasia.",
+            "Greeted Anastasia charmingly, said beauty stories understated; she discussed gravitational influence on spatial distortion.",
+            "Said Spatial Magic seemed cool to learn and use; Anastasia offered mutual instruction.",
+            "Accepted informal academic collaboration with Anastasia; no fixed schedule; she offered personal gravity research journals.",
+            "Stated primary interests Spatial and Gravity Magic and Biological Engineering; discussed research connections, Evelyne offered introduction to Professor Ashbourne; orientation approaches."
+          ],
+          "knows_identity": false
         },
         {
           "name": "Victoria von Varkess",
@@ -1835,7 +1901,31 @@
           "personality": "cheerful curious outspoken mischievous",
           "appearance": "long golden-blonde hair, violet eyes",
           "met_player": "Day490 lunch",
-          "knows_identity": false
+          "knows_identity": false,
+          "relationship": {
+            "friendliness": 93,
+            "respect": 74,
+            "curiosity": 100,
+            "trust": 48,
+            "attraction": 96
+          },
+          "memories": [
+            "Greeted Victoria with charm and courtly etiquette; she invited Edric to join lunch and asked about manners.",
+            "Attributed manners to Royal Guard and village mothers; Victoria proposed sword practice.",
+            "Expressed willingness to spar properly while avoiding injury; Victoria proposed Day491 16:30 Eastern Training Courtyard with sisters, unconfirmed.",
+            "Complimented imperial family's beauty and expressed interest in observing Anastasia's magic; Victoria introduced Anastasia.",
+            "Said Spatial Magic seemed cool to learn and use; Anastasia offered mutual instruction.",
+            "Accepted informal academic collaboration with Anastasia; no fixed schedule; she offered personal gravity research journals.",
+            "Stated primary interests Spatial and Gravity Magic and Biological Engineering; discussed research connections, Evelyne offered introduction to Professor Ashbourne; orientation approaches."
+          ],
+          "swordsmanship": {
+            "one_handed": "Advanced",
+            "footwork": "Advanced",
+            "parrying": "Advanced",
+            "offense": "Adept",
+            "reinforcement": "Adept",
+            "sparring": "Advanced"
+          }
         }
       ],
       "academy_residence": {
@@ -1868,7 +1958,7 @@
           "Opening ceremony",
           "Elite Division introductions"
         ],
-        "next": "Lunch; orientation 13:00, curriculum registration 14:00",
+        "next": "Orientation 13:00; curriculum registration 14:00",
         "reputation": "Top-ten rural foreign scholarship student, distinctive white hair and eyes; true ability concealed",
         "peers": [
           {
@@ -1903,7 +1993,49 @@
           }
         ]
       },
-      "marriage_intentions": "Not seeking marriage"
+      "marriage_intentions": "Not seeking marriage",
+      "student_collaboration": {
+        "partner": "Anastasia von Varkess",
+        "status": "accepted informal",
+        "subjects": [
+          "Spatial",
+          "Gravity"
+        ],
+        "focus": "gravitational influence on spatial distortion",
+        "location": "Elite Division research chambers",
+        "schedule": "not arranged",
+        "journals": "Anastasia offered personal gravity research journals"
+      },
+      "proposed_spar": {
+        "day": 491,
+        "time": "16:30",
+        "location": "Eastern Training Courtyard",
+        "participants": [
+          "Victoria",
+          "Evelyne",
+          "Celestine",
+          "Edric"
+        ],
+        "equipment": "wooden practice swords and safety enchantments",
+        "status": "unconfirmed"
+      },
+      "relevant_faculty": [
+        {
+          "name": "Theron Valcrest",
+          "specialisation": "Gravity Magic",
+          "rank": "Master"
+        },
+        {
+          "name": "Elowen Starweave",
+          "specialisation": "Spatial Magic",
+          "rank": "Master"
+        },
+        {
+          "name": "Mirelle Ashbourne",
+          "specialisation": "Biological Engineering",
+          "rank": "Grandmaster"
+        }
+      ]
     },
     "commercial_audience": {
       "day": 461,
@@ -2039,7 +2171,8 @@
           "interested in biological engineering; offered professor introduction",
           "Witnessed exceptional conditioning; taught apparent Adept lightning, believes quick learner; watched spar, enjoyed afternoon company; knows spatial gravity biological engineering ambitions.",
           "Celebrated Edric's Elite admission and Celestine's Advanced admission; believes Edric gifted commoner, unaware true identity and mastery.",
-          "Authorized three days family time Days487–489; closer friendships with sisters, Celestine crush and Evelyne admiration; no formal relationship. Day490 moved to Western Scholars Residence suite307, scholarship-funded 92m²; credentials 0847-0742; horse remains Valerius stables; Aldric invitation awaiting acceptance."
+          "Authorized three days family time Days487–489; closer friendships with sisters, Celestine crush and Evelyne admiration; no formal relationship. Day490 moved to Western Scholars Residence suite307, scholarship-funded 92m²; credentials 0847-0742; horse remains Valerius stables; Aldric invitation awaiting acceptance.",
+          "Day490 lunch with Edric and both princesses; heard Edric's academic interests and accepted collaboration with Anastasia; spar proposed but unconfirmed."
         ]
       },
       "celestine": {
@@ -2078,7 +2211,8 @@
           "Witnessed conditioning; taught apparent Adept barriers, proud of progress; enjoyed afternoon company; proposed daily practice, not accepted.",
           "Celebrated Edric's Elite admission and Celestine's Advanced admission; believes Edric gifted commoner, unaware true identity and mastery.",
           "Authorized three days family time Days487–489; closer friendships with sisters, Celestine crush and Evelyne admiration; no formal relationship. Day490 moved to Western Scholars Residence suite307, scholarship-funded 92m²; credentials 0847-0742; horse remains Valerius stables; Aldric invitation awaiting acceptance.",
-          "Introduced Edric to Princess Victoria at lunch Day490"
+          "Introduced Edric to Princess Victoria at lunch Day490",
+          "Day490 lunch with Edric and both princesses; heard Edric's academic interests and accepted collaboration with Anastasia; spar proposed but unconfirmed."
         ]
       },
       "seraphina": {
