@@ -4,26 +4,26 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 816,
+    "day": 830,
     "year": 849,
     "month": "Rainmere",
     "month_name": "Rainmere",
-    "day_of_month": 6,
+    "day_of_month": 20,
     "season": "Spring",
-    "time": "13:40",
+    "time": "13:25",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1173940,
-    "date": "6 Rainmere 849 CC"
+    "elapsed_minutes": 1194085,
+    "date": "20 Rainmere 849 CC"
   },
-  "completed_turn": 336,
-  "next_turn": 337,
+  "completed_turn": 344,
+  "next_turn": 345,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 344,
-  "last_verified_github_turn": 336,
-  "sync_status": "Consolidated checkpoint saved through turn336; supporting individual records and manifest reconciliation pending.",
+  "next_autosave_turn": 352,
+  "last_verified_github_turn": 344,
+  "sync_status": "Consolidated checkpoint saved through turn344; supporting individual records and manifest reconciliation pending.",
   "player_id": "azra_franks",
-  "location": "Silverwater Terrace, Varkenthall",
-  "current_scene": "Victoria laughs at Edric's refusal to meet parents; intends to ask mother about holiday excursion. Awaiting player action.",
+  "location": "Imperial Arcane Academy — Grand Banquet Hall",
+  "current_scene": "Aurelia asks Edric about future pursuits after graduation; awaiting reply.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 25316,
@@ -1830,6 +1830,46 @@
         "turn": 336,
         "day": 816,
         "action": "Declined meeting parents jokingly: nope too scary. Victoria laughed, will ask mother herself, no permission yet."
+      },
+      {
+        "turn": 337,
+        "day": 816,
+        "action": "Spent rest of day with Victoria: gardens, games, dinner, walked her home 20:15; weekly outings proposed, no player expense."
+      },
+      {
+        "turn": 338,
+        "day": 817,
+        "action": "Asked Aldric about passing; biological portfolio492/500, alchemy496/500, combined2444/2500 97.76%, Highest Distinction, all academic obligations complete."
+      },
+      {
+        "turn": 339,
+        "day": 817,
+        "action": "Discussed visiting Elarith; Aldric offers recommendation under alias and suggests Evermere; identity choice undecided."
+      },
+      {
+        "turn": 340,
+        "day": 817,
+        "action": "Invited Aldric to Garran and Eleanor wedding after graduation and castle stay; accepted, proposes 3–4 nights, dates pending."
+      },
+      {
+        "turn": 341,
+        "day": 830,
+        "action": "Authorised days817–830 with Anastasia Victoria Evelyne Celestine; all pass years, formal review ratified825; Victoria mother receptive conditional security, father permission pending."
+      },
+      {
+        "turn": 342,
+        "day": 830,
+        "action": "Graduation and fellowship announced publicly as Edric; effective830, no identity disclosure."
+      },
+      {
+        "turn": 343,
+        "day": 830,
+        "action": "Received charter and certificate, banquet680 guests; introduced to eldest princess Aurelia by sisters."
+      },
+      {
+        "turn": 344,
+        "day": 830,
+        "action": "Gracefully kissed Aurelia's hand and greeted charmingly; impressed by manners, asks future plans and notes no imperial service; awaiting reply."
       }
     ],
     "plantation": {
@@ -6288,9 +6328,23 @@
             "pages": 68
           }
         ],
-        "portfolio_status": "Pending; confidential proprietary research excluded",
+        "portfolio_status": "Accepted Day817; ratified825",
         "final_review_day": 825,
-        "graduation_day": 830
+        "graduation_day": 830,
+        "biological_portfolio": {
+          "score": 492,
+          "max": 500
+        },
+        "alchemy_portfolio": {
+          "score": 496,
+          "max": 500
+        },
+        "combined": {
+          "score": 2444,
+          "max": 2500,
+          "percent": 97.76,
+          "grade": "Highest Distinction"
+        }
       },
       "fellowship": {
         "title": "Distinguished Independent Research Fellow",
@@ -6301,7 +6355,9 @@
         "annual_cost_gold": 0,
         "accommodation": "Exclusive Suite307 including holidays",
         "privileges": "Voluntary instruction, existing restricted library access, laboratories subject to safety, independent IP ownership, freedom of movement, existing sovereign confidentiality writ; no compulsory exams, teaching, employment, renewal or allegiance",
-        "item": "Distinguished Independent Research Fellowship Charter"
+        "item": "Distinguished Independent Research Fellowship Charter",
+        "effective": true,
+        "charter_received": true
       },
       "academic_years": {
         "anastasia": 3,
@@ -6357,9 +6413,87 @@
         "confession": false,
         "courtship": false,
         "holiday_excursion": "Interested in principle; parental permission pending, Victoria intends to ask mother, suggested distant 2–4 guards; Edric declined meeting parents",
-        "latest": "Silverwater Terrace 13:40, playful conversation"
+        "latest": "Full day together, farewell at palace20:15; weekly outings proposed"
       },
       "player_expenditure_gold": 0,
+      "player_romantic_commitments": "None"
+    },
+    "day830": {
+      "graduation": {
+        "completed": true,
+        "certificate_received": true,
+        "highest_distinction": true,
+        "identity": "Edric Turnwell"
+      },
+      "academic_results": {
+        "anastasia": {
+          "percent": 97.8,
+          "next_year": 4
+        },
+        "victoria": {
+          "percent": 94.6,
+          "next_year": 2
+        },
+        "evelyne": {
+          "percent": 96.2,
+          "next_year": 4
+        },
+        "celestine": {
+          "percent": 95.1,
+          "next_year": 2
+        }
+      },
+      "aldric_visit": {
+        "accepted": true,
+        "wedding_guest": true,
+        "proposed_nights": "3–4",
+        "dates_pending": true
+      },
+      "elarith": {
+        "identity_undecided": true,
+        "recommendations_offered": [
+          "Aldric",
+          "Elowen"
+        ],
+        "evermere_consultation_suggested": true
+      },
+      "victoria": {
+        "mother_receptive": true,
+        "security_conditions": true,
+        "father_permission_pending": true,
+        "favour_unclaimed": true
+      },
+      "anastasia": {
+        "joint_research_interest": true,
+        "elarith_excursion_pending": true
+      },
+      "aurelia": {
+        "name": "Aurelia von Varkess",
+        "age": 24,
+        "height_cm": 176,
+        "hair": "Long platinum-blonde",
+        "eyes": "Deep violet",
+        "appearance": "Exceptionally beautiful, refined and elegant",
+        "personality": "Composed, diplomatic, perceptive, intelligent",
+        "occupation": "Imperial diplomatic representative",
+        "unmarried": true,
+        "friendship": 15,
+        "trust": 20,
+        "respect": 65,
+        "personal_impression": 85,
+        "curiosity": 90,
+        "romantic_interest": "Not established",
+        "knows_identity": false,
+        "latest": "Impressed by courtly greeting; asks future plans"
+      },
+      "banquet": {
+        "guests": 680,
+        "location": "Grand Banquet Hall",
+        "next_events": [
+          "15:00 family and guest reception",
+          "19:00 formal ball"
+        ]
+      },
       "player_romantic_commitments": "None"
     }
   }
