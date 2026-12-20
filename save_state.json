@@ -4,33 +4,33 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 658,
+    "day": 672,
     "year": 848,
-    "month": "Harvestfall",
-    "month_name": "Harvestfall",
-    "day_of_month": 28,
+    "month": "Mistveil",
+    "month_name": "Mistveil",
+    "day_of_month": 12,
     "season": "Autumn",
-    "time": "11:10",
+    "time": "17:30",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 946270
+    "elapsed_minutes": 966810
   },
-  "completed_turn": 216,
-  "next_turn": 217,
+  "completed_turn": 224,
+  "next_turn": 225,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 224,
-  "last_verified_github_turn": 216,
-  "sync_status": "Consolidated checkpoint through216; supporting individual records and manifest not reconciled.",
+  "next_autosave_turn": 232,
+  "last_verified_github_turn": 224,
+  "sync_status": "Consolidated checkpoint through224; supporting individual records and manifest not reconciled.",
   "player_id": "azra_franks",
-  "location": "Blackstone Keep — Private Royal Research Laboratory",
-  "current_scene": "Day65811:10 SAHV-01 completed; Laera present; magical eyes research pending; Western delegation expected659, negotiations660 and662.",
+  "location": "Briarstead, Western Green Marches",
+  "current_scene": "Day67217:30 all agricultural restoration complete, communal feast invitation open, classes resume676",
   "awaiting_player_action": true,
   "kingdom_summary": {
-    "population": 20216,
-    "territory_km2": 1250,
-    "treasury_gold": 821868.18,
+    "population": 25316,
+    "territory_km2": 2710,
+    "treasury_gold": 815668.18,
     "national_debt_gold": 0,
     "standing_military": 500,
-    "settlements": 14,
+    "settlements": 26,
     "food_reserve_days": 172,
     "economic_strength": 96,
     "military_strength": 72,
@@ -39,9 +39,9 @@
     "political_stability": 99,
     "food_security": 99,
     "international_influence": 42,
-    "committed_gold": 386800,
-    "uncommitted_gold": 435068.18,
-    "day": 656,
+    "committed_gold": 434200,
+    "uncommitted_gold": 381468.18,
+    "day": 672,
     "debt_gold": 0,
     "military": 500,
     "monthly_revenue": 10486,
@@ -70,7 +70,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day656 report less Day658 research expense; ordinary flows after report not yet reconciled.",
+    "report_note": "Day656 report plus treaty incorporation and recorded research/restoration costs; ordinary flows and food reserves pending updated report.",
     "construction_remaining": 386000,
     "military_remaining": 800,
     "immigration": {
@@ -101,7 +101,10 @@
       "accepted": 500,
       "completing": 438,
       "undergoing": 62
-    }
+    },
+    "agricultural_land_ha": 35960,
+    "restored_agricultural_land_ha": 35960,
+    "annual_projected_agriculture_tonnes": 144900
   },
   "active_events": [
     "elite_academy_admission_confirmed",
@@ -1227,6 +1230,46 @@
         "turn": 216,
         "day": 658,
         "action": "Day65611:10–65811:10 told Laera plans artificial human vessel for magical eyes and hereditary research, supplied material list, spent two days creating SAHV-01 Sovereign Artificial Human Vessel Prototype I. Cost240G: growth medium45 nutrients35 mana crystals60 cellular reagents30 preservation20 runic25 sterile equipment25. Original standard human genome not Azra, adult180cm78kg, complete functional human anatomy including reproductive architecture, brain and nervous system, biologically alive controlled non-conscious no independent soul established. Functional artificial mana organ generates stores circulates mana, engineered network, adaptive ocular mana channels reinforced optic nerves enhanced visual processing, regeneration cellular repair, hereditary integration framework unverified inheritance, biological stability and soul compatibility. Ordinary eyes, no magical eyes installed. No Aetherium or ogre blood consumed. Artificial Vessel Engineering GM Practical, Complete Organism Integration and Artificial Mana Organ Engineering Master Practical, Artificial Human Construction Master, Ocular Biological Engineering Expert, Hereditary Magical Integration Advanced. Achievement Creator of the Human Form. Treasury821868.18 free435068.18 based on last report less research, ordinary flows after656 not reconciled. Lab secured, research complete, recess18 days remaining."
+      },
+      {
+        "turn": 217,
+        "day": 660,
+        "action": "Western delegation arrived659, opening negotiations660 10:00–10:35. Seven settlements Greenhaven780 Willowbrook540 Oakridge490 Meadowford420 Westmere380 Fernwick340 Briarstead290; 620km2,3240 people,12400ha agriculture,285km2 woodland,86 militia. Nine delegates including Aldren Whitmore62, Martha Greenfield48, Edmund Oakheart51, Roland Westwood39. Ten proposed conditions and development estimate21350G."
+      },
+      {
+        "turn": 218,
+        "day": 660,
+        "action": "10:35–10:45 welcomed incorporation and personally promised agricultural restoration in a few days; remaining conditions pending."
+      },
+      {
+        "turn": 219,
+        "day": 660,
+        "action": "10:45–14:00 accepted all ten conditions, Western Green Marches Incorporation Treaty ratified11:15, full sovereignty House Franks, citizenship equal rights, lawful property protected, local councils subordinate, twelve-month transitional taxation, agriculture restoration, roads, free schools, military protection voluntary recruitment, no compulsory displacement/confiscation. Thanked delegates, luncheon12:00, departure13:45. Territory1870 population23456 settlements21 agriculture32360ha. Budget21350: agriculture3200 roads165km8250 schools4900 admin1500 security3500. Achievements Peaceful Conqueror, Expanding Crown, Sovereign Worth Following."
+      },
+      {
+        "turn": 220,
+        "day": 662,
+        "action": "Northern delegation arrived661 evening, opening66210:00–10:40. Northern Frostwood840km2 1860 people 3600ha agriculture 560km2 woodland180km2 mountains112 militia, five settlements Frosthaven520 Ironridge410 Pinewatch360 Winterbrook310 Stonehaven260. Eight delegates including Magnus Frostward64 Helga Ironhand47 Erik Winterborn43 Hrogar Stonefist56 Astrid Wolfheart44. Clan disputed210km2: hunting140 timber55 ceremonial15. Ten settlement conditions, clan rights demands, budget31500."
+      },
+      {
+        "turn": 221,
+        "day": 662,
+        "action": "10:40–10:55 accepted preservation of ancestral birthrights and expressed interest observing traditions. Stonefist and Wolfheart recognise sovereignty in principle, protected hunting sustainable timber sacred burial ceremonial access cultural spiritual practices tax exempt traditional noncommercial gathering peaceful disputes. Invitation Day690 open not accepted; Ancestral Flame, Trial of Iron, Great Northern Hunt, Forging of Heritage, Winter Oath, Communion of Wild. Achievement Guardian of Ancient Heritage."
+      },
+      {
+        "turn": 222,
+        "day": 662,
+        "action": "10:55–11:45 accepted remaining conditions, Northern Frostwood Incorporation Treaty and Northern Ancestral Rights Treaty ratified11:30. Full sovereignty, citizenship, lawful property and mining rights, subordinate local councils, twelve-month transitional taxation, agriculture roads schools protection voluntary recruitment mining forestry industrial modernisation. Clan rights as turn221. Budget31500: agriculture1400 roads210km10500 schools3500 admin1200 security6500 modernisation8400. National territory2710 population25316 settlements26 agriculture35960ha. Total commitments439650 treasury821868.18 free382218.18. Achievements Greater Kingdom, Unification Without Bloodshed, Sovereign of Northern Forests."
+      },
+      {
+        "turn": 223,
+        "day": 665,
+        "action": "Day662 lunch with eight delegates, travelled north with them, three days restoration all five villages using Verdant Earth Restoration Perfected GM. Frosthaven820ha Ironridge420 Pinewatch580 Winterbrook1260 Stonehaven520 total3600. Cost1400 from budget. Projected annual13600t vs4100, wheat1850 barley2100 oats1600 roots4800 legumes650 fodder2200 other400. Fertility94 drainage92 cultivation90 knowledge88 seed87 potential91 loyalty96 confidence97 stability86. Respect/trust Magnus100/98 Helga98/95 Erik97/94 Hrogar100/96 Astrid100/98. Treasury820468.18 commitments438250 free382218.18. Day66516:30 Stonehaven. Achievements Northern Harvest, King Who Keeps His Word."
+      },
+      {
+        "turn": 224,
+        "day": 672,
+        "action": "Seven days Western Green Marches restoration Day665–672, Greenhaven2800ha Willowbrook2500 Oakridge950 Meadowford2100 Westmere1650 Fernwick1650 Briarstead750 total12400ha. Restored all fields, existing wells drainage water purification, existing roads bridges buildings, farmer education sustainable forestry. New major roads schools defensive projects remain. Fertility96 drainage94 knowledge94 potential95 existing infrastructure76 water97 loyalty99 stability95. Projected annual51600t vs17400, wheat11200 barley6800 oats3600 roots19400 legumes3200 fodder6500 other900. National restored35960ha 24 villages, projected144900t annual including original79700 northern13600 western51600. Costs4800: agriculture3200 roads850 from commitments, water450 forestry300 free. Treasury815668.18 commitments434200 free381468.18. No immediate harvest. Day67217:30 Briarstead communal feast invitation open. Achievements Sovereign of Fertile Lands, People's King. Classes676, gathering690 invitation open."
       }
     ],
     "plantation": {
@@ -1502,7 +1545,17 @@
         "victoria": "Azra promised secrecy",
         "valerius": "Day65419:25–19:55 promised Victoria secrecy, found Anastasia Lucien Evelyne Celestine congratulated tournament achievements. Valerius celebratory dinner invitation tomorrow, recess offers no commitment.\nDay65419:55–20:05 accepted dinner Day65518:30 informal Valerius Residence, may depart during recess, no other commitments.\nDay65518:30–21:30 enjoyed celebratory family dinner Cassian Isabelle Lucien Evelyne Celestine, no cost, identity and Victoria private gesture confidential.\nDay65521:30–22:20 accepted overnight stay and part of tomorrow before travelling home to village cover. Cassian privately offered assistance. Guest suite complimentary.\nDay65608:00 breakfast family, farewell, 09:15 private unobserved Spatial Translocation GM from guest suite to private royal chambers Blackstone Keep arrival09:16, Soren09:25 offered council report. Suite307 anchor intact.",
         "council": "Day65609:25–10:45 agreed council report saying school holiday but king first. Report treasury822108.18 previous847532.18 +2576 ordinary -24000 construction -4000 military, outstanding386000 construction800 military, free435308.18. Population20216 territory1250 debt0 food172 days military500 commissioned plus500 recruits438 completing initial training62 undergoing. Projects capital27 water39 hospital54 military academy44 fortifications22 industry31 keep35 percent. Keep exterior43 government36 private39 research26 gardens28 utilities48 security32 percent. Moonveil30486.4kg monthly1800 no breaches or sales. Western620km2 population3240 seven settlements favourable; Northern840km2 population1860 five settlements two clan objections historical hunting timber rights. Immigration1964 applications632 settled1012 awaiting320 rejected/withdrawn. Direwolves active livestock losses, Eastern Ruins disturbances, criminals pending, Aetherium suspended, no confirmed invasion or breaches.\nDay65610:45–11:10 authorised invitations Western Green Marches 9 representatives expected659 audience660, Northern Frostwood 8 including clans expected661 audience662, attendance unconfirmed no annexation. Told council intends magical research, existing private lab prepared new wing not operational.\nDay65611:10–65811:10 told Laera plans artificial human vessel for magical eyes and hereditary research, supplied material list, spent two days creating SAHV-01 Sovereign Artificial Human Vessel Prototype I. Cost240G: growth medium45 nutrients35 mana crystals60 cellular reagents30 preservation20 runic25 sterile equipment25. Original standard human genome not Azra, adult180cm78kg, complete functional human anatomy including reproductive architecture, brain and nervous system, biologically alive controlled non-conscious no independent soul established. Functional artificial mana organ generates stores circulates mana, engineered network, adaptive ocular mana channels reinforced optic nerves enhanced visual processing, regeneration cellular repair, hereditary integration framework unverified inheritance, biological stability and soul compatibility. Ordinary eyes, no magical eyes installed. No Aetherium or ogre blood consumed. Artificial Vessel Engineering GM Practical, Complete Organism Integration and Artificial Mana Organ Engineering Master Practical, Artificial Human Construction Master, Ocular Biological Engineering Expert, Hereditary Magical Integration Advanced. Achievement Creator of the Human Form. Treasury821868.18 free435068.18 based on last report less research, ordinary flows after656 not reconciled. Lab secured, research complete, recess18 days remaining."
-      }
+      },
+      "day672_expansion": [
+        "Western delegation arrived659, opening negotiations660 10:00–10:35. Seven settlements Greenhaven780 Willowbrook540 Oakridge490 Meadowford420 Westmere380 Fernwick340 Briarstead290; 620km2,3240 people,12400ha agriculture,285km2 woodland,86 militia. Nine delegates including Aldren Whitmore62, Martha Greenfield48, Edmund Oakheart51, Roland Westwood39. Ten proposed conditions and development estimate21350G.",
+        "10:35–10:45 welcomed incorporation and personally promised agricultural restoration in a few days; remaining conditions pending.",
+        "10:45–14:00 accepted all ten conditions, Western Green Marches Incorporation Treaty ratified11:15, full sovereignty House Franks, citizenship equal rights, lawful property protected, local councils subordinate, twelve-month transitional taxation, agriculture restoration, roads, free schools, military protection voluntary recruitment, no compulsory displacement/confiscation. Thanked delegates, luncheon12:00, departure13:45. Territory1870 population23456 settlements21 agriculture32360ha. Budget21350: agriculture3200 roads165km8250 schools4900 admin1500 security3500. Achievements Peaceful Conqueror, Expanding Crown, Sovereign Worth Following.",
+        "Northern delegation arrived661 evening, opening66210:00–10:40. Northern Frostwood840km2 1860 people 3600ha agriculture 560km2 woodland180km2 mountains112 militia, five settlements Frosthaven520 Ironridge410 Pinewatch360 Winterbrook310 Stonehaven260. Eight delegates including Magnus Frostward64 Helga Ironhand47 Erik Winterborn43 Hrogar Stonefist56 Astrid Wolfheart44. Clan disputed210km2: hunting140 timber55 ceremonial15. Ten settlement conditions, clan rights demands, budget31500.",
+        "10:40–10:55 accepted preservation of ancestral birthrights and expressed interest observing traditions. Stonefist and Wolfheart recognise sovereignty in principle, protected hunting sustainable timber sacred burial ceremonial access cultural spiritual practices tax exempt traditional noncommercial gathering peaceful disputes. Invitation Day690 open not accepted; Ancestral Flame, Trial of Iron, Great Northern Hunt, Forging of Heritage, Winter Oath, Communion of Wild. Achievement Guardian of Ancient Heritage.",
+        "10:55–11:45 accepted remaining conditions, Northern Frostwood Incorporation Treaty and Northern Ancestral Rights Treaty ratified11:30. Full sovereignty, citizenship, lawful property and mining rights, subordinate local councils, twelve-month transitional taxation, agriculture roads schools protection voluntary recruitment mining forestry industrial modernisation. Clan rights as turn221. Budget31500: agriculture1400 roads210km10500 schools3500 admin1200 security6500 modernisation8400. National territory2710 population25316 settlements26 agriculture35960ha. Total commitments439650 treasury821868.18 free382218.18. Achievements Greater Kingdom, Unification Without Bloodshed, Sovereign of Northern Forests.",
+        "Day662 lunch with eight delegates, travelled north with them, three days restoration all five villages using Verdant Earth Restoration Perfected GM. Frosthaven820ha Ironridge420 Pinewatch580 Winterbrook1260 Stonehaven520 total3600. Cost1400 from budget. Projected annual13600t vs4100, wheat1850 barley2100 oats1600 roots4800 legumes650 fodder2200 other400. Fertility94 drainage92 cultivation90 knowledge88 seed87 potential91 loyalty96 confidence97 stability86. Respect/trust Magnus100/98 Helga98/95 Erik97/94 Hrogar100/96 Astrid100/98. Treasury820468.18 commitments438250 free382218.18. Day66516:30 Stonehaven. Achievements Northern Harvest, King Who Keeps His Word.",
+        "Seven days Western Green Marches restoration Day665–672, Greenhaven2800ha Willowbrook2500 Oakridge950 Meadowford2100 Westmere1650 Fernwick1650 Briarstead750 total12400ha. Restored all fields, existing wells drainage water purification, existing roads bridges buildings, farmer education sustainable forestry. New major roads schools defensive projects remain. Fertility96 drainage94 knowledge94 potential95 existing infrastructure76 water97 loyalty99 stability95. Projected annual51600t vs17400, wheat11200 barley6800 oats3600 roots19400 legumes3200 fodder6500 other900. National restored35960ha 24 villages, projected144900t annual including original79700 northern13600 western51600. Costs4800: agriculture3200 roads850 from commitments, water450 forestry300 free. Treasury815668.18 commitments434200 free381468.18. No immediate harvest. Day67217:30 Briarstead communal feast invitation open. Achievements Sovereign of Fertile Lands, People's King. Classes676, gathering690 invitation open."
+      ]
     },
     "brackenford": {
       "population": 1330,
@@ -1651,6 +1704,12 @@
         "research_cost": 240,
         "construction_remaining": 386000,
         "military_remaining": 800
+      },
+      "day672": {
+        "treasury_gold": 815668.18,
+        "committed_gold": 434200,
+        "uncommitted_gold": 381468.18,
+        "ordinary_flows_pending": true
       }
     },
     "accord": {
@@ -1775,7 +1834,18 @@
       "The Princess's Swordmaster",
       "The Million-Gold Sovereign",
       "The Imperial Swordmaster's Disciple",
-      "Creator of the Human Form"
+      "Creator of the Human Form",
+      "The Peaceful Conqueror",
+      "The Expanding Crown",
+      "A Sovereign Worth Following",
+      "Guardian of Ancient Heritage",
+      "The Greater Kingdom",
+      "Unification Without Bloodshed",
+      "Sovereign of the Northern Forests",
+      "The Northern Harvest",
+      "The King Who Keeps His Word",
+      "Sovereign of the Fertile Lands",
+      "The People's King"
     ],
     "agriculture": {
       "villages": [
@@ -4258,6 +4328,47 @@
       "consciousness": "inactive",
       "magical_eyes": 0,
       "hereditary_inheritance_verified": false
+    },
+    "day672_expansion": {
+      "western": {
+        "ratified_day": 660,
+        "territory_km2": 620,
+        "population": 3240,
+        "settlements": 7,
+        "agriculture_ha": 12400,
+        "restored": true,
+        "annual_projected_tonnes": 51600,
+        "budget": 21350,
+        "remaining": 17300,
+        "treaty": "10:45–14:00 accepted all ten conditions, Western Green Marches Incorporation Treaty ratified11:15, full sovereignty House Franks, citizenship equal rights, lawful property protected, local councils subordinate, twelve-month transitional taxation, agriculture restoration, roads, free schools, military protection voluntary recruitment, no compulsory displacement/confiscation. Thanked delegates, luncheon12:00, departure13:45. Territory1870 population23456 settlements21 agriculture32360ha. Budget21350: agriculture3200 roads165km8250 schools4900 admin1500 security3500. Achievements Peaceful Conqueror, Expanding Crown, Sovereign Worth Following.",
+        "restoration": "Seven days Western Green Marches restoration Day665–672, Greenhaven2800ha Willowbrook2500 Oakridge950 Meadowford2100 Westmere1650 Fernwick1650 Briarstead750 total12400ha. Restored all fields, existing wells drainage water purification, existing roads bridges buildings, farmer education sustainable forestry. New major roads schools defensive projects remain. Fertility96 drainage94 knowledge94 potential95 existing infrastructure76 water97 loyalty99 stability95. Projected annual51600t vs17400, wheat11200 barley6800 oats3600 roots19400 legumes3200 fodder6500 other900. National restored35960ha 24 villages, projected144900t annual including original79700 northern13600 western51600. Costs4800: agriculture3200 roads850 from commitments, water450 forestry300 free. Treasury815668.18 commitments434200 free381468.18. No immediate harvest. Day67217:30 Briarstead communal feast invitation open. Achievements Sovereign of Fertile Lands, People's King. Classes676, gathering690 invitation open."
+      },
+      "northern": {
+        "ratified_day": 662,
+        "territory_km2": 840,
+        "population": 1860,
+        "settlements": 5,
+        "agriculture_ha": 3600,
+        "restored": true,
+        "annual_projected_tonnes": 13600,
+        "budget": 31500,
+        "remaining": 30100,
+        "treaty": "10:55–11:45 accepted remaining conditions, Northern Frostwood Incorporation Treaty and Northern Ancestral Rights Treaty ratified11:30. Full sovereignty, citizenship, lawful property and mining rights, subordinate local councils, twelve-month transitional taxation, agriculture roads schools protection voluntary recruitment mining forestry industrial modernisation. Clan rights as turn221. Budget31500: agriculture1400 roads210km10500 schools3500 admin1200 security6500 modernisation8400. National territory2710 population25316 settlements26 agriculture35960ha. Total commitments439650 treasury821868.18 free382218.18. Achievements Greater Kingdom, Unification Without Bloodshed, Sovereign of Northern Forests.",
+        "restoration": "Day662 lunch with eight delegates, travelled north with them, three days restoration all five villages using Verdant Earth Restoration Perfected GM. Frosthaven820ha Ironridge420 Pinewatch580 Winterbrook1260 Stonehaven520 total3600. Cost1400 from budget. Projected annual13600t vs4100, wheat1850 barley2100 oats1600 roots4800 legumes650 fodder2200 other400. Fertility94 drainage92 cultivation90 knowledge88 seed87 potential91 loyalty96 confidence97 stability86. Respect/trust Magnus100/98 Helga98/95 Erik97/94 Hrogar100/96 Astrid100/98. Treasury820468.18 commitments438250 free382218.18. Day66516:30 Stonehaven. Achievements Northern Harvest, King Who Keeps His Word."
+      },
+      "ancestral_gathering": {
+        "day": 690,
+        "accepted": false
+      },
+      "national": {
+        "territory_km2": 2710,
+        "population": 25316,
+        "settlements": 26,
+        "agricultural_villages": 24,
+        "agriculture_ha": 35960,
+        "restored_ha": 35960,
+        "annual_projected_tonnes": 144900
+      }
     }
   }
 }
