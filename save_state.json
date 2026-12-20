@@ -10,19 +10,19 @@
     "month_name": "Seedrise",
     "day_of_month": 27,
     "season": "Spring",
-    "time": "07:05",
+    "time": "16:45",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 728585
+    "elapsed_minutes": 729165
   },
-  "completed_turn": 136,
-  "next_turn": 137,
+  "completed_turn": 144,
+  "next_turn": 145,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 144,
-  "last_verified_github_turn": 136,
-  "sync_status": "Consolidated checkpoint through turn136; supporting individual records and manifest not reconciled.",
+  "next_autosave_turn": 152,
+  "last_verified_github_turn": 144,
+  "sync_status": "Consolidated checkpoint through turn144; supporting individual records and manifest not reconciled.",
   "player_id": "azra_franks",
-  "location": "Imperial Grand Arcane Academy, Varkenthall",
-  "current_scene": "Day507 07:05 Suite307; Spring Reception invitation read, no RSVP; three other invitations unopened.",
+  "location": "Valerius Residence",
+  "current_scene": "Day507 16:45 returned to Valerius residence after etiquette, dancing and tailoring; reception RSVP pending; three other invitations unopened.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 18842,
@@ -766,6 +766,46 @@
         "turn": 136,
         "day": 507,
         "action": "Opened Student Social Committee invitation Spring Reception Day51018–23 Grand Ballroom, formal wear, free, optional companion/dancing, RSVP Day509 noon, coordinator Vivienne Ashcroft, expected600–800, faculty supervision, weapons restricted. No acceptance. Other invitations unopened. 07:05."
+      },
+      {
+        "turn": 137,
+        "day": 507,
+        "action": "Visited Aldric with reception invitation; joked White Prince and formal dancing, feared social attention. Aldric amused, 07:32."
+      },
+      {
+        "turn": 138,
+        "day": 507,
+        "action": "Discussed princesses as shields and aristocratic resentment. Aldric advised against strategy, confirmed reception attendance and offered academic conversation refuge; proportionate self-defence rules reiterated. 07:39."
+      },
+      {
+        "turn": 139,
+        "day": 507,
+        "action": "Disclosed never worn formalwear or danced; suggested Elowen as academic refuge. Aldric said she attends as supervisor and appreciates his academic attitude; offered research material arrangement, not accepted. 07:46."
+      },
+      {
+        "turn": 140,
+        "day": 507,
+        "action": "Joked about Cassian restitution and Isabelle dressing him; Aldric permitted visit under independent programme, no arrangements yet. 07:53."
+      },
+      {
+        "turn": 141,
+        "day": 507,
+        "action": "Expressed formalwear feels fake given people's past suffering, joked burning outfit. Aldric advised understated attire and distinction between courtesy and superiority. Departed08:10 arrived Valerius08:45, Cassian and Isabelle breakfast. 08:47."
+      },
+      {
+        "turn": 142,
+        "day": 507,
+        "action": "Confronted Cassian about omission of Victoria friendship with Celestine. Cassian acknowledged omission, denied deliberate intent by explanation; Isabelle amused, Victoria has visited residence for years. 08:52."
+      },
+      {
+        "turn": 143,
+        "day": 507,
+        "action": "Requested restitution and formal etiquette guidance, showed invitation; disclosed late time with both princesses and White Prince nickname. Cassian offered free instruction and clothing costs, Isabelle offered tailoring. 09:02."
+      },
+      {
+        "turn": 144,
+        "day": 507,
+        "action": "Accepted instruction and completely black elegant attire, hair styling, dancing. Cassian etiquette09:15–11:30, Cassian/Isabelle dancing11:30–12:30, lunch, tailoring13:30–16:45. Ordered all-black ensemble 48G paid by Cassian, completion Day509 morning final fitting required. Hair styling proposed only, no cut. Returned residence16:45."
       }
     ],
     "plantation": {
@@ -881,7 +921,20 @@
       "genetic_compatibility_analysis": "Expert",
       "imperial_enchantment_notation": "Expert",
       "imperial_composite_spell_methodology": "Expert",
-      "magical_material_science": "Master"
+      "magical_material_science": "Master",
+      "imperial_formal_etiquette": "Expert",
+      "aristocratic_social_customs": "Expert",
+      "formal_introductions": "Expert",
+      "ballroom_etiquette": "Advanced",
+      "imperial_forms_of_address": "Expert",
+      "social_deflection": "Expert",
+      "formal_dining_etiquette": "Expert",
+      "imperial_waltz": "Advanced",
+      "court_promenade": "Advanced",
+      "formal_quadrille": "Adept",
+      "varkessian_minuet": "Adept",
+      "dance_partner_coordination": "Advanced",
+      "musical_rhythm_timing": "Advanced"
     },
     "grain_offers": [
       {
@@ -2682,6 +2735,42 @@
           "opened": false,
           "subject": "Private academic study session"
         }
+      },
+      "reception_preparation": {
+        "aldric_attending": true,
+        "elowen_attending_as_supervisor": true,
+        "academic_refuge_offered": true,
+        "elowen_research_arrangement_accepted": false,
+        "cassian_restitution": "Acknowledged omission, free lessons and attire paid; deliberate deception not established",
+        "instruction_completed": true,
+        "formalwear": {
+          "name": "Black Imperial Evening Ensemble",
+          "status": "Ordered, not delivered",
+          "coat": "Matte black wool silk, fitted waist, structured shoulders, standing collar, knee-length tails, black-on-black collar and cuff embroidery",
+          "shirt": "Black silk standing collar",
+          "waistcoat": "Fitted black, black buttons",
+          "trousers": "Tailored black, dance mobility",
+          "boots": "Polished black leather",
+          "belt": "Discreet black leather",
+          "no_heraldry_or_contrasting_ornament": true,
+          "cost_gold": 48,
+          "payer": "Cassian Valerius household",
+          "personal_cost": 0,
+          "completion_day": 509,
+          "final_fitting_required": true
+        },
+        "hair": "Proposed loose swept-back natural white medium-length hair, no cut; not yet styled",
+        "memories": [
+          "Visited Aldric with reception invitation; joked White Prince and formal dancing, feared social attention. Aldric amused, 07:32.",
+          "Discussed princesses as shields and aristocratic resentment. Aldric advised against strategy, confirmed reception attendance and offered academic conversation refuge; proportionate self-defence rules reiterated. 07:39.",
+          "Disclosed never worn formalwear or danced; suggested Elowen as academic refuge. Aldric said she attends as supervisor and appreciates his academic attitude; offered research material arrangement, not accepted. 07:46.",
+          "Joked about Cassian restitution and Isabelle dressing him; Aldric permitted visit under independent programme, no arrangements yet. 07:53.",
+          "Expressed formalwear feels fake given people's past suffering, joked burning outfit. Aldric advised understated attire and distinction between courtesy and superiority. Departed08:10 arrived Valerius08:45, Cassian and Isabelle breakfast. 08:47.",
+          "Confronted Cassian about omission of Victoria friendship with Celestine. Cassian acknowledged omission, denied deliberate intent by explanation; Isabelle amused, Victoria has visited residence for years. 08:52.",
+          "Requested restitution and formal etiquette guidance, showed invitation; disclosed late time with both princesses and White Prince nickname. Cassian offered free instruction and clothing costs, Isabelle offered tailoring. 09:02.",
+          "Accepted instruction and completely black elegant attire, hair styling, dancing. Cassian etiquette09:15–11:30, Cassian/Isabelle dancing11:30–12:30, lunch, tailoring13:30–16:45. Ordered all-black ensemble 48G paid by Cassian, completion Day509 morning final fitting required. Hair styling proposed only, no cut. Returned residence16:45."
+        ],
+        "attendance": "Undecided; RSVP pending"
       }
     },
     "commercial_audience": {
