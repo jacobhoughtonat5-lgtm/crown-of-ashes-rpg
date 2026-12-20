@@ -4,26 +4,26 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 815,
+    "day": 816,
     "year": 849,
     "month": "Rainmere",
     "month_name": "Rainmere",
-    "day_of_month": 5,
+    "day_of_month": 6,
     "season": "Spring",
-    "time": "20:25",
+    "time": "13:40",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1172905,
-    "date": "5 Rainmere 849 CC"
+    "elapsed_minutes": 1173940,
+    "date": "6 Rainmere 849 CC"
   },
-  "completed_turn": 328,
-  "next_turn": 329,
+  "completed_turn": 336,
+  "next_turn": 337,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 336,
-  "last_verified_github_turn": 328,
-  "sync_status": "Consolidated checkpoint current; supporting individual files and manifest pending reconciliation",
+  "next_autosave_turn": 344,
+  "last_verified_github_turn": 336,
+  "sync_status": "Consolidated checkpoint saved through turn336; supporting individual records and manifest reconciliation pending.",
   "player_id": "azra_franks",
-  "location": "The Silver Crown — Private Balcony, Varkenthall",
-  "current_scene": "Anastasia asks if Edric would consider courting a princess; awaiting player reply.",
+  "location": "Silverwater Terrace, Varkenthall",
+  "current_scene": "Victoria laughs at Edric's refusal to meet parents; intends to ask mother about holiday excursion. Awaiting player action.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 25316,
@@ -1790,6 +1790,46 @@
         "turn": 328,
         "day": 815,
         "action": "Said common birth limits courtship options, perhaps merchant daughter; Anastasia rejects birth as measure of worth and asks whether he would consider higher-born woman, even princess. Awaiting response."
+      },
+      {
+        "turn": 329,
+        "day": 815,
+        "action": "Discussed princess courtship, fears father and would seek noble rank first; Anastasia suggests merit ennoblement and asks which princess."
+      },
+      {
+        "turn": 330,
+        "day": 815,
+        "action": "Teased about not meeting eldest or foreign princesses; Anastasia playfully jealous."
+      },
+      {
+        "turn": 331,
+        "day": 815,
+        "action": "Complimented Anastasia's wicked smile and jealousy; plans divide time between Elarith and Varkenthall for friends and Valerius family and both princesses. Anastasia initiates handholding and proposes joint Elarith trip."
+      },
+      {
+        "turn": 332,
+        "day": 815,
+        "action": "Agreed to future Elarith excursion after preliminary solo exploration; walked Anastasia home to palace, farewell embrace 21:55."
+      },
+      {
+        "turn": 333,
+        "day": 816,
+        "action": "Day816 morning informed Victoria of indefinite fellowship; delighted, invited breakfast."
+      },
+      {
+        "turn": 334,
+        "day": 816,
+        "action": "Spent breakfast, artisan promenade and lunch with Victoria; she paid 1G88 silver total, player zero; proposed holiday excursion together."
+      },
+      {
+        "turn": 335,
+        "day": 816,
+        "action": "Asked whether father would permit excursion without army; Victoria proposes asking mother, distant escort of 2–4 guards and meeting parents."
+      },
+      {
+        "turn": 336,
+        "day": 816,
+        "action": "Declined meeting parents jokingly: nope too scary. Victoria laughed, will ask mother herself, no permission yet."
       }
     ],
     "plantation": {
@@ -6292,14 +6332,34 @@
         "knows_identity": false,
         "confession": false,
         "courtship": false,
-        "latest": "Silver Crown private balcony; asks if Edric would consider courting higher-born woman, even princess; awaiting reply",
-        "dinner_paid_by_anastasia_gold": 28
+        "latest": "Farewell at palace 21:55, affectionate embrace, playful jealousy, no confession",
+        "dinner_paid_by_anastasia_gold": 28,
+        "future_elarith_trip": "Agreed in principle after Edric explores first; no date"
       },
       "victoria": {
-        "knows_fellowship": false,
-        "news_deferred_until_tomorrow": true,
+        "knows_fellowship": true,
+        "news_deferred_until_tomorrow": false,
         "favour_unclaimed": true
       },
+      "player_romantic_commitments": "None"
+    },
+    "day816": {
+      "victoria": {
+        "knows_fellowship": true,
+        "knows_identity": false,
+        "friendship": 100,
+        "trust": 100,
+        "respect": 100,
+        "closeness": 100,
+        "attraction": 100,
+        "affection": 100,
+        "favour_unclaimed": true,
+        "confession": false,
+        "courtship": false,
+        "holiday_excursion": "Interested in principle; parental permission pending, Victoria intends to ask mother, suggested distant 2–4 guards; Edric declined meeting parents",
+        "latest": "Silverwater Terrace 13:40, playful conversation"
+      },
+      "player_expenditure_gold": 0,
       "player_romantic_commitments": "None"
     }
   }
