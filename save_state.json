@@ -4,30 +4,30 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 511,
+    "day": 541,
     "year": 848,
-    "month": "Bloomtide",
+    "month": "Suncrest",
     "month_name": "Seedrise",
     "day_of_month": 1,
     "season": "Spring",
-    "time": "13:55",
+    "time": "22:05",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 734755
+    "elapsed_minutes": 778445
   },
-  "completed_turn": 168,
-  "next_turn": 169,
+  "completed_turn": 176,
+  "next_turn": 177,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 176,
-  "last_verified_github_turn": 168,
-  "sync_status": "Consolidated checkpoint through turn168; supporting individual records and manifest not reconciled.",
+  "next_autosave_turn": 184,
+  "last_verified_github_turn": 176,
+  "sync_status": "Consolidated checkpoint through turn176; supporting individual records and manifest not reconciled.",
   "player_id": "azra_franks",
-  "location": "Valerius Residence — Drawing Room",
-  "current_scene": "Day51113:55 discussing elven civilisation with Cassian, Isabelle, Evelyne and Celestine; fully rested; no travel or research commitment.",
+  "location": "Blackstone Keep — Royal Council Chamber",
+  "current_scene": "Day54122:05 council presented expansion and Moonveil sale proposals; awaiting sovereign decisions.",
   "awaiting_player_action": true,
   "kingdom_summary": {
-    "population": 18842,
+    "population": 19126,
     "territory_km2": 1250,
-    "treasury_gold": 119905.78,
+    "treasury_gold": 142684.18,
     "national_debt_gold": 0,
     "standing_military": 500,
     "settlements": 14,
@@ -40,7 +40,36 @@
     "food_security": 99,
     "international_influence": 42,
     "committed_gold": 0,
-    "uncommitted_gold": 119905.78
+    "uncommitted_gold": 119905.78,
+    "day": 541,
+    "debt_gold": 0,
+    "military": 500,
+    "monthly_revenue": 10486,
+    "monthly_expenditure": 2758,
+    "monthly_surplus": 7728,
+    "food_days": 287,
+    "moonveil_kg": 29286.4,
+    "moonveil_monthly_kg": 1800,
+    "moonveil_capacity_kg": 100000,
+    "academy_students": 289,
+    "stats": {
+      "economy": 97,
+      "military": 74,
+      "infrastructure": 96,
+      "loyalty": 99,
+      "stability": 99,
+      "food": 99,
+      "influence": 44
+    },
+    "readiness": {
+      "combat": 97,
+      "conditioning": 98,
+      "discipline": 99,
+      "coordination": 97,
+      "equipment": 93,
+      "morale": 100,
+      "loyalty": 100
+    }
   },
   "active_events": [
     "elite_academy_admission_confirmed",
@@ -926,6 +955,46 @@
         "turn": 168,
         "day": 511,
         "action": "Day51113:47–13:55 said ladies wonderful and Elowen interesting, wants learn more elves. Cassian shared diplomatic experience Elarith and longevity perspective, Isabelle living architecture, Evelyne biological research. Offered residence library books, suggested Elowen recommendations and translated manuscripts Imperial Royal Library, offered future diplomatic introductions as independent scholar if desired. No travel or research accepted."
+      },
+      {
+        "turn": 169,
+        "day": 511,
+        "action": "Day51113:55–14:03 expressed interest in all aspects of elves and complimented Elowen's beauty. Isabelle discussed inherited slow cellular deterioration, efficient mana circulation, youthful maintenance and sensory perception; Cassian noted Elarith includes humans and half-elves. Future visit offered, not accepted."
+      },
+      {
+        "turn": 170,
+        "day": 511,
+        "action": "Day51114:03–14:08 asked if elven ears sensitive/ticklish. Isabelle described higher sensory innervation, flexible cartilage, enhanced directional hearing, limited voluntary movement, individual variation. Cassian explained touching ears without permission intrusive."
+      },
+      {
+        "turn": 171,
+        "day": 511,
+        "action": "Day51114:15–Day54118:00 returned suite14:50 then authorised 30 days study, 80 sessions: biological12 genetics8 gravity10 spatial-gravity8 enchantment6 ancient runecraft8 restoration6 materials6 theory8 Aldric8 (gravity3 ancient2 soul2 temporal1). Gravity and general Biological Engineering GM, Ancient Runecraft GM, Soul Advanced Temporal Adept. No bodily modifications or samples consumed. Ordinary friendships maintained."
+      },
+      {
+        "turn": 172,
+        "day": 541,
+        "action": "Day54118:00–18:15 Aldric approved14 days leave Day542–555 return556, immediate departure permitted, suite/library retained no penalties, public personal leave, confidential sovereign duties. Authorised personal spatial signature ward configuration."
+      },
+      {
+        "turn": 173,
+        "day": 541,
+        "action": "Day54118:15–18:56 installed permanent Sovereign Spatial Anchor GM in Suite307 study, concealed ambient mana self-sustaining, exclusive Azra authentication, dimensional anchor spatial isolation absolute concealment enchantment stabilisation residential ward integration. Completed18:45. Spatial Translocation18:47 to private Blackstone Keep chambers successful minor mana. No second anchor. Guards notified Soren Rowan Elin."
+      },
+      {
+        "turn": 174,
+        "day": 541,
+        "action": "Day54118:56–19:55 summoned all seven council members. Preliminary updated kingdom report: population19126 territory1250km² treasury142684.18 debt0 monthly revenue10486 expense2758 surplus7728 food287 days military500 Moonveil29286.4kg production1800/month storage100000. No extraordinary contracts or spending. Academy289/300, roads380km schools12 farmland19960ha operational reserve industry mine, Aetherium extraction suspended. Direwolves and Eastern Ruins active, captured criminals pending judicial dispositions, no imminent invasion rebellion or breaches."
+      },
+      {
+        "turn": 175,
+        "day": 541,
+        "action": "Day54119:55–21:12 told council teleportation, magical advancements, dancing etiquette, White Prince nickname,22 dances, academy alias and relationships, Elarith interest. Council knows disclosed information confidentially; Laera requested future demonstration, not accepted."
+      },
+      {
+        "turn": 176,
+        "day": 541,
+        "action": "Day54121:12–22:05 asked how expand territory military population and sell more Moonveil. Council presented preliminary proposals only: Western Green Marches620km² fragmented independent settlements; Northern Frostwood840 disputed hunting grounds; Ashwater Lowlands460 independent settlements; Eastern Wildlands1180 largely ungoverned dangerous; Southern Border Marches750 minor lordships. Total3850 potential subject survey claims. Military options1000/1500/2000/3000/5000 initial costs32000/65000/105000/185000/350000 additional monthly upkeep2100/4300/6600/11200/21000. Proposed2000 formation100 guard1100 infantry400 archers150 scouts150 heavy cavalry100 engineers,4–6months. Immigration programme and conditional population scenarios27000/35000/50000. Proposed Moonveil sale7500kg gross1317500 net1284562.50 at2.5% expense, unconfirmed buyers, empire2000@190 Valmere1500@170 Elarith1500@180 Solthar1000@165 Northern750@155 independent750@175. Proposed expansion budget835000 (military105000 immigration80000 towns150000 territory150000 roads90000 agriculture60000 industry100000 reserve100000). No quantities, policies, contracts or projects authorised yet."
       }
     ],
     "plantation": {
@@ -961,7 +1030,12 @@
       "storage": "critical; temporary secure rooms",
       "vault_capacity_kg": 100000,
       "vault_completed_day": 330,
-      "inventory_status": "estimated"
+      "inventory_status": "estimated",
+      "day541": {
+        "stock_kg": 29286.4,
+        "monthly_kg": 1800,
+        "capacity_kg": 100000
+      }
     },
     "proficiencies": {
       "agricultural_science": "Grandmaster",
@@ -1064,7 +1138,40 @@
       "highcourt_contredanse": "Master",
       "traditional_elven_spring_waltz": "Master",
       "elven_ballroom_conventions": "Advanced",
-      "elven_cultural_knowledge": "Foundational"
+      "elven_cultural_knowledge": "Foundational",
+      "Gravity Magic": "Grandmaster",
+      "Biological Engineering": "Grandmaster",
+      "Magical Genetics": "Grandmaster",
+      "Cellular Engineering": "Grandmaster",
+      "Hereditary Engineering": "Grandmaster",
+      "Biological Mana Architecture": "Grandmaster",
+      "Genetic Compatibility Analysis": "Grandmaster",
+      "Biological Enhancement Theory": "Grandmaster",
+      "Ancient Runecraft": "Grandmaster",
+      "Ancient Rune Interpretation": "Grandmaster",
+      "Ancient Enchantment Architecture": "Grandmaster",
+      "Composite Rune Construction": "Grandmaster",
+      "Spatial–Gravitational Runecraft": "Grandmaster",
+      "Spatial–Gravity Integration": "Grandmaster",
+      "Gravitational Combat Applications": "Grandmaster",
+      "Magical Material Science": "Grandmaster",
+      "Imperial Spatial Notation": "Grandmaster",
+      "Imperial Enchantment Methodology": "Grandmaster",
+      "Composite Spell Methodology": "Grandmaster",
+      "Developmental Regulation": "Master",
+      "Magical Beast Physiology": "Master",
+      "Cellular Longevity Theory": "Master",
+      "Artificial Organ Engineering": "Master",
+      "Self-Sustaining Rune Architecture": "Master",
+      "Adaptive Rune Architecture": "Master",
+      "Biological Runecraft": "Master",
+      "Comparative Racial Physiology": "Expert",
+      "Neural Engineering": "Expert",
+      "Comparative Magical Physiology": "Expert",
+      "Soul Magic": "Advanced",
+      "Temporal Magic": "Adept",
+      "Soul Theory": "Advanced",
+      "Temporal Theory": "Advanced"
     },
     "grain_offers": [
       {
@@ -1131,7 +1238,41 @@
       "third_moonveil_net": 97500,
       "monthly_revenue": 10122,
       "monthly_expenses": 2626,
-      "monthly_surplus": 7496
+      "monthly_surplus": 7496,
+      "day541": {
+        "day": 541,
+        "population": 19126,
+        "territory_km2": 1250,
+        "treasury_gold": 142684.18,
+        "debt_gold": 0,
+        "military": 500,
+        "monthly_revenue": 10486,
+        "monthly_expenditure": 2758,
+        "monthly_surplus": 7728,
+        "food_days": 287,
+        "moonveil_kg": 29286.4,
+        "moonveil_monthly_kg": 1800,
+        "moonveil_capacity_kg": 100000,
+        "academy_students": 289,
+        "stats": {
+          "economy": 97,
+          "military": 74,
+          "infrastructure": 96,
+          "loyalty": 99,
+          "stability": 99,
+          "food": 99,
+          "influence": 44
+        },
+        "readiness": {
+          "combat": 97,
+          "conditioning": 98,
+          "discipline": 99,
+          "coordination": 97,
+          "equipment": 93,
+          "morale": 100,
+          "loyalty": 100
+        }
+      }
     },
     "accord": {
       "name": "Varkessian–Dravenhold Defensive Accord",
@@ -1239,7 +1380,11 @@
       "The Fairytale Prince",
       "Sovereign of the Ballroom",
       "A Gentleman Without Distinction",
-      "The Unwearied Prince"
+      "The Unwearied Prince",
+      "Sovereign of Gravity",
+      "Architect of Life",
+      "Scholar of the Ancient World",
+      "Beyond the Physical Realm"
     ],
     "agriculture": {
       "villages": [
@@ -1671,6 +1816,14 @@
           ],
           "authorized": true,
           "progress": 17
+        },
+        {
+          "day": 541,
+          "turn": 176,
+          "status": "Proposed only",
+          "details": "Day54121:12–22:05 asked how expand territory military population and sell more Moonveil. Council presented preliminary proposals only: Western Green Marches620km² fragmented independent settlements; Northern Frostwood840 disputed hunting grounds; Ashwater Lowlands460 independent settlements; Eastern Wildlands1180 largely ungoverned dangerous; Southern Border Marches750 minor lordships. Total3850 potential subject survey claims. Military options1000/1500/2000/3000/5000 initial costs32000/65000/105000/185000/350000 additional monthly upkeep2100/4300/6600/11200/21000. Proposed2000 formation100 guard1100 infantry400 archers150 scouts150 heavy cavalry100 engineers,4–6months. Immigration programme and conditional population scenarios27000/35000/50000. Proposed Moonveil sale7500kg gross1317500 net1284562.50 at2.5% expense, unconfirmed buyers, empire2000@190 Valmere1500@170 Elarith1500@180 Solthar1000@165 Northern750@155 independent750@175. Proposed expansion budget835000 (military105000 immigration80000 towns150000 territory150000 roads90000 agriculture60000 industry100000 reserve100000). No quantities, policies, contracts or projects authorised yet.",
+          "projected_treasury": 1427246.68,
+          "unallocated_after_programme": 592246.68
         }
       ],
       "trade": {
@@ -3105,6 +3258,124 @@
         ],
         "travel_offer": "Cassian offered future diplomatic introductions to Elarith, not accepted",
         "library_offer": "Valerius library and Imperial Royal Library translated elven manuscripts; no reading yet"
+      },
+      "day511_541_study": {
+        "sessions": 80,
+        "proficiencies": {
+          "Gravity Magic": "Grandmaster",
+          "Biological Engineering": "Grandmaster",
+          "Magical Genetics": "Grandmaster",
+          "Cellular Engineering": "Grandmaster",
+          "Hereditary Engineering": "Grandmaster",
+          "Biological Mana Architecture": "Grandmaster",
+          "Genetic Compatibility Analysis": "Grandmaster",
+          "Biological Enhancement Theory": "Grandmaster",
+          "Ancient Runecraft": "Grandmaster",
+          "Ancient Rune Interpretation": "Grandmaster",
+          "Ancient Enchantment Architecture": "Grandmaster",
+          "Composite Rune Construction": "Grandmaster",
+          "Spatial–Gravitational Runecraft": "Grandmaster",
+          "Spatial–Gravity Integration": "Grandmaster",
+          "Gravitational Combat Applications": "Grandmaster",
+          "Magical Material Science": "Grandmaster",
+          "Imperial Spatial Notation": "Grandmaster",
+          "Imperial Enchantment Methodology": "Grandmaster",
+          "Composite Spell Methodology": "Grandmaster",
+          "Developmental Regulation": "Master",
+          "Magical Beast Physiology": "Master",
+          "Cellular Longevity Theory": "Master",
+          "Artificial Organ Engineering": "Master",
+          "Self-Sustaining Rune Architecture": "Master",
+          "Adaptive Rune Architecture": "Master",
+          "Biological Runecraft": "Master",
+          "Comparative Racial Physiology": "Expert",
+          "Neural Engineering": "Expert",
+          "Comparative Magical Physiology": "Expert",
+          "Soul Magic": "Advanced",
+          "Temporal Magic": "Adept",
+          "Soul Theory": "Advanced",
+          "Temporal Theory": "Advanced"
+        },
+        "gravity_spells": {
+          "Grandmaster": [
+            "Gravitational Perception",
+            "Gravity Reduction",
+            "Gravity Amplification",
+            "Gravitational Suspension",
+            "Selective Gravity",
+            "Directional Gravity",
+            "Gravitational Anchor",
+            "Gravitational Field",
+            "Gravitational Repulsion",
+            "Gravitational Attraction",
+            "Gravitational Distortion",
+            "Gravitational Nullification",
+            "Gravitational Reinforcement"
+          ],
+          "Master": [
+            "Gravitational Compression",
+            "Gravitational Dominion"
+          ]
+        },
+        "soul_spells": {
+          "Advanced": [
+            "Soul Perception",
+            "Soul Identification",
+            "Soul Protection"
+          ],
+          "Adept": [
+            "Soul Examination",
+            "Soul Reinforcement",
+            "Soul–Body Synchronisation"
+          ]
+        },
+        "temporal_spells": {
+          "Adept": [
+            "Temporal Perception",
+            "Temporal Measurement"
+          ],
+          "Intermediate": [
+            "Temporal Stabilisation"
+          ],
+          "Novice": [
+            "Localised Temporal Acceleration",
+            "Localised Temporal Deceleration"
+          ]
+        },
+        "elven_studies": {
+          "Expert": [
+            "Sensory architecture",
+            "Biological mana circulation"
+          ],
+          "Advanced": [
+            "Cellular longevity",
+            "Hereditary characteristics",
+            "Regenerative maintenance",
+            "Human–elven genetic compatibility",
+            "Developmental biology"
+          ]
+        },
+        "no_biological_modifications": true
+      },
+      "leave": {
+        "start_day": 542,
+        "end_day": 555,
+        "return_day": 556,
+        "approved": true
+      },
+      "sovereign_spatial_anchor": {
+        "location": "Suite307 private study",
+        "rank": "Grandmaster",
+        "exclusive": "Azra Franks",
+        "status": "Operational",
+        "components": [
+          "Dimensional Anchor",
+          "Sovereign Resonance",
+          "Spatial Isolation",
+          "Absolute Concealment",
+          "Enchantment Stabilisation",
+          "Residential Ward Integration"
+        ]
       }
     },
     "commercial_audience": {
@@ -3320,6 +3591,41 @@
       "dimensional_recall": "dormant",
       "inspection": "Aldric nondestructive; superficial diagnostic only; no reservoir access",
       "owner": "Azra Franks"
-    }
+    },
+    "day541_kingdom_report": {
+      "day": 541,
+      "population": 19126,
+      "territory_km2": 1250,
+      "treasury_gold": 142684.18,
+      "debt_gold": 0,
+      "military": 500,
+      "monthly_revenue": 10486,
+      "monthly_expenditure": 2758,
+      "monthly_surplus": 7728,
+      "food_days": 287,
+      "moonveil_kg": 29286.4,
+      "moonveil_monthly_kg": 1800,
+      "moonveil_capacity_kg": 100000,
+      "academy_students": 289,
+      "stats": {
+        "economy": 97,
+        "military": 74,
+        "infrastructure": 96,
+        "loyalty": 99,
+        "stability": 99,
+        "food": 99,
+        "influence": 44
+      },
+      "readiness": {
+        "combat": 97,
+        "conditioning": 98,
+        "discipline": 99,
+        "coordination": 97,
+        "equipment": 93,
+        "morale": 100,
+        "loyalty": 100
+      }
+    },
+    "day541_council_disclosure": "Day54119:55–21:12 told council teleportation, magical advancements, dancing etiquette, White Prince nickname,22 dances, academy alias and relationships, Elarith interest. Council knows disclosed information confidentially; Laera requested future demonstration, not accepted."
   }
 }
