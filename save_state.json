@@ -4,25 +4,25 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 470,
+    "day": 471,
     "year": 848,
     "month": 3,
     "month_name": "Rainmere",
-    "day_of_month": 20,
+    "day_of_month": 21,
     "season": "Spring",
-    "time": "18:10",
+    "time": "07:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 675970
+    "elapsed_minutes": 676740
   },
-  "completed_turn": 48,
-  "next_turn": 49,
+  "completed_turn": 56,
+  "next_turn": 57,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 56,
-  "last_verified_github_turn": 48,
+  "next_autosave_turn": 64,
+  "last_verified_github_turn": 56,
   "sync_status": "consolidated_checkpoint_supporting_files_pending",
   "player_id": "azra_franks",
   "location": "blackstone_keep",
-  "current_scene": "Day 470 18:10 Valerius Residence library, tour concluded; sisters offer terrace conversation or library exploration; dinner 19:00.",
+  "current_scene": "Day 471 07:00 private guest suite Valerius Residence, rested; breakfast 08:00, confirmed magic practice 09:00, proposed spar Lucien 14:00 not accepted.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 18842,
@@ -44,9 +44,9 @@
   },
   "active_events": [
     "imperial_education_application_pending",
-    "valerius_family_dinner",
-    "seraphina_confidential_briefing_pending",
     "joint_magical_training_day471",
+    "lucien_spar_invitation_pending",
+    "imperial_library_access_active",
     "direwolves",
     "eastern_ruins",
     "criminal_judicial_proceedings"
@@ -327,6 +327,46 @@
         "turn": 48,
         "day": 470,
         "action": "Accept estate tour, joke about Evelyne's library posture; tour ends 18:10; offered terrace or library."
+      },
+      {
+        "turn": 49,
+        "day": 470,
+        "action": "Playful compliment to Evelyne; terrace conversation; dinner introductions Isabelle, Seraphina, Lucien."
+      },
+      {
+        "turn": 50,
+        "day": 470,
+        "action": "Cover story includes Royal Guard swordsmanship training; Lucien proposes spar Day471 14:00, not accepted."
+      },
+      {
+        "turn": 51,
+        "day": 470,
+        "action": "Praise Dravenhold sovereign's agricultural restoration, Ironhollow, land grants and food security from commoner perspective."
+      },
+      {
+        "turn": 52,
+        "day": 470,
+        "action": "Claim saw sovereign from distance, casually dressed and unfortunately extremely handsome."
+      },
+      {
+        "turn": 53,
+        "day": 470,
+        "action": "Confirm naturally white hair and eyes; joke about village women's approval."
+      },
+      {
+        "turn": 54,
+        "day": 470,
+        "action": "Express biological engineering livestock health and taste interest; dinner ends; private briefing reveals true identity to Seraphina."
+      },
+      {
+        "turn": 55,
+        "day": 470,
+        "action": "Approve diplomatic protections; disclose killing eleven ogres including Greater Chieftain with ten simultaneous lightning spells, negligible exhaustion; protection writ ratified."
+      },
+      {
+        "turn": 56,
+        "day": 471,
+        "action": "Accept restricted Imperial Royal Library access, particularly Spatial and Gravity; private friendly conversation with Seraphina, compliment youthful appearance; sleep 22:00 to 07:00."
       }
     ],
     "plantation": {
@@ -815,7 +855,8 @@
       "hair": "medium-length pure white",
       "eyes": "pure white, normal visual function",
       "face": "extremely handsome",
-      "age": 16
+      "age": 16,
+      "rest_status": "fully rested, uninjured, mana full; absolute capacity unmeasured"
     },
     "military": {
       "units": {
@@ -1118,7 +1159,9 @@
           "Defensive Magic"
         ],
         "annual_accommodation_gold": 450,
-        "documents": "issued"
+        "documents": "issued",
+        "cover_swordsmanship": "instruction from Dravenhold Royal Guard",
+        "public_research_interest": "biological engineering for healthier tastier livestock"
       },
       "calendar": {
         "applications_close": 475,
@@ -1183,16 +1226,26 @@
         }
       },
       "protection": {
-        "status": "proposed",
+        "status": "ratified Day470",
         "imperial_knowers": [
           "Cassian Valerius",
-          "Seraphina Valerius (pending briefing)"
+          "Seraphina Valerius"
         ],
         "sealed_credentials": true,
         "serious_accusations_chancellor_review": true,
         "ordinary_discipline": true,
         "emergency_extraction": true,
-        "no_blanket_immunity": true
+        "no_blanket_immunity": true,
+        "writ": {
+          "name": "Confidential Sovereign Protection Writ",
+          "issuer": "Seraphina Valerius",
+          "copy": "player possession",
+          "original": "restricted diplomatic archive",
+          "validity": "educational residence"
+        },
+        "research_ownership": "subject to agreed academy terms",
+        "no_unreviewed_execution": true,
+        "emperor_unaware": true
       },
       "chancellor": {
         "name": "Seraphina Valerius",
@@ -1254,16 +1307,42 @@
       },
       "events": [
         {
-          "day": 470,
-          "time": "19:00",
-          "event": "family dinner and proposed private Seraphina briefing"
+          "day": 471,
+          "time": "08:00",
+          "event": "household breakfast"
         },
         {
           "day": 471,
           "time": "09:00",
-          "event": "confirmed joint magical practice with Evelyne and Celestine"
+          "event": "confirmed joint magical practice Evelyne and Celestine"
+        },
+        {
+          "day": 471,
+          "time": "14:00",
+          "event": "proposed Lucien spar",
+          "status": "not accepted"
         }
-      ]
+      ],
+      "library_access": {
+        "status": "authorised",
+        "start_day": 471,
+        "alias": "Edric Turnwell",
+        "classification": "Special Independent Research Scholar",
+        "fees": 0,
+        "transcription": true,
+        "original_removal": false,
+        "hazardous_artifacts_supervised": true,
+        "collections": {
+          "spatial": 386,
+          "gravity": 214,
+          "soul": 173,
+          "temporal": 96,
+          "ancient_runecraft": 842,
+          "biological": 618,
+          "advanced_theory": 1460,
+          "dimensional": 127
+        }
+      }
     },
     "commercial_audience": {
       "day": 461,
@@ -1287,10 +1366,12 @@
       "cassian": {
         "age": 52,
         "relationship": {
-          "trust": 91,
-          "respect": 96,
+          "friendliness": 96,
+          "trust": 93,
+          "respect": 97,
           "friendship": 85,
-          "diplomatic_confidence": 95
+          "diplomatic_confidence": 95,
+          "curiosity": 85
         },
         "knows_identity": true,
         "memories": [
@@ -1308,7 +1389,22 @@
           "Enchantment"
         ],
         "personality": "warm perceptive sophisticated protective",
-        "knows_identity": false
+        "knows_identity": false,
+        "hair": "long chestnut brown",
+        "eyes": "emerald green",
+        "relationship": {
+          "friendliness": 69,
+          "respect": 51,
+          "curiosity": 72,
+          "trust": 42
+        },
+        "memories": [
+          "Edric refined charming guest, Cassian friend",
+          "claims independent mage and Royal Guard instruction",
+          "praises sovereign's agricultural reforms",
+          "natural white hair and eyes",
+          "interested in biological engineering for livestock"
+        ]
       },
       "lucien": {
         "age": 23,
@@ -1320,7 +1416,22 @@
         ],
         "personality": "disciplined honourable competitive protective",
         "aptitude": "High",
-        "knows_identity": false
+        "knows_identity": false,
+        "hair": "dark brown",
+        "eyes": "green",
+        "swordsmanship": "Expert",
+        "magical_swordsmanship": "Advanced",
+        "relationship": {
+          "friendliness": 54,
+          "respect": 48,
+          "curiosity": 74,
+          "trust": 32
+        },
+        "memories": [
+          "Edric claims Royal Guard instruction",
+          "proposed friendly spar Day471 14:00 not accepted",
+          "respects Dravenhold reforms"
+        ]
       },
       "evelyne": {
         "age": 19,
@@ -1338,10 +1449,10 @@
           "mana_control": "Expert"
         },
         "relationship": {
-          "friendliness": 54,
-          "respect": 47,
-          "curiosity": 80,
-          "trust": 32
+          "friendliness": 80,
+          "respect": 63,
+          "curiosity": 96,
+          "trust": 51
         },
         "knows_identity": false,
         "memories": [
@@ -1349,7 +1460,11 @@
           "claims lightning and defense specialties and few weeks eccentric mage training",
           "complimented dedication",
           "accepted joint training",
-          "playful joke about library and hunch; toured estate together"
+          "playful joke about library and hunch; toured estate together",
+          "Edric compliments health and beauty, playful library teasing",
+          "claims Royal Guard swordsmanship training",
+          "praises sovereign and natural white pigmentation",
+          "interested in biological engineering; offered professor introduction"
         ]
       },
       "celestine": {
@@ -1368,10 +1483,10 @@
           "mana_control": "Advanced"
         },
         "relationship": {
-          "friendliness": 75,
-          "respect": 43,
-          "curiosity": 89,
-          "trust": 40
+          "friendliness": 96,
+          "respect": 58,
+          "curiosity": 97,
+          "trust": 62
         },
         "knows_identity": false,
         "memories": [
@@ -1379,8 +1494,34 @@
           "complimented her dedication",
           "claims few weeks eccentric mage instruction",
           "accepted joint training",
-          "laughed at library hunch joke and toured estate together"
+          "laughed at library hunch joke and toured estate together",
+          "Enjoyed dinner jokes and Edric's company",
+          "Edric claims Royal Guard training, praises sovereign, natural white pigmentation",
+          "interested in healthier livestock"
         ]
+      },
+      "seraphina": {
+        "age": 46,
+        "hair": "long raven black",
+        "eyes": "pale grey",
+        "title": "Grand Chancellor",
+        "knows_identity": true,
+        "relationship": {
+          "friendliness": 73,
+          "respect": 97,
+          "curiosity": 100,
+          "trust": 61,
+          "diplomatic_confidence": 96
+        },
+        "memories": [
+          "Edric unusually refined for commoner cover",
+          "Cassian revealed true identity privately Day470",
+          "Azra approved sovereign protection agreement",
+          "Azra disclosed killing eleven ogres, chieftain killed by ten simultaneous lightning spells with negligible exhaustion",
+          "Azra interested in Spatial and Gravity Magic; authorised library access",
+          "friendly private conversation about administration and noble houses; amused by youthful appearance compliment"
+        ],
+        "known_magic": "potential Grandmaster Lightning and Concurrent Spellcasting; full repertoire and mana unknown"
       }
     }
   }
