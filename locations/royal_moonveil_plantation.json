@@ -1,0 +1,13 @@
+{
+  "id": "royal_moonveil_plantation",
+  "name": "Royal Moonveil Plantation",
+  "parent_location": "blackstone_keep",
+  "kingdom": "dravenhold",
+  "type": "restricted royal agricultural facility",
+  "permanent": true,
+  "established_day": 22,
+  "year": 847,
+  "asset_ref": "assets/royal_moonveil_plantation.json",
+  "access": "Royal authorization only",
+  "visibility": "Confidential in-world"
+}
