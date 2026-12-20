@@ -1,0 +1,50 @@
+{
+  "id": "royal_moonveil",
+  "name": "Royal Moonveil",
+  "type": "engineered magical herb",
+  "permanent": true,
+  "creator": "azra_franks",
+  "created_day": 15,
+  "year": 847,
+  "origin": "Native Moonveil",
+  "owner": "Crown",
+  "cultivation_location": "royal_moonveil_plantation",
+  "natural_maturation_days": [
+    12,
+    15
+  ],
+  "enriched_soil_maturation_days": [
+    6,
+    8
+  ],
+  "accelerated_maturation_hours": [
+    18,
+    24
+  ],
+  "accelerated_note": "Optimal conditions; full commercial scale unverified",
+  "dry_yield_kg_per_ha": 225,
+  "alchemical_potency_percent": 145,
+  "mana_absorption_efficiency_percent": 280,
+  "seed_production_percent": 250,
+  "wholesale_gold_per_kg": [
+    150,
+    180
+  ],
+  "uses": [
+    "mana restoration potions",
+    "magical sensitivity elixirs"
+  ],
+  "traits": [
+    "hereditary accelerated maturation",
+    "enhanced mana absorption",
+    "improved environmental resistance",
+    "enhanced nutrient utilization",
+    "increased flower and leaf production"
+  ],
+  "inventory": {
+    "as_of_day": 22,
+    "dried_kg": 18.4,
+    "seeds": 38400
+  },
+  "policy": "Crown exclusive; nonviable processed exports only; limited confidential sales to repay debt and modest surplus then stockpile; no seeds or methods exported; further releases require approval."
+}
