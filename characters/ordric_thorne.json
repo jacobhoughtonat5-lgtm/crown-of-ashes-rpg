@@ -1,0 +1,69 @@
+{
+  "id": "ordric_thorne",
+  "name": "Lord Ordric Thorne",
+  "age": 58,
+  "date_of_birth": {
+    "year": 789,
+    "month": null,
+    "day": null
+  },
+  "gender": "Male",
+  "race": "Human",
+  "appearance": "Silver beard, expensive but austere velvet coat",
+  "heritage": "house_thorne",
+  "family": {
+    "dynasty": "house_thorne",
+    "relatives": []
+  },
+  "personality": "Proud, shrewd, domineering",
+  "intelligence": "Competent within career; detailed assessment unknown",
+  "abilities": [
+    "Senior landed lord"
+  ],
+  "magical_aptitude": "Unmeasured",
+  "occupation": "Senior landed lord",
+  "titles": [
+    "Senior landed lord"
+  ],
+  "affiliations": [
+    "Landed nobility"
+  ],
+  "wealth": "Unverified",
+  "possessions": [],
+  "ambitions": [
+    "Preserve noble tax exemptions and regional authority"
+  ],
+  "motivations": [
+    "Preserve noble tax exemptions and regional authority"
+  ],
+  "fears": [
+    "Fears losing estates and hereditary privilege"
+  ],
+  "secrets": [],
+  "relationships": {
+    "azra_franks": {
+      "status": "New sovereign; no personal rapport established",
+      "loyalty": "House Thorne"
+    }
+  },
+  "loyalty": "House Thorne",
+  "political_and_religious_beliefs": "Feudal traditionalist",
+  "personal_history": "Large hereditary estate; among houses withholding crown dues",
+  "memories": [
+    {
+      "day": 1,
+      "turn": 0,
+      "event": "Council assembled following accession; awaiting first commands.",
+      "source": "Personal observation",
+      "privacy": "individual"
+    }
+  ],
+  "knowledge": [
+    "Accession and public crown circumstances",
+    "Role-specific information; does not know Azra’s hidden innate attributes."
+  ],
+  "location": "blackstone_keep",
+  "activity": "Test whether the young sovereign will offer concessions.",
+  "status": "Alive",
+  "physical_condition": "Functional"
+}

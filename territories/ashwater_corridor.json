@@ -1,0 +1,13 @@
+{
+  "id": "ashwater_corridor",
+  "name": "Ashwater River Corridor",
+  "area_km2": 150,
+  "description": "Fresh water and prospective river trade",
+  "resources": [
+    "water",
+    "fish",
+    "alluvial soils"
+  ],
+  "status": "Crown territory",
+  "survey": "Preliminary, detailed reserves unmeasured"
+}

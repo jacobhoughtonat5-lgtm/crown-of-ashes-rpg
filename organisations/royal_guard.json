@@ -1,0 +1,8 @@
+{
+  "id": "royal_guard",
+  "name": "Blackstone Royal Guard",
+  "type": "Military",
+  "leader": "garran_voss",
+  "status": "Operational, underfunded",
+  "location": "blackstone_keep"
+}

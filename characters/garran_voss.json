@@ -1,0 +1,69 @@
+{
+  "id": "garran_voss",
+  "name": "Garran Voss",
+  "age": 47,
+  "date_of_birth": {
+    "year": 800,
+    "month": null,
+    "day": null
+  },
+  "gender": "Male",
+  "race": "Human",
+  "appearance": "Broad-shouldered, scar across cheek, faded military coat",
+  "heritage": "house_voss",
+  "family": {
+    "dynasty": "house_voss",
+    "relatives": []
+  },
+  "personality": "Blunt, disciplined, weary",
+  "intelligence": "Competent within career; detailed assessment unknown",
+  "abilities": [
+    "Marshal of Dravenhold"
+  ],
+  "magical_aptitude": "Unmeasured",
+  "occupation": "Marshal of Dravenhold",
+  "titles": [
+    "Marshal of Dravenhold"
+  ],
+  "affiliations": [
+    "Military command"
+  ],
+  "wealth": "Unverified",
+  "possessions": [],
+  "ambitions": [
+    "Pay and rebuild the troops"
+  ],
+  "motivations": [
+    "Pay and rebuild the troops"
+  ],
+  "fears": [
+    "Fears desertion and dishonour"
+  ],
+  "secrets": [],
+  "relationships": {
+    "azra_franks": {
+      "status": "New sovereign; no personal rapport established",
+      "loyalty": "Soldiers and crown"
+    }
+  },
+  "loyalty": "Soldiers and crown",
+  "political_and_religious_beliefs": "Duty before faction",
+  "personal_history": "Career soldier; kept a weakened force together through three unpaid months",
+  "memories": [
+    {
+      "day": 1,
+      "turn": 0,
+      "event": "Council assembled following accession; awaiting first commands.",
+      "source": "Personal observation",
+      "privacy": "individual"
+    }
+  ],
+  "knowledge": [
+    "Accession and public crown circumstances",
+    "Role-specific information; does not know Azra’s hidden innate attributes."
+  ],
+  "location": "blackstone_keep",
+  "activity": "Request immediate attention to arrears.",
+  "status": "Alive",
+  "physical_condition": "Functional"
+}

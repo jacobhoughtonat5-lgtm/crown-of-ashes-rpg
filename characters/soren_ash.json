@@ -1,0 +1,69 @@
+{
+  "id": "soren_ash",
+  "name": "Soren Ash",
+  "age": 46,
+  "date_of_birth": {
+    "year": 801,
+    "month": null,
+    "day": null
+  },
+  "gender": "Male",
+  "race": "Human",
+  "appearance": "Lean, close-cropped black hair, worn leather coat",
+  "heritage": "commoner",
+  "family": {
+    "dynasty": null,
+    "relatives": []
+  },
+  "personality": "Reserved, vigilant, practical",
+  "intelligence": "Competent within career; detailed assessment unknown",
+  "abilities": [
+    "Captain of the Keep Watch"
+  ],
+  "magical_aptitude": "Unmeasured",
+  "occupation": "Captain of the Keep Watch",
+  "titles": [
+    "Captain of the Keep Watch"
+  ],
+  "affiliations": [
+    "Royal Guard"
+  ],
+  "wealth": "Unverified",
+  "possessions": [],
+  "ambitions": [
+    "Maintain order in Blackstone Keep"
+  ],
+  "motivations": [
+    "Maintain order in Blackstone Keep"
+  ],
+  "fears": [
+    "Fears an internal coup"
+  ],
+  "secrets": [],
+  "relationships": {
+    "azra_franks": {
+      "status": "New sovereign; no personal rapport established",
+      "loyalty": "Marshal and crown"
+    }
+  },
+  "loyalty": "Marshal and crown",
+  "political_and_religious_beliefs": "Security-focused",
+  "personal_history": "Rose from infantry ranks to watch captain",
+  "memories": [
+    {
+      "day": 1,
+      "turn": 0,
+      "event": "Council assembled following accession; awaiting first commands.",
+      "source": "Personal observation",
+      "privacy": "individual"
+    }
+  ],
+  "knowledge": [
+    "Accession and public crown circumstances",
+    "Role-specific information; does not know Azra’s hidden innate attributes."
+  ],
+  "location": "blackstone_keep",
+  "activity": "Guard the council chamber.",
+  "status": "Alive",
+  "physical_condition": "Functional"
+}

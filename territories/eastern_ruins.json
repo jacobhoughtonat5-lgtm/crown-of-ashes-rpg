@@ -1,0 +1,11 @@
+{
+  "id": "eastern_ruins",
+  "name": "Eastern Ruins",
+  "area_km2": 70,
+  "description": "Unexplored ancient remnants",
+  "resources": [
+    "unknown"
+  ],
+  "status": "Crown territory",
+  "survey": "Preliminary, detailed reserves unmeasured"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "village_05",
+  "name": "Stonecross",
+  "population": 1050,
+  "type": "Village",
+  "livelihoods": "Stone and upland farming",
+  "condition": "Poor; infrastructure repair needed",
+  "buildings": [],
+  "projects": [],
+  "governance": "Subject to the crown; local administrators and obligations to be surveyed"
+}

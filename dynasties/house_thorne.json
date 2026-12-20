@@ -1,0 +1,21 @@
+{
+  "id": "house_thorne",
+  "name": "House Thorne",
+  "head": "ordric_thorne",
+  "members": [
+    "ordric_thorne"
+  ],
+  "family_tree": {
+    "known_members": [
+      "ordric_thorne"
+    ],
+    "relationships": []
+  },
+  "notes": "Senior landed family; tax defiance",
+  "heirs": [],
+  "succession_law": "Hereditary custom; exact rules not yet codified",
+  "cadet_branches": [],
+  "claims": [],
+  "marriages": [],
+  "estates": []
+}

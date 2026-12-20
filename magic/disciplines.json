@@ -1,0 +1,109 @@
+{
+  "disciplines": [
+    {
+      "name": "Elemental Magic",
+      "player_mastery": "Not acquired",
+      "knowledge_status": "Not studied",
+      "learned_spells": []
+    },
+    {
+      "name": "Restoration Magic",
+      "player_mastery": "Not acquired",
+      "knowledge_status": "Not studied",
+      "learned_spells": []
+    },
+    {
+      "name": "Enchantment",
+      "player_mastery": "Not acquired",
+      "knowledge_status": "Not studied",
+      "learned_spells": []
+    },
+    {
+      "name": "Runecraft",
+      "player_mastery": "Not acquired",
+      "knowledge_status": "Not studied",
+      "learned_spells": []
+    },
+    {
+      "name": "Alchemy",
+      "player_mastery": "Not acquired",
+      "knowledge_status": "Not studied",
+      "learned_spells": []
+    },
+    {
+      "name": "Blood Magic",
+      "player_mastery": "Not acquired",
+      "knowledge_status": "Not studied",
+      "learned_spells": []
+    },
+    {
+      "name": "Necromancy",
+      "player_mastery": "Not acquired",
+      "knowledge_status": "Not studied",
+      "learned_spells": []
+    },
+    {
+      "name": "Illusion Magic",
+      "player_mastery": "Not acquired",
+      "knowledge_status": "Not studied",
+      "learned_spells": []
+    },
+    {
+      "name": "Spatial Magic",
+      "player_mastery": "Not acquired",
+      "knowledge_status": "Not studied",
+      "learned_spells": []
+    },
+    {
+      "name": "Ritual Magic",
+      "player_mastery": "Not acquired",
+      "knowledge_status": "Not studied",
+      "learned_spells": []
+    },
+    {
+      "name": "Biological Magic",
+      "player_mastery": "Not acquired",
+      "knowledge_status": "Not studied",
+      "learned_spells": []
+    },
+    {
+      "name": "Soul Magic",
+      "player_mastery": "Not acquired",
+      "knowledge_status": "Not studied",
+      "learned_spells": []
+    },
+    {
+      "name": "Summoning Magic",
+      "player_mastery": "Not acquired",
+      "knowledge_status": "Not studied",
+      "learned_spells": []
+    },
+    {
+      "name": "Barrier Magic",
+      "player_mastery": "Not acquired",
+      "knowledge_status": "Not studied",
+      "learned_spells": []
+    },
+    {
+      "name": "Construct Magic",
+      "player_mastery": "Not acquired",
+      "knowledge_status": "Not studied",
+      "learned_spells": []
+    },
+    {
+      "name": "Divination",
+      "player_mastery": "Not acquired",
+      "knowledge_status": "Not studied",
+      "learned_spells": []
+    }
+  ],
+  "new_disciplines_allowed": true,
+  "research_prerequisites": [
+    "Knowledge",
+    "Materials",
+    "Facilities",
+    "Time",
+    "Complexity"
+  ],
+  "player_innate_aptitude": 100
+}

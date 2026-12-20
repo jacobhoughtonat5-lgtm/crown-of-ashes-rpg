@@ -1,0 +1,11 @@
+{
+  "id": "village_06",
+  "name": "Ashmere",
+  "population": 1120,
+  "type": "Village",
+  "livelihoods": "Fishing and oats",
+  "condition": "Poor; infrastructure repair needed",
+  "buildings": [],
+  "projects": [],
+  "governance": "Subject to the crown; local administrators and obligations to be surveyed"
+}

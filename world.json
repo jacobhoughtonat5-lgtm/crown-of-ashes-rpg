@@ -1,0 +1,58 @@
+{
+  "world": "Vareth",
+  "era": "Medieval light fantasy",
+  "regions": {
+    "dravenhold": "Small central border kingdom along the Ashwater River",
+    "known_foreign_nations": [
+      "varkessian_empire",
+      "valmere",
+      "solthar",
+      "elarith",
+      "northern_iron_clans"
+    ],
+    "beyond_known_region": "Other city-states, empires, islands, tribal lands and continents exist; details not yet discovered."
+  },
+  "races": [
+    "Human",
+    "Elf",
+    "Dwarf",
+    "Beastkin",
+    "Other uncommon fantasy races"
+  ],
+  "magic_prevalence": "Rare",
+  "institutions": [
+    "Feudal monarchy",
+    "Merchant banking",
+    "Adventurer guilds",
+    "Religious institutions",
+    "Aristocratic houses",
+    "Mercenary companies",
+    "Slave-trading societies",
+    "Forbidden cults",
+    "Criminal organizations"
+  ],
+  "treaties": [],
+  "wars": [],
+  "world_events": [
+    "imperial_delegation",
+    "creditor_demands",
+    "tax_defiance",
+    "military_arrears",
+    "food_shortage_risk"
+  ],
+  "independent_simulation": {
+    "last_resolved_at": {
+      "day": 1,
+      "year": 847,
+      "month": 1,
+      "month_name": "Frostwane",
+      "day_of_month": 1,
+      "season": "Winter",
+      "time": "08:00",
+      "calendar": "Continental Calendar",
+      "elapsed_minutes": 0
+    },
+    "next_review": "At meaningful elapsed time and daily boundary",
+    "notes": "Foreign powers develop independently rather than freeze between encounters; private actions recorded in appropriate records."
+  }
+}

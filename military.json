@@ -1,0 +1,49 @@
+{
+  "personnel": 240,
+  "wages_unpaid_months": 3,
+  "morale": "Low",
+  "readiness": "Poor",
+  "supplies": "Limited; inventory pending",
+  "commander": "garran_voss",
+  "units": [
+    {
+      "id": "royal_guard",
+      "name": "Blackstone Royal Guard",
+      "personnel": 40,
+      "training": "Moderate",
+      "equipment": "Mixed mail, spears and swords",
+      "commander": "garran_voss"
+    },
+    {
+      "id": "line_infantry",
+      "name": "Dravenhold Infantry",
+      "personnel": 120,
+      "training": "Low",
+      "equipment": "Worn spears, shields and padded armor",
+      "commander": "garran_voss"
+    },
+    {
+      "id": "bow_company",
+      "name": "Ashwater Bow Company",
+      "personnel": 60,
+      "training": "Low",
+      "equipment": "Hunting bows, limited arrows",
+      "commander": "garran_voss"
+    },
+    {
+      "id": "mounted_scouts",
+      "name": "Highland Mounted Scouts",
+      "personnel": 20,
+      "training": "Moderate",
+      "equipment": "Light arms and aging horses",
+      "commander": "garran_voss"
+    }
+  ],
+  "military_strength": 8,
+  "campaigns": [],
+  "recruitment": [],
+  "casualty_log": [],
+  "fortifications": [
+    "blackstone_keep"
+  ]
+}

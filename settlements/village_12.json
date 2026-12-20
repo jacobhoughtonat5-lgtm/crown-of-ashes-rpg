@@ -1,0 +1,11 @@
+{
+  "id": "village_12",
+  "name": "Emberwick",
+  "population": 1450,
+  "type": "Village",
+  "livelihoods": "Forestry and farming",
+  "condition": "Poor; infrastructure repair needed",
+  "buildings": [],
+  "projects": [],
+  "governance": "Subject to the crown; local administrators and obligations to be surveyed"
+}

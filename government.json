@@ -1,0 +1,63 @@
+{
+  "type": "Absolute monarchy",
+  "sovereign": "azra_franks",
+  "regent": null,
+  "council": [
+    {
+      "office": "Royal Chancellor",
+      "holder_id": "rowan_veyne"
+    },
+    {
+      "office": "Royal Treasurer",
+      "holder_id": "marcelle_ashford"
+    },
+    {
+      "office": "Marshal of Dravenhold",
+      "holder_id": "garran_voss"
+    },
+    {
+      "office": "Royal Steward",
+      "holder_id": "elin_marrow"
+    },
+    {
+      "office": "Senior landed lord",
+      "holder_id": "ordric_thorne"
+    },
+    {
+      "office": "Court Scholar and Arcane Examiner",
+      "holder_id": "laera_cindrel"
+    }
+  ],
+  "administrator": "rowan_veyne",
+  "treasurer": "marcelle_ashford",
+  "military_leader": "garran_voss",
+  "steward": "elin_marrow",
+  "legislation": [
+    "Existing feudal obligations",
+    "Full sovereign decree authority"
+  ],
+  "institutions": [
+    "royal_council",
+    "royal_archive",
+    "royal_guard"
+  ],
+  "corruption": "Severe; specific cases require investigation",
+  "laws_in_force": [],
+  "pending_decrees": [],
+  "policy_history": [],
+  "intelligence": {
+    "network": "No formal independent service"
+  },
+  "justice": {
+    "courts": "Existing crown and manorial courts"
+  },
+  "education": {
+    "status": "Limited informal education"
+  },
+  "healthcare": {
+    "status": "Limited local healers"
+  },
+  "religion": {
+    "status": "Regional faiths exist; landscape not yet surveyed"
+  }
+}

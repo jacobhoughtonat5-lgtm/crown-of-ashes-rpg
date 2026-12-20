@@ -1,0 +1,11 @@
+{
+  "id": "village_07",
+  "name": "Rookvale",
+  "population": 1080,
+  "type": "Village",
+  "livelihoods": "Livestock",
+  "condition": "Poor; infrastructure repair needed",
+  "buildings": [],
+  "projects": [],
+  "governance": "Subject to the crown; local administrators and obligations to be surveyed"
+}

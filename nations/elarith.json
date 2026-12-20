@@ -1,0 +1,20 @@
+{
+  "id": "elarith",
+  "name": "Dominion of Elarith",
+  "population": 680000,
+  "relative_geography": "Southwest forests beyond Valmere routes",
+  "government": "Elven aristocratic dominion",
+  "interests": "Ancient magic, enchanted craftsmanship",
+  "stance_toward_dravenhold": "Limited interest; cautious",
+  "current_diplomacy": "No formal diplomatic agreement",
+  "alliances": [],
+  "wars": [],
+  "economy": {
+    "status": "Not fully assessed"
+  },
+  "military": {
+    "status": "Not fully assessed"
+  },
+  "active_developments": [],
+  "intel_quality": "Starting regional knowledge; secret plans remain separate."
+}

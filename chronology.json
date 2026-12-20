@@ -1,0 +1,62 @@
+{
+  "current": {
+    "day": 1,
+    "year": 847,
+    "month": 1,
+    "month_name": "Frostwane",
+    "day_of_month": 1,
+    "season": "Winter",
+    "time": "08:00",
+    "calendar": "Continental Calendar",
+    "elapsed_minutes": 0
+  },
+  "calendar_rules": {
+    "months": [
+      "Frostwane",
+      "Snowmelt",
+      "Rainmere",
+      "Seedrise",
+      "Bloomtide",
+      "Suncrest",
+      "Highsun",
+      "Goldleaf",
+      "Harvestfall",
+      "Mistveil",
+      "Darkwane",
+      "Longnight"
+    ],
+    "days_per_month": 30,
+    "days_per_year": 360,
+    "seasons": {
+      "Winter": [
+        12,
+        1,
+        2
+      ],
+      "Spring": [
+        3,
+        4,
+        5
+      ],
+      "Summer": [
+        6,
+        7,
+        8
+      ],
+      "Autumn": [
+        9,
+        10,
+        11
+      ]
+    },
+    "birthday_unknown_policy": "Do not assign exact births unless established; age reconciles when established."
+  },
+  "history": [
+    {
+      "day": 1,
+      "time": "08:00",
+      "event": "Azra inherits Dravenhold following the death of the previous sovereign, and the royal council assembles."
+    }
+  ],
+  "scheduled": []
+}

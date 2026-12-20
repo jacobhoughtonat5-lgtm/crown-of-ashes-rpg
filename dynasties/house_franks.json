@@ -1,0 +1,21 @@
+{
+  "id": "house_franks",
+  "name": "House Franks",
+  "head": "azra_franks",
+  "members": [
+    "azra_franks"
+  ],
+  "family_tree": {
+    "known_members": [
+      "azra_franks"
+    ],
+    "relationships": []
+  },
+  "notes": "Royal dynasty, sole sovereign authority; previous ruler deceased",
+  "heirs": [],
+  "succession_law": "Hereditary custom; exact rules not yet codified",
+  "cadet_branches": [],
+  "claims": [],
+  "marriages": [],
+  "estates": []
+}

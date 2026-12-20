@@ -1,0 +1,11 @@
+{
+  "id": "village_01",
+  "name": "Brackenford",
+  "population": 1330,
+  "type": "Village",
+  "livelihoods": "Grain and river crossing",
+  "condition": "Poor; infrastructure repair needed",
+  "buildings": [],
+  "projects": [],
+  "governance": "Subject to the crown; local administrators and obligations to be surveyed"
+}

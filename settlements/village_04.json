@@ -1,0 +1,11 @@
+{
+  "id": "village_04",
+  "name": "Mournbrook",
+  "population": 1180,
+  "type": "Village",
+  "livelihoods": "Farming, freshwater",
+  "condition": "Poor; infrastructure repair needed",
+  "buildings": [],
+  "projects": [],
+  "governance": "Subject to the crown; local administrators and obligations to be surveyed"
+}

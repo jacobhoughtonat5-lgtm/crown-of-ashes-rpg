@@ -1,0 +1,51 @@
+{
+  "id": "azra_franks",
+  "name": "Azra Franks",
+  "age": 15,
+  "born": {
+    "year": 832,
+    "month": null,
+    "day": null
+  },
+  "gender": "Male",
+  "race": "Human",
+  "height_cm": 190.5,
+  "appearance": "Extremely handsome; tall, athletic, naturally powerful and well-proportioned. Hair and eye colour not yet specified.",
+  "title": "Sovereign Lord of Dravenhold",
+  "dynasty_id": "house_franks",
+  "location": "blackstone_keep",
+  "sovereign_authority": "Absolute; no regent",
+  "innate_attributes": {
+    "magical_aptitude": 100,
+    "intellect": 100,
+    "vitality": 95,
+    "appearance": 100,
+    "physical_potential": 95
+  },
+  "innate_traits": {
+    "absolute_magical_aptitude": "Extraordinary mana potential, sensitivity, learning and compatibility with all disciplines; no elemental restrictions.",
+    "exceptional_vitality": "Exceptional endurance, recovery, disease resistance and development potential.",
+    "extreme_intellect": "Extraordinary memory, analysis, comprehension, creativity and research potential.",
+    "exceptional_appearance": "Exceptional facial symmetry, physique and commanding presence."
+  },
+  "acquired": {
+    "skills": {},
+    "spells": [],
+    "disciplines": {},
+    "research": [],
+    "achievements": []
+  },
+  "health": "Healthy",
+  "mana_capacity": "Unmeasured; extraordinary innate potential",
+  "individual_wealth_gold": null,
+  "possessions": [
+    "Royal signet",
+    "Inherited court attire"
+  ],
+  "relationships": {},
+  "personality": "Player controlled",
+  "morality": "Player controlled",
+  "secrets": [
+    "Innate potential not known by surviving council or foreign rulers."
+  ]
+}

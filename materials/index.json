@@ -1,0 +1,20 @@
+{
+  "known": [
+    {
+      "name": "Iron",
+      "source": "Ironhollow Mine",
+      "amount": "Unmeasured"
+    },
+    {
+      "name": "Timber",
+      "source": "Blackwood Forest",
+      "amount": "Unmeasured"
+    },
+    {
+      "name": "Stone",
+      "source": "Local quarries; survey pending",
+      "amount": "Unmeasured"
+    }
+  ],
+  "magical_materials": []
+}

@@ -1,0 +1,11 @@
+{
+  "id": "village_11",
+  "name": "Coldreach",
+  "population": 900,
+  "type": "Village",
+  "livelihoods": "Highland sheep",
+  "condition": "Poor; infrastructure repair needed",
+  "buildings": [],
+  "projects": [],
+  "governance": "Subject to the crown; local administrators and obligations to be surveyed"
+}

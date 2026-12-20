@@ -1,0 +1,69 @@
+{
+  "id": "marcelle_ashford",
+  "name": "Marcelle Ashford",
+  "age": 42,
+  "date_of_birth": {
+    "year": 805,
+    "month": null,
+    "day": null
+  },
+  "gender": "Female",
+  "race": "Human",
+  "appearance": "Dark auburn hair, sharp features, ink-stained fingers",
+  "heritage": "house_ashford",
+  "family": {
+    "dynasty": "house_ashford",
+    "relatives": []
+  },
+  "personality": "Meticulous, anxious, pragmatic",
+  "intelligence": "Competent within career; detailed assessment unknown",
+  "abilities": [
+    "Royal Treasurer"
+  ],
+  "magical_aptitude": "Unmeasured",
+  "occupation": "Royal Treasurer",
+  "titles": [
+    "Royal Treasurer"
+  ],
+  "affiliations": [
+    "Treasury"
+  ],
+  "wealth": "Unverified",
+  "possessions": [],
+  "ambitions": [
+    "Keep treasury solvent and protect herself from blame"
+  ],
+  "motivations": [
+    "Keep treasury solvent and protect herself from blame"
+  ],
+  "fears": [
+    "Fears creditor seizure"
+  ],
+  "secrets": [],
+  "relationships": {
+    "azra_franks": {
+      "status": "New sovereign; no personal rapport established",
+      "loyalty": "Crown, conditional"
+    }
+  },
+  "loyalty": "Crown, conditional",
+  "political_and_religious_beliefs": "Fiscal conservative",
+  "personal_history": "Inherited disordered accounts and withheld ledgers from provincial officials",
+  "memories": [
+    {
+      "day": 1,
+      "turn": 0,
+      "event": "Council assembled following accession; awaiting first commands.",
+      "source": "Personal observation",
+      "privacy": "individual"
+    }
+  ],
+  "knowledge": [
+    "Accession and public crown circumstances",
+    "Role-specific information; does not know Azra’s hidden innate attributes."
+  ],
+  "location": "blackstone_keep",
+  "activity": "Present the debt and demand a full audit.",
+  "status": "Alive",
+  "physical_condition": "Functional"
+}

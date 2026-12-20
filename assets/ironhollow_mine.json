@@ -1,0 +1,9 @@
+{
+  "id": "ironhollow_mine",
+  "name": "Ironhollow Mine",
+  "type": "Iron mine",
+  "condition": "Partially abandoned",
+  "location": "northern_highlands",
+  "production": "Not yet inspected",
+  "reserves": "Unmeasured"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "elin_marrow",
+  "name": "Elin Marrow",
+  "age": 37,
+  "date_of_birth": {
+    "year": 810,
+    "month": null,
+    "day": null
+  },
+  "gender": "Female",
+  "race": "Human",
+  "appearance": "Short black hair, practical grey clothes, observant eyes",
+  "heritage": "commoner",
+  "family": {
+    "dynasty": null,
+    "relatives": []
+  },
+  "personality": "Resourceful, direct, discreet",
+  "intelligence": "Competent within career; detailed assessment unknown",
+  "abilities": [
+    "Royal Steward"
+  ],
+  "magical_aptitude": "Unmeasured",
+  "occupation": "Royal Steward",
+  "titles": [
+    "Royal Steward"
+  ],
+  "affiliations": [
+    "Royal household"
+  ],
+  "wealth": "Unverified",
+  "possessions": [],
+  "ambitions": [
+    "Secure supply and functioning keep"
+  ],
+  "motivations": [
+    "Secure supply and functioning keep"
+  ],
+  "fears": [
+    "Fears famine and winter breakdown"
+  ],
+  "secrets": [],
+  "relationships": {
+    "azra_franks": {
+      "status": "New sovereign; no personal rapport established",
+      "loyalty": "Household and crown"
+    }
+  },
+  "loyalty": "Household and crown",
+  "political_and_religious_beliefs": "Practical reformist",
+  "personal_history": "Managed dwindling granaries and failing castle maintenance",
+  "memories": [
+    {
+      "day": 1,
+      "turn": 0,
+      "event": "Council assembled following accession; awaiting first commands.",
+      "source": "Personal observation",
+      "privacy": "individual"
+    }
+  ],
+  "knowledge": [
+    "Accession and public crown circumstances",
+    "Role-specific information; does not know Azra’s hidden innate attributes."
+  ],
+  "location": "blackstone_keep",
+  "activity": "Report food shortages and damaged infrastructure.",
+  "status": "Alive",
+  "physical_condition": "Functional"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "house_veyne",
+  "name": "House Veyne",
+  "head": "rowan_veyne",
+  "members": [
+    "rowan_veyne"
+  ],
+  "family_tree": {
+    "known_members": [
+      "rowan_veyne"
+    ],
+    "relationships": []
+  },
+  "notes": "Court administration",
+  "heirs": [],
+  "succession_law": "Hereditary custom; exact rules not yet codified",
+  "cadet_branches": [],
+  "claims": [],
+  "marriages": [],
+  "estates": []
+}

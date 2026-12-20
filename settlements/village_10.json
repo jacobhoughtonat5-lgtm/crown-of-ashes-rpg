@@ -1,0 +1,11 @@
+{
+  "id": "village_10",
+  "name": "Westfall",
+  "population": 1260,
+  "type": "Village",
+  "livelihoods": "Grain, roadside trade",
+  "condition": "Poor; infrastructure repair needed",
+  "buildings": [],
+  "projects": [],
+  "governance": "Subject to the crown; local administrators and obligations to be surveyed"
+}

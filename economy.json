@@ -1,0 +1,57 @@
+{
+  "currency": {
+    "unit": "gold",
+    "smaller_units": "Not yet established"
+  },
+  "treasury_gold": 1850,
+  "debt_gold": 28000,
+  "debt_accounts": [
+    {
+      "creditor": "Valmere banking consortium",
+      "principal_gold": 21000,
+      "status": "Repayment demanded; terms to inspect"
+    },
+    {
+      "creditor": "Domestic and miscellaneous creditors",
+      "principal_gold": 7000,
+      "status": "Terms to inspect"
+    }
+  ],
+  "ledger": [
+    {
+      "turn": 0,
+      "day": 1,
+      "type": "opening_balance",
+      "gold": 1850
+    }
+  ],
+  "taxation": {
+    "system": "Existing feudal levies, market duties and land taxes",
+    "arrears": "Several aristocratic houses have withheld taxes; amounts require audit",
+    "rates": "Not yet audited"
+  },
+  "revenues": {
+    "actual": "Not yet audited",
+    "forecast": null
+  },
+  "expenses": {
+    "military_wage_arrears_months": 3,
+    "monthly_budget": "Not yet audited"
+  },
+  "food": {
+    "reserve_days": 26,
+    "stock_quantity": "Not yet weighed",
+    "consumption_rate": "Not yet measured",
+    "harvest_condition": "Declining"
+  },
+  "resources": {
+    "iron": "Partial operation at Ironhollow",
+    "timber": "Available, extraction constrained",
+    "agriculture": "Low productivity",
+    "trade": "Limited; potential Ashwater route"
+  },
+  "employment": "High unemployment; census pending",
+  "inflation": "No reliable price series",
+  "construction_projects": [],
+  "trade_agreements": []
+}

@@ -1,0 +1,11 @@
+{
+  "id": "blackstone_keep",
+  "name": "Blackstone Keep",
+  "population": 350,
+  "type": "Royal castle and administrative settlement",
+  "livelihoods": "Royal administration; deteriorating walls",
+  "condition": "Poor; infrastructure repair needed",
+  "buildings": [],
+  "projects": [],
+  "governance": "Subject to the crown; local administrators and obligations to be surveyed"
+}

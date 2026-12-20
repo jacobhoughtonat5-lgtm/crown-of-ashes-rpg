@@ -1,0 +1,21 @@
+{
+  "id": "house_ashford",
+  "name": "House Ashford",
+  "head": "marcelle_ashford",
+  "members": [
+    "marcelle_ashford"
+  ],
+  "family_tree": {
+    "known_members": [
+      "marcelle_ashford"
+    ],
+    "relationships": []
+  },
+  "notes": "Minor noble financial interests",
+  "heirs": [],
+  "succession_law": "Hereditary custom; exact rules not yet codified",
+  "cadet_branches": [],
+  "claims": [],
+  "marriages": [],
+  "estates": []
+}

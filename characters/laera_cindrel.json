@@ -1,0 +1,69 @@
+{
+  "id": "laera_cindrel",
+  "name": "Laera Cindrel",
+  "age": 33,
+  "date_of_birth": {
+    "year": 814,
+    "month": null,
+    "day": null
+  },
+  "gender": "Female",
+  "race": "Human",
+  "appearance": "Pale complexion, braided dark hair, plain scholar’s mantle",
+  "heritage": "commoner",
+  "family": {
+    "dynasty": null,
+    "relatives": []
+  },
+  "personality": "Curious, measured, independent",
+  "intelligence": "Competent within career; detailed assessment unknown",
+  "abilities": [
+    "Court Scholar and Arcane Examiner"
+  ],
+  "magical_aptitude": "Minor practical aptitude",
+  "occupation": "Court Scholar and Arcane Examiner",
+  "titles": [
+    "Court Scholar and Arcane Examiner"
+  ],
+  "affiliations": [
+    "Royal archive"
+  ],
+  "wealth": "Unverified",
+  "possessions": [],
+  "ambitions": [
+    "Preserve rare books and obtain research patronage"
+  ],
+  "motivations": [
+    "Preserve rare books and obtain research patronage"
+  ],
+  "fears": [
+    "Fears confiscation by religious authorities"
+  ],
+  "secrets": [],
+  "relationships": {
+    "azra_franks": {
+      "status": "New sovereign; no personal rapport established",
+      "loyalty": "Scholarship and crown"
+    }
+  },
+  "loyalty": "Scholarship and crown",
+  "political_and_religious_beliefs": "Values cautious magical inquiry",
+  "personal_history": "Maintains modest keep archive and studies elementary runecraft",
+  "memories": [
+    {
+      "day": 1,
+      "turn": 0,
+      "event": "Council assembled following accession; awaiting first commands.",
+      "source": "Personal observation",
+      "privacy": "individual"
+    }
+  ],
+  "knowledge": [
+    "Accession and public crown circumstances",
+    "Role-specific information; does not know Azra’s hidden innate attributes."
+  ],
+  "location": "blackstone_keep",
+  "activity": "Observe Azra and assess the council’s priorities.",
+  "status": "Alive",
+  "physical_condition": "Functional"
+}

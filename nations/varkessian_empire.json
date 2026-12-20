@@ -1,0 +1,20 @@
+{
+  "id": "varkessian_empire",
+  "name": "Varkessian Empire",
+  "population": 8400000,
+  "relative_geography": "East / southeast",
+  "government": "Expansionist imperial monarchy",
+  "interests": "Expansionism, slavery, aristocratic power",
+  "stance_toward_dravenhold": "Potential annexation; delegation headed toward Dravenmoor",
+  "current_diplomacy": "Imperial envoys en route; no open war",
+  "alliances": [],
+  "wars": [],
+  "economy": {
+    "status": "Not fully assessed"
+  },
+  "military": {
+    "status": "Not fully assessed"
+  },
+  "active_developments": [],
+  "intel_quality": "Starting regional knowledge; secret plans remain separate."
+}

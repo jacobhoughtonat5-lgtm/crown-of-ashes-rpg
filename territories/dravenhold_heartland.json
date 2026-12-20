@@ -1,0 +1,13 @@
+{
+  "id": "dravenhold_heartland",
+  "name": "Dravenhold Heartland",
+  "area_km2": 450,
+  "description": "Capital, keep, farmland and roads",
+  "resources": [
+    "farmland",
+    "clay",
+    "stone"
+  ],
+  "status": "Crown territory",
+  "survey": "Preliminary, detailed reserves unmeasured"
+}

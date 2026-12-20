@@ -1,0 +1,20 @@
+{
+  "id": "valmere",
+  "name": "Republic of Valmere",
+  "population": 1200000,
+  "relative_geography": "West, downstream on the Ashwater trade corridor",
+  "government": "Merchant republic",
+  "interests": "Banking, trade and maritime shipping",
+  "stance_toward_dravenhold": "Principal creditor; leverage through debt",
+  "current_diplomacy": "Demanding overdue repayment",
+  "alliances": [],
+  "wars": [],
+  "economy": {
+    "status": "Not fully assessed"
+  },
+  "military": {
+    "status": "Not fully assessed"
+  },
+  "active_developments": [],
+  "intel_quality": "Starting regional knowledge; secret plans remain separate."
+}

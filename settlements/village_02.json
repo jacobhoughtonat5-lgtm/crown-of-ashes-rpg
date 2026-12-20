@@ -1,0 +1,11 @@
+{
+  "id": "village_02",
+  "name": "Greyfield",
+  "population": 1210,
+  "type": "Village",
+  "livelihoods": "Wheat and grazing",
+  "condition": "Poor; infrastructure repair needed",
+  "buildings": [],
+  "projects": [],
+  "governance": "Subject to the crown; local administrators and obligations to be surveyed"
+}

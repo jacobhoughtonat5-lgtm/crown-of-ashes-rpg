@@ -1,0 +1,9 @@
+{
+  "id": "food_shortage_risk",
+  "title": "Food Shortage Risk",
+  "description": "Royal granaries hold roughly 26 days of food; harvest and storage are deteriorating.",
+  "opened_day": 1,
+  "status": "active",
+  "developments": [],
+  "resolution": null
+}

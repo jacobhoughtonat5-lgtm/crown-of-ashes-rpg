@@ -1,0 +1,69 @@
+{
+  "id": "rowan_veyne",
+  "name": "Rowan Veyne",
+  "age": 54,
+  "date_of_birth": {
+    "year": 793,
+    "month": null,
+    "day": null
+  },
+  "gender": "Male",
+  "race": "Human",
+  "appearance": "Weathered face, greying brown hair, dark formal robes",
+  "heritage": "house_veyne",
+  "family": {
+    "dynasty": "house_veyne",
+    "relatives": []
+  },
+  "personality": "Patient, calculating, cautious",
+  "intelligence": "Competent within career; detailed assessment unknown",
+  "abilities": [
+    "Royal Chancellor"
+  ],
+  "magical_aptitude": "Unmeasured",
+  "occupation": "Royal Chancellor",
+  "titles": [
+    "Royal Chancellor"
+  ],
+  "affiliations": [
+    "Crown court"
+  ],
+  "wealth": "Unverified",
+  "possessions": [],
+  "ambitions": [
+    "Preserve continuity and his influence"
+  ],
+  "motivations": [
+    "Preserve continuity and his influence"
+  ],
+  "fears": [
+    "Fears purge and administrative collapse"
+  ],
+  "secrets": [],
+  "relationships": {
+    "azra_franks": {
+      "status": "New sovereign; no personal rapport established",
+      "loyalty": "Crown, conditionally"
+    }
+  },
+  "loyalty": "Crown, conditionally",
+  "political_and_religious_beliefs": "Political pragmatist",
+  "personal_history": "Former administrator during decline; knows the court factional balance",
+  "memories": [
+    {
+      "day": 1,
+      "turn": 0,
+      "event": "Council assembled following accession; awaiting first commands.",
+      "source": "Personal observation",
+      "privacy": "individual"
+    }
+  ],
+  "knowledge": [
+    "Accession and public crown circumstances",
+    "Role-specific information; does not know Azra’s hidden innate attributes."
+  ],
+  "location": "blackstone_keep",
+  "activity": "Assess Azra’s competence.",
+  "status": "Alive",
+  "physical_condition": "Functional"
+}

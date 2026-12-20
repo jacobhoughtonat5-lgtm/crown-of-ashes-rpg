@@ -1,0 +1,9 @@
+{
+  "id": "military_arrears",
+  "title": "Military Wage Arrears",
+  "description": "Standing forces have gone unpaid for three months; morale is low.",
+  "opened_day": 1,
+  "status": "active",
+  "developments": [],
+  "resolution": null
+}

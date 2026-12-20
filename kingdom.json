@@ -1,0 +1,73 @@
+{
+  "id": "dravenhold",
+  "name": "Dravenhold",
+  "sovereign": "azra_franks",
+  "capital": "dravenmoor",
+  "government": "Absolute hereditary monarchy",
+  "milestone": "Broken Kingdom",
+  "statistics": {
+    "population": 18400,
+    "territory_km2": 1250,
+    "treasury_gold": 1850,
+    "national_debt_gold": 28000,
+    "standing_military": 240,
+    "settlements": 14,
+    "food_reserve_days": 26,
+    "economic_strength": 12,
+    "military_strength": 8,
+    "infrastructure": 19,
+    "public_loyalty": 24,
+    "political_stability": 31,
+    "food_security": 27,
+    "international_influence": 4
+  },
+  "conditions": [
+    "Severe debt",
+    "Poverty and unemployment",
+    "Declining agriculture",
+    "Deteriorating infrastructure",
+    "Underpaid soldiers",
+    "Corrupt officials",
+    "Tax-defiant aristocrats",
+    "Weak industry",
+    "Almost nonexistent magical infrastructure",
+    "No significant foreign allies"
+  ],
+  "settlement_ids": [
+    "blackstone_keep",
+    "dravenmoor",
+    "village_01",
+    "village_02",
+    "village_03",
+    "village_04",
+    "village_05",
+    "village_06",
+    "village_07",
+    "village_08",
+    "village_09",
+    "village_10",
+    "village_11",
+    "village_12"
+  ],
+  "territory_ids": [
+    "dravenhold_heartland",
+    "blackwood_forest",
+    "northern_highlands",
+    "ashwater_corridor",
+    "eastern_ruins"
+  ],
+  "institutions": [
+    "royal_council",
+    "royal_guard",
+    "dravenhold_granary"
+  ],
+  "active_projects": [],
+  "laws": [
+    "Sovereign commands carry legal authority",
+    "Existing feudal obligations and hereditary titles remain in force until changed"
+  ],
+  "social_classes": {
+    "status": "Not yet surveyed"
+  },
+  "data_notes": "Blackstone Keep counted separately as an administrative settlement; Ironhollow Mine is a resource site. Settlement names, allocation and economic details are GM-created initialization canon."
+}

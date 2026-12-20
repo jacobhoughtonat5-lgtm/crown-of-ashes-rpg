@@ -1,0 +1,11 @@
+{
+  "id": "village_08",
+  "name": "Thornstead",
+  "population": 1160,
+  "type": "Village",
+  "livelihoods": "Crops and woodcutting",
+  "condition": "Poor; infrastructure repair needed",
+  "buildings": [],
+  "projects": [],
+  "governance": "Subject to the crown; local administrators and obligations to be surveyed"
+}

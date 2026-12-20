@@ -1,0 +1,8 @@
+{
+  "id": "dravenhold_granary",
+  "name": "Royal Granary",
+  "type": "Food storage",
+  "leader": "elin_marrow",
+  "status": "Operational, underfunded",
+  "location": "blackstone_keep"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "blackwood_forest",
+  "name": "Blackwood Forest",
+  "area_km2": 300,
+  "description": "Dense woodland with wild creatures",
+  "resources": [
+    "timber",
+    "game",
+    "herbs"
+  ],
+  "status": "Crown territory",
+  "survey": "Preliminary, detailed reserves unmeasured"
+}

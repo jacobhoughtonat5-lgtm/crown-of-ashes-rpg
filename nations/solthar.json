@@ -1,0 +1,20 @@
+{
+  "id": "solthar",
+  "name": "Holy Kingdom of Solthar",
+  "population": 3100000,
+  "relative_geography": "South",
+  "government": "Theocratic monarchy",
+  "interests": "Religious authority and persecution of forbidden magic",
+  "stance_toward_dravenhold": "Suspicious of unregulated magic",
+  "current_diplomacy": "Neutral, religious envoys monitor region",
+  "alliances": [],
+  "wars": [],
+  "economy": {
+    "status": "Not fully assessed"
+  },
+  "military": {
+    "status": "Not fully assessed"
+  },
+  "active_developments": [],
+  "intel_quality": "Starting regional knowledge; secret plans remain separate."
+}

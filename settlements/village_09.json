@@ -1,0 +1,11 @@
+{
+  "id": "village_09",
+  "name": "Blackfen",
+  "population": 960,
+  "type": "Village",
+  "livelihoods": "Wetland farms",
+  "condition": "Poor; infrastructure repair needed",
+  "buildings": [],
+  "projects": [],
+  "governance": "Subject to the crown; local administrators and obligations to be surveyed"
+}

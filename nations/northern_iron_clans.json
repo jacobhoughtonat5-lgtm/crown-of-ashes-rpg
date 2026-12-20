@@ -1,0 +1,20 @@
+{
+  "id": "northern_iron_clans",
+  "name": "Northern Iron Clans",
+  "population": 310000,
+  "relative_geography": "North of the Highlands",
+  "government": "Confederated warrior clans",
+  "interests": "Metalworking, mining, mercenaries and rivalry",
+  "stance_toward_dravenhold": "Potential trade or raiding threat",
+  "current_diplomacy": "No binding agreement",
+  "alliances": [],
+  "wars": [],
+  "economy": {
+    "status": "Not fully assessed"
+  },
+  "military": {
+    "status": "Not fully assessed"
+  },
+  "active_developments": [],
+  "intel_quality": "Starting regional knowledge; secret plans remain separate."
+}

@@ -1,0 +1,22 @@
+{
+  "turn": 0,
+  "type": "initialization",
+  "clock": {
+    "day": 1,
+    "year": 847,
+    "month": 1,
+    "month_name": "Frostwane",
+    "day_of_month": 1,
+    "season": "Winter",
+    "time": "08:00",
+    "calendar": "Continental Calendar",
+    "elapsed_minutes": 0
+  },
+  "location": "blackstone_keep",
+  "player_action": null,
+  "narrative": "Cold morning light falls through tall, cracked windows into the council chamber of Blackstone Keep. Rain-darkened stone surrounds a long oak table, beneath faded banners bearing the crest of House Franks. The kingdom’s surviving council has assembled. The Chancellor, Rowan Veyne, bows and places the sovereign’s seal on the table. Treasurer Marcelle Ashford sets down a ledger. Marshal Garran Voss stands in worn uniform, beside Royal Steward Elin Marrow, Lord Ordric Thorne and scholar Laera Cindrel. “Your Majesty,” Veyne says, “the council awaits your commands.”",
+  "changes": [
+    "Day 1 campaign initialized; no player action or time elapsed."
+  ],
+  "next": "Await first free-form player action."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "village_03",
+  "name": "Hearthwick",
+  "population": 1150,
+  "type": "Village",
+  "livelihoods": "Barley, smallholdings",
+  "condition": "Poor; infrastructure repair needed",
+  "buildings": [],
+  "projects": [],
+  "governance": "Subject to the crown; local administrators and obligations to be surveyed"
+}

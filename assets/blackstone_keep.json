@@ -1,0 +1,16 @@
+{
+  "id": "blackstone_keep",
+  "name": "Blackstone Keep",
+  "type": "Royal castle",
+  "condition": "Deteriorating",
+  "location": "Dravenhold",
+  "owner": "Crown",
+  "facilities": [
+    "Council chamber",
+    "Royal living quarters",
+    "Archive",
+    "Granary",
+    "Barracks"
+  ],
+  "repair_projects": []
+}

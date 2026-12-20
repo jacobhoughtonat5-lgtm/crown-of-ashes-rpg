@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "campaign_id": "crown_of_ashes_dravenhold",
+  "campaign_title": "Crown of Ashes — The Broken Kingdom",
+  "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
+  "clock": {
+    "day": 1,
+    "year": 847,
+    "month": 1,
+    "month_name": "Frostwane",
+    "day_of_month": 1,
+    "season": "Winter",
+    "time": "08:00",
+    "calendar": "Continental Calendar",
+    "elapsed_minutes": 0
+  },
+  "completed_turn": 0,
+  "next_turn": 1,
+  "autosave_interval_turns": 8,
+  "next_autosave_turn": 8,
+  "last_verified_github_turn": 0,
+  "sync_status": "github_checkpoint",
+  "player_id": "azra_franks",
+  "location": "blackstone_keep",
+  "current_scene": "Cold morning light falls through tall, cracked windows into the council chamber of Blackstone Keep. Rain-darkened stone surrounds a long oak table, beneath faded banners bearing the crest of House Franks. The kingdom’s surviving council has assembled. The Chancellor, Rowan Veyne, bows and places the sovereign’s seal on the table. Treasurer Marcelle Ashford sets down a ledger. Marshal Garran Voss stands in worn uniform, beside Royal Steward Elin Marrow, Lord Ordric Thorne and scholar Laera Cindrel. “Your Majesty,” Veyne says, “the council awaits your commands.”",
+  "awaiting_player_action": true,
+  "kingdom_summary": {
+    "population": 18400,
+    "territory_km2": 1250,
+    "treasury_gold": 1850,
+    "national_debt_gold": 28000,
+    "standing_military": 240,
+    "settlements": 14,
+    "food_reserve_days": 26,
+    "economic_strength": 12,
+    "military_strength": 8,
+    "infrastructure": 19,
+    "public_loyalty": 24,
+    "political_stability": 31,
+    "food_security": 27,
+    "international_influence": 4
+  },
+  "active_events": [
+    "imperial_delegation",
+    "creditor_demands",
+    "tax_defiance",
+    "military_arrears",
+    "food_shortage_risk"
+  ],
+  "records": {
+    "rules": "game_rules.json",
+    "player": "player.json",
+    "kingdom": "kingdom.json",
+    "economy": "economy.json",
+    "military": "military.json",
+    "government": "government.json",
+    "chronology": "chronology.json",
+    "world": "world.json"
+  },
+  "pending_turns": []
+}

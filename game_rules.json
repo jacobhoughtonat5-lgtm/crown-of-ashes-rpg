@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "title": "Crown of Ashes — The Broken Kingdom",
+  "game_master": "ChatGPT",
+  "specification": "campaign_specification.md",
+  "player_control": "Exclusive: never write Azra’s decisions, speech, feelings or thoughts without player instruction.",
+  "format": "Day, date, time, location; immersive narrative and NPC dialogue; consequences when relevant; await free-form action.",
+  "canon": [
+    "Use latest verified checkpoint and its supporting records.",
+    "Do not retcon permanent facts without authorization.",
+    "Separate private NPC knowledge from public knowledge.",
+    "No predetermined narrative, universal morality score or fixed progression cap.",
+    "Innate potential is distinct from learned abilities.",
+    "Costs, time, labor, prerequisites, uncertainty and independent pressures apply.",
+    "No significant time skip without player authorization.",
+    "Dark institutions are fictional and have lasting social, economic and political consequences."
+  ],
+  "simulation": {
+    "method": "GM-mediated, event-driven narrative simulation; no background real-time execution",
+    "time_step": "Resolve time appropriate to player actions; process daily ledger and ongoing projects for every elapsed day.",
+    "daily_order": [
+      "Chronology and schedules",
+      "Food and resource flows",
+      "Wages, taxes, obligations and cash ledger",
+      "Project labor and research",
+      "NPC decisions and knowledge",
+      "Foreign government, trade and event developments",
+      "Population, military, and social consequences"
+    ],
+    "systems": [
+      "economy",
+      "agriculture",
+      "industry",
+      "infrastructure",
+      "construction",
+      "population",
+      "military",
+      "government",
+      "diplomacy",
+      "intelligence",
+      "research",
+      "religion",
+      "nobility",
+      "justice",
+      "education",
+      "healthcare",
+      "territory",
+      "resources",
+      "personal progression",
+      "dynasty",
+      "individual NPC memory",
+      "independent world events"
+    ],
+    "rules": [
+      "Record each change and reason; do not invent completed projects, abilities or windfalls.",
+      "Track actual versus estimated quantities and scheduled dues, not double-counted forecasts.",
+      "Only roll or resolve uncertainty when events require it; record outcomes.",
+      "Time advances during actual activity, not during questions or reports.",
+      "No automatic admiration or obedience; respect independent motivations and available information."
+    ]
+  },
+  "persistence": {
+    "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
+    "branch": "main",
+    "auto_save_every_completed_turns": 8,
+    "manual_save": true,
+    "save_turn_zero": true,
+    "logs": "turn_logs/turn_000001.json onward; opening is 000000",
+    "memory": "Append dated subjective memory entries to each participating NPC; preserve pre-existing entries and privacy.",
+    "commit": "Read remote save and head; reconcile without overwriting unknown or newer canon. Write changed records and missing logs, then checkpoint manifest and save_state.json in same atomic commit where available. Verify latest remote turn and files before claiming success.",
+    "when_unavailable": "Keep unsynced changes in current session and export a checkpoint; report last verified turn.",
+    "new_chat": "Load save_state.json, game_rules.json, campaign_specification.md, chronology, and referenced records; resume without resetting.",
+    "never_overwrite_existing_campaign": true
+  }
+}

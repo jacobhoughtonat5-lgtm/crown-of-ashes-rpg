@@ -1,0 +1,12 @@
+{
+  "id": "northern_highlands",
+  "name": "Northern Highlands",
+  "area_km2": 280,
+  "description": "Mountains including partially abandoned Ironhollow Mine",
+  "resources": [
+    "iron",
+    "unexplored deposits"
+  ],
+  "status": "Crown territory",
+  "survey": "Preliminary, detailed reserves unmeasured"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "house_voss",
+  "name": "House Voss",
+  "head": "garran_voss",
+  "members": [
+    "garran_voss"
+  ],
+  "family_tree": {
+    "known_members": [
+      "garran_voss"
+    ],
+    "relationships": []
+  },
+  "notes": "Minor martial house",
+  "heirs": [],
+  "succession_law": "Hereditary custom; exact rules not yet codified",
+  "cadet_branches": [],
+  "claims": [],
+  "marriages": [],
+  "estates": []
+}
