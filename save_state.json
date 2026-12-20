@@ -4,25 +4,25 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 490,
+    "day": 491,
     "year": 848,
     "month": 4,
     "month_name": "Seedrise",
-    "day_of_month": 10,
+    "day_of_month": 11,
     "season": "Spring",
-    "time": "18:05",
+    "time": "12:15",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 704765
+    "elapsed_minutes": 705855
   },
-  "completed_turn": 105,
-  "next_turn": 106,
+  "completed_turn": 112,
+  "next_turn": 113,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 112,
-  "last_verified_github_turn": 105,
+  "next_autosave_turn": 120,
+  "last_verified_github_turn": 112,
   "sync_status": "consolidated_checkpoint_supporting_files_pending",
   "player_id": "azra_franks",
   "location": "Imperial Grand Arcane Academy, Varkenthall",
-  "current_scene": "Day490 18:05 Aldric private office; gravity lesson complete; awaiting player action.",
+  "current_scene": "Day491 12:15 Scholars Terrace lunch with Anastasia, proposed joint research awaiting agreement.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 18842,
@@ -611,6 +611,41 @@
         "turn": 105,
         "day": 490,
         "action": "Joked about chicken costume for duels; completed private gravity lesson 15:50–18:05, acquired eight spells and Expert Gravity Magic."
+      },
+      {
+        "turn": 106,
+        "day": 490,
+        "action": "Discussed private exercise facilities and commoner food vendors with Aldric; proposed gravitational conditioning."
+      },
+      {
+        "turn": 107,
+        "day": 490,
+        "action": "Bought six beef and six pork skewers and two wheat loaves, 74 copper personal expenditure, ate in suite307 undisturbed."
+      },
+      {
+        "turn": 108,
+        "day": 491,
+        "action": "Reinforced suite floor, trained 19:50–21:20 at 1.5–3x gravity, acquired Advanced Gravitational Resistance Conditioning; washed, slept22:00–07:00; attended Day491 biological lecture."
+      },
+      {
+        "turn": 109,
+        "day": 491,
+        "action": "Observed Ashbourne lecture on hereditary engineering, Ironvine, Silverback Field Mouse and Manaheart Fern; acquired general biological engineering and genetics knowledge."
+      },
+      {
+        "turn": 110,
+        "day": 491,
+        "action": "Expressed hereditary research interest to Evelyne and Ashbourne; attended applied gravity lecture; Darius condescending, Anastasia defended offer of assistance."
+      },
+      {
+        "turn": 111,
+        "day": 491,
+        "action": "Observed Anastasia's centralised field technique, completed three independent 1kg sphere suspension for60 seconds; no interference; Darius reprimanded for unstable sphere."
+      },
+      {
+        "turn": 112,
+        "day": 491,
+        "action": "Completed optional moving trajectories and centralised field exercises alongside Anastasia; accepted lunch invitation, Scholars Terrace; proposed spatially isolated gravitational field research Day49215:00 awaiting agreement."
       }
     ],
     "plantation": {
@@ -708,7 +743,18 @@
       "gravitational_theory": "Expert",
       "gravitational_mana_control": "Expert",
       "gravitational_field_construction": "Advanced",
-      "spatial_gravity_integration": "Adept"
+      "spatial_gravity_integration": "Adept",
+      "gravitational_resistance_conditioning": "Advanced",
+      "biological_engineering": "Advanced general; existing agricultural specialisation retained",
+      "magical_genetics": "Advanced",
+      "cellular_engineering": "Expert",
+      "hereditary_engineering": "Advanced general; agricultural specialisation retained",
+      "biological_mana_architecture": "Adept",
+      "dynamic_gravitational_theory": "Adept",
+      "gravitational_interference_theory": "Adept",
+      "dynamic_gravitational_control": "Advanced practical",
+      "centralised_gravitational_field_architecture": "Advanced practical, Expert theory",
+      "gravitational_interference_management": "Advanced practical"
     },
     "grain_offers": [
       {
@@ -1140,7 +1186,12 @@
           "Selective Gravity": "Expert"
         },
         "advanced_offense_and_large_scale": "untested",
-        "passives": "existing casting passives compatible"
+        "passives": "existing casting passives compatible",
+        "centralised_architecture": {
+          "origin": "Anastasia von Varkess",
+          "status": "successfully reproduced",
+          "spatial_isolation": "proposed only"
+        }
       }
     },
     "physical": {
@@ -1943,10 +1994,10 @@
           "height_cm": 173,
           "appearance": "Long straight platinum-blonde hair, deep violet eyes, elegant composed",
           "relationship": {
-            "friendliness": 85,
-            "respect": 80,
+            "friendliness": 94,
+            "respect": 91,
             "curiosity": 100,
-            "trust": 40
+            "trust": 51
           },
           "proficiencies": {
             "gravity": "Expert",
@@ -1963,7 +2014,10 @@
             "Greeted Anastasia charmingly, said beauty stories understated; she discussed gravitational influence on spatial distortion.",
             "Said Spatial Magic seemed cool to learn and use; Anastasia offered mutual instruction.",
             "Accepted informal academic collaboration with Anastasia; no fixed schedule; she offered personal gravity research journals.",
-            "Stated primary interests Spatial and Gravity Magic and Biological Engineering; discussed research connections, Evelyne offered introduction to Professor Ashbourne; orientation approaches."
+            "Stated primary interests Spatial and Gravity Magic and Biological Engineering; discussed research connections, Evelyne offered introduction to Professor Ashbourne; orientation approaches.",
+            "Expressed hereditary research interest to Evelyne and Ashbourne; attended applied gravity lecture; Darius condescending, Anastasia defended offer of assistance.",
+            "Observed Anastasia's centralised field technique, completed three independent 1kg sphere suspension for60 seconds; no interference; Darius reprimanded for unstable sphere.",
+            "Completed optional moving trajectories and centralised field exercises alongside Anastasia; accepted lunch invitation, Scholars Terrace; proposed spatially isolated gravitational field research Day49215:00 awaiting agreement."
           ],
           "knows_identity": false
         },
@@ -2083,7 +2137,15 @@
         "focus": "gravitational influence on spatial distortion",
         "location": "Elite Division research chambers",
         "schedule": "not arranged",
-        "journals": "Anastasia offered personal gravity research journals"
+        "journals": "Anastasia offered personal gravity research journals",
+        "proposed_project": {
+          "name": "Spatially Isolated Gravitational Field Architecture",
+          "objective": "reduce field interference and improve stability precision scalability",
+          "day": 492,
+          "time": "15:00",
+          "location": "Elite Division research chambers",
+          "status": "awaiting agreement"
+        }
       },
       "proposed_spar": {
         "day": 491,
@@ -2170,6 +2232,44 @@
           "retaliation against associates"
         ],
         "costume": "allowed if arena safety compliant"
+      },
+      "personal_expenditure": {
+        "day490_food_copper": 74,
+        "carried_balance": "unconfirmed"
+      },
+      "residence_conditioning": {
+        "floor": "reinforced using existing reinforcement and barrier magic",
+        "max_tested_gravity": 3,
+        "actual_mass_kg": 99,
+        "injury": false,
+        "structural_damage": false
+      },
+      "day491_lessons": {
+        "biological": {
+          "instructor": "Mirelle Ashbourne",
+          "time": "08:00–09:30",
+          "status": "complete",
+          "specimens": [
+            "Reinforced Ironvine",
+            "Silverback Field Mouse",
+            "Manaheart Fern"
+          ],
+          "next_hereditary_lecture": "Day493 08:00"
+        },
+        "gravity": {
+          "instructor": "Theron Valcrest",
+          "time": "10:00–11:30",
+          "status": "complete",
+          "assignment": "three independent 1kg spheres 60 seconds no interference",
+          "optional": "moving trajectories and centralised architecture complete"
+        }
+      },
+      "darius_blackthorne": {
+        "disposition": "mild hostility and competitive resentment",
+        "memories": [
+          "Observed Edric with Anastasia in gravity class; criticised assistance; Anastasia rebuked him; Valcrest told him to stabilise third sphere; saw pair depart together"
+        ],
+        "formal_rivalry": false
       }
     },
     "commercial_audience": {
