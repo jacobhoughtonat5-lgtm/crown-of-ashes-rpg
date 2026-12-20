@@ -4,26 +4,26 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 696,
+    "day": 697,
     "year": 848,
     "month": "Darkwane",
     "month_name": "Darkwane",
-    "day_of_month": 6,
+    "day_of_month": 7,
     "season": "Autumn",
-    "time": "17:05",
+    "time": "13:25",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1001345,
-    "date": "6 Darkwane 848 CC"
+    "elapsed_minutes": 1002565,
+    "date": "7 Darkwane 848 CC"
   },
-  "completed_turn": 272,
-  "next_turn": 273,
+  "completed_turn": 280,
+  "next_turn": 281,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 280,
-  "last_verified_github_turn": 272,
+  "next_autosave_turn": 288,
+  "last_verified_github_turn": 280,
   "sync_status": "Consolidated checkpoint current; supporting files and manifest pending reconciliation",
   "player_id": "azra_franks",
-  "location": "Blackstone Keep — Royal Council Chamber",
-  "current_scene": "Day69617:05 council assembled, Garran rejuvenated first Warseer, courtship joke concluded; kingdom reports ready but not delivered.",
+  "location": "Varkenthall — Imperial Hunters' Association private dining room",
+  "current_scene": "Day69713:25 Azra, Aldric, Eleanor within sound-isolating barrier. Eleanor knows true identity and accepts visit to Dravenhold; awaits proposed date. No Garran disclosure. Council reports pending.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 25316,
@@ -1510,6 +1510,46 @@
         "turn": 272,
         "day": 696,
         "action": "Joked about sending Garran on dates. Garran open to meeting someone and genuine mutual affection, Elin offered introductions if desired. No partner selected, arranged marriage or expenditure."
+      },
+      {
+        "turn": 273,
+        "day": 696,
+        "action": "Joked about introducing Garran to strong beautiful woman; Garran receptive to suitable voluntary introduction. Dined with entire council until21:15, ordinary provisions, cohesion exceptional. Achievement More Than a Council."
+      },
+      {
+        "turn": 274,
+        "day": 697,
+        "action": "Day697 asked Elin about adventurers. No national guild; estimated86 independent and24 foreign adventurers,17 parties; proposed Crown guild18500G setup850 monthly,500 capacity24 staff8% fee45–60 days, not authorised. International ranking F through SSS."
+      },
+      {
+        "turn": 275,
+        "day": 697,
+        "action": "Teleported Suite307, visited Aldric under Edric identity. Learned Imperial Hunters Association charter and registration, 8420 members, guildmaster Roderic Blackfang, Ironward District; Continental Guild5680 and Arcane Explorers1240 in Varkenthall. No registration."
+      },
+      {
+        "turn": 276,
+        "day": 697,
+        "action": "Asked Aldric for matchmaking recommendations: Valeria Ironheart29 S greatsword reinforcement, Seraphine Blackthorn27 S lightning sword, Eleanor Ravenshield31 S shield barrier; all last known unmarried."
+      },
+      {
+        "turn": 277,
+        "day": 697,
+        "action": "Identified friend as young noble marshal, disciplined kind experienced, selected Eleanor as candidate. Aldric suspects rejuvenation, not confirmed. Offered introduction."
+      },
+      {
+        "turn": 278,
+        "day": 697,
+        "action": "Aldric arranged lunch at Hunters Association, introduced Edric to Eleanor. Recent A-rank northern monster commission18 days five party members12500G shared no casualties, two weeks free, no active commission."
+      },
+      {
+        "turn": 279,
+        "day": 697,
+        "action": "Asked Eleanor history. Ravensford farming family, ten years imperial service captain120 soldiers, resigned after dispute over civilian evacuation versus noble estate. Five years adventuring,186 completed3 failed,32 A7 S, unmarried no relationship, desires home family and meaningful service. No knowledge Garran or identity yet."
+      },
+      {
+        "turn": 280,
+        "day": 697,
+        "action": "Expressed disgust at abandonment of civilians, established sound-isolating barrier, disclosed true identity Azra Franks sovereign Dravenhold, Aldric confirmed. Eleanor accepted confidential invitation to visit, wants villages soldiers administrators and candid questions, no travel date yet. No knowledge Garran or intended matchmaking, no employment or allegiance."
       }
     ],
     "plantation": {
@@ -2123,7 +2163,8 @@
       "Restorer of Youth",
       "Founder of an Artificial Bloodline",
       "The First Warseer",
-      "A Lifetime of Loyalty"
+      "A Lifetime of Loyalty",
+      "More Than a Council"
     ],
     "agriculture": {
       "villages": [
@@ -4738,7 +4779,7 @@
       "respect": 100,
       "gratitude": "Profound",
       "marital_status": "Unmarried",
-      "courtship": "Open to genuine mutual affection; Elin offered introductions if desired; no arrangements",
+      "courtship": "Open to voluntary introduction by Azra; no partner selected by Garran or meeting arranged",
       "magical_aptitude": "Not assessed",
       "ocular_proficiencies": {
         "Warseer Eyes Control": "Advanced",
@@ -5158,6 +5199,206 @@
       "events_attended": 6,
       "communion": "Attended protected grove, natural ambient mana elevated, no artificial enchantment or hostility",
       "parting_gift": "Mantle of the Northern Friend, nonmagical charcoal wool, silver ancestral knotwork, black iron clasp"
+    },
+    "adventuring": {
+      "ranks": [
+        "F",
+        "E",
+        "D",
+        "C",
+        "B",
+        "A",
+        "S",
+        "SS",
+        "SSS"
+      ],
+      "dravenhold": {
+        "independent": 86,
+        "foreign": 24,
+        "parties": 17,
+        "rank_counts": [
+          38,
+          42,
+          21,
+          7,
+          2,
+          0
+        ],
+        "official_branches": 0
+      },
+      "royal_guild_proposal": {
+        "authorised": false,
+        "setup_gold": 18500,
+        "monthly_gold": 850,
+        "capacity": 500,
+        "staff": 24,
+        "fee_percent": 8,
+        "days": [
+          45,
+          60
+        ]
+      },
+      "guilds": [
+        "Continental Adventurers' Guild — Valmere",
+        "Imperial Hunters' Association — Varkenthall",
+        "Arcane Explorers' Guild — Varkenthall",
+        "Verdant Path Guild — Elarith",
+        "Ironfang Hunters' Brotherhood — Northern Iron Clans"
+      ],
+      "imperial_hunters": {
+        "guildmaster": "Lord Roderic Blackfang",
+        "district": "Ironward",
+        "age_years": 312,
+        "members": 8420,
+        "rank_counts": [
+          2180,
+          2460,
+          1890,
+          1120,
+          580,
+          158,
+          28,
+          4,
+          0
+        ],
+        "female_percent": 39,
+        "registration_gold": 5,
+        "min_age": 16,
+        "commission_fee_percent": 10,
+        "mandatory_commissions": false,
+        "registered_player": false
+      },
+      "varkenthall_other_members": {
+        "continental": 5680,
+        "arcane": 1240
+      },
+      "prominent": [
+        [
+          "Valeria Ironheart",
+          29,
+          "S",
+          "Greatsword and reinforcement",
+          184,
+          "Dark brown hair, amber eyes, competitive independent honourable"
+        ],
+        [
+          "Seraphine Blackthorn",
+          27,
+          "S",
+          "Lightning and swordsmanship",
+          176,
+          "Silver hair blue eyes witty ambitious mischievous"
+        ],
+        [
+          "Astrid Stormblade",
+          25,
+          "A",
+          "Dual swords wind"
+        ],
+        [
+          "Eleanor Ravenshield",
+          31,
+          "S",
+          "Shield barrier"
+        ],
+        [
+          "Lyriana Silverleaf",
+          86,
+          "S",
+          "Elven archery nature"
+        ],
+        [
+          "Katherine Ashbourne",
+          28,
+          "A",
+          "Spear fire"
+        ],
+        [
+          "Frederica Winterfang",
+          26,
+          "A",
+          "Hunting ice"
+        ],
+        [
+          "Isolde Nightveil",
+          30,
+          "S",
+          "Stealth illusion"
+        ]
+      ]
+    },
+    "eleanor_ravenshield": {
+      "age": 31,
+      "race": "Human",
+      "nationality": "Varkessian",
+      "height_cm": 181,
+      "weight_kg": 78,
+      "appearance": "Exceptionally beautiful mature features, golden blonde lower-back hair, emerald eyes, tall athletic muscular",
+      "personality": "Honourable, loyal, compassionate, disciplined, mature, independent, warm humour, protective",
+      "rank": "S",
+      "former_rank": "Imperial captain",
+      "military_years": 10,
+      "command": 120,
+      "operations": 14,
+      "decorations": [
+        "Imperial Shield of Valour",
+        "Frontier Service Medal",
+        "Distinguished Command Cross"
+      ],
+      "history": "Entered training16, officer19, captain23, honourably resigned26 after conflict with senior officer over evacuating civilians before reinforcing noble estate; A rank27 S rank30",
+      "family": {
+        "home": "Ravensford 140km north Varkenthall",
+        "father": "Edmund59 retired infantry sergeant",
+        "mother": "Helena56 healer",
+        "brother": "Marcus34 blacksmith",
+        "sister": "Amelia24 restoration mage"
+      },
+      "adventuring": {
+        "years": 5,
+        "completed": 186,
+        "failed": 3,
+        "a_rank": 32,
+        "s_rank": 7,
+        "nations": 5,
+        "estimated_wealth_gold": 84000,
+        "recent_commission": "A rank northern mountain monster extermination,18 days,5 party members,12500G shared,no casualties",
+        "active_commissions": 0,
+        "break_days": 14
+      },
+      "proficiencies": {
+        "Longswordsmanship": "Master",
+        "Sword and Shield Combat": "Grandmaster",
+        "Heavy Armour Combat": "Grandmaster",
+        "Barrier Magic": "Master",
+        "Reinforcement Magic": "Expert",
+        "Restoration Magic": "Advanced",
+        "Military Leadership": "Master",
+        "Infantry Tactics": "Master",
+        "Magical Beast Hunting": "Master",
+        "Physical Conditioning": "Master"
+      },
+      "techniques": [
+        "Ravenshield Swordsmanship Master",
+        "Guardian's Bulwark Master",
+        "Iron Bastion Expert",
+        "Protective Sanctuary Master",
+        "Deflecting Aegis Expert",
+        "Guardian's Intercession Master",
+        "Restorative Touch Advanced"
+      ],
+      "marital_status": "Unmarried, no romantic relationship",
+      "ambitions": "Home, family, train warriors, meaningful service under responsible sovereign",
+      "relationship": {
+        "friendliness": "Very warm",
+        "trust": "High",
+        "respect": "Significantly increased",
+        "knows_identity": true,
+        "confidentiality": "Accepted",
+        "knows_garran": false,
+        "visit": "Accepted, date pending; wishes to see villages, soldiers, administrators and ask direct questions",
+        "employment": "None",
+        "allegiance": "Independent"
+      }
     }
   }
 }
