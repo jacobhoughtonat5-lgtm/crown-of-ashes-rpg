@@ -4,25 +4,26 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 676,
+    "day": 677,
     "year": 848,
     "month": "Mistveil",
     "month_name": "Mistveil",
     "day_of_month": 16,
     "season": "Autumn",
-    "time": "16:05",
+    "time": "20:45",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 972485
+    "elapsed_minutes": 974205,
+    "date": "17 Mistveil 848 CC"
   },
-  "completed_turn": 240,
-  "next_turn": 241,
+  "completed_turn": 248,
+  "next_turn": 249,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 248,
-  "last_verified_github_turn": 240,
+  "next_autosave_turn": 256,
+  "last_verified_github_turn": 248,
   "sync_status": "Consolidated checkpoint current; supporting files and manifest pending reconciliation",
   "player_id": "azra_franks",
-  "location": "Imperial Arcane Academy — Archmage Aldric's private office",
-  "current_scene": "Aldric asks intended recipient of Warseer Eyes after detailed disclosure; Day677 appointments Victoria armoury and Anastasia research.",
+  "location": "Western Scholars' Residence — Suite 307",
+  "current_scene": "Evening Day677 after Victoria excursion and Anastasia research and dinner; longevity manuscripts unread; Northern gathering Day690.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 25316,
@@ -1349,6 +1350,46 @@
         "turn": 240,
         "day": 676,
         "action": "Explained SAHV-01 full biological specifications and Warseer Eyes appearance, six abilities, voluntary activation and hereditary architecture, cellular tests and limitations. Aldric knows functions not exact formulas, recipient plans, House Voss or Garran rejuvenation. Recommends Soul Magic before awakening consciousness; suggests rejuvenation, hereditary mana organs, affinities, soul-compatible vessels, multiple traits, ocular evolution, hereditary longevity. Asks intended recipient."
+      },
+      {
+        "turn": 241,
+        "day": 676,
+        "action": "Asked Aldric for age rejuvenation and lifespan texts without disclosing intended recipient. Aldric granted free private access and transcription of ten manuscripts, personal instruction available; no study yet. Aldric disclosed his own longevity maintenance via cellular restoration, mana circulation, spiritual reinforcement, no full age reconstruction."
+      },
+      {
+        "turn": 242,
+        "day": 677,
+        "action": "Said research intended for own later life combining rejuvenation and longevity; Aldric recommends permanent integrated procedure. Returned residence evening. Day67709:00 met Victoria at imperial armoury, introduced Balthor Ironcrest age63 human GM weaponsmith/metallurgy Master magical forging/enchantment, 44 years experience. Imperial budget5000G."
+      },
+      {
+        "turn": 243,
+        "day": 677,
+        "action": "Recommended shorter longsword and Celestium-Mithril alloy with durability enchantments. Balthor proposed 105cm total80 blade25 hilt3.5cm width0.95kg balance5cm forward, 60% Mithril40% Celestium, seven enchantments, total4756G, 10–14 days."
+      },
+      {
+        "turn": 244,
+        "day": 677,
+        "action": "Approved proposal; Victoria commissioned dark-purple grip silver fittings, imperial funding4756G, completion Day687–691. Victoria took Edric to botanical conservatory, confectionery, artisan promenade, Silverwater Gardens; Edric teased about enthusiastic date, Victoria blushed and asked whether date would be terrible."
+      },
+      {
+        "turn": 245,
+        "day": 677,
+        "action": "Edric complimented Victoria's beauty and genuine enjoyment of her company; Victoria reciprocated, voluntarily held his hand, suggested another date and lunch. Trust99, romantic interest developing, no formal courtship."
+      },
+      {
+        "turn": 246,
+        "day": 677,
+        "action": "Accepted lunch teasing about previous surprise cheek kiss. Victoria amused and embarrassed; Silverwater Terrace private outdoor table, guards nearby, lunch her treat."
+      },
+      {
+        "turn": 247,
+        "day": 677,
+        "action": "Teased about washing cheeks, ordered modest chicken vegetables bread apple juice, enjoyed conversation and laughter. Victoria paid1G24silver including guards; trust100, affection very strong, achievement Beyond the Crown. No formal courtship, favour unclaimed."
+      },
+      {
+        "turn": 248,
+        "day": 677,
+        "action": "Spent afternoon13:40–17:30 researching with Anastasia, joint Dynamic Spatial–Gravitational Field Architecture test18 moving fields9x gravity0.6% interference, no rank changes. Evening dinner and gardens17:45–20:30, mutual companionship, Anastasia says missed conversations and requests more time. Trust100 from97, friendship/respect100, strong affection emerging romantic interest, no formal courtship. Achievement Beyond Intellectual Equals. Returned Suite30720:45."
       }
     ],
     "plantation": {
@@ -1937,7 +1978,9 @@
       "Creator of Magical Eyes",
       "Architect of Bloodlines",
       "Founder of Noble Houses",
-      "Rewarding a Lifetime of Loyalty"
+      "Rewarding a Lifetime of Loyalty",
+      "Beyond the Crown",
+      "Beyond Intellectual Equals"
     ],
     "agriculture": {
       "villages": [
@@ -4570,6 +4613,112 @@
       ],
       "archive_access": "Offered, not yet accepted",
       "northern_gathering_day": 690
+    },
+    "longevity_research": {
+      "access": "Granted, unread",
+      "manuscripts": [
+        [
+          "The Continuity of Life",
+          486
+        ],
+        [
+          "The Restored Body",
+          324
+        ],
+        [
+          "The Eternal Cell",
+          412
+        ],
+        [
+          "Principles of Magical Longevity",
+          368
+        ],
+        [
+          "The Architecture of Youth",
+          294
+        ],
+        [
+          "The Soul Unweathered",
+          276
+        ],
+        [
+          "Elven Biological Longevity",
+          528
+        ],
+        [
+          "The Ageless Arcanist",
+          392
+        ],
+        [
+          "Regenerative Mana Circulation",
+          246
+        ],
+        [
+          "The Preservation of Memory",
+          318
+        ]
+      ],
+      "goal": "Combined permanent age regression, longevity and regenerative maintenance, preserving identity",
+      "fee": 0
+    },
+    "day677_academy": {
+      "victoria": {
+        "friendship": 100,
+        "trust": 100,
+        "respect": 100,
+        "affection": "Very strong",
+        "romantic_interest": "Growing",
+        "courtship": false,
+        "favour": "Unclaimed",
+        "identity_known": false
+      },
+      "anastasia": {
+        "friendship": 100,
+        "trust": 100,
+        "respect": 100,
+        "affection": "Strong",
+        "romantic_interest": "Emerging",
+        "courtship": false,
+        "identity_known": false
+      },
+      "joint_research": {
+        "name": "Dynamic Spatial–Gravitational Field Architecture",
+        "moving_fields": 18,
+        "tested_gravity_multiplier": 9,
+        "interference_percent": 0.6,
+        "ownership": "Joint",
+        "rank_change": false
+      },
+      "sword_commission": {
+        "owner": "Victoria",
+        "smith": "Balthor Ironcrest",
+        "material": "60% Mithril, 40% Celestium",
+        "total_cm": 105,
+        "blade_cm": 80,
+        "hilt_cm": 25,
+        "width_cm": 3.5,
+        "estimated_kg": 0.95,
+        "balance_cm": 5,
+        "grip": "Dark-purple leather",
+        "fittings": "Silver",
+        "enchantments": [
+          "Superior Edge Retention",
+          "Structural Reinforcement",
+          "Mana Conductivity",
+          "Automatic Preservation",
+          "Wielder Resonance",
+          "Mana Reservoir",
+          "Minor Arcane Restoration"
+        ],
+        "cost_gold": 4756,
+        "funding": "Imperial household",
+        "completion_days": [
+          687,
+          691
+        ],
+        "name": null
+      },
+      "personal_expenditure_gold": 0
     }
   }
 }
