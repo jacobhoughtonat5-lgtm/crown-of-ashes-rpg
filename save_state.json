@@ -10,19 +10,19 @@
     "month_name": "Seedrise",
     "day_of_month": 11,
     "season": "Spring",
-    "time": "17:27",
+    "time": "21:30",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 706167
+    "elapsed_minutes": 706410
   },
-  "completed_turn": 120,
-  "next_turn": 121,
+  "completed_turn": 128,
+  "next_turn": 129,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 128,
-  "last_verified_github_turn": 120,
+  "next_autosave_turn": 136,
+  "last_verified_github_turn": 128,
   "sync_status": "consolidated_checkpoint_supporting_files_pending",
   "player_id": "azra_franks",
   "location": "Imperial Grand Arcane Academy, Varkenthall",
-  "current_scene": "Day491 17:27 Eastern Training Courtyard with Victoria, Evelyne and Celestine after spar and instruction; group training proposed, awaiting player response.",
+  "current_scene": "Day491 21:30 Suite307 with Victoria Evelyne Celestine; visitors ask about private conditioning routine, awaiting response.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 18842,
@@ -686,6 +686,46 @@
         "turn": 120,
         "day": 491,
         "action": "Sparred Victoria with wooden swords, no magic/reinforcement, displayed Expert only, won5–1, no injuries. Instructed her16:45–17:25 with consensual physical stance and arm corrections. Counterattacking and distance management advanced; other skills improved within ranks. All three know displayed Expert swordsmanship. Group instruction proposed, not accepted."
+      },
+      {
+        "turn": 121,
+        "day": 491,
+        "action": "Short group swordsmanship lesson17:30–17:55 with Victoria Evelyne Celestine, consensual stance corrections, improved techniques within existing ranks. Walked to Copper Skewer."
+      },
+      {
+        "turn": 122,
+        "day": 491,
+        "action": "Dinner together at Copper Skewer and Millstone Bakery; Edric paid74 copper for6 beef6 pork skewers2 loaves; others paid own meals. Victoria enjoyed first street food experience."
+      },
+      {
+        "turn": 123,
+        "day": 491,
+        "action": "Explored Grand Market together, no purchases; saw unverified dimensional manuscript, Voidglass, Thunderwing Falcon egg, beast blood collection, Manaheart Crystal and smithing compendium. Arrived entertainment square."
+      },
+      {
+        "turn": 124,
+        "day": 491,
+        "action": "Strength contest no magic, paid3 copper, apparatus maximum1200 vs previous847, won2 gold and golden lion medallion, no damage. Achievement Strength Beyond Measure."
+      },
+      {
+        "turn": 125,
+        "day": 491,
+        "action": "Archery contest35m10 arrows no magic, paid5 copper, scored99/100, won3 gold and silver arrow brooch. Achievement The Commoner's Marksmanship."
+      },
+      {
+        "turn": 126,
+        "day": 491,
+        "action": "Magic precision contest paid10 copper, scored99/100, Evelyne94 Victoria87 Celestine85; won5 gold and enchanted silver mage medallion. Achievements Arcane Precision and Triple Crown of the Evening Market. Actual mastery concealed."
+      },
+      {
+        "turn": 127,
+        "day": 491,
+        "action": "Paid60 copper for shared desserts, returned academy21:15; Victoria Evelyne Celestine entered Suite307 with Edric after he warned about tidying. No permanent access granted, credentials concealed."
+      },
+      {
+        "turn": 128,
+        "day": 491,
+        "action": "Said occasionally exercises privately; Victoria noticed laundry (underwear and sweaty training shirt), briefly embarrassed, others amused. Evelyne and Celestine asked about exercise methods; Victoria interested in conditioning instruction. No private gravity training disclosed."
       }
     ],
     "plantation": {
@@ -960,7 +1000,11 @@
       "Elite Among Nobles",
       "The Archmage's Curiosity",
       "The Archmage's Equal — First Impression",
-      "The Sovereign Scholar"
+      "The Sovereign Scholar",
+      "Strength Beyond Measure",
+      "The Commoner's Marksmanship",
+      "Arcane Precision",
+      "Triple Crown of the Evening Market"
     ],
     "agriculture": {
       "villages": [
@@ -2084,7 +2128,7 @@
             "curiosity": 100,
             "trust": 48,
             "attraction": 96,
-            "development": "Increased trust, admiration and personal closeness; numerical changes not assigned"
+            "development": "Greater trust and companionship after group training, dinner, market competitions and suite visit; numeric changes not assigned"
           },
           "memories": [
             "Greeted Victoria with charm and courtly etiquette; she invited Edric to join lunch and asked about manners.",
@@ -2094,7 +2138,15 @@
             "Said Spatial Magic seemed cool to learn and use; Anastasia offered mutual instruction.",
             "Accepted informal academic collaboration with Anastasia; no fixed schedule; she offered personal gravity research journals.",
             "Stated primary interests Spatial and Gravity Magic and Biological Engineering; discussed research connections, Evelyne offered introduction to Professor Ashbourne; orientation approaches.",
-            "Sparred Victoria with wooden swords, no magic/reinforcement, displayed Expert only, won5–1, no injuries. Instructed her16:45–17:25 with consensual physical stance and arm corrections. Counterattacking and distance management advanced; other skills improved within ranks. All three know displayed Expert swordsmanship. Group instruction proposed, not accepted."
+            "Sparred Victoria with wooden swords, no magic/reinforcement, displayed Expert only, won5–1, no injuries. Instructed her16:45–17:25 with consensual physical stance and arm corrections. Counterattacking and distance management advanced; other skills improved within ranks. All three know displayed Expert swordsmanship. Group instruction proposed, not accepted.",
+            "Short group swordsmanship lesson17:30–17:55 with Victoria Evelyne Celestine, consensual stance corrections, improved techniques within existing ranks. Walked to Copper Skewer.",
+            "Dinner together at Copper Skewer and Millstone Bakery; Edric paid74 copper for6 beef6 pork skewers2 loaves; others paid own meals. Victoria enjoyed first street food experience.",
+            "Explored Grand Market together, no purchases; saw unverified dimensional manuscript, Voidglass, Thunderwing Falcon egg, beast blood collection, Manaheart Crystal and smithing compendium. Arrived entertainment square.",
+            "Strength contest no magic, paid3 copper, apparatus maximum1200 vs previous847, won2 gold and golden lion medallion, no damage. Achievement Strength Beyond Measure.",
+            "Archery contest35m10 arrows no magic, paid5 copper, scored99/100, won3 gold and silver arrow brooch. Achievement The Commoner's Marksmanship.",
+            "Magic precision contest paid10 copper, scored99/100, Evelyne94 Victoria87 Celestine85; won5 gold and enchanted silver mage medallion. Achievements Arcane Precision and Triple Crown of the Evening Market. Actual mastery concealed.",
+            "Paid60 copper for shared desserts, returned academy21:15; Victoria Evelyne Celestine entered Suite307 with Edric after he warned about tidying. No permanent access granted, credentials concealed.",
+            "Said occasionally exercises privately; Victoria noticed laundry (underwear and sweaty training shirt), briefly embarrassed, others amused. Evelyne and Celestine asked about exercise methods; Victoria interested in conditioning instruction. No private gravity training disclosed."
           ],
           "swordsmanship": {
             "one_handed": "Advanced improved",
@@ -2291,7 +2343,11 @@
       },
       "personal_expenditure": {
         "day490_food_copper": 74,
-        "carried_balance": "unconfirmed"
+        "carried_balance": "unconfirmed",
+        "day491_food_copper": 134,
+        "day491_competition_copper": 18,
+        "day491_total_copper": 152,
+        "day491_winnings_gold": 10
       },
       "residence_conditioning": {
         "floor": "reinforced using existing reinforcement and barrier magic",
@@ -2398,7 +2454,77 @@
       "valerius_training_update": {
         "evelyne": "Adept one-handed, Advanced magical swordsmanship, Adept footwork, Advanced reinforcement; witnessed Expert display and increased respect",
         "celestine": "Intermediate one-handed, Adept footwork, Intermediate parrying and sparring; witnessed Expert display and increased admiration"
-      }
+      },
+      "market_competitions": {
+        "day": 491,
+        "strength": {
+          "score": 1200,
+          "maximum": 1200,
+          "previous_record": 847,
+          "fee_copper": 3,
+          "reward_gold": 2,
+          "prize": "Golden lion medallion",
+          "magic": false
+        },
+        "archery": {
+          "score": 99,
+          "maximum": 100,
+          "range_m": 35,
+          "arrows": 10,
+          "fee_copper": 5,
+          "reward_gold": 3,
+          "prize": "Silver arrow brooch",
+          "magic": false
+        },
+        "precision": {
+          "score": 99,
+          "maximum": 100,
+          "fee_copper": 10,
+          "reward_gold": 5,
+          "prize": "Enchanted silver mage medallion",
+          "others": {
+            "evelyne": 94,
+            "victoria": 87,
+            "celestine": 85
+          }
+        },
+        "reputation": "Emerging market competition champion",
+        "prizes_retained": true
+      },
+      "group_training": {
+        "day": 491,
+        "time": "17:30–17:55",
+        "participants": [
+          "Victoria",
+          "Evelyne",
+          "Celestine"
+        ],
+        "progress": "within existing ranks",
+        "consensual_corrections": true
+      },
+      "suite_visit": {
+        "day": 491,
+        "visitors": [
+          "Victoria",
+          "Evelyne",
+          "Celestine"
+        ],
+        "arrival": "21:20",
+        "permanent_access": false,
+        "credentials_exposed": false,
+        "private_conditioning_exposed": false,
+        "concealment_ward_created": false
+      },
+      "valerius_shared_memories": [
+        "Short group swordsmanship lesson17:30–17:55 with Victoria Evelyne Celestine, consensual stance corrections, improved techniques within existing ranks. Walked to Copper Skewer.",
+        "Dinner together at Copper Skewer and Millstone Bakery; Edric paid74 copper for6 beef6 pork skewers2 loaves; others paid own meals. Victoria enjoyed first street food experience.",
+        "Explored Grand Market together, no purchases; saw unverified dimensional manuscript, Voidglass, Thunderwing Falcon egg, beast blood collection, Manaheart Crystal and smithing compendium. Arrived entertainment square.",
+        "Strength contest no magic, paid3 copper, apparatus maximum1200 vs previous847, won2 gold and golden lion medallion, no damage. Achievement Strength Beyond Measure.",
+        "Archery contest35m10 arrows no magic, paid5 copper, scored99/100, won3 gold and silver arrow brooch. Achievement The Commoner's Marksmanship.",
+        "Magic precision contest paid10 copper, scored99/100, Evelyne94 Victoria87 Celestine85; won5 gold and enchanted silver mage medallion. Achievements Arcane Precision and Triple Crown of the Evening Market. Actual mastery concealed.",
+        "Paid60 copper for shared desserts, returned academy21:15; Victoria Evelyne Celestine entered Suite307 with Edric after he warned about tidying. No permanent access granted, credentials concealed.",
+        "Said occasionally exercises privately; Victoria noticed laundry (underwear and sweaty training shirt), briefly embarrassed, others amused. Evelyne and Celestine asked about exercise methods; Victoria interested in conditioning instruction. No private gravity training disclosed."
+      ]
     },
     "commercial_audience": {
       "day": 461,
