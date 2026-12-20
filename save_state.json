@@ -4,30 +4,30 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 556,
+    "day": 646,
     "year": 848,
-    "month": "Suncrest",
+    "month": "Harvestfall",
     "month_name": "Seedrise",
     "day_of_month": 16,
     "season": "Spring",
-    "time": "20:20",
+    "time": "18:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 799940
+    "elapsed_minutes": 929400
   },
-  "completed_turn": 192,
-  "next_turn": 193,
+  "completed_turn": 200,
+  "next_turn": 201,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 200,
-  "last_verified_github_turn": 192,
-  "sync_status": "Consolidated checkpoint through turn192; supporting individual records and manifest not reconciled.",
+  "next_autosave_turn": 208,
+  "last_verified_github_turn": 200,
+  "sync_status": "Consolidated checkpoint through turn200; supporting individual records and manifest not reconciled.",
   "player_id": "azra_franks",
-  "location": "Imperial Arcane Academy — Western Scholars' Residence Suite 307",
-  "current_scene": "Day55620:20 returned to suite after spending day with Anastasia and Victoria.",
+  "location": "Imperial Arcane Academy",
+  "current_scene": "Day64618:00 companions discussing tournament; guest pass arranged, Victoria asks about training.",
   "awaiting_player_action": true,
   "kingdom_summary": {
-    "population": 19178,
+    "population": 20047,
     "territory_km2": 1250,
-    "treasury_gold": 146548.18,
+    "treasury_gold": 847532.18,
     "national_debt_gold": 0,
     "standing_military": 500,
     "settlements": 14,
@@ -41,14 +41,14 @@
     "international_influence": 42,
     "committed_gold": 0,
     "uncommitted_gold": 119905.78,
-    "day": 556,
+    "day": 646,
     "debt_gold": 0,
     "military": 500,
     "monthly_revenue": 10486,
     "monthly_expenditure": 2758,
     "monthly_surplus": 7728,
-    "food_days": 272,
-    "moonveil_kg": 30186.4,
+    "food_days": 182,
+    "moonveil_kg": 29886.4,
     "moonveil_monthly_kg": 1800,
     "moonveil_capacity_kg": 100000,
     "academy_students": 289,
@@ -70,7 +70,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day556 council report; no sale payments or shipments."
+    "report_note": "Day646 council report; authorised million gold Moonveil sale completed; projects underway; no annexation."
   },
   "active_events": [
     "elite_academy_admission_confirmed",
@@ -1076,6 +1076,46 @@
         "turn": 192,
         "day": 556,
         "action": "Day55611:15–20:20 spent day Anastasia Victoria, courtyard reunion11:35 lunch12:00, wooden sword practice13–15, Victoria swordsmanship footwork defensive positioning Adept from Intermediate conditioning Intermediate confidence high. Research15:30–17:30 Anastasia experimental Dynamic Spatial–Gravitational Field Architecture extension of joint stationary system: 4 moving fields 3x gravity 12% interference 22min stable central distribution functional moving boundaries require refinement. Findings reviewed no completed new technique or joint ownership change. Dinner18–20, both close friends, Victoria wants further training/outings Anastasia further study. True identity remains unknown to sisters. Returned Suite30720:20, Valerius dinner outstanding."
+      },
+      {
+        "turn": 193,
+        "day": 586,
+        "action": "Day557–586 thirty days study artificial vessel theory and train Victoria study Anastasia Evelyne Celestine. Sovereign Artificial Vessel Architecture completed theoretical GM: engineered biological, neural, mana network, artificial mana core, regenerative, hereditary, soul-compatible systems. No full vessel, independent consciousness and artificial soul unresolved. Proficiencies Artificial Vessel Engineering GM theory, Artificial Organ Engineering Neural Engineering Developmental Regulation Cellular Longevity Theory GM, Complete Organism Integration and Artificial Mana Organ Engineering Master theory, Comparative Racial Physiology Master, Soul Magic and Soul–Body Synchronisation Expert. Joint Dynamic Spatial–Gravitational Field Architecture Master functional experimental, 16 moving fields 8x gravity 0.8% interference 6h tested not limits, both reproduce. Anastasia Gravity Mana Manipulation Spatial–Gravity Integration Composite Spell Construction Master, Spatial Concurrent Expert. Victoria Swordsmanship Footwork Defensive Positioning Expert, Counterattacking Conditioning Adaptability Advanced, Magical–Martial Integration Adept. Evelyne Lightning Wind Mana Control Master, Barrier Concurrent Elemental Integration Expert. Celestine Fire Water Restoration Mana Control Expert, Barrier Concurrent Advanced. Friendship/trust/respect Anastasia100/97/100 Victoria100/98/100 Evelyne100/98/100 Celestine100/100/100 Aldric100/100/100 Mirelle95/92/100 Cassian100/100/100 Isabelle98/96/100. No romance or identity disclosure. Day586 all six Moonveil buyers settled 5700kg gross1m net975000 expenses25000. Treasury1014476.18 after ordinary7728 construction102000 military12800; remaining commitments578000+19200, free417276.18. Population19316 food242 military500 recruits412 stock26286.4. Seven projects funded started. Territorial surveys completed no annexation. Achievements Architect of Artificial Life, Master of the Living Form, Beyond Stationary Reality, The Princess's Swordmaster, The Million-Gold Sovereign."
+      },
+      {
+        "turn": 194,
+        "day": 586,
+        "action": "Day58618:30–18:45 told Mirelle wants human vessel for magical ocular abilities. Proposed living human anatomy mana core/network ocular channels neural integration adaptive eye integration enhanced optic nerves visual processing regeneration hereditary compatibility. Potential mana spell spatial gravity predictive illusion biological teleportation gravity manipulation illusion casting mental manipulation absorption soul temporal vision. Non-conscious, arcane-controlled, autonomous or soul-compatible options; ordinary/self/original genetics undecided. Estimate13–21 days150–300G not authorised."
+      },
+      {
+        "turn": 195,
+        "day": 586,
+        "action": "Day58618:45–19:10 asked Aldric remaining academic year: 244 days eight months four days, ends830, finals815–825, recess655–675, tournament650. Early qualification possible not arranged."
+      },
+      {
+        "turn": 196,
+        "day": 646,
+        "action": "Day58619:10 told Aldric intends vessel creation at castle; deferred practical construction. Day587–646 sixty days ordinary classes, study and social time Anastasia Victoria Evelyne Celestine, all their stats and own proficiencies unchanged per user, no new techniques or romance. Identity confidential. Day64617:30 companions ask tournament participation. Council report treasury847532.18 ordinary surplus15456 construction168000 military14400, commitments410000 construction4800 military free432732.18. Population20047 food182 stock29886.4 military500 plus500 accepted recruits (284 completing initial training216 undergoing), no commissioned additions. Immigration1722 applicants486 settled, no additional discretionary funding. Western incorporation proposal being prepared, Northern disputes ongoing no annexation. Projects progress capital24 water35 hospital48 military academy39 fortifications19 industry27 castle31 percent. Castle exterior38 government32 private34 research22 gardens24 utilities43 security28 percent; labs not operational. No new Moonveil sales."
+      },
+      {
+        "turn": 197,
+        "day": 646,
+        "action": "Day64617:30–17:45 asked tournament type. Day650–654 Imperial Grand Arena 25000–35000 expected spectators, voluntary student/open divisions, seven events magical duelling martial combat arcane martial combat spellcraft magical precision archery grand team battle five-person. Lethal/permanent injury/mental domination prohibited, inspected personal weapons and custom attire allowed, spatial gravity illusion absorption safety rules, conceal full abilities permitted. Individual prizes1000/500/250G arcane martial5000/2500/1250G, medals materials privileges equipment recognition, overall Imperial Academy Grand Champion. Registration closes64918:00. Anastasia duelling spellcraft Victoria martial Evelyne duelling Celestine precision Lysandra spellcraft precision Lucien open arcane martial."
+      },
+      {
+        "turn": 198,
+        "day": 646,
+        "action": "Day64617:45–17:50 declined all tournament entries this year maybe next. Companions invite spectating, Anastasia imperial enclosure, Victoria three days practice, no acceptance yet."
+      },
+      {
+        "turn": 199,
+        "day": 646,
+        "action": "Day64617:50–17:55 asked whether guest seat beside Emperor Empress. Anastasia explains separate princesses private balcony adjacent central imperial balcony, Cassian Isabelle attending, no formal audience required possible incidental introduction, identity confidential."
+      },
+      {
+        "turn": 200,
+        "day": 646,
+        "action": "Day64617:55–18:00 said might join private balcony once or twice and wants ordinary views too. Anastasia arranges complimentary full tournament guest pass delivery tomorrow, no attendance obligation, public admission available. Victoria may join public stands after competing. Victoria asks about three days practice, unanswered. Spectator only."
       }
     ],
     "plantation": {
@@ -1126,6 +1166,13 @@
         "stock_kg": 30186.4,
         "monthly_kg": 1800,
         "shipments": 0
+      },
+      "day646": {
+        "stock_kg": 29886.4,
+        "monthly_kg": 1800,
+        "sale_completed_kg": 5700,
+        "gross_gold": 1000000,
+        "net_gold": 975000
       }
     },
     "proficiencies": {
@@ -1202,7 +1249,7 @@
       "gravitational_interference_management": "Master",
       "imperial_spatial_notation": "Expert",
       "gravitational_combat_applications": "Expert",
-      "developmental_regulation": "Expert",
+      "developmental_regulation": "Grandmaster",
       "genetic_compatibility_analysis": "Expert",
       "imperial_enchantment_notation": "Expert",
       "imperial_composite_spell_methodology": "Expert",
@@ -1262,7 +1309,16 @@
       "Soul Magic": "Advanced",
       "Temporal Magic": "Adept",
       "Soul Theory": "Advanced",
-      "Temporal Theory": "Advanced"
+      "Temporal Theory": "Advanced",
+      "artificial_vessel_engineering": "Grandmaster — Theory",
+      "artificial_organ_engineering": "Grandmaster",
+      "neural_engineering": "Grandmaster",
+      "cellular_longevity_theory": "Grandmaster",
+      "complete_organism_integration": "Master — Theory",
+      "artificial_mana_organ_engineering": "Master — Theory",
+      "comparative_racial_physiology": "Master",
+      "soul_magic": "Expert",
+      "soul_body_synchronisation": "Expert"
     },
     "grain_offers": [
       {
@@ -1316,6 +1372,16 @@
         "aldric": "Day55609:50–10:25 told Aldric about kingdom development plans, Brackenford visit festival Thomas Edmund, Garran friendship and mud/armour joke, gravity run and relaxation. No confidential Moonveil production or financial details disclosed. Aldric trust respect friendliness academic interest100 mentor friend. Suggested composite Spatial Temporal Gravity research. Day55610:25–10:50 asked hereditary magical eyes. Aldric explained enchanted/artificial/innate/hereditary/soul-bound/awakened categories. Historical lore Arcanist's Eyes golden concentric rings mana and spell analysis; Eyes of Silver Horizon silver-white radial spatial perception rare elves; Crimson Sovereign Eyes crimson geometric combat prediction extinct warrior dynasty; Eyes of Veil violet circular illusion spiritual mental interference and limited soul perception. Hereditary ocular engineering theoretical: genetic architecture mana channels ocular core neural processing hereditary stabilisation. Possible mana spatial gravity predictive illusion biological ocular spellcasting soul temporal magical analysis; absolute inheritance theoretical not demonstrated. No modifications. Day55610:50–11:15 stated preference artificial engineered vessels first then hereditary ocular abilities while continuing Spatial Gravity; mentioned princess letters. Aldric proposed biological/arcane/construct/hybrid/soul-compatible/hereditary/autonomous vessel categories; six phases tissues/organs, neural, magical biology, whole vessel integration, hereditary stabilisation, ocular engineering. Offered Mirelle specialist lab with tissue cultivation diagnostics preservation organ development sterile chambers restricted literature, independent IP preserved; Soul supporting Aldric Spatial Elowen Gravity Aldric joint research Anastasia. Lab not accepted, no research duration or creation.",
         "anastasia": "Day55611:15–20:20 spent day Anastasia Victoria, courtyard reunion11:35 lunch12:00, wooden sword practice13–15, Victoria swordsmanship footwork defensive positioning Adept from Intermediate conditioning Intermediate confidence high. Research15:30–17:30 Anastasia experimental Dynamic Spatial–Gravitational Field Architecture extension of joint stationary system: 4 moving fields 3x gravity 12% interference 22min stable central distribution functional moving boundaries require refinement. Findings reviewed no completed new technique or joint ownership change. Dinner18–20, both close friends, Victoria wants further training/outings Anastasia further study. True identity remains unknown to sisters. Returned Suite30720:20, Valerius dinner outstanding.",
         "victoria": "Day55611:15–20:20 spent day Anastasia Victoria, courtyard reunion11:35 lunch12:00, wooden sword practice13–15, Victoria swordsmanship footwork defensive positioning Adept from Intermediate conditioning Intermediate confidence high. Research15:30–17:30 Anastasia experimental Dynamic Spatial–Gravitational Field Architecture extension of joint stationary system: 4 moving fields 3x gravity 12% interference 22min stable central distribution functional moving boundaries require refinement. Findings reviewed no completed new technique or joint ownership change. Dinner18–20, both close friends, Victoria wants further training/outings Anastasia further study. True identity remains unknown to sisters. Returned Suite30720:20, Valerius dinner outstanding."
+      },
+      "day646_updates": {
+        "month": "Day557–586 thirty days study artificial vessel theory and train Victoria study Anastasia Evelyne Celestine. Sovereign Artificial Vessel Architecture completed theoretical GM: engineered biological, neural, mana network, artificial mana core, regenerative, hereditary, soul-compatible systems. No full vessel, independent consciousness and artificial soul unresolved. Proficiencies Artificial Vessel Engineering GM theory, Artificial Organ Engineering Neural Engineering Developmental Regulation Cellular Longevity Theory GM, Complete Organism Integration and Artificial Mana Organ Engineering Master theory, Comparative Racial Physiology Master, Soul Magic and Soul–Body Synchronisation Expert. Joint Dynamic Spatial–Gravitational Field Architecture Master functional experimental, 16 moving fields 8x gravity 0.8% interference 6h tested not limits, both reproduce. Anastasia Gravity Mana Manipulation Spatial–Gravity Integration Composite Spell Construction Master, Spatial Concurrent Expert. Victoria Swordsmanship Footwork Defensive Positioning Expert, Counterattacking Conditioning Adaptability Advanced, Magical–Martial Integration Adept. Evelyne Lightning Wind Mana Control Master, Barrier Concurrent Elemental Integration Expert. Celestine Fire Water Restoration Mana Control Expert, Barrier Concurrent Advanced. Friendship/trust/respect Anastasia100/97/100 Victoria100/98/100 Evelyne100/98/100 Celestine100/100/100 Aldric100/100/100 Mirelle95/92/100 Cassian100/100/100 Isabelle98/96/100. No romance or identity disclosure. Day586 all six Moonveil buyers settled 5700kg gross1m net975000 expenses25000. Treasury1014476.18 after ordinary7728 construction102000 military12800; remaining commitments578000+19200, free417276.18. Population19316 food242 military500 recruits412 stock26286.4. Seven projects funded started. Territorial surveys completed no annexation. Achievements Architect of Artificial Life, Master of the Living Form, Beyond Stationary Reality, The Princess's Swordmaster, The Million-Gold Sovereign.",
+        "routine": "Day58619:10 told Aldric intends vessel creation at castle; deferred practical construction. Day587–646 sixty days ordinary classes, study and social time Anastasia Victoria Evelyne Celestine, all their stats and own proficiencies unchanged per user, no new techniques or romance. Identity confidential. Day64617:30 companions ask tournament participation. Council report treasury847532.18 ordinary surplus15456 construction168000 military14400, commitments410000 construction4800 military free432732.18. Population20047 food182 stock29886.4 military500 plus500 accepted recruits (284 completing initial training216 undergoing), no commissioned additions. Immigration1722 applicants486 settled, no additional discretionary funding. Western incorporation proposal being prepared, Northern disputes ongoing no annexation. Projects progress capital24 water35 hospital48 military academy39 fortifications19 industry27 castle31 percent. Castle exterior38 government32 private34 research22 gardens24 utilities43 security28 percent; labs not operational. No new Moonveil sales.",
+        "tournament": [
+          "Day64617:30–17:45 asked tournament type. Day650–654 Imperial Grand Arena 25000–35000 expected spectators, voluntary student/open divisions, seven events magical duelling martial combat arcane martial combat spellcraft magical precision archery grand team battle five-person. Lethal/permanent injury/mental domination prohibited, inspected personal weapons and custom attire allowed, spatial gravity illusion absorption safety rules, conceal full abilities permitted. Individual prizes1000/500/250G arcane martial5000/2500/1250G, medals materials privileges equipment recognition, overall Imperial Academy Grand Champion. Registration closes64918:00. Anastasia duelling spellcraft Victoria martial Evelyne duelling Celestine precision Lysandra spellcraft precision Lucien open arcane martial.",
+          "Day64617:45–17:50 declined all tournament entries this year maybe next. Companions invite spectating, Anastasia imperial enclosure, Victoria three days practice, no acceptance yet.",
+          "Day64617:50–17:55 asked whether guest seat beside Emperor Empress. Anastasia explains separate princesses private balcony adjacent central imperial balcony, Cassian Isabelle attending, no formal audience required possible incidental introduction, identity confidential.",
+          "Day64617:55–18:00 said might join private balcony once or twice and wants ordinary views too. Anastasia arranges complimentary full tournament guest pass delivery tomorrow, no attendance obligation, public admission available. Victoria may join public stands after competing. Victoria asks about three days practice, unanswered. Spectator only."
+        ]
       }
     },
     "brackenford": {
@@ -1403,6 +1469,19 @@
         "uncommitted_gold": 114548.18,
         "conditional_gold": 680000,
         "received_moonveil_gold": 0
+      },
+      "day586": {
+        "treasury_gold": 1014476.18,
+        "uncommitted_gold": 417276.18,
+        "construction_remaining": 578000,
+        "military_remaining": 19200,
+        "moonveil_net_received": 975000
+      },
+      "day646": {
+        "treasury_gold": 847532.18,
+        "uncommitted_gold": 432732.18,
+        "construction_remaining": 410000,
+        "military_remaining": 4800
       }
     },
     "accord": {
@@ -1520,7 +1599,12 @@
       "An Inspiration to the Next Generation",
       "A King Among Commoners",
       "Brotherhood Beyond Rank",
-      "Defying Gravity"
+      "Defying Gravity",
+      "Architect of Artificial Life",
+      "Master of the Living Form",
+      "Beyond Stationary Reality",
+      "The Princess's Swordmaster",
+      "The Million-Gold Sovereign"
     ],
     "agriculture": {
       "villages": [
@@ -3874,6 +3958,37 @@
       "outstanding_invitation": "Valerius dinner",
       "hereditary_eye_lore": "Day55610:25–10:50 asked hereditary magical eyes. Aldric explained enchanted/artificial/innate/hereditary/soul-bound/awakened categories. Historical lore Arcanist's Eyes golden concentric rings mana and spell analysis; Eyes of Silver Horizon silver-white radial spatial perception rare elves; Crimson Sovereign Eyes crimson geometric combat prediction extinct warrior dynasty; Eyes of Veil violet circular illusion spiritual mental interference and limited soul perception. Hereditary ocular engineering theoretical: genetic architecture mana channels ocular core neural processing hereditary stabilisation. Possible mana spatial gravity predictive illusion biological ocular spellcasting soul temporal magical analysis; absolute inheritance theoretical not demonstrated. No modifications.",
       "vessel_proposal": "Day55610:50–11:15 stated preference artificial engineered vessels first then hereditary ocular abilities while continuing Spatial Gravity; mentioned princess letters. Aldric proposed biological/arcane/construct/hybrid/soul-compatible/hereditary/autonomous vessel categories; six phases tissues/organs, neural, magical biology, whole vessel integration, hereditary stabilisation, ocular engineering. Offered Mirelle specialist lab with tissue cultivation diagnostics preservation organ development sterile chambers restricted literature, independent IP preserved; Soul supporting Aldric Spatial Elowen Gravity Aldric joint research Anastasia. Lab not accepted, no research duration or creation."
+    },
+    "day646_report": {
+      "population": 20047,
+      "territory_km2": 1250,
+      "standing_military": 500,
+      "recruits": 500,
+      "food_days": 182,
+      "debt": 0,
+      "immigration_settled": 486,
+      "projects_progress_percent": {
+        "capital": 24,
+        "water": 35,
+        "hospital": 48,
+        "military_academy": 39,
+        "fortifications": 19,
+        "industry": 27,
+        "castle": 31
+      },
+      "castle_research_wing_percent": 22,
+      "territorial_status": "No annexation; Western proposal pending Northern disputes ongoing"
+    },
+    "day646_academic": {
+      "vessel_theory": "Day557–586 thirty days study artificial vessel theory and train Victoria study Anastasia Evelyne Celestine. Sovereign Artificial Vessel Architecture completed theoretical GM: engineered biological, neural, mana network, artificial mana core, regenerative, hereditary, soul-compatible systems. No full vessel, independent consciousness and artificial soul unresolved. Proficiencies Artificial Vessel Engineering GM theory, Artificial Organ Engineering Neural Engineering Developmental Regulation Cellular Longevity Theory GM, Complete Organism Integration and Artificial Mana Organ Engineering Master theory, Comparative Racial Physiology Master, Soul Magic and Soul–Body Synchronisation Expert. Joint Dynamic Spatial–Gravitational Field Architecture Master functional experimental, 16 moving fields 8x gravity 0.8% interference 6h tested not limits, both reproduce. Anastasia Gravity Mana Manipulation Spatial–Gravity Integration Composite Spell Construction Master, Spatial Concurrent Expert. Victoria Swordsmanship Footwork Defensive Positioning Expert, Counterattacking Conditioning Adaptability Advanced, Magical–Martial Integration Adept. Evelyne Lightning Wind Mana Control Master, Barrier Concurrent Elemental Integration Expert. Celestine Fire Water Restoration Mana Control Expert, Barrier Concurrent Advanced. Friendship/trust/respect Anastasia100/97/100 Victoria100/98/100 Evelyne100/98/100 Celestine100/100/100 Aldric100/100/100 Mirelle95/92/100 Cassian100/100/100 Isabelle98/96/100. No romance or identity disclosure. Day586 all six Moonveil buyers settled 5700kg gross1m net975000 expenses25000. Treasury1014476.18 after ordinary7728 construction102000 military12800; remaining commitments578000+19200, free417276.18. Population19316 food242 military500 recruits412 stock26286.4. Seven projects funded started. Territorial surveys completed no annexation. Achievements Architect of Artificial Life, Master of the Living Form, Beyond Stationary Reality, The Princess's Swordmaster, The Million-Gold Sovereign.",
+      "practical_proposal": "Day58618:30–18:45 told Mirelle wants human vessel for magical ocular abilities. Proposed living human anatomy mana core/network ocular channels neural integration adaptive eye integration enhanced optic nerves visual processing regeneration hereditary compatibility. Potential mana spell spatial gravity predictive illusion biological teleportation gravity manipulation illusion casting mental manipulation absorption soul temporal vision. Non-conscious, arcane-controlled, autonomous or soul-compatible options; ordinary/self/original genetics undecided. Estimate13–21 days150–300G not authorised.",
+      "practical_construction": "Deferred to castle",
+      "routine": "Day58619:10 told Aldric intends vessel creation at castle; deferred practical construction. Day587–646 sixty days ordinary classes, study and social time Anastasia Victoria Evelyne Celestine, all their stats and own proficiencies unchanged per user, no new techniques or romance. Identity confidential. Day64617:30 companions ask tournament participation. Council report treasury847532.18 ordinary surplus15456 construction168000 military14400, commitments410000 construction4800 military free432732.18. Population20047 food182 stock29886.4 military500 plus500 accepted recruits (284 completing initial training216 undergoing), no commissioned additions. Immigration1722 applicants486 settled, no additional discretionary funding. Western incorporation proposal being prepared, Northern disputes ongoing no annexation. Projects progress capital24 water35 hospital48 military academy39 fortifications19 industry27 castle31 percent. Castle exterior38 government32 private34 research22 gardens24 utilities43 security28 percent; labs not operational. No new Moonveil sales.",
+      "tournament": "Day64617:30–17:45 asked tournament type. Day650–654 Imperial Grand Arena 25000–35000 expected spectators, voluntary student/open divisions, seven events magical duelling martial combat arcane martial combat spellcraft magical precision archery grand team battle five-person. Lethal/permanent injury/mental domination prohibited, inspected personal weapons and custom attire allowed, spatial gravity illusion absorption safety rules, conceal full abilities permitted. Individual prizes1000/500/250G arcane martial5000/2500/1250G, medals materials privileges equipment recognition, overall Imperial Academy Grand Champion. Registration closes64918:00. Anastasia duelling spellcraft Victoria martial Evelyne duelling Celestine precision Lysandra spellcraft precision Lucien open arcane martial.",
+      "participation": "Spectator only",
+      "guest_pass": "Arranged delivery Day647",
+      "victoria_training": "Invitation unanswered",
+      "identity": "Confidential"
     }
   }
 }
