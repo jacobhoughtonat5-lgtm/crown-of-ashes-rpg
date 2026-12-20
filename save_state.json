@@ -4,34 +4,34 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 654,
+    "day": 658,
     "year": 848,
     "month": "Harvestfall",
-    "month_name": "Seedrise",
-    "day_of_month": 24,
-    "season": "Spring",
-    "time": "19:25",
+    "month_name": "Harvestfall",
+    "day_of_month": 28,
+    "season": "Autumn",
+    "time": "11:10",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 941005
+    "elapsed_minutes": 946270
   },
-  "completed_turn": 208,
-  "next_turn": 209,
+  "completed_turn": 216,
+  "next_turn": 217,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 216,
-  "last_verified_github_turn": 208,
-  "sync_status": "Consolidated checkpoint through turn208; supporting individual records and manifest not reconciled.",
+  "next_autosave_turn": 224,
+  "last_verified_github_turn": 216,
+  "sync_status": "Consolidated checkpoint through216; supporting individual records and manifest not reconciled.",
   "player_id": "azra_franks",
-  "location": "Imperial Grand Arena — Exterior Gardens",
-  "current_scene": "Day65419:25 Victoria gave handmade charm and letter, then private affectionate cheek kiss; one favour remains. Academic recess tomorrow.",
+  "location": "Blackstone Keep — Private Royal Research Laboratory",
+  "current_scene": "Day65811:10 SAHV-01 completed; Laera present; magical eyes research pending; Western delegation expected659, negotiations660 and662.",
   "awaiting_player_action": true,
   "kingdom_summary": {
-    "population": 20047,
+    "population": 20216,
     "territory_km2": 1250,
-    "treasury_gold": 847532.18,
+    "treasury_gold": 821868.18,
     "national_debt_gold": 0,
     "standing_military": 500,
     "settlements": 14,
-    "food_reserve_days": 358,
+    "food_reserve_days": 172,
     "economic_strength": 96,
     "military_strength": 72,
     "infrastructure": 95,
@@ -39,16 +39,16 @@
     "political_stability": 99,
     "food_security": 99,
     "international_influence": 42,
-    "committed_gold": 0,
-    "uncommitted_gold": 119905.78,
-    "day": 646,
+    "committed_gold": 386800,
+    "uncommitted_gold": 435068.18,
+    "day": 656,
     "debt_gold": 0,
     "military": 500,
     "monthly_revenue": 10486,
     "monthly_expenditure": 2758,
     "monthly_surplus": 7728,
-    "food_days": 182,
-    "moonveil_kg": 29886.4,
+    "food_days": 172,
+    "moonveil_kg": 30486.4,
     "moonveil_monthly_kg": 1800,
     "moonveil_capacity_kg": 100000,
     "academy_students": 289,
@@ -70,7 +70,38 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day646 council report; authorised million gold Moonveil sale completed; projects underway; no annexation."
+    "report_note": "Day656 report less Day658 research expense; ordinary flows after report not yet reconciled.",
+    "construction_remaining": 386000,
+    "military_remaining": 800,
+    "immigration": {
+      "applications": 1964,
+      "settled": 632,
+      "awaiting": 1012,
+      "rejected_or_withdrawn": 320
+    },
+    "projects": {
+      "capital": 27,
+      "water": 39,
+      "hospital": 54,
+      "military_academy": 44,
+      "fortifications": 22,
+      "industry": 31,
+      "keep": 35
+    },
+    "keep": {
+      "exterior": 43,
+      "government": 36,
+      "private": 39,
+      "research": 26,
+      "gardens": 28,
+      "utilities": 48,
+      "security": 32
+    },
+    "recruits": {
+      "accepted": 500,
+      "completing": 438,
+      "undergoing": 62
+    }
   },
   "active_events": [
     "elite_academy_admission_confirmed",
@@ -1156,6 +1187,46 @@
         "turn": 208,
         "day": 654,
         "action": "Day65419:20–19:25 said 'I love it, truly' admired gift. Victoria delighted, asked close eyes for another surprise, user complied, she gave brief kiss on cheek and turned away blushing, called it second reward, asked not tell Anastasia. Private affectionate gesture, no formal romance or numerical relationship change. One personal favour remains available. Recess begins tomorrow."
+      },
+      {
+        "turn": 209,
+        "day": 654,
+        "action": "Day65419:25–19:55 promised Victoria secrecy, found Anastasia Lucien Evelyne Celestine congratulated tournament achievements. Valerius celebratory dinner invitation tomorrow, recess offers no commitment."
+      },
+      {
+        "turn": 210,
+        "day": 654,
+        "action": "Day65419:55–20:05 accepted dinner Day65518:30 informal Valerius Residence, may depart during recess, no other commitments."
+      },
+      {
+        "turn": 211,
+        "day": 655,
+        "action": "Day65518:30–21:30 enjoyed celebratory family dinner Cassian Isabelle Lucien Evelyne Celestine, no cost, identity and Victoria private gesture confidential."
+      },
+      {
+        "turn": 212,
+        "day": 655,
+        "action": "Day65521:30–22:20 accepted overnight stay and part of tomorrow before travelling home to village cover. Cassian privately offered assistance. Guest suite complimentary."
+      },
+      {
+        "turn": 213,
+        "day": 656,
+        "action": "Day65608:00 breakfast family, farewell, 09:15 private unobserved Spatial Translocation GM from guest suite to private royal chambers Blackstone Keep arrival09:16, Soren09:25 offered council report. Suite307 anchor intact."
+      },
+      {
+        "turn": 214,
+        "day": 656,
+        "action": "Day65609:25–10:45 agreed council report saying school holiday but king first. Report treasury822108.18 previous847532.18 +2576 ordinary -24000 construction -4000 military, outstanding386000 construction800 military, free435308.18. Population20216 territory1250 debt0 food172 days military500 commissioned plus500 recruits438 completing initial training62 undergoing. Projects capital27 water39 hospital54 military academy44 fortifications22 industry31 keep35 percent. Keep exterior43 government36 private39 research26 gardens28 utilities48 security32 percent. Moonveil30486.4kg monthly1800 no breaches or sales. Western620km2 population3240 seven settlements favourable; Northern840km2 population1860 five settlements two clan objections historical hunting timber rights. Immigration1964 applications632 settled1012 awaiting320 rejected/withdrawn. Direwolves active livestock losses, Eastern Ruins disturbances, criminals pending, Aetherium suspended, no confirmed invasion or breaches."
+      },
+      {
+        "turn": 215,
+        "day": 656,
+        "action": "Day65610:45–11:10 authorised invitations Western Green Marches 9 representatives expected659 audience660, Northern Frostwood 8 including clans expected661 audience662, attendance unconfirmed no annexation. Told council intends magical research, existing private lab prepared new wing not operational."
+      },
+      {
+        "turn": 216,
+        "day": 658,
+        "action": "Day65611:10–65811:10 told Laera plans artificial human vessel for magical eyes and hereditary research, supplied material list, spent two days creating SAHV-01 Sovereign Artificial Human Vessel Prototype I. Cost240G: growth medium45 nutrients35 mana crystals60 cellular reagents30 preservation20 runic25 sterile equipment25. Original standard human genome not Azra, adult180cm78kg, complete functional human anatomy including reproductive architecture, brain and nervous system, biologically alive controlled non-conscious no independent soul established. Functional artificial mana organ generates stores circulates mana, engineered network, adaptive ocular mana channels reinforced optic nerves enhanced visual processing, regeneration cellular repair, hereditary integration framework unverified inheritance, biological stability and soul compatibility. Ordinary eyes, no magical eyes installed. No Aetherium or ogre blood consumed. Artificial Vessel Engineering GM Practical, Complete Organism Integration and Artificial Mana Organ Engineering Master Practical, Artificial Human Construction Master, Ocular Biological Engineering Expert, Hereditary Magical Integration Advanced. Achievement Creator of the Human Form. Treasury821868.18 free435068.18 based on last report less research, ordinary flows after656 not reconciled. Lab secured, research complete, recess18 days remaining."
       }
     ],
     "plantation": {
@@ -1426,6 +1497,11 @@
       "day654_updates": {
         "victoria": "Day64618:00–18:05 jokingly asked Victoria reward for three days teaching. Offered meals, personal gift, hunting estate, personal favour, public acknowledgement.\nDay64618:05–18:10 declined public acknowledgement and hunting estate, asked gift and favour. Surprise personal gift after tournament, one reasonable favour within her personal authority redeemable later, private arrangement, meals included.\nDay64618:10–18:15 accepted handshake, stated not materialistic prefers personal meaningful gift. Victoria remembers preference, private courtyard training Day647–649 confirmed, no monetary compensation.\nDay647–649 three days private sword instruction 7/8/5 hours, technical refinement adaptability tournament preparation. Victoria swordsmanship footwork defensive positioning Expert Refined, counterattacking adaptability tournament combat Expert, conditioning Advanced magical martial integration Adept unchanged. Readiness technical94 defensive93 adaptability91 physical96 confidence98 preparation97. Achievement The Imperial Swordmaster's Disciple. Guest pass delivered647, training agreement fulfilled64915:30, gift pending favour1.\nDay65008:30–18:45 watched Victoria from princesses balcony beside Anastasia, Evelyne Celestine present Cassian Isabelle adjoining. Emperor Empress adjacent no introduction. Victoria student martial champion 64 entrants six wins: Cedric Hawthorne sword shield5–0, Marcus Ironwood spear5–1, Helena Stormvale dual swords5–2, Alaric Ravenshield longsword5–3, Darius Blackthorne greatsword5–4, Leonhardt Ashford age22 War Academy5–4. 30 scored14 conceded, golden medal1000G, no public instructor acknowledgement. No stat changes.\nDay65018:45 congratulated Victoria charmingly praised discipline determination and her own effort, she blushed. Left imperial balcony no introduction. Day651–654 watched remaining tournament general stands, personal expense3.64G (2 admission1.64 refreshments), no treasury expense. Anastasia duelling gold1000G defeats Aurelius, Evelyne bronze250G; spellcraft Lysandra gold1000 Anastasia silver500 Elara bronze; precision Lysandra gold1000 Celestine silver500 score570/600; Lucien open arcane martial bronze1250; War Academy team battle winner. Lysandra Imperial Academy Grand Champion. No proficiency/relationship changes. Day65419:15 Victoria offered handmade gift exterior gardens.\nDay65419:15–19:20 opened gift: Victoria's Sword Charm unique personal keepsake black circular leather5cm18g silver longsword white stitched border violet gemstone pommel leather attachment loop reverse Teacher & Friend embroidery, no magic approx2G value high sentimental significance. Handwritten letter received: Dear Edric, When we first met, I thought you were an incredibly handsome, rather mysterious and occasionally infuriating commoner. Unfortunately, my opinion hasn't changed much. But you've also become one of my closest friends. You've never treated me differently because I'm a princess, and you've always made time for me, even when you're busy with your ridiculous magical research. Thank you for teaching me, encouraging me and making ordinary days considerably more enjoyable. I wanted to give you something that would remind you of me, even when you eventually leave the academy. And don't think winning the championship means I'm finished learning from you. Your favourite student, Victoria. P.S. You are absolutely forbidden from disappearing for another fortnight without telling me. Victoria learned basic leatherwork embroidery assembly to make gift, no heraldry or enchantments.\nDay65419:20–19:25 said 'I love it, truly' admired gift. Victoria delighted, asked close eyes for another surprise, user complied, she gave brief kiss on cheek and turned away blushing, called it second reward, asked not tell Anastasia. Private affectionate gesture, no formal romance or numerical relationship change. One personal favour remains available. Recess begins tomorrow.",
         "companions": "Day65018:45 congratulated Victoria charmingly praised discipline determination and her own effort, she blushed. Left imperial balcony no introduction. Day651–654 watched remaining tournament general stands, personal expense3.64G (2 admission1.64 refreshments), no treasury expense. Anastasia duelling gold1000G defeats Aurelius, Evelyne bronze250G; spellcraft Lysandra gold1000 Anastasia silver500 Elara bronze; precision Lysandra gold1000 Celestine silver500 score570/600; Lucien open arcane martial bronze1250; War Academy team battle winner. Lysandra Imperial Academy Grand Champion. No proficiency/relationship changes. Day65419:15 Victoria offered handmade gift exterior gardens."
+      },
+      "day658_updates": {
+        "victoria": "Azra promised secrecy",
+        "valerius": "Day65419:25–19:55 promised Victoria secrecy, found Anastasia Lucien Evelyne Celestine congratulated tournament achievements. Valerius celebratory dinner invitation tomorrow, recess offers no commitment.\nDay65419:55–20:05 accepted dinner Day65518:30 informal Valerius Residence, may depart during recess, no other commitments.\nDay65518:30–21:30 enjoyed celebratory family dinner Cassian Isabelle Lucien Evelyne Celestine, no cost, identity and Victoria private gesture confidential.\nDay65521:30–22:20 accepted overnight stay and part of tomorrow before travelling home to village cover. Cassian privately offered assistance. Guest suite complimentary.\nDay65608:00 breakfast family, farewell, 09:15 private unobserved Spatial Translocation GM from guest suite to private royal chambers Blackstone Keep arrival09:16, Soren09:25 offered council report. Suite307 anchor intact.",
+        "council": "Day65609:25–10:45 agreed council report saying school holiday but king first. Report treasury822108.18 previous847532.18 +2576 ordinary -24000 construction -4000 military, outstanding386000 construction800 military, free435308.18. Population20216 territory1250 debt0 food172 days military500 commissioned plus500 recruits438 completing initial training62 undergoing. Projects capital27 water39 hospital54 military academy44 fortifications22 industry31 keep35 percent. Keep exterior43 government36 private39 research26 gardens28 utilities48 security32 percent. Moonveil30486.4kg monthly1800 no breaches or sales. Western620km2 population3240 seven settlements favourable; Northern840km2 population1860 five settlements two clan objections historical hunting timber rights. Immigration1964 applications632 settled1012 awaiting320 rejected/withdrawn. Direwolves active livestock losses, Eastern Ruins disturbances, criminals pending, Aetherium suspended, no confirmed invasion or breaches.\nDay65610:45–11:10 authorised invitations Western Green Marches 9 representatives expected659 audience660, Northern Frostwood 8 including clans expected661 audience662, attendance unconfirmed no annexation. Told council intends magical research, existing private lab prepared new wing not operational.\nDay65611:10–65811:10 told Laera plans artificial human vessel for magical eyes and hereditary research, supplied material list, spent two days creating SAHV-01 Sovereign Artificial Human Vessel Prototype I. Cost240G: growth medium45 nutrients35 mana crystals60 cellular reagents30 preservation20 runic25 sterile equipment25. Original standard human genome not Azra, adult180cm78kg, complete functional human anatomy including reproductive architecture, brain and nervous system, biologically alive controlled non-conscious no independent soul established. Functional artificial mana organ generates stores circulates mana, engineered network, adaptive ocular mana channels reinforced optic nerves enhanced visual processing, regeneration cellular repair, hereditary integration framework unverified inheritance, biological stability and soul compatibility. Ordinary eyes, no magical eyes installed. No Aetherium or ogre blood consumed. Artificial Vessel Engineering GM Practical, Complete Organism Integration and Artificial Mana Organ Engineering Master Practical, Artificial Human Construction Master, Ocular Biological Engineering Expert, Hereditary Magical Integration Advanced. Achievement Creator of the Human Form. Treasury821868.18 free435068.18 based on last report less research, ordinary flows after656 not reconciled. Lab secured, research complete, recess18 days remaining."
       }
     },
     "brackenford": {
@@ -1526,6 +1602,55 @@
         "uncommitted_gold": 432732.18,
         "construction_remaining": 410000,
         "military_remaining": 4800
+      },
+      "day656": {
+        "day": 656,
+        "population": 20216,
+        "territory_km2": 1250,
+        "treasury_gold": 822108.18,
+        "debt_gold": 0,
+        "military": 500,
+        "food_days": 172,
+        "moonveil_kg": 30486.4,
+        "construction_remaining": 386000,
+        "military_remaining": 800,
+        "uncommitted_gold": 435308.18,
+        "immigration": {
+          "applications": 1964,
+          "settled": 632,
+          "awaiting": 1012,
+          "rejected_or_withdrawn": 320
+        },
+        "projects": {
+          "capital": 27,
+          "water": 39,
+          "hospital": 54,
+          "military_academy": 44,
+          "fortifications": 22,
+          "industry": 31,
+          "keep": 35
+        },
+        "keep": {
+          "exterior": 43,
+          "government": 36,
+          "private": 39,
+          "research": 26,
+          "gardens": 28,
+          "utilities": 48,
+          "security": 32
+        },
+        "recruits": {
+          "accepted": 500,
+          "completing": 438,
+          "undergoing": 62
+        }
+      },
+      "day658": {
+        "treasury_gold": 821868.18,
+        "uncommitted_gold": 435068.18,
+        "research_cost": 240,
+        "construction_remaining": 386000,
+        "military_remaining": 800
       }
     },
     "accord": {
@@ -1649,7 +1774,8 @@
       "Beyond Stationary Reality",
       "The Princess's Swordmaster",
       "The Million-Gold Sovereign",
-      "The Imperial Swordmaster's Disciple"
+      "The Imperial Swordmaster's Disciple",
+      "Creator of the Human Form"
     ],
     "agriculture": {
       "villages": [
@@ -4061,6 +4187,77 @@
         "name": "Victoria's handwritten letter",
         "description": "Day65419:15–19:20 opened gift: Victoria's Sword Charm unique personal keepsake black circular leather5cm18g silver longsword white stitched border violet gemstone pommel leather attachment loop reverse Teacher & Friend embroidery, no magic approx2G value high sentimental significance. Handwritten letter received: Dear Edric, When we first met, I thought you were an incredibly handsome, rather mysterious and occasionally infuriating commoner. Unfortunately, my opinion hasn't changed much. But you've also become one of my closest friends. You've never treated me differently because I'm a princess, and you've always made time for me, even when you're busy with your ridiculous magical research. Thank you for teaching me, encouraging me and making ordinary days considerably more enjoyable. I wanted to give you something that would remind you of me, even when you eventually leave the academy. And don't think winning the championship means I'm finished learning from you. Your favourite student, Victoria. P.S. You are absolutely forbidden from disappearing for another fortnight without telling me. Victoria learned basic leatherwork embroidery assembly to make gift, no heraldry or enchantments."
       }
-    ]
+    ],
+    "day656_report": {
+      "day": 656,
+      "population": 20216,
+      "territory_km2": 1250,
+      "treasury_gold": 822108.18,
+      "debt_gold": 0,
+      "military": 500,
+      "food_days": 172,
+      "moonveil_kg": 30486.4,
+      "construction_remaining": 386000,
+      "military_remaining": 800,
+      "uncommitted_gold": 435308.18,
+      "immigration": {
+        "applications": 1964,
+        "settled": 632,
+        "awaiting": 1012,
+        "rejected_or_withdrawn": 320
+      },
+      "projects": {
+        "capital": 27,
+        "water": 39,
+        "hospital": 54,
+        "military_academy": 44,
+        "fortifications": 22,
+        "industry": 31,
+        "keep": 35
+      },
+      "keep": {
+        "exterior": 43,
+        "government": 36,
+        "private": 39,
+        "research": 26,
+        "gardens": 28,
+        "utilities": 48,
+        "security": 32
+      },
+      "recruits": {
+        "accepted": 500,
+        "completing": 438,
+        "undergoing": 62
+      }
+    },
+    "day656_negotiations": {
+      "western": {
+        "area_km2": 620,
+        "population": 3240,
+        "settlements": 7,
+        "delegates": 9,
+        "expected_arrival": 659,
+        "proposed_audience": 660
+      },
+      "northern": {
+        "area_km2": 840,
+        "population": 1860,
+        "settlements": 5,
+        "delegates": 8,
+        "expected_arrival": 661,
+        "proposed_audience": 662
+      },
+      "attendance_confirmed": false,
+      "annexed": false
+    },
+    "day658_artificial_vessel": {
+      "id": "SAHV-01",
+      "name": "Sovereign Artificial Human Vessel — Prototype I",
+      "description": "Day65611:10–65811:10 told Laera plans artificial human vessel for magical eyes and hereditary research, supplied material list, spent two days creating SAHV-01 Sovereign Artificial Human Vessel Prototype I. Cost240G: growth medium45 nutrients35 mana crystals60 cellular reagents30 preservation20 runic25 sterile equipment25. Original standard human genome not Azra, adult180cm78kg, complete functional human anatomy including reproductive architecture, brain and nervous system, biologically alive controlled non-conscious no independent soul established. Functional artificial mana organ generates stores circulates mana, engineered network, adaptive ocular mana channels reinforced optic nerves enhanced visual processing, regeneration cellular repair, hereditary integration framework unverified inheritance, biological stability and soul compatibility. Ordinary eyes, no magical eyes installed. No Aetherium or ogre blood consumed. Artificial Vessel Engineering GM Practical, Complete Organism Integration and Artificial Mana Organ Engineering Master Practical, Artificial Human Construction Master, Ocular Biological Engineering Expert, Hereditary Magical Integration Advanced. Achievement Creator of the Human Form. Treasury821868.18 free435068.18 based on last report less research, ordinary flows after656 not reconciled. Lab secured, research complete, recess18 days remaining.",
+      "status": "complete",
+      "consciousness": "inactive",
+      "magical_eyes": 0,
+      "hereditary_inheritance_verified": false
+    }
   }
 }
