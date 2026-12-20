@@ -4,26 +4,26 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 690,
+    "day": 692,
     "year": 848,
     "month": "Mistveil",
     "month_name": "Mistveil",
     "day_of_month": 16,
     "season": "Autumn",
-    "time": "09:55",
+    "time": "08:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 992275,
-    "date": "30 Mistveil 848 CC"
+    "elapsed_minutes": 995040,
+    "date": "2 Darkwane 848 CC"
   },
-  "completed_turn": 256,
-  "next_turn": 257,
+  "completed_turn": 264,
+  "next_turn": 265,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 264,
-  "last_verified_github_turn": 256,
+  "next_autosave_turn": 272,
+  "last_verified_github_turn": 264,
   "sync_status": "Consolidated checkpoint current; supporting files and manifest pending reconciliation",
   "player_id": "azra_franks",
-  "location": "Ancestral Flame Valley, Northern Frostwood",
-  "current_scene": "Invited to five Trial of Iron events; awaiting decision. Kingdom finances and construction since last report unreconciled.",
+  "location": "Ancestral Flame Valley — Guest Lodge",
+  "current_scene": "Morning Day692 rested; Winter Oath at10:00, Communion of Wild16:00, no commitments made. Kingdom finances and construction since last report unreconciled.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 25316,
@@ -1430,6 +1430,46 @@
         "turn": 256,
         "day": 690,
         "action": "Enjoyed Ancestral Flame ceremony Day69008:00, elders Hrogar and Astrid lit hearth, Magnus expressed gratitude for protected traditions. Invited to Trial of Iron at09:50, five competitions no magical assistance, entry undecided. Current09:55."
+      },
+      {
+        "turn": 257,
+        "day": 690,
+        "action": "Day690 competed all five Trial of Iron events without magic, third stones260kg, first Iron March52.4s carrying two75kg over200m, fourth Giant's Throw10.9m, first wrestling32 entrants defeated Ulfric final pin, first Warrior's Trial32 entrants scores5–0,5–0,5–1,5–0,5–0. Overall champion cumulative placement. Received nonmagical Torc of Iron Champion420g and three Iron Victor Medallions. No injury or expenditure."
+      },
+      {
+        "turn": 258,
+        "day": 691,
+        "action": "Watched Forging of Heritage six traditional techniques, met Sten Emberforge71, communal feast and guest lodge. Day69106:00 joined Great Northern Hunt48 hunters eight parties, companions Hrogar, Freya, Eirik Snowmantle31, Sigrid Pinewalker28, Ulfric. Loaned recurve bow20 arrows knife. Killed one forest deer conventionally; tracking and survival Intermediate. At11:20 found Frostback tracks."
+      },
+      {
+        "turn": 259,
+        "day": 691,
+        "action": "Tracked alone, retrieved Aetherion via Spatial Recall (built-in enchantment remains dormant), killed adult male Northern Frostback Bear4.3m1280kg with single thrust through heart, no injury or offensive magic. Separate from competitive hunt. No samples collected."
+      },
+      {
+        "turn": 260,
+        "day": 691,
+        "action": "Used Gravity Magic to transport intact carcass, reunited party12:20 returned gathering14:10. Public acclaim. Preliminary resources meat580kg hide24m2 blood42L skeletal180kg fat95kg organs70kg claws20 canines4 mana organ1."
+      },
+      {
+        "turn": 261,
+        "day": 691,
+        "action": "Gifted all Frostback resources except pelt to northern communities, requested taste. Runa Hideweaver54 master leatherworker prepares complimentary royal bedroom rug, estimated3.4m by2.8m38kg charcoal-grey silver-white shoulders natural insulation, delivery Blackstone Keep Day705–712. Ate modest thoroughly cooked roast portion at communal feast. No research samples retained."
+      },
+      {
+        "turn": 262,
+        "day": 691,
+        "action": "Celebrated and became mildly tipsy, northern warriors informally asked about marriage and family, no proposal."
+      },
+      {
+        "turn": 263,
+        "day": 691,
+        "action": "Joked many admirers but not seeking marriage or children anytime soon. Hrogar invited him to stand alongside elders for Winter Oath; no acceptance yet."
+      },
+      {
+        "turn": 264,
+        "day": 692,
+        "action": "Requested no matchmaking, joked about older warriors drinking, retired before midnight. Hrogar acknowledged wishes. Day69208:00 woke rested, sober, full mana, no injuries. Winter Oath10:00 Communion16:00 closing feast18:30."
       }
     ],
     "plantation": {
@@ -2021,7 +2061,15 @@
       "Rewarding a Lifetime of Loyalty",
       "Beyond the Crown",
       "Beyond Intellectual Equals",
-      "Architect of Eternal Youth"
+      "Architect of Eternal Youth",
+      "Champion of the Northern Iron",
+      "The King's Iron Endurance",
+      "Conqueror of Giants",
+      "Blade of the North",
+      "Sovereign Beast Hunter",
+      "Legend of the Frostwood",
+      "Generosity of the Northern King",
+      "Brother Among the Northern Clans"
     ],
     "agriculture": {
       "villages": [
@@ -4907,7 +4955,84 @@
         ]
       },
       "reception": "Warm",
-      "oath": false
+      "oath": false,
+      "trial_results": {
+        "stones": {
+          "place": 3,
+          "kg": 260
+        },
+        "iron_march": {
+          "place": 1,
+          "seconds": 52.4
+        },
+        "giants_throw": {
+          "place": 4,
+          "metres": 10.9
+        },
+        "wrestling": {
+          "place": 1,
+          "final": "Ulfric Bearson, pin"
+        },
+        "warriors_trial": {
+          "place": 1,
+          "scores": [
+            "5–0",
+            "5–0",
+            "5–1",
+            "5–0",
+            "5–0"
+          ]
+        },
+        "overall": "Champion",
+        "magic": false
+      },
+      "awards": [
+        "Torc of the Iron Champion, black iron silver knotwork420g nonmagical",
+        "Three Iron Victor Medallions nonmagical"
+      ],
+      "forging": {
+        "attended": true,
+        "techniques": [
+          "Northern Folded Steel",
+          "Frost-Iron Tempering",
+          "Ancestral Pattern Welding",
+          "Mountain Furnace Refinement",
+          "Ancestral Rune Forging",
+          "Ironwood Reinforcement"
+        ]
+      },
+      "hunt": {
+        "attended": true,
+        "conventional_personal_kill": "One forest deer",
+        "frostback": {
+          "sex": "Male",
+          "height_m": 4.3,
+          "weight_kg": 1280,
+          "killed": "Single Aetherion thrust, solo",
+          "transport": "Gravity Magic",
+          "competition": false,
+          "disposition": "All resources gifted except pelt; no research samples retained"
+        }
+      },
+      "rug": {
+        "name": "Northern Frostback Bear Rug",
+        "status": "Preparation pending",
+        "craftsperson": "Runa Hideweaver",
+        "length_m": 3.4,
+        "width_m": 2.8,
+        "weight_kg": 38,
+        "estimates": true,
+        "cost": 0,
+        "delivery_days": [
+          705,
+          712
+        ],
+        "destination": "Blackstone Keep private bedroom"
+      },
+      "relations": "Exceptional respect, gratitude and camaraderie",
+      "matchmaking": "Declined, Hrogar acknowledged",
+      "winter_oath": "Invited, not accepted or undertaken",
+      "current_condition": "Rested, sober, full mana, no injury"
     }
   }
 }
