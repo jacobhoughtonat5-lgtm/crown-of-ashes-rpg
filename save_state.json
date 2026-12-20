@@ -4,40 +4,40 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1,
+    "day": 22,
     "year": 847,
     "month": 1,
     "month_name": "Frostwane",
-    "day_of_month": 1,
+    "day_of_month": 22,
     "season": "Winter",
-    "time": "08:00",
+    "time": "17:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 0
+    "elapsed_minutes": 30780
   },
-  "completed_turn": 0,
-  "next_turn": 1,
+  "completed_turn": 8,
+  "next_turn": 9,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 8,
-  "last_verified_github_turn": 0,
-  "sync_status": "github_checkpoint",
+  "next_autosave_turn": 16,
+  "last_verified_github_turn": 8,
+  "sync_status": "consolidated_checkpoint_supporting_files_pending",
   "player_id": "azra_franks",
   "location": "blackstone_keep",
-  "current_scene": "Cold morning light falls through tall, cracked windows into the council chamber of Blackstone Keep. Rain-darkened stone surrounds a long oak table, beneath faded banners bearing the crest of House Franks. The kingdom’s surviving council has assembled. The Chancellor, Rowan Veyne, bows and places the sovereign’s seal on the table. Treasurer Marcelle Ashford sets down a ledger. Marshal Garran Voss stands in worn uniform, beside Royal Steward Elin Marrow, Lord Ordric Thorne and scholar Laera Cindrel. “Your Majesty,” Veyne says, “the council awaits your commands.”",
+  "current_scene": "Royal Moonveil Plantation; Marcelle recommends urgent grain purchase for 540 G.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 18400,
     "territory_km2": 1250,
-    "treasury_gold": 1850,
+    "treasury_gold": 1708,
     "national_debt_gold": 28000,
     "standing_military": 240,
     "settlements": 14,
-    "food_reserve_days": 26,
-    "economic_strength": 12,
+    "food_reserve_days": 5,
+    "economic_strength": 13,
     "military_strength": 8,
-    "infrastructure": 19,
-    "public_loyalty": 24,
-    "political_stability": 31,
-    "food_security": 27,
+    "infrastructure": 20,
+    "public_loyalty": 28,
+    "political_stability": 32,
+    "food_security": 29,
     "international_influence": 4
   },
   "active_events": [
@@ -57,5 +57,129 @@
     "chronology": "chronology.json",
     "world": "world.json"
   },
-  "pending_turns": []
+  "pending_turns": [],
+  "session_checkpoint": {
+    "turns": [
+      {
+        "turn": 1,
+        "day": 1,
+        "action": "Prioritize debt, agriculture, economy, food and employment; defer castle and military; personal agricultural oversight."
+      },
+      {
+        "turn": 2,
+        "day": 6,
+        "action": "Master all 15 agricultural texts; advanced theoretical magical botany."
+      },
+      {
+        "turn": 3,
+        "day": 9,
+        "action": "Restore Brackenford with Laera; fertility 24 to 51, drainage 21 to 68, 286 volunteers, 740 cultivated ha, 440 recoverable; Royal Agricultural Restoration System; loyalty 57."
+      },
+      {
+        "turn": 4,
+        "day": 9,
+        "action": "Address villagers about caring ruler and working alongside them; loyalty 69; audit received.",
+        "audit": {
+          "debt": [
+            21000,
+            4200,
+            2000,
+            800
+          ],
+          "interest_rates": [
+            12,
+            8,
+            6,
+            5
+          ],
+          "monthly_revenue": 900,
+          "monthly_expense": 1376.33,
+          "military_arrears": 1800,
+          "valmere_payment_due": 2400
+        }
+      },
+      {
+        "turn": 5,
+        "day": 9,
+        "action": "Authorize debt moratorium negotiations, corruption investigation, tax recovery, asset inventory, emergency grain procurement."
+      },
+      {
+        "turn": 6,
+        "day": 10,
+        "action": "Master commercial herbalism; Moonveil native Ashwater, 120 G/kg original."
+      },
+      {
+        "turn": 7,
+        "day": 15,
+        "action": "Create mana-enriched soil, Verdant Acceleration (up to tenfold), Royal Moonveil; 12 G cost; 145% potency, 225 kg/ha, 12–15 days natural, 6–8 enriched, 18–24h combined laboratory."
+      },
+      {
+        "turn": 8,
+        "day": 22,
+        "action": "Build and enchant exclusive royal plantation; 860 G cost; 310 recovered corruption, 420 tax arrears; no sales yet."
+      }
+    ],
+    "plantation": {
+      "area_ha": 1.5,
+      "cultivation_ha": 1,
+      "greenhouses": 4,
+      "planted_ha": 0.4,
+      "dried_kg": 18.4,
+      "seeds": 38400,
+      "staff": 21,
+      "supervisor": "Laera Cindrel",
+      "guards": 8,
+      "arrays": [
+        "Verdant Acceleration",
+        "Environmental Regulation",
+        "Mana Circulation",
+        "Soil Regeneration",
+        "Biological Protection",
+        "Preservation",
+        "Royal Access",
+        "Concealment Barrier",
+        "Illusory Veil",
+        "Intrusion Detection",
+        "Reinforcement",
+        "Seed Vault Barrier"
+      ],
+      "policy": "Crown exclusive; nonviable processed exports only; limited confidential sales to repay debt and modest surplus then stockpile; no seeds or methods exported; further releases require approval.",
+      "provisional_surplus_target": 5000,
+      "price_per_kg": 165
+    },
+    "proficiencies": {
+      "agricultural_science": "Grandmaster",
+      "magical_botany": "Grandmaster",
+      "agricultural_magic": "Grandmaster",
+      "agricultural_runecraft": "Master",
+      "enchantment": "Master",
+      "biological_magic": "Master",
+      "barrier_magic": "Advanced",
+      "illusion_magic": "Advanced",
+      "mana_manipulation": "Master",
+      "magical_agricultural_engineering": "Grandmaster"
+    },
+    "grain_offers": [
+      {
+        "supplier": "Domestic",
+        "days": 5,
+        "cost": 320
+      },
+      {
+        "supplier": "Valmere",
+        "days": 20,
+        "cost": 980
+      },
+      {
+        "supplier": "Northern",
+        "days": 12,
+        "cost": 540
+      }
+    ],
+    "npc_memories": {
+      "laera_cindrel": "Witnessed extraordinary study, Brackenford restoration, Moonveil invention; supervisor; respects Azra.",
+      "aldren_harth": "Deep respect for sovereign working alongside farmers and speech.",
+      "ordric_thorne": "Uncomfortable with tax recovery; disputed accusations."
+    }
+  }
 }
