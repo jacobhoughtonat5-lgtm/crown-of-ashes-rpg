@@ -4,52 +4,50 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 303,
-    "year": 847,
-    "month": 11,
-    "month_name": "Darkwane",
-    "day_of_month": 3,
-    "season": "Autumn",
-    "time": "22:00",
+    "day": 461,
+    "year": 848,
+    "month": 3,
+    "month_name": "Rainmere",
+    "day_of_month": 11,
+    "season": "Spring",
+    "time": "10:40",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 435720
+    "elapsed_minutes": 662560
   },
-  "completed_turn": 32,
-  "next_turn": 33,
+  "completed_turn": 40,
+  "next_turn": 41,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 40,
-  "last_verified_github_turn": 32,
+  "next_autosave_turn": 48,
+  "last_verified_github_turn": 40,
   "sync_status": "consolidated_checkpoint_supporting_files_pending",
   "player_id": "azra_franks",
   "location": "blackstone_keep",
-  "current_scene": "Royal Arcane Study; completed fourteen days mastering Illusion and Mental Magic; awaiting action.",
+  "current_scene": "Day 461 10:40 private audience with Cassian at Blackstone Keep; alias suggestions offered, awaiting selection.",
   "awaiting_player_action": true,
   "kingdom_summary": {
-    "population": 18655,
+    "population": 18842,
     "territory_km2": 1250,
-    "treasury_gold": 166270.78,
+    "treasury_gold": 119905.78,
     "national_debt_gold": 0,
-    "standing_military": 360,
+    "standing_military": 500,
     "settlements": 14,
-    "food_reserve_days": 525,
-    "economic_strength": 90,
-    "military_strength": 50,
-    "infrastructure": 83,
+    "food_reserve_days": 367,
+    "economic_strength": 96,
+    "military_strength": 72,
+    "infrastructure": 95,
     "public_loyalty": 99,
-    "political_stability": 98,
+    "political_stability": 99,
     "food_security": 99,
-    "international_influence": 34,
-    "committed_gold": 66360,
-    "uncommitted_gold": 99910.78
+    "international_influence": 42,
+    "committed_gold": 0,
+    "uncommitted_gold": 119905.78
   },
   "active_events": [
-    "military_rearmament",
-    "royal_development_projects",
-    "foreign_agricultural_trade_offers",
-    "cassian_audience_request",
+    "imperial_education_negotiation",
     "direwolves",
     "eastern_ruins",
-    "criminal_judicial_proceedings"
+    "criminal_judicial_proceedings",
+    "foreign_agricultural_trade_offers"
   ],
   "records": {
     "rules": "game_rules.json",
@@ -247,6 +245,46 @@
         "turn": 32,
         "day": 303,
         "action": "Fourteen days mastering Illusion and Mental Magic, both Grandmaster; establish Sovereign Mind Fortress; receive sale and military reports."
+      },
+      {
+        "turn": 33,
+        "day": 453,
+        "action": "150 days personal military training; recruit 140 volunteers; army 500; complete all four development projects and rearmament."
+      },
+      {
+        "turn": 34,
+        "day": 453,
+        "action": "Discuss foreign travel and education with Garran; five neighboring nations and institutions proposed."
+      },
+      {
+        "turn": 35,
+        "day": 453,
+        "action": "Consider Cassian sponsorship for arcane and war academies plus supplementary studies."
+      },
+      {
+        "turn": 36,
+        "day": 461,
+        "action": "Request incognito identity and invite Cassian for commercial audience; skip eight days to audience; delegation 24."
+      },
+      {
+        "turn": 37,
+        "day": 461,
+        "action": "Retain current commercial arrangements; request approximately one year imperial education; Cassian offers sponsorship."
+      },
+      {
+        "turn": 38,
+        "day": 461,
+        "action": "Prefer primary arcane academy as rural commoner; mixed accelerated learning, diplomacy and engineering; Cassian proposes scholarship identity."
+      },
+      {
+        "turn": 39,
+        "day": 461,
+        "action": "Keep headmaster unaware; request trusted official aware for protection; Cassian proposes Grand Chancellor Seraphina Valerius."
+      },
+      {
+        "turn": 40,
+        "day": 461,
+        "action": "Request extremely common unconventional rural alias suggestions; no alias selected."
       }
     ],
     "plantation": {
@@ -254,7 +292,7 @@
       "cultivation_ha": 1,
       "greenhouses": 4,
       "planted_ha": 1,
-      "dried_kg": 15006.4,
+      "dried_kg": 24486.4,
       "seeds": 38400,
       "staff": 21,
       "supervisor": "Laera Cindrel",
@@ -279,7 +317,9 @@
       "sold_kg": 1380,
       "sales_suspended": true,
       "monthly_production_kg": 1800,
-      "storage": "critical; temporary secure rooms"
+      "storage": "critical; temporary secure rooms",
+      "vault_capacity_kg": 100000,
+      "vault_completed_day": 330
     },
     "proficiencies": {
       "agricultural_science": "Grandmaster",
@@ -316,7 +356,18 @@
       "psychic_spellcasting": "Grandmaster",
       "composite_mental_illusion_magic": "Grandmaster",
       "combat_spellcasting": "Grandmaster",
-      "magical_beast_physiology": "Advanced"
+      "magical_beast_physiology": "Advanced",
+      "sovereign_swordsmanship": "Grandmaster Refined",
+      "sovereign_martial_arts": "Grandmaster Refined",
+      "sovereign_arcane_combat": "Grandmaster Refined",
+      "military_instruction": "Grandmaster",
+      "military_leadership": "Grandmaster",
+      "infantry_tactics": "Grandmaster",
+      "battlefield_coordination": "Grandmaster",
+      "small_unit_tactics": "Grandmaster",
+      "mounted_combat": "Grandmaster",
+      "military_strategy": "Master",
+      "military_logistics": "Master"
     },
     "grain_offers": [
       {
@@ -372,15 +423,18 @@
       "commercial_cost": 850,
       "military_arrears_paid": 1800,
       "gifts_gold": 1200,
-      "treasury": 166270.78,
+      "treasury": 119905.78,
       "grain_purchased_days": 32,
       "grain_cost": 1520,
-      "committed": 66360,
-      "uncommitted": 99910.78,
+      "committed": 0,
+      "uncommitted": 119905.78,
       "additional_moonveil_gross": 100000,
       "additional_moonveil_net": 97500,
       "third_moonveil_gross": 100000,
-      "third_moonveil_net": 97500
+      "third_moonveil_net": 97500,
+      "monthly_revenue": 10122,
+      "monthly_expenses": 2626,
+      "monthly_surplus": 7496
     },
     "accord": {
       "name": "Varkessian–Dravenhold Defensive Accord",
@@ -463,7 +517,14 @@
       "Sovereign of Illusions",
       "Grandmaster of the Mind",
       "Architect of the Mind Fortress",
-      "Protector of Dravenhold"
+      "Protector of Dravenhold",
+      "The Sovereign's Five Hundred",
+      "Grandmaster Military Instructor",
+      "Founder of the Royal Sovereign Military Doctrine",
+      "Industrial Renaissance",
+      "Guardian of the Harvest",
+      "Patron of Higher Learning",
+      "The Prosperous Kingdom"
     ],
     "agriculture": {
       "villages": [
@@ -669,9 +730,9 @@
       }
     },
     "physical": {
-      "height_cm": 192,
-      "weight_kg": 94,
-      "conditioning": "Grandmaster",
+      "height_cm": 193,
+      "weight_kg": 99,
+      "conditioning": "Grandmaster Refined",
       "strength": "exceptional",
       "endurance": "exceptional",
       "agility": "exceptional",
@@ -706,7 +767,8 @@
         "throwing weapons",
         "mounted weapons"
       ],
-      "aetherion": "private use only; pristine; full charge; recall dormant"
+      "aetherion": "private use only; pristine; full charge; recall dormant",
+      "biological_enhancements": []
     },
     "military": {
       "units": {
@@ -715,12 +777,12 @@
         "archers": 90,
         "mounted_scouts": 30
       },
-      "readiness": 81,
-      "conditioning": 85,
-      "discipline": 91,
-      "coordination": 83,
-      "morale": 98,
-      "loyalty": 99,
+      "readiness": 96,
+      "conditioning": 97,
+      "discipline": 98,
+      "coordination": 96,
+      "morale": 100,
+      "loyalty": 100,
       "equipment": 48,
       "rearmament": {
         "authorized": true,
@@ -744,7 +806,31 @@
           "360 uniforms boots winter clothing",
           "spares"
         ],
-        "progress": 26
+        "progress": 100,
+        "completed_day": 342
+      },
+      "total": 500,
+      "composition": {
+        "royal_guard": 40,
+        "infantry": 280,
+        "archers": 130,
+        "mounted_scouts": 50
+      },
+      "equipment_quality": 91,
+      "doctrine": {
+        "name": "Royal Sovereign Military Doctrine",
+        "components": [
+          "conditioning",
+          "weapons",
+          "combat adaptability",
+          "formations",
+          "reconnaissance",
+          "counter-monster",
+          "fortification defense",
+          "first aid",
+          "officer development",
+          "regular exercises"
+        ]
       }
     },
     "council": {
@@ -909,6 +995,175 @@
       },
       "refined_aetherium_kg": 10.1,
       "raw_aetherium_kg": 2
+    },
+    "development_projects": [
+      {
+        "name": "Royal Agricultural Reserve",
+        "completed_day": 367,
+        "cost": 22400,
+        "capacity_tonnes": 36000
+      },
+      {
+        "name": "Royal Industrial District",
+        "completed_day": 401,
+        "cost": 28500,
+        "employees": 460,
+        "monthly_net": 4350
+      },
+      {
+        "name": "Royal Moonveil Storage Vault",
+        "completed_day": 330,
+        "cost": 6800,
+        "capacity_kg": 100000
+      },
+      {
+        "name": "Royal Academy of Dravenhold",
+        "completed_day": 373,
+        "cost": 12600,
+        "staff": 24,
+        "students": 267,
+        "capacity": 300
+      }
+    ],
+    "imperial_education": {
+      "status": "negotiation; no application or departure authorized",
+      "duration": "approximately one year",
+      "primary": "Imperial Grand Arcane Academy",
+      "supplementary": [
+        "Imperial War Academy",
+        "Imperial Academy of Engineering",
+        "Imperial Academy of Governance",
+        "Imperial Swordsmanship Academy",
+        "Imperial Medical Academy",
+        "Imperial Alchemical Institute",
+        "Imperial Royal Library"
+      ],
+      "accelerated": true,
+      "identity": {
+        "alias": null,
+        "nationality": "Dravenhold",
+        "class": "rural commoner",
+        "actual_age": true,
+        "scholarship": "proposed",
+        "accommodation": null,
+        "suggestions": [
+          "Bram Turnip",
+          "Tob Hogg",
+          "Jory Mudfoot",
+          "Hob Barley",
+          "Ned Dungwell",
+          "Osric Tater",
+          "Burt Piggle",
+          "Edric Haystack",
+          "Garrick Plough",
+          "Wilbur Cabbage",
+          "Alf Boggs",
+          "Rufus Muck",
+          "Cedric Tumbleweed",
+          "Barnaby Beetroot",
+          "Tobias Turnwell"
+        ]
+      },
+      "calendar": {
+        "applications_close": 475,
+        "entrance_exams": [
+          480,
+          485
+        ],
+        "start": 490,
+        "recess": [
+          655,
+          675
+        ],
+        "final_exams": [
+          815,
+          825
+        ],
+        "end": 830
+      },
+      "academy": {
+        "students": 2400,
+        "age_range": [
+          16,
+          25
+        ],
+        "demographics": {
+          "aristocracy": 38,
+          "lesser_nobility": 24,
+          "merchants": 18,
+          "commoners": 16,
+          "foreign": 4
+        },
+        "divisions": [
+          "Foundation",
+          "Intermediate",
+          "Advanced",
+          "Elite",
+          "Archmage Research Division"
+        ],
+        "headmaster": {
+          "name": "Aldric Vaelthar",
+          "age": 147,
+          "race": "human",
+          "rank": "Supreme Archmage",
+          "tenure_years": 43,
+          "personality": "intelligent observant demanding meritocratic dislikes entitlement",
+          "known_magic": {
+            "grandmaster": [
+              "Spatial",
+              "Gravity",
+              "Elemental",
+              "Barrier",
+              "Mana Manipulation",
+              "Countermagic",
+              "Ancient Runecraft"
+            ],
+            "master": [
+              "Soul",
+              "Temporal"
+            ]
+          },
+          "knows_true_identity": false
+        }
+      },
+      "protection": {
+        "status": "proposed",
+        "imperial_knowers": [
+          "Cassian Valerius",
+          "Seraphina Valerius (pending briefing)"
+        ],
+        "sealed_credentials": true,
+        "serious_accusations_chancellor_review": true,
+        "ordinary_discipline": true,
+        "emergency_extraction": true,
+        "no_blanket_immunity": true
+      },
+      "chancellor": {
+        "name": "Seraphina Valerius",
+        "age": 46,
+        "race": "human",
+        "relation": "Cassian younger sister",
+        "personality": "pragmatic politically astute discreet authoritative",
+        "authority": "civil administration diplomacy judicial oversight"
+      }
+    },
+    "commercial_audience": {
+      "day": 461,
+      "delegation": 24,
+      "new_offers": "not accepted; existing arrangements retained",
+      "agriculture": {
+        "tonnes": 11500,
+        "annual_gold": 73000,
+        "term_years": 3
+      },
+      "tariff_reduction_percent": 50,
+      "industrial_cooperation": "offered",
+      "moonveil": {
+        "monthly_kg": 500,
+        "price_per_kg": 190,
+        "monthly_gold": 95000,
+        "origin_known": false
+      }
     }
   }
 }
