@@ -4,25 +4,25 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 486,
+    "day": 490,
     "year": 848,
     "month": 4,
     "month_name": "Seedrise",
-    "day_of_month": 6,
+    "day_of_month": 10,
     "season": "Spring",
-    "time": "10:25",
+    "time": "12:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 698545
+    "elapsed_minutes": 704400
   },
-  "completed_turn": 80,
-  "next_turn": 81,
+  "completed_turn": 88,
+  "next_turn": 89,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 88,
-  "last_verified_github_turn": 80,
+  "next_autosave_turn": 96,
+  "last_verified_github_turn": 88,
   "sync_status": "consolidated_checkpoint_supporting_files_pending",
   "player_id": "azra_franks",
-  "location": "blackstone_keep",
-  "current_scene": "Day486 10:25 Aldric private office; Aetherion returned to Azra and placed in spatial storage; Aldric asks number and type of ogres; awaiting response.",
+  "location": "Imperial Grand Arcane Academy, Varkenthall",
+  "current_scene": "Day490 12:00 imperial dining hall; Celestine introduced Princess Victoria von Varkess beside Evelyne; Victoria greeted Edric, awaiting player response.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 18842,
@@ -486,6 +486,46 @@
         "turn": 80,
         "day": 486,
         "action": "Disclosed Aetherium and Thirteenfold Aetherium properties, not deposit or refinement procedure; retrieved sword and placed in spatial storage, mentioned a few ogres; Aldric asks number and type."
+      },
+      {
+        "turn": 81,
+        "day": 486,
+        "action": "Recounted eleven-ogre encounter including biological observation of chieftain and ten concurrent Thunder Lances; discussed research with Aldric, offered private instruction and unpublished research; returned to Cassian 11:30."
+      },
+      {
+        "turn": 82,
+        "day": 486,
+        "action": "Deferred explanation until dinner; rested afternoon; told family meeting was introduction regarding spatial exam question; joined Cassian and Seraphina in warded study 20:45."
+      },
+      {
+        "turn": 83,
+        "day": 486,
+        "action": "Told Cassian and Seraphina entire Aldric meeting including identity disclosure, Aetherion and material properties, academic offer; Seraphina accepts confidentiality arrangement, no contact authorized."
+      },
+      {
+        "turn": 84,
+        "day": 486,
+        "action": "Expressed sadness leaving household; Cassian retained guest suite and invitations, Seraphina joked about student admirers."
+      },
+      {
+        "turn": 85,
+        "day": 486,
+        "action": "Stated not seeking wife; learned imperial daughters Aurelia24, Anastasia19 Elite, Victoria16 incoming Advanced."
+      },
+      {
+        "turn": 86,
+        "day": 489,
+        "action": "Authorized three days family time Days487–489; closer friendships with sisters, Celestine crush and Evelyne admiration; no formal relationship."
+      },
+      {
+        "turn": 87,
+        "day": 490,
+        "action": "Day490 moved to Western Scholars Residence suite307, scholarship-funded 92m²; credentials 0847-0742; horse remains Valerius stables; Aldric invitation awaiting acceptance."
+      },
+      {
+        "turn": 88,
+        "day": 490,
+        "action": "Attended opening ceremony and Elite introductions; public top-ten ranking and appearance attract attention; Darius skeptical, Vivienne defended merit; at lunch met Princess Victoria beside Evelyne and Celestine."
       }
     ],
     "plantation": {
@@ -1652,7 +1692,7 @@
       "headmaster_meeting": {
         "day": 486,
         "time": "09:00",
-        "status": "in progress",
+        "status": "completed Day486 10:57",
         "question": "How many ogres and what manner of ogres?",
         "wards": {
           "dimensional_stabilisation": "Grandmaster",
@@ -1665,10 +1705,10 @@
         "ward_resistance": "untested"
       },
       "aldric_relationship": {
-        "friendliness": 94,
+        "friendliness": 98,
         "respect": 100,
         "curiosity": 100,
-        "trust": 78,
+        "trust": 85,
         "academic_interest": 100,
         "knows_identity": true,
         "memories": [
@@ -1682,7 +1722,8 @@
           "Disclosed 14 Grandmaster-level and 6 Master-level magical disciplines; Aldric has not independently verified all.",
           "Said nine days spatial learning and just over year learning magic; established intensive study remains eight days. Used existing Spatial Recall to retrieve Aetherion, voluntarily disclosed true sovereign identity to Aldric, who promised confidentiality.",
           "Explained boredom after kingdom restoration and personally forging Aetherion; permitted nondestructive inspection, no reservoir access; Aldric returned weapon.",
-          "Disclosed Aetherium and Thirteenfold Aetherium properties, not deposit or refinement procedure; retrieved sword and placed in spatial storage, mentioned a few ogres; Aldric asks number and type."
+          "Disclosed Aetherium and Thirteenfold Aetherium properties, not deposit or refinement procedure; retrieved sword and placed in spatial storage, mentioned a few ogres; Aldric asks number and type.",
+          "Recounted eleven-ogre encounter including biological observation of chieftain and ten concurrent Thunder Lances; discussed research with Aldric, offered private instruction and unpublished research; returned to Cassian 11:30."
         ],
         "disclosed_disciplines": {
           "grandmaster": [
@@ -1742,7 +1783,7 @@
         "formal_protection_agreement_amendment": "not made"
       },
       "independent_programme": {
-        "status": "offered, unsigned",
+        "status": "offered, unsigned; sealed invitation in suite",
         "provisions": [
           "Flexible attendance across divisions",
           "Accelerated qualifications subject to competency",
@@ -1752,8 +1793,117 @@
           "Interdisciplinary education",
           "Private proficiency assessments",
           "Existing independent research ownership terms"
+        ],
+        "additional_offers": [
+          "Private Gravity, Soul, Temporal and Ancient Runecraft instruction",
+          "Selected unpublished research"
         ]
-      }
+      },
+      "valerius_guest_privileges": {
+        "suite_retained": true,
+        "meals": true,
+        "library": true,
+        "courtyard": true,
+        "weekends_recess": true,
+        "cost": 0,
+        "horse_stabled": true
+      },
+      "imperial_princesses": [
+        {
+          "name": "Aurelia von Varkess",
+          "age": 24,
+          "role": "Imperial diplomatic representative"
+        },
+        {
+          "name": "Anastasia von Varkess",
+          "age": 19,
+          "division": "Elite",
+          "specialties": [
+            "Gravity",
+            "Lightning"
+          ],
+          "personality": "confident competitive ambitious, dislikes flattery"
+        },
+        {
+          "name": "Victoria von Varkess",
+          "age": 16,
+          "division": "Advanced",
+          "specialties": [
+            "Elemental",
+            "Restoration"
+          ],
+          "personality": "cheerful curious outspoken mischievous",
+          "appearance": "long golden-blonde hair, violet eyes",
+          "met_player": "Day490 lunch",
+          "knows_identity": false
+        }
+      ],
+      "academy_residence": {
+        "building": "Western Scholars' Residence",
+        "suite": 307,
+        "floor": 3,
+        "area_m2": 92,
+        "rooms": {
+          "bedroom": 28,
+          "study": 24,
+          "sitting": 20,
+          "bathroom": 12,
+          "entrance_storage": 8
+        },
+        "annual_value_g": 450,
+        "personal_cost_g": 0,
+        "wards": {
+          "restricted_entry": "Advanced",
+          "acoustic_isolation": "Advanced",
+          "environmental_regulation": "Advanced",
+          "fire_protection": "Advanced",
+          "structural_reinforcement": "Advanced",
+          "emergency_alarm": "Expert"
+        },
+        "student_number": "0847-0742"
+      },
+      "opening_day": {
+        "day": 490,
+        "completed": [
+          "Opening ceremony",
+          "Elite Division introductions"
+        ],
+        "next": "Lunch; orientation 13:00, curriculum registration 14:00",
+        "reputation": "Top-ten rural foreign scholarship student, distinctive white hair and eyes; true ability concealed",
+        "peers": [
+          {
+            "name": "Aurelius von Varkess",
+            "rank": 1,
+            "disposition": "measured curiosity"
+          },
+          {
+            "name": "Lysandra Valemont",
+            "rank": 2,
+            "disposition": "intrigued"
+          },
+          {
+            "name": "Kaelen Stormhart",
+            "rank": 3,
+            "disposition": "competitive"
+          },
+          {
+            "name": "Elara Silverwyn",
+            "rank": 4,
+            "disposition": "curious"
+          },
+          {
+            "name": "Darius Blackthorne",
+            "rank": 5,
+            "disposition": "skeptical of commoner"
+          },
+          {
+            "name": "Vivienne Ashcroft",
+            "rank": 6,
+            "disposition": "admiring, defended merit"
+          }
+        ]
+      },
+      "marriage_intentions": "Not seeking marriage"
     },
     "commercial_audience": {
       "day": 461,
@@ -1778,7 +1928,7 @@
         "age": 52,
         "relationship": {
           "friendliness": 100,
-          "trust": 99,
+          "trust": 100,
           "respect": 100,
           "friendship": 85,
           "diplomatic_confidence": 98,
@@ -1791,7 +1941,8 @@
           "Azra deliberately understates magical capabilities and claims eccentric mage instruction",
           "shared family teasing about Evelyne library habits",
           "Witnessed convincing Adept magic and sword disguise; amused by children teaching Azra; knows multiple Grandmaster magical and martial disciplines, appreciates genuine enjoyment of lessons; intends library study.",
-          "Knows Azra deliberately scored850 and attained Grandmaster Spatial Magic in eight days, no original spatial spell; amused by humble cover and proposed Aldric approaches; no approach performed."
+          "Knows Azra deliberately scored850 and attained Grandmaster Spatial Magic in eight days, no original spatial spell; amused by humble cover and proposed Aldric approaches; no approach performed.",
+          "Told Cassian and Seraphina entire Aldric meeting including identity disclosure, Aetherion and material properties, academic offer; Seraphina accepts confidentiality arrangement, no contact authorized. Expressed sadness leaving household; Cassian retained guest suite and invitations, Seraphina joked about student admirers."
         ]
       },
       "isabelle": {
@@ -1809,7 +1960,7 @@
           "friendliness": 85,
           "respect": 74,
           "curiosity": 83,
-          "trust": 57
+          "trust": 85
         },
         "memories": [
           "Edric refined charming guest, Cassian friend",
@@ -1818,7 +1969,8 @@
           "natural white hair and eyes",
           "interested in biological engineering for livestock",
           "Knows Edric's weighted running, martial and magical promise, biological engineering interests.",
-          "Celebrated Edric's Elite admission and Celestine's Advanced admission; believes Edric gifted commoner, unaware true identity and mastery."
+          "Celebrated Edric's Elite admission and Celestine's Advanced admission; believes Edric gifted commoner, unaware true identity and mastery.",
+          "Authorized three days family time Days487–489; closer friendships with sisters, Celestine crush and Evelyne admiration; no formal relationship. Day490 moved to Western Scholars Residence suite307, scholarship-funded 92m²; credentials 0847-0742; horse remains Valerius stables; Aldric invitation awaiting acceptance."
         ]
       },
       "lucien": {
@@ -1840,14 +1992,15 @@
           "friendliness": 85,
           "respect": 94,
           "curiosity": 98,
-          "trust": 59
+          "trust": 79
         },
         "memories": [
           "Edric claims Royal Guard instruction",
           "proposed friendly spar Day471 14:00 not accepted",
           "respects Dravenhold reforms",
           "Witnessed 40kg 18km run; won wooden longsword spar 9–5 against apparent talented Adept Edric with excellent foundations; offered future training and introductions.",
-          "Celebrated Edric's Elite admission and Celestine's Advanced admission; believes Edric gifted commoner, unaware true identity and mastery."
+          "Celebrated Edric's Elite admission and Celestine's Advanced admission; believes Edric gifted commoner, unaware true identity and mastery.",
+          "Authorized three days family time Days487–489; closer friendships with sisters, Celestine crush and Evelyne admiration; no formal relationship. Day490 moved to Western Scholars Residence suite307, scholarship-funded 92m²; credentials 0847-0742; horse remains Valerius stables; Aldric invitation awaiting acceptance."
         ]
       },
       "evelyne": {
@@ -1866,10 +2019,12 @@
           "mana_control": "Expert"
         },
         "relationship": {
-          "friendliness": 99,
-          "respect": 96,
+          "friendliness": 100,
+          "respect": 98,
           "curiosity": 100,
-          "trust": 76
+          "trust": 90,
+          "attraction": 97,
+          "emotional_closeness": 88
         },
         "knows_identity": false,
         "memories": [
@@ -1883,7 +2038,8 @@
           "praises sovereign and natural white pigmentation",
           "interested in biological engineering; offered professor introduction",
           "Witnessed exceptional conditioning; taught apparent Adept lightning, believes quick learner; watched spar, enjoyed afternoon company; knows spatial gravity biological engineering ambitions.",
-          "Celebrated Edric's Elite admission and Celestine's Advanced admission; believes Edric gifted commoner, unaware true identity and mastery."
+          "Celebrated Edric's Elite admission and Celestine's Advanced admission; believes Edric gifted commoner, unaware true identity and mastery.",
+          "Authorized three days family time Days487–489; closer friendships with sisters, Celestine crush and Evelyne admiration; no formal relationship. Day490 moved to Western Scholars Residence suite307, scholarship-funded 92m²; credentials 0847-0742; horse remains Valerius stables; Aldric invitation awaiting acceptance."
         ]
       },
       "celestine": {
@@ -1903,9 +2059,11 @@
         },
         "relationship": {
           "friendliness": 100,
-          "respect": 94,
+          "respect": 97,
           "curiosity": 100,
-          "trust": 90
+          "trust": 98,
+          "attraction": 99,
+          "emotional_closeness": 94
         },
         "knows_identity": false,
         "memories": [
@@ -1918,7 +2076,9 @@
           "Edric claims Royal Guard training, praises sovereign, natural white pigmentation",
           "interested in healthier livestock",
           "Witnessed conditioning; taught apparent Adept barriers, proud of progress; enjoyed afternoon company; proposed daily practice, not accepted.",
-          "Celebrated Edric's Elite admission and Celestine's Advanced admission; believes Edric gifted commoner, unaware true identity and mastery."
+          "Celebrated Edric's Elite admission and Celestine's Advanced admission; believes Edric gifted commoner, unaware true identity and mastery.",
+          "Authorized three days family time Days487–489; closer friendships with sisters, Celestine crush and Evelyne admiration; no formal relationship. Day490 moved to Western Scholars Residence suite307, scholarship-funded 92m²; credentials 0847-0742; horse remains Valerius stables; Aldric invitation awaiting acceptance.",
+          "Introduced Edric to Princess Victoria at lunch Day490"
         ]
       },
       "seraphina": {
@@ -1931,7 +2091,7 @@
           "friendliness": 96,
           "respect": 100,
           "curiosity": 100,
-          "trust": 85,
+          "trust": 98,
           "diplomatic_confidence": 98
         },
         "memories": [
@@ -1942,7 +2102,8 @@
           "Azra interested in Spatial and Gravity Magic; authorised library access",
           "friendly private conversation about administration and noble houses; amused by youthful appearance compliment",
           "Witnessed convincing magical disguise; delivered library credentials; knows multiple Grandmaster magical and martial disciplines, not full repertoire or mana; arranged private research chamber.",
-          "Knows Azra deliberately scored850 and attained Grandmaster Spatial Magic in eight days, no original spatial spell; amused by humble cover and proposed Aldric approaches; no approach performed."
+          "Knows Azra deliberately scored850 and attained Grandmaster Spatial Magic in eight days, no original spatial spell; amused by humble cover and proposed Aldric approaches; no approach performed.",
+          "Told Cassian and Seraphina entire Aldric meeting including identity disclosure, Aetherion and material properties, academic offer; Seraphina accepts confidentiality arrangement, no contact authorized. Expressed sadness leaving household; Cassian retained guest suite and invitations, Seraphina joked about student admirers."
         ],
         "known_magic": "Disclosed Grandmaster multiple magical disciplines and combat across weapons and unarmed; exact repertoire and mana unknown."
       }
