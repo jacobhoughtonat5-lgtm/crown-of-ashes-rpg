@@ -4,26 +4,26 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 788,
+    "day": 805,
     "year": 849,
     "month": "Snowmelt",
     "month_name": "Snowmelt",
-    "day_of_month": 8,
+    "day_of_month": 25,
     "season": "Winter",
-    "time": "12:15",
+    "time": "16:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1133535,
-    "date": "8 Snowmelt 849 CC"
+    "elapsed_minutes": 1158240,
+    "date": "25 Snowmelt 849 CC"
   },
-  "completed_turn": 312,
-  "next_turn": 313,
+  "completed_turn": 320,
+  "next_turn": 321,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 320,
-  "last_verified_github_turn": 312,
+  "next_autosave_turn": 328,
+  "last_verified_github_turn": 320,
   "sync_status": "Consolidated checkpoint current; supporting individual files and manifest pending reconciliation",
   "player_id": "azra_franks",
-  "location": "Blackstone Keep — Private Research Laboratory",
-  "current_scene": "Sovereign Lifebloom research complete; awaiting player action",
+  "location": "Blackstone Keep",
+  "current_scene": "National project inspection complete; Marcelle preparing consolidated financial report",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 25316,
@@ -71,7 +71,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Historical summary stale; Day712 report and Day773 sale in checkpoint; Day788 wedding commitment 10000 and research expenditure 1480 plus hospital/academy operating costs require reconciliation.",
+    "report_note": "Historical summary stale; Day712 report, Day773 sale, Day788 and Day805 developments in checkpoint; national finances and inventories pending reconciliation.",
     "construction_remaining": 386000,
     "military_remaining": 36050,
     "immigration": {
@@ -1710,6 +1710,46 @@
         "turn": 312,
         "day": 788,
         "action": "14-day research combining Sunblossom Silverleaf Lifeheart Blossom Marrowroot into Sovereign Lifebloom; successful stable hereditary plant, 1480G expenditure, 2400 seeds 120 mature plants 18kg processed; no industrial cultivation or sales authorised."
+      },
+      {
+        "turn": 313,
+        "day": 790,
+        "action": "Created Sovereign Medical Panacea in two days: 100×50ml vials, 2.5kg Lifebloom consumed, 15.5kg remains, 840G expenditure; laboratory validated, clinical trials pending."
+      },
+      {
+        "turn": 314,
+        "day": 790,
+        "action": "Commissioned Sovereign Lifebloom plantation adjacent Moonveil, 1ha greenhouse 1.5ha estate, 1250G capital 310G/month 23 staff, expected811, 2240kg/month projected; showed panacea to Evermere."
+      },
+      {
+        "turn": 315,
+        "day": 790,
+        "action": "Authorised confidential independent Evermere tests, disclosed engineered botanical ingredient but not species or identity; 10ml consumed, 99 sealed vials plus40ml; independent validation, no copies or samples retained."
+      },
+      {
+        "turn": 316,
+        "day": 790,
+        "action": "Thanked Evermere, said large quantities soon; informed Aldric of engagement and 10000G wedding gift."
+      },
+      {
+        "turn": 317,
+        "day": 790,
+        "action": "Showed Aldric panacea; nondestructive assessment, no sample retained or formula disclosed."
+      },
+      {
+        "turn": 318,
+        "day": 804,
+        "action": "14-day normal academy study96h, no major rank changes; Anastasia concealed crush, Victoria strong crush, no player romantic commitment; plantation67%, water and keep complete, Guardian Doctrine55%."
+      },
+      {
+        "turn": 319,
+        "day": 804,
+        "action": "Inspected completed Blackstone Keep renovation 85000G no overrun, private wing620m², research wing1660m²; garden preferred wedding venue."
+      },
+      {
+        "turn": 320,
+        "day": 805,
+        "action": "Inspected water network, completed industrial district, hospital, academy, unfinished Lifebloom plantation; returned castle16:00."
       }
     ],
     "plantation": {
@@ -2338,7 +2378,12 @@
       "A Kingdom in Prosperity",
       "From Matchmaking to Matrimony",
       "The Guardian's Legacy",
-      "Sovereign Botanist"
+      "Sovereign Botanist",
+      "Sovereign Physician",
+      "Beyond the Master's Teachings",
+      "Independently Validated",
+      "A Castle Worthy of a Sovereign",
+      "Foundations of Prosperity"
     ],
     "agriculture": {
       "villages": [
@@ -5988,6 +6033,136 @@
         ],
         "status": "laboratory validated, confidential; no clinical trials, industrial cultivation or sales authorised"
       }
+    },
+    "day805": {
+      "panacea": {
+        "name": "Sovereign Medical Panacea",
+        "creator": "Azra Franks",
+        "ingredient": "Sovereign Lifebloom",
+        "dose_ml": 50,
+        "herb_g_per_vial": 25,
+        "initial_vials": 100,
+        "sealed_vials": 99,
+        "partial_ml": 40,
+        "remaining_ml": 4990,
+        "processed_lifebloom_kg": 15.5,
+        "research_cost_gold": 840,
+        "estimated_scale_cost_gold": 8,
+        "potency_percent": [
+          850,
+          780,
+          820,
+          740,
+          900,
+          650,
+          580,
+          720
+        ],
+        "independent_percent": [
+          842,
+          776,
+          815,
+          732,
+          891,
+          644,
+          575,
+          716
+        ],
+        "abilities": [
+          "Tissue Regeneration",
+          "Organ Restoration",
+          "Skeletal Restoration",
+          "Blood Restoration",
+          "Cellular Regeneration",
+          "Vitality Restoration",
+          "Immune Enhancement",
+          "Biological Stabilisation",
+          "Adaptive Restoration",
+          "Restorative Amplification"
+        ],
+        "limitations": "No resurrection, missing limb regrowth or age reversal; clinical trials pending",
+        "evermere": "Confidential independent assessment; no retained sample or copy; knows engineered plant but not species, formula or royal identity",
+        "aldric": "Nondestructive examination, no formula or sample retained"
+      },
+      "plantation": {
+        "name": "Sovereign Lifebloom Plantation",
+        "capital_gold": 1250,
+        "monthly_cost_gold": 310,
+        "staff": 23,
+        "greenhouse_ha": 1,
+        "estate_ha": 1.5,
+        "greenhouses": 4,
+        "completion_day": 811,
+        "progress": 71,
+        "monthly_kg_projected": 2240,
+        "seeds_reserved": 2400
+      },
+      "relationships": {
+        "anastasia": {
+          "friendship": 100,
+          "trust": 100,
+          "respect": 100,
+          "closeness": 99,
+          "attraction": 98,
+          "affection": 99,
+          "status": "concealed crush"
+        },
+        "victoria": {
+          "friendship": 100,
+          "trust": 100,
+          "respect": 100,
+          "closeness": 100,
+          "attraction": 99,
+          "affection": 100,
+          "status": "strong crush; favour unclaimed"
+        },
+        "player_commitments": "none"
+      },
+      "projects": {
+        "water": 100,
+        "hospital": 100,
+        "military_academy": 100,
+        "industry": 100,
+        "keep": 100,
+        "capital": 87,
+        "fortifications": 82,
+        "agricultural_export": 78,
+        "residential": 64,
+        "northern_mining": 58,
+        "lifebloom": 71
+      },
+      "water": {
+        "daily_litres": 8400000,
+        "settlements": 26,
+        "distribution_km": 186,
+        "sanitation_km": 142
+      },
+      "industry": {
+        "facilities": 83,
+        "jobs": 1560,
+        "utilisation": 72,
+        "projected_monthly_net_gold": 15800,
+        "aetherium_excluded": true
+      },
+      "hospital": {
+        "inpatients": 96,
+        "outpatients_daily": 72,
+        "beds": 200,
+        "staff": 95
+      },
+      "academy": {
+        "cadets": 168,
+        "capacity": 300,
+        "staff": 48,
+        "guardian_doctrine_percent": 57
+      },
+      "keep": {
+        "complete": true,
+        "budget_gold": 85000,
+        "private_m2": 620,
+        "research_m2": 1660
+      },
+      "finance": "Reconciliation pending; 840G panacea expenditure and 1250G plantation commitment plus310G monthly once operational."
     }
   }
 }
