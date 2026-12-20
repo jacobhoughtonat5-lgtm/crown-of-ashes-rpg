@@ -4,25 +4,25 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 471,
+    "day": 486,
     "year": 848,
-    "month": 3,
-    "month_name": "Rainmere",
-    "day_of_month": 21,
+    "month": 4,
+    "month_name": "Seedrise",
+    "day_of_month": 6,
     "season": "Spring",
-    "time": "21:05",
+    "time": "09:03",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 677585
+    "elapsed_minutes": 698463
   },
-  "completed_turn": 64,
-  "next_turn": 65,
+  "completed_turn": 72,
+  "next_turn": 73,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 72,
-  "last_verified_github_turn": 64,
+  "next_autosave_turn": 80,
+  "last_verified_github_turn": 72,
   "sync_status": "consolidated_checkpoint_supporting_files_pending",
   "player_id": "azra_franks",
   "location": "blackstone_keep",
-  "current_scene": "Day471 21:05 private study with Cassian and Seraphina; intended library study Day472–479, no time skip authorized.",
+  "current_scene": "Day486 09:03 Aldric private office; Edric casual, Aldric asks what unrestricted exam score would have been; awaiting player response.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 18842,
@@ -43,9 +43,9 @@
     "uncommitted_gold": 119905.78
   },
   "active_events": [
-    "imperial_education_application_pending",
+    "elite_academy_admission_confirmed",
+    "aldric_private_meeting_in_progress",
     "imperial_library_access_active",
-    "library_study_intended_not_started",
     "direwolves",
     "eastern_ruins",
     "criminal_judicial_proceedings"
@@ -406,6 +406,46 @@
         "turn": 64,
         "day": 471,
         "action": "Disclosed multiple Grandmaster magical and weapon/unarmed disciplines to Cassian and Seraphina; enjoyed lessons; intends library study until exams, private chamber arranged; no time skip"
+      },
+      {
+        "turn": 65,
+        "day": 479,
+        "action": "Day472 application accepted; eight days exclusive Spatial Magic research 118h, 386 volumes, zero cost; Grandmaster acquired; Aetherion recall prerequisite fulfilled, activation pending."
+      },
+      {
+        "turn": 66,
+        "day": 480,
+        "action": "Arrived academy, candidate0742 group VII, Celestine0743; exam commenced."
+      },
+      {
+        "turn": 67,
+        "day": 485,
+        "action": "Six-day exams completed deliberately exactly850/1000 rank10 Elite; Celestine847 rank11 Advanced; Aldric suspects restraint and invites private meeting."
+      },
+      {
+        "turn": 68,
+        "day": 485,
+        "action": "Accepted meeting with feigned nerves; joked with Cassian about country bumpkin barely passing."
+      },
+      {
+        "turn": 69,
+        "day": 485,
+        "action": "Family celebratory dinner, expensive dessert joke, no personal cost."
+      },
+      {
+        "turn": 70,
+        "day": 485,
+        "action": "Private discussion with Cassian and Seraphina regarding exam and spatial study."
+      },
+      {
+        "turn": 71,
+        "day": 485,
+        "action": "Disclosed Grandmaster Spatial Magic, no original spatial spells; discussed possible approaches to Aldric, none performed."
+      },
+      {
+        "turn": 72,
+        "day": 486,
+        "action": "Attended 09:00 private meeting casually; perceived office wards; Aldric asks unrestricted score, awaiting response."
       }
     ],
     "plantation": {
@@ -489,7 +529,16 @@
       "small_unit_tactics": "Grandmaster",
       "mounted_combat": "Grandmaster",
       "military_strategy": "Master",
-      "military_logistics": "Master"
+      "military_logistics": "Master",
+      "spatial_magic": "Grandmaster",
+      "spatial_coordinate_calculation": "Grandmaster",
+      "dimensional_theory": "Grandmaster",
+      "spatial_manipulation": "Grandmaster",
+      "spatial_runecraft": "Grandmaster",
+      "teleportation": "Grandmaster",
+      "spatial_enchantment": "Grandmaster",
+      "spatial_combat_integration": "Grandmaster",
+      "dimensional_construction": "Master"
     },
     "grain_offers": [
       {
@@ -646,7 +695,13 @@
       "Industrial Renaissance",
       "Guardian of the Harvest",
       "Patron of Higher Learning",
-      "The Prosperous Kingdom"
+      "The Prosperous Kingdom",
+      "Grandmaster of Space",
+      "Scholar of the Forbidden Shelves",
+      "Architect of Dimensions",
+      "The Calculated Prodigy",
+      "Elite Among Nobles",
+      "The Archmage's Curiosity"
     ],
     "agriculture": {
       "villages": [
@@ -793,7 +848,22 @@
         "Layered Sanctuary",
         "Permanent Guardian Ward",
         "Arcane Regeneration",
-        "Absolute Barrier Architecture"
+        "Absolute Barrier Architecture",
+        "Spatial Perception",
+        "Spatial Step",
+        "Spatial Translocation",
+        "Spatial Gate",
+        "Spatial Storage",
+        "Spatial Compression",
+        "Spatial Expansion",
+        "Spatial Severance",
+        "Spatial Distortion",
+        "Spatial Isolation",
+        "Spatial Barrier",
+        "Dimensional Anchor",
+        "Spatial Recall",
+        "Spatial Displacement",
+        "Spatial Exchange"
       ],
       "master": [
         "Severing Gale",
@@ -802,7 +872,9 @@
         "Arcane Rupture",
         "Spell Dissolution",
         "Mana Absorption",
-        "Geological Perception"
+        "Geological Perception",
+        "Spatial Collapse",
+        "Pocket Dimension"
       ],
       "passives": [
         "Silent Spellcasting",
@@ -814,7 +886,7 @@
         "Regenerative Mana Circulation"
       ],
       "mana_capacity": "unmeasured",
-      "spatial_magic": "not mastered",
+      "spatial_magic": "Grandmaster",
       "regeneration": "wounds, bones, organs, nerves, purification, cells, limbs; self and others; no resurrection",
       "barrier": "repulsion, impact dispersion, elemental resistance, dissolution, absorption, adaptive resistance, independent layers, restoration, selective permeability, environmental isolation; not proven invulnerable",
       "illusion": {
@@ -849,6 +921,39 @@
         "Sovereign Illusory Domain": "external and direct sensory illusions",
         "Sovereign Mind Fortress": "active permanent multilayered mental defense, detection, adaptation, restoration, selective access; draws mana as needed",
         "Phantasmal Mindscape": "artificial mental environment, communication education training memory examination; no time manipulation"
+      },
+      "spatial": {
+        "mastery": "Grandmaster",
+        "grandmaster_spells": [
+          "Spatial Perception",
+          "Spatial Step",
+          "Spatial Translocation",
+          "Spatial Gate",
+          "Spatial Storage",
+          "Spatial Compression",
+          "Spatial Expansion",
+          "Spatial Severance",
+          "Spatial Distortion",
+          "Spatial Isolation",
+          "Spatial Barrier",
+          "Dimensional Anchor",
+          "Spatial Recall",
+          "Spatial Displacement",
+          "Spatial Exchange"
+        ],
+        "master_spells": [
+          "Spatial Collapse",
+          "Pocket Dimension"
+        ],
+        "limits": "mana, complexity, resistance, coordinate accuracy; maximum scale untested",
+        "original_spells": [],
+        "aetherion_recall": "prerequisite fulfilled, dormant pending authorization",
+        "research": {
+          "days": 8,
+          "hours": 118,
+          "volumes": 386,
+          "cost": 0
+        }
       }
     },
     "physical": {
@@ -895,7 +1000,7 @@
       "eyes": "pure white, normal visual function",
       "face": "extremely handsome",
       "age": 16,
-      "rest_status": "health stamina and mana full, no injuries"
+      "rest_status": "rested, no injuries"
     },
     "military": {
       "units": {
@@ -1153,7 +1258,7 @@
       }
     ],
     "imperial_education": {
-      "status": "arrived in imperial capital; application pending",
+      "status": "admitted Elite Division; term begins Day490",
       "duration": "approximately one year",
       "primary": "Imperial Grand Arcane Academy",
       "supplementary": [
@@ -1346,20 +1451,13 @@
       },
       "events": [
         {
-          "day": 471,
-          "event": "magic practice and Lucien spar completed"
+          "day": 486,
+          "time": "09:00",
+          "event": "headmaster meeting in progress"
         },
         {
-          "day": 472,
-          "event": "intended library study, not commenced"
-        },
-        {
-          "day": 475,
-          "event": "application deadline"
-        },
-        {
-          "day": 480,
-          "event": "entrance examinations begin"
+          "day": 490,
+          "event": "academic year begins"
         }
       ],
       "library_access": {
@@ -1384,7 +1482,7 @@
         "credentials_received": true,
         "credential_name": "Imperial Royal Library Research Credentials",
         "location": "Imperial Crown District",
-        "hours": "06:00–23:00",
+        "hours": 118,
         "private_chamber": "arranged",
         "intended_study_days": [
           472,
@@ -1396,12 +1494,15 @@
           478,
           479
         ],
-        "study_started": false,
+        "study_started": true,
         "interests": [
           "Spatial Magic",
           "Gravity Magic",
           "Biological Engineering"
-        ]
+        ],
+        "study_completed": true,
+        "study_subject": "Spatial Magic",
+        "volumes_examined": 386
       },
       "public_perceived_proficiency": {
         "lightning": "Adept",
@@ -1425,6 +1526,114 @@
           "commerce"
         ],
         "new_masteries": []
+      },
+      "application": {
+        "day": 472,
+        "status": "accepted",
+        "primary": [
+          "Spatial Magic",
+          "Gravity Magic"
+        ],
+        "research": "Biological Engineering"
+      },
+      "exams": {
+        "candidate": "0742",
+        "group": "VII",
+        "days": "480–485",
+        "scores": [
+          98,
+          72,
+          95,
+          82,
+          84,
+          79,
+          81,
+          89,
+          95,
+          75
+        ],
+        "total": 850,
+        "rank": 10,
+        "applicants": 1486,
+        "admitted": 480,
+        "placement": "Elite",
+        "celestine": {
+          "candidate": "0743",
+          "score": 847,
+          "rank": 11,
+          "placement": "Advanced"
+        },
+        "deliberate_restraint": true,
+        "top_candidates": [
+          [
+            "Aurelius von Varkess",
+            967
+          ],
+          [
+            "Lysandra Valemont",
+            948
+          ],
+          [
+            "Kaelen Stormhart",
+            931
+          ],
+          [
+            "Elara Silverwyn",
+            924
+          ],
+          [
+            "Darius Blackthorne",
+            912
+          ],
+          [
+            "Vivienne Ashcroft",
+            898
+          ],
+          [
+            "Alaric Ravenshield",
+            887
+          ],
+          [
+            "Selene Mooncrest",
+            876
+          ],
+          [
+            "Tristan Everhart",
+            863
+          ],
+          [
+            "Edric Turnwell",
+            850
+          ]
+        ]
+      },
+      "headmaster_meeting": {
+        "day": 486,
+        "time": "09:00",
+        "status": "in progress",
+        "question": "What score would you have achieved without restraint?",
+        "wards": {
+          "dimensional_stabilisation": "Grandmaster",
+          "spatial_intrusion_detection": "Grandmaster",
+          "acoustic_isolation": "Master",
+          "structural_reinforcement": "Grandmaster",
+          "magical_surveillance_detection": "Grandmaster",
+          "mana_regulation": "Master"
+        },
+        "ward_resistance": "untested"
+      },
+      "aldric_relationship": {
+        "friendliness": 24,
+        "respect": 78,
+        "curiosity": 100,
+        "trust": 12,
+        "academic_interest": 100,
+        "knows_identity": false,
+        "memories": [
+          "Exact850 score, sophisticated answers with elementary omissions, suspects deliberate restraint",
+          "Edric accepted invitation nervously but arrived extremely casually",
+          "Actual proficiency unknown; asked unrestricted score"
+        ]
       }
     },
     "commercial_audience": {
@@ -1450,11 +1659,11 @@
         "age": 52,
         "relationship": {
           "friendliness": 100,
-          "trust": 97,
+          "trust": 99,
           "respect": 100,
           "friendship": 85,
           "diplomatic_confidence": 98,
-          "curiosity": 98
+          "curiosity": 100
         },
         "knows_identity": true,
         "memories": [
@@ -1462,7 +1671,8 @@
           "Azra respectfully observed daughters training",
           "Azra deliberately understates magical capabilities and claims eccentric mage instruction",
           "shared family teasing about Evelyne library habits",
-          "Witnessed convincing Adept magic and sword disguise; amused by children teaching Azra; knows multiple Grandmaster magical and martial disciplines, appreciates genuine enjoyment of lessons; intends library study."
+          "Witnessed convincing Adept magic and sword disguise; amused by children teaching Azra; knows multiple Grandmaster magical and martial disciplines, appreciates genuine enjoyment of lessons; intends library study.",
+          "Knows Azra deliberately scored850 and attained Grandmaster Spatial Magic in eight days, no original spatial spell; amused by humble cover and proposed Aldric approaches; no approach performed."
         ]
       },
       "isabelle": {
@@ -1477,10 +1687,10 @@
         "hair": "long chestnut brown",
         "eyes": "emerald green",
         "relationship": {
-          "friendliness": 74,
-          "respect": 57,
-          "curiosity": 76,
-          "trust": 46
+          "friendliness": 85,
+          "respect": 74,
+          "curiosity": 83,
+          "trust": 57
         },
         "memories": [
           "Edric refined charming guest, Cassian friend",
@@ -1488,7 +1698,8 @@
           "praises sovereign's agricultural reforms",
           "natural white hair and eyes",
           "interested in biological engineering for livestock",
-          "Knows Edric's weighted running, martial and magical promise, biological engineering interests."
+          "Knows Edric's weighted running, martial and magical promise, biological engineering interests.",
+          "Celebrated Edric's Elite admission and Celestine's Advanced admission; believes Edric gifted commoner, unaware true identity and mastery."
         ]
       },
       "lucien": {
@@ -1507,16 +1718,17 @@
         "swordsmanship": "Expert",
         "magical_swordsmanship": "Advanced",
         "relationship": {
-          "friendliness": 78,
-          "respect": 89,
+          "friendliness": 85,
+          "respect": 94,
           "curiosity": 98,
-          "trust": 52
+          "trust": 59
         },
         "memories": [
           "Edric claims Royal Guard instruction",
           "proposed friendly spar Day471 14:00 not accepted",
           "respects Dravenhold reforms",
-          "Witnessed 40kg 18km run; won wooden longsword spar 9–5 against apparent talented Adept Edric with excellent foundations; offered future training and introductions."
+          "Witnessed 40kg 18km run; won wooden longsword spar 9–5 against apparent talented Adept Edric with excellent foundations; offered future training and introductions.",
+          "Celebrated Edric's Elite admission and Celestine's Advanced admission; believes Edric gifted commoner, unaware true identity and mastery."
         ]
       },
       "evelyne": {
@@ -1535,10 +1747,10 @@
           "mana_control": "Expert"
         },
         "relationship": {
-          "friendliness": 95,
-          "respect": 89,
+          "friendliness": 99,
+          "respect": 96,
           "curiosity": 100,
-          "trust": 68
+          "trust": 76
         },
         "knows_identity": false,
         "memories": [
@@ -1551,7 +1763,8 @@
           "claims Royal Guard swordsmanship training",
           "praises sovereign and natural white pigmentation",
           "interested in biological engineering; offered professor introduction",
-          "Witnessed exceptional conditioning; taught apparent Adept lightning, believes quick learner; watched spar, enjoyed afternoon company; knows spatial gravity biological engineering ambitions."
+          "Witnessed exceptional conditioning; taught apparent Adept lightning, believes quick learner; watched spar, enjoyed afternoon company; knows spatial gravity biological engineering ambitions.",
+          "Celebrated Edric's Elite admission and Celestine's Advanced admission; believes Edric gifted commoner, unaware true identity and mastery."
         ]
       },
       "celestine": {
@@ -1571,9 +1784,9 @@
         },
         "relationship": {
           "friendliness": 100,
-          "respect": 85,
+          "respect": 94,
           "curiosity": 100,
-          "trust": 80
+          "trust": 90
         },
         "knows_identity": false,
         "memories": [
@@ -1585,7 +1798,8 @@
           "Enjoyed dinner jokes and Edric's company",
           "Edric claims Royal Guard training, praises sovereign, natural white pigmentation",
           "interested in healthier livestock",
-          "Witnessed conditioning; taught apparent Adept barriers, proud of progress; enjoyed afternoon company; proposed daily practice, not accepted."
+          "Witnessed conditioning; taught apparent Adept barriers, proud of progress; enjoyed afternoon company; proposed daily practice, not accepted.",
+          "Celebrated Edric's Elite admission and Celestine's Advanced admission; believes Edric gifted commoner, unaware true identity and mastery."
         ]
       },
       "seraphina": {
@@ -1595,10 +1809,10 @@
         "title": "Grand Chancellor",
         "knows_identity": true,
         "relationship": {
-          "friendliness": 86,
+          "friendliness": 96,
           "respect": 100,
           "curiosity": 100,
-          "trust": 75,
+          "trust": 85,
           "diplomatic_confidence": 98
         },
         "memories": [
@@ -1608,7 +1822,8 @@
           "Azra disclosed killing eleven ogres, chieftain killed by ten simultaneous lightning spells with negligible exhaustion",
           "Azra interested in Spatial and Gravity Magic; authorised library access",
           "friendly private conversation about administration and noble houses; amused by youthful appearance compliment",
-          "Witnessed convincing magical disguise; delivered library credentials; knows multiple Grandmaster magical and martial disciplines, not full repertoire or mana; arranged private research chamber."
+          "Witnessed convincing magical disguise; delivered library credentials; knows multiple Grandmaster magical and martial disciplines, not full repertoire or mana; arranged private research chamber.",
+          "Knows Azra deliberately scored850 and attained Grandmaster Spatial Magic in eight days, no original spatial spell; amused by humble cover and proposed Aldric approaches; no approach performed."
         ],
         "known_magic": "Disclosed Grandmaster multiple magical disciplines and combat across weapons and unarmed; exact repertoire and mana unknown."
       }
