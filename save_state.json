@@ -4,30 +4,30 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 549,
+    "day": 556,
     "year": 848,
     "month": "Suncrest",
     "month_name": "Seedrise",
-    "day_of_month": 9,
+    "day_of_month": 16,
     "season": "Spring",
-    "time": "19:30",
+    "time": "20:20",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 789810
+    "elapsed_minutes": 799940
   },
-  "completed_turn": 184,
-  "next_turn": 185,
+  "completed_turn": 192,
+  "next_turn": 193,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 192,
-  "last_verified_github_turn": 184,
-  "sync_status": "Consolidated checkpoint through turn184; supporting individual records and manifest not reconciled.",
+  "next_autosave_turn": 200,
+  "last_verified_github_turn": 192,
+  "sync_status": "Consolidated checkpoint through turn192; supporting individual records and manifest not reconciled.",
   "player_id": "azra_franks",
-  "location": "Blackstone Keep — Private Royal Chambers",
-  "current_scene": "Day54919:30 returned from social visit Brackenford, dinner finished, evening free.",
+  "location": "Imperial Arcane Academy — Western Scholars' Residence Suite 307",
+  "current_scene": "Day55620:20 returned to suite after spending day with Anastasia and Victoria.",
   "awaiting_player_action": true,
   "kingdom_summary": {
-    "population": 19148,
+    "population": 19178,
     "territory_km2": 1250,
-    "treasury_gold": 144487.38,
+    "treasury_gold": 146548.18,
     "national_debt_gold": 0,
     "standing_military": 500,
     "settlements": 14,
@@ -41,14 +41,14 @@
     "international_influence": 42,
     "committed_gold": 0,
     "uncommitted_gold": 119905.78,
-    "day": 549,
+    "day": 556,
     "debt_gold": 0,
     "military": 500,
     "monthly_revenue": 10486,
     "monthly_expenditure": 2758,
     "monthly_surplus": 7728,
-    "food_days": 280,
-    "moonveil_kg": 29766.4,
+    "food_days": 272,
+    "moonveil_kg": 30186.4,
     "moonveil_monthly_kg": 1800,
     "moonveil_capacity_kg": 100000,
     "academy_students": 289,
@@ -70,7 +70,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Treasury population food last confirmed Day548; Moonveil approximate Day549; no further ledger settlement."
+    "report_note": "Day556 council report; no sale payments or shipments."
   },
   "active_events": [
     "elite_academy_admission_confirmed",
@@ -1036,6 +1036,46 @@
         "turn": 184,
         "day": 549,
         "action": "Day54913:20–19:30 suggested future festival next visit, had another ale and bread. Villagers enthusiastic, proposed roasting pits musicians competitions baking and wooden sword contest; no date funding or formal event. Walked fields14:00–16:15 healthy crops soil irrigation livestock equipment, no apparent magical deterioration. Farewell16:30, returned Blackstone Keep18:15 dinner18:45 roast beef potatoes vegetables bread fruit, private chambers19:30. Achievement A King Among Commoners."
+      },
+      {
+        "turn": 185,
+        "day": 552,
+        "action": "Day550–552 spent three days with Garran: recruitment observation, training, sparring, military history, informal meals and friendship. Day551 applicants438 preliminary279 accepted162 commissioned0. Garran trust respect loyalty100 close friend mentor. Achievement Brotherhood Beyond Rank. Day55220:30 treasury145517.78 population19160 food276 Moonveil29946.4kg; accepted/provisional sales757500 no payments. Projects planning only."
+      },
+      {
+        "turn": 186,
+        "day": 553,
+        "action": "Day55220:30 joked prefers dancing in mud wearing armour to ballrooms, slept. Day55306:00–08:25 shirtless 25km capital run isolated gravity 1.5–3.5x maximum346.5kg equivalent load, high fatigue no injuries or reinforcement. Gravitational Resistance Conditioning Expert from Advanced. Achievement Defying Gravity. Returned keep08:30."
+      },
+      {
+        "turn": 187,
+        "day": 556,
+        "action": "Day553 recovered and lounged watching capital; Day554–555 relaxed, fully recovered. Day55608:30 council report treasury146548.18 population19178 food272 military500 accepted recruits218 Moonveil30186.4kg; sales accepted Empire285000 Valmere170000 Elarith270000 independents32500, Solthar165000 provisional Northern77500 negotiating; total922500 accepted/provisional no receipts or shipments. Seven projects planning only, surveys ongoing. Farewell09:00, spatial translocation09:15 to Suite307 anchor intact no witnesses. Academic leave concluded. Four letters Aldric meeting, Anastasia research, Evelyne/Celestine dinner, Victoria sword lessons. No invitations accepted yet."
+      },
+      {
+        "turn": 188,
+        "day": 556,
+        "action": "Day55609:20–09:50 visited Aldric private office. Offered advanced Soul Temporal Biological Engineering Dimensional Construction restricted archives composite research. No acceptance."
+      },
+      {
+        "turn": 189,
+        "day": 556,
+        "action": "Day55609:50–10:25 told Aldric about kingdom development plans, Brackenford visit festival Thomas Edmund, Garran friendship and mud/armour joke, gravity run and relaxation. No confidential Moonveil production or financial details disclosed. Aldric trust respect friendliness academic interest100 mentor friend. Suggested composite Spatial Temporal Gravity research."
+      },
+      {
+        "turn": 190,
+        "day": 556,
+        "action": "Day55610:25–10:50 asked hereditary magical eyes. Aldric explained enchanted/artificial/innate/hereditary/soul-bound/awakened categories. Historical lore Arcanist's Eyes golden concentric rings mana and spell analysis; Eyes of Silver Horizon silver-white radial spatial perception rare elves; Crimson Sovereign Eyes crimson geometric combat prediction extinct warrior dynasty; Eyes of Veil violet circular illusion spiritual mental interference and limited soul perception. Hereditary ocular engineering theoretical: genetic architecture mana channels ocular core neural processing hereditary stabilisation. Possible mana spatial gravity predictive illusion biological ocular spellcasting soul temporal magical analysis; absolute inheritance theoretical not demonstrated. No modifications."
+      },
+      {
+        "turn": 191,
+        "day": 556,
+        "action": "Day55610:50–11:15 stated preference artificial engineered vessels first then hereditary ocular abilities while continuing Spatial Gravity; mentioned princess letters. Aldric proposed biological/arcane/construct/hybrid/soul-compatible/hereditary/autonomous vessel categories; six phases tissues/organs, neural, magical biology, whole vessel integration, hereditary stabilisation, ocular engineering. Offered Mirelle specialist lab with tissue cultivation diagnostics preservation organ development sterile chambers restricted literature, independent IP preserved; Soul supporting Aldric Spatial Elowen Gravity Aldric joint research Anastasia. Lab not accepted, no research duration or creation."
+      },
+      {
+        "turn": 192,
+        "day": 556,
+        "action": "Day55611:15–20:20 spent day Anastasia Victoria, courtyard reunion11:35 lunch12:00, wooden sword practice13–15, Victoria swordsmanship footwork defensive positioning Adept from Intermediate conditioning Intermediate confidence high. Research15:30–17:30 Anastasia experimental Dynamic Spatial–Gravitational Field Architecture extension of joint stationary system: 4 moving fields 3x gravity 12% interference 22min stable central distribution functional moving boundaries require refinement. Findings reviewed no completed new technique or joint ownership change. Dinner18–20, both close friends, Victoria wants further training/outings Anastasia further study. True identity remains unknown to sisters. Returned Suite30720:20, Valerius dinner outstanding."
       }
     ],
     "plantation": {
@@ -1079,6 +1119,11 @@
       },
       "day548": {
         "stock_kg": 29706.4,
+        "monthly_kg": 1800,
+        "shipments": 0
+      },
+      "day556": {
+        "stock_kg": 30186.4,
         "monthly_kg": 1800,
         "shipments": 0
       }
@@ -1144,7 +1189,7 @@
       "gravitational_mana_control": "Master",
       "gravitational_field_construction": "Master",
       "spatial_gravity_integration": "Master",
-      "gravitational_resistance_conditioning": "Advanced",
+      "gravitational_resistance_conditioning": "Expert",
       "biological_engineering": "Expert general; agricultural specialisation retained",
       "magical_genetics": "Expert",
       "cellular_engineering": "Master",
@@ -1265,6 +1310,12 @@
           "age": 7,
           "memory": "King patted head, encouraged courage, strength and helping family and village; aspires swordsman and productive citizen; suggested wooden sword contest."
         }
+      },
+      "day556_updates": {
+        "garran": "Day550–552 spent three days with Garran: recruitment observation, training, sparring, military history, informal meals and friendship. Day551 applicants438 preliminary279 accepted162 commissioned0. Garran trust respect loyalty100 close friend mentor. Achievement Brotherhood Beyond Rank. Day55220:30 treasury145517.78 population19160 food276 Moonveil29946.4kg; accepted/provisional sales757500 no payments. Projects planning only.",
+        "aldric": "Day55609:50–10:25 told Aldric about kingdom development plans, Brackenford visit festival Thomas Edmund, Garran friendship and mud/armour joke, gravity run and relaxation. No confidential Moonveil production or financial details disclosed. Aldric trust respect friendliness academic interest100 mentor friend. Suggested composite Spatial Temporal Gravity research. Day55610:25–10:50 asked hereditary magical eyes. Aldric explained enchanted/artificial/innate/hereditary/soul-bound/awakened categories. Historical lore Arcanist's Eyes golden concentric rings mana and spell analysis; Eyes of Silver Horizon silver-white radial spatial perception rare elves; Crimson Sovereign Eyes crimson geometric combat prediction extinct warrior dynasty; Eyes of Veil violet circular illusion spiritual mental interference and limited soul perception. Hereditary ocular engineering theoretical: genetic architecture mana channels ocular core neural processing hereditary stabilisation. Possible mana spatial gravity predictive illusion biological ocular spellcasting soul temporal magical analysis; absolute inheritance theoretical not demonstrated. No modifications. Day55610:50–11:15 stated preference artificial engineered vessels first then hereditary ocular abilities while continuing Spatial Gravity; mentioned princess letters. Aldric proposed biological/arcane/construct/hybrid/soul-compatible/hereditary/autonomous vessel categories; six phases tissues/organs, neural, magical biology, whole vessel integration, hereditary stabilisation, ocular engineering. Offered Mirelle specialist lab with tissue cultivation diagnostics preservation organ development sterile chambers restricted literature, independent IP preserved; Soul supporting Aldric Spatial Elowen Gravity Aldric joint research Anastasia. Lab not accepted, no research duration or creation.",
+        "anastasia": "Day55611:15–20:20 spent day Anastasia Victoria, courtyard reunion11:35 lunch12:00, wooden sword practice13–15, Victoria swordsmanship footwork defensive positioning Adept from Intermediate conditioning Intermediate confidence high. Research15:30–17:30 Anastasia experimental Dynamic Spatial–Gravitational Field Architecture extension of joint stationary system: 4 moving fields 3x gravity 12% interference 22min stable central distribution functional moving boundaries require refinement. Findings reviewed no completed new technique or joint ownership change. Dinner18–20, both close friends, Victoria wants further training/outings Anastasia further study. True identity remains unknown to sisters. Returned Suite30720:20, Valerius dinner outstanding.",
+        "victoria": "Day55611:15–20:20 spent day Anastasia Victoria, courtyard reunion11:35 lunch12:00, wooden sword practice13–15, Victoria swordsmanship footwork defensive positioning Adept from Intermediate conditioning Intermediate confidence high. Research15:30–17:30 Anastasia experimental Dynamic Spatial–Gravitational Field Architecture extension of joint stationary system: 4 moving fields 3x gravity 12% interference 22min stable central distribution functional moving boundaries require refinement. Findings reviewed no completed new technique or joint ownership change. Dinner18–20, both close friends, Victoria wants further training/outings Anastasia further study. True identity remains unknown to sisters. Returned Suite30720:20, Valerius dinner outstanding."
       }
     },
     "brackenford": {
@@ -1345,6 +1396,13 @@
         "uncommitted_gold": 112487.38,
         "conditional_gold": 680000,
         "projected_unallocated_after_sale": 407487.38
+      },
+      "day556": {
+        "treasury_gold": 146548.18,
+        "committed_gold": 32000,
+        "uncommitted_gold": 114548.18,
+        "conditional_gold": 680000,
+        "received_moonveil_gold": 0
       }
     },
     "accord": {
@@ -1460,7 +1518,9 @@
       "Beyond the Physical Realm",
       "The People's King",
       "An Inspiration to the Next Generation",
-      "A King Among Commoners"
+      "A King Among Commoners",
+      "Brotherhood Beyond Rank",
+      "Defying Gravity"
     ],
     "agriculture": {
       "villages": [
@@ -3718,7 +3778,8 @@
         },
         "applicants": 286,
         "preliminary_passes": 174,
-        "commissioned": 0
+        "commissioned": 0,
+        "accepted_recruits": 218
       },
       "territorial": {
         "targets": [
@@ -3738,9 +3799,17 @@
         "gross_target": 1000000,
         "quantity_kg": 5700,
         "estimated_expenses": 25000,
-        "provisional_value": 472500,
+        "provisional_value": 922500,
         "received": 0,
-        "shipped_kg": 0
+        "shipped_kg": 0,
+        "buyer_status": {
+          "Empire": "Accepted",
+          "Valmere": "Accepted",
+          "Elarith": "Accepted",
+          "Solthar": "Provisionally accepted",
+          "Northern": "Negotiating",
+          "independent": "Accepted"
+        }
       },
       "projects": [
         {
@@ -3787,6 +3856,24 @@
       "loyalty": 100,
       "festival": "Informal suggestion only, no date or funding",
       "observations": "Day54913:20–19:30 suggested future festival next visit, had another ale and bread. Villagers enthusiastic, proposed roasting pits musicians competitions baking and wooden sword contest; no date funding or formal event. Walked fields14:00–16:15 healthy crops soil irrigation livestock equipment, no apparent magical deterioration. Farewell16:30, returned Blackstone Keep18:15 dinner18:45 roast beef potatoes vegetables bread fruit, private chambers19:30. Achievement A King Among Commoners."
+    },
+    "day556_academic": {
+      "leave": "Completed",
+      "location": "Suite 307",
+      "research_direction": "Artificial Vessel Engineering then Hereditary Magical Ocular Engineering; continuing Spatial and Gravity",
+      "lab": "Offered not accepted",
+      "new_vessels": 0,
+      "biological_modifications": 0,
+      "anastasia_experiment": {
+        "moving_fields": 4,
+        "max_gravity": 3,
+        "interference_percent": 12,
+        "stable_minutes": 22,
+        "status": "Experimental; no completed new technique"
+      },
+      "outstanding_invitation": "Valerius dinner",
+      "hereditary_eye_lore": "Day55610:25–10:50 asked hereditary magical eyes. Aldric explained enchanted/artificial/innate/hereditary/soul-bound/awakened categories. Historical lore Arcanist's Eyes golden concentric rings mana and spell analysis; Eyes of Silver Horizon silver-white radial spatial perception rare elves; Crimson Sovereign Eyes crimson geometric combat prediction extinct warrior dynasty; Eyes of Veil violet circular illusion spiritual mental interference and limited soul perception. Hereditary ocular engineering theoretical: genetic architecture mana channels ocular core neural processing hereditary stabilisation. Possible mana spatial gravity predictive illusion biological ocular spellcasting soul temporal magical analysis; absolute inheritance theoretical not demonstrated. No modifications.",
+      "vessel_proposal": "Day55610:50–11:15 stated preference artificial engineered vessels first then hereditary ocular abilities while continuing Spatial Gravity; mentioned princess letters. Aldric proposed biological/arcane/construct/hybrid/soul-compatible/hereditary/autonomous vessel categories; six phases tissues/organs, neural, magical biology, whole vessel integration, hereditary stabilisation, ocular engineering. Offered Mirelle specialist lab with tissue cultivation diagnostics preservation organ development sterile chambers restricted literature, independent IP preserved; Soul supporting Aldric Spatial Elowen Gravity Aldric joint research Anastasia. Lab not accepted, no research duration or creation."
     }
   }
 }
