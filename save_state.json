@@ -4,30 +4,30 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 541,
+    "day": 549,
     "year": 848,
     "month": "Suncrest",
     "month_name": "Seedrise",
-    "day_of_month": 1,
+    "day_of_month": 9,
     "season": "Spring",
-    "time": "22:05",
+    "time": "19:30",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 778445
+    "elapsed_minutes": 789810
   },
-  "completed_turn": 176,
-  "next_turn": 177,
+  "completed_turn": 184,
+  "next_turn": 185,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 184,
-  "last_verified_github_turn": 176,
-  "sync_status": "Consolidated checkpoint through turn176; supporting individual records and manifest not reconciled.",
+  "next_autosave_turn": 192,
+  "last_verified_github_turn": 184,
+  "sync_status": "Consolidated checkpoint through turn184; supporting individual records and manifest not reconciled.",
   "player_id": "azra_franks",
-  "location": "Blackstone Keep — Royal Council Chamber",
-  "current_scene": "Day54122:05 council presented expansion and Moonveil sale proposals; awaiting sovereign decisions.",
+  "location": "Blackstone Keep — Private Royal Chambers",
+  "current_scene": "Day54919:30 returned from social visit Brackenford, dinner finished, evening free.",
   "awaiting_player_action": true,
   "kingdom_summary": {
-    "population": 19126,
+    "population": 19148,
     "territory_km2": 1250,
-    "treasury_gold": 142684.18,
+    "treasury_gold": 144487.38,
     "national_debt_gold": 0,
     "standing_military": 500,
     "settlements": 14,
@@ -41,14 +41,14 @@
     "international_influence": 42,
     "committed_gold": 0,
     "uncommitted_gold": 119905.78,
-    "day": 541,
+    "day": 549,
     "debt_gold": 0,
     "military": 500,
     "monthly_revenue": 10486,
     "monthly_expenditure": 2758,
     "monthly_surplus": 7728,
-    "food_days": 287,
-    "moonveil_kg": 29286.4,
+    "food_days": 280,
+    "moonveil_kg": 29766.4,
     "moonveil_monthly_kg": 1800,
     "moonveil_capacity_kg": 100000,
     "academy_students": 289,
@@ -65,11 +65,12 @@
       "combat": 97,
       "conditioning": 98,
       "discipline": 99,
-      "coordination": 97,
+      "coordination": 98,
       "equipment": 93,
       "morale": 100,
       "loyalty": 100
-    }
+    },
+    "report_note": "Treasury population food last confirmed Day548; Moonveil approximate Day549; no further ledger settlement."
   },
   "active_events": [
     "elite_academy_admission_confirmed",
@@ -995,6 +996,46 @@
         "turn": 176,
         "day": 541,
         "action": "Day54121:12–22:05 asked how expand territory military population and sell more Moonveil. Council presented preliminary proposals only: Western Green Marches620km² fragmented independent settlements; Northern Frostwood840 disputed hunting grounds; Ashwater Lowlands460 independent settlements; Eastern Wildlands1180 largely ungoverned dangerous; Southern Border Marches750 minor lordships. Total3850 potential subject survey claims. Military options1000/1500/2000/3000/5000 initial costs32000/65000/105000/185000/350000 additional monthly upkeep2100/4300/6600/11200/21000. Proposed2000 formation100 guard1100 infantry400 archers150 scouts150 heavy cavalry100 engineers,4–6months. Immigration programme and conditional population scenarios27000/35000/50000. Proposed Moonveil sale7500kg gross1317500 net1284562.50 at2.5% expense, unconfirmed buyers, empire2000@190 Valmere1500@170 Elarith1500@180 Solthar1000@165 Northern750@155 independent750@175. Proposed expansion budget835000 (military105000 immigration80000 towns150000 territory150000 roads90000 agriculture60000 industry100000 reserve100000). No quantities, policies, contracts or projects authorised yet."
+      },
+      {
+        "turn": 177,
+        "day": 541,
+        "action": "Day54122:05–22:40 authorised military expansion to1000 quality over quantity, 32000G committed, additional upkeep2100/month,90–120d; formation80 guard500 infantry250 archers100 scouts40 heavy cavalry30 engineers. Authorised preliminary Northern Frostwood840km² and Western Green Marches620km² expansion surveys and negotiations, no war. Authorised selective Royal Settlement and Immigration Programme identity/background screening productive contribution, serious criminals fraud threats refused, legitimate dependants accommodated; target8000–12000/12mo funding pending. Authorised gross1mG Moonveil sale5700kg: Empire1500@190, Valmere1000@170, Elarith1500@180, Solthar1000@165, Northern500@155, independents200@162.5; expenses25000 projected, negotiations pending."
+      },
+      {
+        "turn": 178,
+        "day": 541,
+        "action": "Day54122:40–23:05 conditionally authorised six projects upon receipt of Moonveil proceeds: Capital Expansion180000G 8–12mo housing10000–15000; Water and Sanitation65000 6–9mo; Grand Royal Hospital45000 4–6mo200 beds95 staff; Military Academy55000 5–7mo300 cadets; Defensive Fortification Network100000 8–12mo4 fortresses12 outposts24 towers6 depots14 settlement improvements; Industrial District150000 6–10mo1200–1800 jobs net12000–18000/month. Total595000. No construction yet."
+      },
+      {
+        "turn": 179,
+        "day": 541,
+        "action": "Day54123:05–23:25 requested Blackstone Keep renovation, conditional85000G6–9mo upkeep450/month. Dark Gothic black granite dark oak marble steel obsidian charcoal crimson gold. Exterior18000 throne/government12000 private residence15000 research/training16000 gardens8000 utilities7000 security9000. Private wing620m² bedroom90 bath65 dressing40 study75 library120 dining50 lounge80 terrace100. Research labs biological alchemy enchantment forge reinforced training hall vault; gardens lake pavilion greenhouse stables; no anchor installed. Total planned investment712000 including military."
+      },
+      {
+        "turn": 180,
+        "day": 548,
+        "action": "Day54123:30–Day54808:00 authorised week relaxation capital. Recruitment286 applicants174 preliminary passes0 commissioned. Survey parties departed north/west. Immigration registration and notices prepared funding pending. Preliminary renovation and six project surveys only. Moonveil provisional acceptance Valmere170000 Elarith270000 independents32500 total472500; Empire preliminary interest285000 Solthar considering165000 Northern awaiting77500. No payments or shipments. Day548 treasury144487.38 population19148 food280 days Moonveil29706.4kg, military500 territory1250 debt0. Fully rested no research."
+      },
+      {
+        "turn": 181,
+        "day": 549,
+        "action": "Day54808:30–17:30 trained with soldiers conditioning swordsmanship unarmed infantry formations multiple opponents sparring recovery. Coordination98 from97 other readiness unchanged, personal ranks unchanged no injury. Rested overnight. Day54908:00 departed for Brackenford arrived09:40, square09:50. Population1418, provisional farmland1660ha (960 baseline plus700 grant), fertility94 irrigation93 knowledge97 cultivation95 food99 loyalty100. School mill barns smith market livestock roads operational. Elderly farmer greeted him."
+      },
+      {
+        "turn": 182,
+        "day": 549,
+        "action": "Day54909:50–10:05 patted farmer shoulder, recognised him, expressed happiness at improved nutrition and descendants and other villages prosperity, social visit. Farmer Edmund Barleywick67 wife3 adult children7 grandchildren comfortable humble hardworking humorous grateful loyalty/trust/respect100. Baker offered bread pastries, farmer berries, Thomas7 asked strongest swordsman. Edmund invited lunch. Achievement The People's King."
+      },
+      {
+        "turn": 183,
+        "day": 549,
+        "action": "Day54910:05–13:20 accepted meal Edmund, squatted before Thomas, said strongest swordsman and mage in kingdom worked hard, patted head encouraged strength courage helping family/village. Thomas aspires capable swordsman productive citizen. Communal lunch Golden Sheaf Tavern ~30 villagers roast pork bread vegetables berries honey pastries ale. Margaret Barleywick65 warm outspoken hospitable. Edmund eldest grandson hopes Royal Academy another military. Complimentary meal. Achievement An Inspiration to the Next Generation."
+      },
+      {
+        "turn": 184,
+        "day": 549,
+        "action": "Day54913:20–19:30 suggested future festival next visit, had another ale and bread. Villagers enthusiastic, proposed roasting pits musicians competitions baking and wooden sword contest; no date funding or formal event. Walked fields14:00–16:15 healthy crops soil irrigation livestock equipment, no apparent magical deterioration. Farewell16:30, returned Blackstone Keep18:15 dinner18:45 roast beef potatoes vegetables bread fruit, private chambers19:30. Achievement A King Among Commoners."
       }
     ],
     "plantation": {
@@ -1035,6 +1076,11 @@
         "stock_kg": 29286.4,
         "monthly_kg": 1800,
         "capacity_kg": 100000
+      },
+      "day548": {
+        "stock_kg": 29706.4,
+        "monthly_kg": 1800,
+        "shipments": 0
       }
     },
     "proficiencies": {
@@ -1199,7 +1245,27 @@
       "garran_voss": "Respects sovereign's shared training and equipment commitment; knows Azra killed 11 ogres alone without injury; operations against bandits and smugglers successful.",
       "rowan_veyne": "Confidence in sovereign; presents prosperity council proposals.",
       "soren_ash": "Witnessed martial progression; regards Azra exceptionally capable.",
-      "bram_stoneward": "56, 34 years mining experience; grateful for seven-day restoration; guards Aetherium deposit."
+      "bram_stoneward": "56, 34 years mining experience; grateful for seven-day restoration; guards Aetherium deposit.",
+      "brackenford": {
+        "edmund": {
+          "age": 67,
+          "occupation": "Farmer",
+          "family": "Wife Margaret, three adult children, seven grandchildren",
+          "loyalty": 100,
+          "trust": 100,
+          "respect": 100,
+          "memory": "Day54909:50–10:05 patted farmer shoulder, recognised him, expressed happiness at improved nutrition and descendants and other villages prosperity, social visit. Farmer Edmund Barleywick67 wife3 adult children7 grandchildren comfortable humble hardworking humorous grateful loyalty/trust/respect100. Baker offered bread pastries, farmer berries, Thomas7 asked strongest swordsman. Edmund invited lunch. Achievement The People's King. Day54910:05–13:20 accepted meal Edmund, squatted before Thomas, said strongest swordsman and mage in kingdom worked hard, patted head encouraged strength courage helping family/village. Thomas aspires capable swordsman productive citizen. Communal lunch Golden Sheaf Tavern ~30 villagers roast pork bread vegetables berries honey pastries ale. Margaret Barleywick65 warm outspoken hospitable. Edmund eldest grandson hopes Royal Academy another military. Complimentary meal. Achievement An Inspiration to the Next Generation. Day54913:20–19:30 suggested future festival next visit, had another ale and bread. Villagers enthusiastic, proposed roasting pits musicians competitions baking and wooden sword contest; no date funding or formal event. Walked fields14:00–16:15 healthy crops soil irrigation livestock equipment, no apparent magical deterioration. Farewell16:30, returned Blackstone Keep18:15 dinner18:45 roast beef potatoes vegetables bread fruit, private chambers19:30. Achievement A King Among Commoners."
+        },
+        "margaret": {
+          "age": 65,
+          "personality": "Warm outspoken hospitable",
+          "memory": "Hosted king at communal lunch; hopes to bake apple pie next visit; enthusiastic about festival."
+        },
+        "thomas": {
+          "age": 7,
+          "memory": "King patted head, encouraged courage, strength and helping family and village; aspires swordsman and productive citizen; suggested wooden sword contest."
+        }
+      }
     },
     "brackenford": {
       "population": 1330,
@@ -1272,6 +1338,13 @@
           "morale": 100,
           "loyalty": 100
         }
+      },
+      "day548": {
+        "treasury_gold": 144487.38,
+        "committed_gold": 32000,
+        "uncommitted_gold": 112487.38,
+        "conditional_gold": 680000,
+        "projected_unallocated_after_sale": 407487.38
       }
     },
     "accord": {
@@ -1384,7 +1457,10 @@
       "Sovereign of Gravity",
       "Architect of Life",
       "Scholar of the Ancient World",
-      "Beyond the Physical Realm"
+      "Beyond the Physical Realm",
+      "The People's King",
+      "An Inspiration to the Next Generation",
+      "A King Among Commoners"
     ],
     "agriculture": {
       "villages": [
@@ -3626,6 +3702,91 @@
         "loyalty": 100
       }
     },
-    "day541_council_disclosure": "Day54119:55–21:12 told council teleportation, magical advancements, dancing etiquette, White Prince nickname,22 dances, academy alias and relationships, Elarith interest. Council knows disclosed information confidentially; Laera requested future demonstration, not accepted."
+    "day541_council_disclosure": "Day54119:55–21:12 told council teleportation, magical advancements, dancing etiquette, White Prince nickname,22 dances, academy alias and relationships, Elarith interest. Council knows disclosed information confidentially; Laera requested future demonstration, not accepted.",
+    "day549_orders": {
+      "military": {
+        "target": 1000,
+        "committed_gold": 32000,
+        "additional_monthly_upkeep": 2100,
+        "formation": {
+          "guard": 80,
+          "infantry": 500,
+          "archers": 250,
+          "scouts": 100,
+          "heavy_cavalry": 40,
+          "engineers": 30
+        },
+        "applicants": 286,
+        "preliminary_passes": 174,
+        "commissioned": 0
+      },
+      "territorial": {
+        "targets": [
+          "Northern Frostwood",
+          "Western Green Marches"
+        ],
+        "potential_km2": 1460,
+        "actual_acquired": 0,
+        "status": "Surveys and negotiations"
+      },
+      "immigration": {
+        "authorised": true,
+        "funding": "Pending",
+        "screening": "Identity, criminal background, contribution, security; legitimate dependants accommodated"
+      },
+      "moonveil": {
+        "gross_target": 1000000,
+        "quantity_kg": 5700,
+        "estimated_expenses": 25000,
+        "provisional_value": 472500,
+        "received": 0,
+        "shipped_kg": 0
+      },
+      "projects": [
+        {
+          "name": "Capital Expansion",
+          "gold": 180000,
+          "status": "Conditionally authorised pending Moonveil proceeds"
+        },
+        {
+          "name": "Water and Sanitation",
+          "gold": 65000,
+          "status": "Conditionally authorised pending Moonveil proceeds"
+        },
+        {
+          "name": "Grand Royal Hospital",
+          "gold": 45000,
+          "status": "Conditionally authorised pending Moonveil proceeds"
+        },
+        {
+          "name": "Royal Military Academy",
+          "gold": 55000,
+          "status": "Conditionally authorised pending Moonveil proceeds"
+        },
+        {
+          "name": "Defensive Fortification Network",
+          "gold": 100000,
+          "status": "Conditionally authorised pending Moonveil proceeds"
+        },
+        {
+          "name": "Grand Royal Industrial District",
+          "gold": 150000,
+          "status": "Conditionally authorised pending Moonveil proceeds"
+        },
+        {
+          "name": "Blackstone Keep Renovation",
+          "gold": 85000,
+          "status": "Conditionally authorised pending Moonveil proceeds"
+        }
+      ]
+    },
+    "brackenford_visit": {
+      "day": 549,
+      "population": 1418,
+      "farmland_ha_provisional": 1660,
+      "loyalty": 100,
+      "festival": "Informal suggestion only, no date or funding",
+      "observations": "Day54913:20–19:30 suggested future festival next visit, had another ale and bread. Villagers enthusiastic, proposed roasting pits musicians competitions baking and wooden sword contest; no date funding or formal event. Walked fields14:00–16:15 healthy crops soil irrigation livestock equipment, no apparent magical deterioration. Farewell16:30, returned Blackstone Keep18:15 dinner18:45 roast beef potatoes vegetables bread fruit, private chambers19:30. Achievement A King Among Commoners."
+    }
   }
 }
