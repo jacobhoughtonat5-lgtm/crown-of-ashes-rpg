@@ -4,25 +4,25 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 646,
+    "day": 654,
     "year": 848,
     "month": "Harvestfall",
     "month_name": "Seedrise",
-    "day_of_month": 16,
+    "day_of_month": 24,
     "season": "Spring",
-    "time": "18:00",
+    "time": "19:25",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 929400
+    "elapsed_minutes": 941005
   },
-  "completed_turn": 200,
-  "next_turn": 201,
+  "completed_turn": 208,
+  "next_turn": 209,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 208,
-  "last_verified_github_turn": 200,
-  "sync_status": "Consolidated checkpoint through turn200; supporting individual records and manifest not reconciled.",
+  "next_autosave_turn": 216,
+  "last_verified_github_turn": 208,
+  "sync_status": "Consolidated checkpoint through turn208; supporting individual records and manifest not reconciled.",
   "player_id": "azra_franks",
-  "location": "Imperial Arcane Academy",
-  "current_scene": "Day64618:00 companions discussing tournament; guest pass arranged, Victoria asks about training.",
+  "location": "Imperial Grand Arena — Exterior Gardens",
+  "current_scene": "Day65419:25 Victoria gave handmade charm and letter, then private affectionate cheek kiss; one favour remains. Academic recess tomorrow.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 20047,
@@ -1116,6 +1116,46 @@
         "turn": 200,
         "day": 646,
         "action": "Day64617:55–18:00 said might join private balcony once or twice and wants ordinary views too. Anastasia arranges complimentary full tournament guest pass delivery tomorrow, no attendance obligation, public admission available. Victoria may join public stands after competing. Victoria asks about three days practice, unanswered. Spectator only."
+      },
+      {
+        "turn": 201,
+        "day": 646,
+        "action": "Day64618:00–18:05 jokingly asked Victoria reward for three days teaching. Offered meals, personal gift, hunting estate, personal favour, public acknowledgement."
+      },
+      {
+        "turn": 202,
+        "day": 646,
+        "action": "Day64618:05–18:10 declined public acknowledgement and hunting estate, asked gift and favour. Surprise personal gift after tournament, one reasonable favour within her personal authority redeemable later, private arrangement, meals included."
+      },
+      {
+        "turn": 203,
+        "day": 646,
+        "action": "Day64618:10–18:15 accepted handshake, stated not materialistic prefers personal meaningful gift. Victoria remembers preference, private courtyard training Day647–649 confirmed, no monetary compensation."
+      },
+      {
+        "turn": 204,
+        "day": 649,
+        "action": "Day647–649 three days private sword instruction 7/8/5 hours, technical refinement adaptability tournament preparation. Victoria swordsmanship footwork defensive positioning Expert Refined, counterattacking adaptability tournament combat Expert, conditioning Advanced magical martial integration Adept unchanged. Readiness technical94 defensive93 adaptability91 physical96 confidence98 preparation97. Achievement The Imperial Swordmaster's Disciple. Guest pass delivered647, training agreement fulfilled64915:30, gift pending favour1."
+      },
+      {
+        "turn": 205,
+        "day": 650,
+        "action": "Day65008:30–18:45 watched Victoria from princesses balcony beside Anastasia, Evelyne Celestine present Cassian Isabelle adjoining. Emperor Empress adjacent no introduction. Victoria student martial champion 64 entrants six wins: Cedric Hawthorne sword shield5–0, Marcus Ironwood spear5–1, Helena Stormvale dual swords5–2, Alaric Ravenshield longsword5–3, Darius Blackthorne greatsword5–4, Leonhardt Ashford age22 War Academy5–4. 30 scored14 conceded, golden medal1000G, no public instructor acknowledgement. No stat changes."
+      },
+      {
+        "turn": 206,
+        "day": 654,
+        "action": "Day65018:45 congratulated Victoria charmingly praised discipline determination and her own effort, she blushed. Left imperial balcony no introduction. Day651–654 watched remaining tournament general stands, personal expense3.64G (2 admission1.64 refreshments), no treasury expense. Anastasia duelling gold1000G defeats Aurelius, Evelyne bronze250G; spellcraft Lysandra gold1000 Anastasia silver500 Elara bronze; precision Lysandra gold1000 Celestine silver500 score570/600; Lucien open arcane martial bronze1250; War Academy team battle winner. Lysandra Imperial Academy Grand Champion. No proficiency/relationship changes. Day65419:15 Victoria offered handmade gift exterior gardens."
+      },
+      {
+        "turn": 207,
+        "day": 654,
+        "action": "Day65419:15–19:20 opened gift: Victoria's Sword Charm unique personal keepsake black circular leather5cm18g silver longsword white stitched border violet gemstone pommel leather attachment loop reverse Teacher & Friend embroidery, no magic approx2G value high sentimental significance. Handwritten letter received: Dear Edric, When we first met, I thought you were an incredibly handsome, rather mysterious and occasionally infuriating commoner. Unfortunately, my opinion hasn't changed much. But you've also become one of my closest friends. You've never treated me differently because I'm a princess, and you've always made time for me, even when you're busy with your ridiculous magical research. Thank you for teaching me, encouraging me and making ordinary days considerably more enjoyable. I wanted to give you something that would remind you of me, even when you eventually leave the academy. And don't think winning the championship means I'm finished learning from you. Your favourite student, Victoria. P.S. You are absolutely forbidden from disappearing for another fortnight without telling me. Victoria learned basic leatherwork embroidery assembly to make gift, no heraldry or enchantments."
+      },
+      {
+        "turn": 208,
+        "day": 654,
+        "action": "Day65419:20–19:25 said 'I love it, truly' admired gift. Victoria delighted, asked close eyes for another surprise, user complied, she gave brief kiss on cheek and turned away blushing, called it second reward, asked not tell Anastasia. Private affectionate gesture, no formal romance or numerical relationship change. One personal favour remains available. Recess begins tomorrow."
       }
     ],
     "plantation": {
@@ -1382,6 +1422,10 @@
           "Day64617:50–17:55 asked whether guest seat beside Emperor Empress. Anastasia explains separate princesses private balcony adjacent central imperial balcony, Cassian Isabelle attending, no formal audience required possible incidental introduction, identity confidential.",
           "Day64617:55–18:00 said might join private balcony once or twice and wants ordinary views too. Anastasia arranges complimentary full tournament guest pass delivery tomorrow, no attendance obligation, public admission available. Victoria may join public stands after competing. Victoria asks about three days practice, unanswered. Spectator only."
         ]
+      },
+      "day654_updates": {
+        "victoria": "Day64618:00–18:05 jokingly asked Victoria reward for three days teaching. Offered meals, personal gift, hunting estate, personal favour, public acknowledgement.\nDay64618:05–18:10 declined public acknowledgement and hunting estate, asked gift and favour. Surprise personal gift after tournament, one reasonable favour within her personal authority redeemable later, private arrangement, meals included.\nDay64618:10–18:15 accepted handshake, stated not materialistic prefers personal meaningful gift. Victoria remembers preference, private courtyard training Day647–649 confirmed, no monetary compensation.\nDay647–649 three days private sword instruction 7/8/5 hours, technical refinement adaptability tournament preparation. Victoria swordsmanship footwork defensive positioning Expert Refined, counterattacking adaptability tournament combat Expert, conditioning Advanced magical martial integration Adept unchanged. Readiness technical94 defensive93 adaptability91 physical96 confidence98 preparation97. Achievement The Imperial Swordmaster's Disciple. Guest pass delivered647, training agreement fulfilled64915:30, gift pending favour1.\nDay65008:30–18:45 watched Victoria from princesses balcony beside Anastasia, Evelyne Celestine present Cassian Isabelle adjoining. Emperor Empress adjacent no introduction. Victoria student martial champion 64 entrants six wins: Cedric Hawthorne sword shield5–0, Marcus Ironwood spear5–1, Helena Stormvale dual swords5–2, Alaric Ravenshield longsword5–3, Darius Blackthorne greatsword5–4, Leonhardt Ashford age22 War Academy5–4. 30 scored14 conceded, golden medal1000G, no public instructor acknowledgement. No stat changes.\nDay65018:45 congratulated Victoria charmingly praised discipline determination and her own effort, she blushed. Left imperial balcony no introduction. Day651–654 watched remaining tournament general stands, personal expense3.64G (2 admission1.64 refreshments), no treasury expense. Anastasia duelling gold1000G defeats Aurelius, Evelyne bronze250G; spellcraft Lysandra gold1000 Anastasia silver500 Elara bronze; precision Lysandra gold1000 Celestine silver500 score570/600; Lucien open arcane martial bronze1250; War Academy team battle winner. Lysandra Imperial Academy Grand Champion. No proficiency/relationship changes. Day65419:15 Victoria offered handmade gift exterior gardens.\nDay65419:15–19:20 opened gift: Victoria's Sword Charm unique personal keepsake black circular leather5cm18g silver longsword white stitched border violet gemstone pommel leather attachment loop reverse Teacher & Friend embroidery, no magic approx2G value high sentimental significance. Handwritten letter received: Dear Edric, When we first met, I thought you were an incredibly handsome, rather mysterious and occasionally infuriating commoner. Unfortunately, my opinion hasn't changed much. But you've also become one of my closest friends. You've never treated me differently because I'm a princess, and you've always made time for me, even when you're busy with your ridiculous magical research. Thank you for teaching me, encouraging me and making ordinary days considerably more enjoyable. I wanted to give you something that would remind you of me, even when you eventually leave the academy. And don't think winning the championship means I'm finished learning from you. Your favourite student, Victoria. P.S. You are absolutely forbidden from disappearing for another fortnight without telling me. Victoria learned basic leatherwork embroidery assembly to make gift, no heraldry or enchantments.\nDay65419:20–19:25 said 'I love it, truly' admired gift. Victoria delighted, asked close eyes for another surprise, user complied, she gave brief kiss on cheek and turned away blushing, called it second reward, asked not tell Anastasia. Private affectionate gesture, no formal romance or numerical relationship change. One personal favour remains available. Recess begins tomorrow.",
+        "companions": "Day65018:45 congratulated Victoria charmingly praised discipline determination and her own effort, she blushed. Left imperial balcony no introduction. Day651–654 watched remaining tournament general stands, personal expense3.64G (2 admission1.64 refreshments), no treasury expense. Anastasia duelling gold1000G defeats Aurelius, Evelyne bronze250G; spellcraft Lysandra gold1000 Anastasia silver500 Elara bronze; precision Lysandra gold1000 Celestine silver500 score570/600; Lucien open arcane martial bronze1250; War Academy team battle winner. Lysandra Imperial Academy Grand Champion. No proficiency/relationship changes. Day65419:15 Victoria offered handmade gift exterior gardens."
       }
     },
     "brackenford": {
@@ -1604,7 +1648,8 @@
       "Master of the Living Form",
       "Beyond Stationary Reality",
       "The Princess's Swordmaster",
-      "The Million-Gold Sovereign"
+      "The Million-Gold Sovereign",
+      "The Imperial Swordmaster's Disciple"
     ],
     "agriculture": {
       "villages": [
@@ -3989,6 +4034,33 @@
       "guest_pass": "Arranged delivery Day647",
       "victoria_training": "Invitation unanswered",
       "identity": "Confidential"
-    }
+    },
+    "day654_tournament": {
+      "results": "Day65008:30–18:45 watched Victoria from princesses balcony beside Anastasia, Evelyne Celestine present Cassian Isabelle adjoining. Emperor Empress adjacent no introduction. Victoria student martial champion 64 entrants six wins: Cedric Hawthorne sword shield5–0, Marcus Ironwood spear5–1, Helena Stormvale dual swords5–2, Alaric Ravenshield longsword5–3, Darius Blackthorne greatsword5–4, Leonhardt Ashford age22 War Academy5–4. 30 scored14 conceded, golden medal1000G, no public instructor acknowledgement. No stat changes. Day65018:45 congratulated Victoria charmingly praised discipline determination and her own effort, she blushed. Left imperial balcony no introduction. Day651–654 watched remaining tournament general stands, personal expense3.64G (2 admission1.64 refreshments), no treasury expense. Anastasia duelling gold1000G defeats Aurelius, Evelyne bronze250G; spellcraft Lysandra gold1000 Anastasia silver500 Elara bronze; precision Lysandra gold1000 Celestine silver500 score570/600; Lucien open arcane martial bronze1250; War Academy team battle winner. Lysandra Imperial Academy Grand Champion. No proficiency/relationship changes. Day65419:15 Victoria offered handmade gift exterior gardens.",
+      "personal_expense_gold": 3.64,
+      "royal_expense_gold": 0,
+      "imperial_balcony_days": 1,
+      "general_admission_days": 4,
+      "formal_imperial_introduction": false
+    },
+    "day654_victoria": {
+      "training": "Day647–649 three days private sword instruction 7/8/5 hours, technical refinement adaptability tournament preparation. Victoria swordsmanship footwork defensive positioning Expert Refined, counterattacking adaptability tournament combat Expert, conditioning Advanced magical martial integration Adept unchanged. Readiness technical94 defensive93 adaptability91 physical96 confidence98 preparation97. Achievement The Imperial Swordmaster's Disciple. Guest pass delivered647, training agreement fulfilled64915:30, gift pending favour1.",
+      "agreement": "Day64618:10–18:15 accepted handshake, stated not materialistic prefers personal meaningful gift. Victoria remembers preference, private courtyard training Day647–649 confirmed, no monetary compensation.",
+      "gift": "Day65419:15–19:20 opened gift: Victoria's Sword Charm unique personal keepsake black circular leather5cm18g silver longsword white stitched border violet gemstone pommel leather attachment loop reverse Teacher & Friend embroidery, no magic approx2G value high sentimental significance. Handwritten letter received: Dear Edric, When we first met, I thought you were an incredibly handsome, rather mysterious and occasionally infuriating commoner. Unfortunately, my opinion hasn't changed much. But you've also become one of my closest friends. You've never treated me differently because I'm a princess, and you've always made time for me, even when you're busy with your ridiculous magical research. Thank you for teaching me, encouraging me and making ordinary days considerably more enjoyable. I wanted to give you something that would remind you of me, even when you eventually leave the academy. And don't think winning the championship means I'm finished learning from you. Your favourite student, Victoria. P.S. You are absolutely forbidden from disappearing for another fortnight without telling me. Victoria learned basic leatherwork embroidery assembly to make gift, no heraldry or enchantments.",
+      "private_gesture": "Day65419:20–19:25 said 'I love it, truly' admired gift. Victoria delighted, asked close eyes for another surprise, user complied, she gave brief kiss on cheek and turned away blushing, called it second reward, asked not tell Anastasia. Private affectionate gesture, no formal romance or numerical relationship change. One personal favour remains available. Recess begins tomorrow.",
+      "personal_favours_available": 1,
+      "formal_romance": false
+    },
+    "day654_acquired_items": [
+      {
+        "name": "Victoria's Sword Charm",
+        "description": "Handmade black leather 5cm 18g circular charm, silver longsword, white stitching, violet gemstone, reverse Teacher & Friend, leather loop, no magic, approximate value2G",
+        "creator": "Victoria von Varkess"
+      },
+      {
+        "name": "Victoria's handwritten letter",
+        "description": "Day65419:15–19:20 opened gift: Victoria's Sword Charm unique personal keepsake black circular leather5cm18g silver longsword white stitched border violet gemstone pommel leather attachment loop reverse Teacher & Friend embroidery, no magic approx2G value high sentimental significance. Handwritten letter received: Dear Edric, When we first met, I thought you were an incredibly handsome, rather mysterious and occasionally infuriating commoner. Unfortunately, my opinion hasn't changed much. But you've also become one of my closest friends. You've never treated me differently because I'm a princess, and you've always made time for me, even when you're busy with your ridiculous magical research. Thank you for teaching me, encouraging me and making ordinary days considerably more enjoyable. I wanted to give you something that would remind you of me, even when you eventually leave the academy. And don't think winning the championship means I'm finished learning from you. Your favourite student, Victoria. P.S. You are absolutely forbidden from disappearing for another fortnight without telling me. Victoria learned basic leatherwork embroidery assembly to make gift, no heraldry or enchantments."
+      }
+    ]
   }
 }
