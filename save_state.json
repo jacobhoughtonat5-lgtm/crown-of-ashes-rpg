@@ -4,47 +4,45 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 22,
+    "day": 37,
     "year": 847,
-    "month": 1,
-    "month_name": "Frostwane",
-    "day_of_month": 22,
+    "month": 2,
+    "month_name": "Snowmelt",
+    "day_of_month": 7,
     "season": "Winter",
-    "time": "17:00",
+    "time": "20:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 30780
+    "elapsed_minutes": 52560
   },
-  "completed_turn": 8,
-  "next_turn": 9,
+  "completed_turn": 16,
+  "next_turn": 17,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 16,
-  "last_verified_github_turn": 8,
+  "next_autosave_turn": 24,
+  "last_verified_github_turn": 16,
   "sync_status": "consolidated_checkpoint_supporting_files_pending",
   "player_id": "azra_franks",
-  "location": "royal_moonveil_plantation",
-  "current_scene": "Royal Moonveil Plantation; Marcelle recommends urgent grain purchase for 540 G.",
+  "location": "blackstone_keep",
+  "current_scene": "Private royal quarters; relaxing after debt and military arrears fully settled.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 18400,
     "territory_km2": 1250,
-    "treasury_gold": 1708,
-    "national_debt_gold": 28000,
+    "treasury_gold": 4084.78,
+    "national_debt_gold": 0,
     "standing_military": 240,
     "settlements": 14,
-    "food_reserve_days": 5,
-    "economic_strength": 13,
-    "military_strength": 8,
-    "infrastructure": 20,
-    "public_loyalty": 28,
-    "political_stability": 32,
-    "food_security": 29,
-    "international_influence": 4
+    "food_reserve_days": 22,
+    "economic_strength": 28,
+    "military_strength": 12,
+    "infrastructure": 24,
+    "public_loyalty": 43,
+    "political_stability": 51,
+    "food_security": 43,
+    "international_influence": 9
   },
   "active_events": [
     "imperial_delegation",
-    "creditor_demands",
     "tax_defiance",
-    "military_arrears",
     "food_shortage_risk"
   ],
   "records": {
@@ -120,14 +118,54 @@
         "turn": 8,
         "day": 22,
         "action": "Build and enchant exclusive royal plantation; 860 G cost; 310 recovered corruption, 420 tax arrears; no sales yet."
+      },
+      {
+        "turn": 9,
+        "day": 36,
+        "action": "Buy Northern and Valmere grain for 1520 G; grant Brackenford 700 ha and develop for 14 days; recover 780 corruption and 1260 taxes; treasury 2228; food 23 days; plantation full hectare, 486.4 kg dried."
+      },
+      {
+        "turn": 10,
+        "day": 36,
+        "action": "Encourage families; read commercial, debt and imperial reports; Brackenford loyalty 98."
+      },
+      {
+        "turn": 11,
+        "day": 36,
+        "action": "Authorize 200 kg Moonveil sales and full debt repayment; reject imperial assistance, investment and stationed troops; accept defensive and occasional training cooperation in principle."
+      },
+      {
+        "turn": 12,
+        "day": 37,
+        "action": "Authorize surveys of eleven villages and personal visits; full military arrears and compensation after debt; sleep and attend audience in casual clothes."
+      },
+      {
+        "turn": 13,
+        "day": 37,
+        "action": "Question intelligence sharing; envoy narrows scope."
+      },
+      {
+        "turn": 14,
+        "day": 37,
+        "action": "Object to unequal retaliation risk; envoy offers five-year exemption."
+      },
+      {
+        "turn": 15,
+        "day": 37,
+        "action": "Accept defensive accord terms pending imperial ratification."
+      },
+      {
+        "turn": 16,
+        "day": 37,
+        "action": "Receive confirmation all debt and military arrears paid; relax remainder of day."
       }
     ],
     "plantation": {
       "area_ha": 1.5,
       "cultivation_ha": 1,
       "greenhouses": 4,
-      "planted_ha": 0.4,
-      "dried_kg": 18.4,
+      "planted_ha": 1,
+      "dried_kg": 286.4,
       "seeds": 38400,
       "staff": 21,
       "supervisor": "Laera Cindrel",
@@ -148,7 +186,9 @@
       ],
       "policy": "Crown exclusive; nonviable processed exports only; limited confidential sales to repay debt and modest surplus then stockpile; no seeds or methods exported; further releases require approval.",
       "provisional_surplus_target": 5000,
-      "price_per_kg": 165
+      "price_per_kg": 165,
+      "sold_kg": 200,
+      "sales_suspended": true
     },
     "proficiencies": {
       "agricultural_science": "Grandmaster",
@@ -181,8 +221,85 @@
     ],
     "npc_memories": {
       "laera_cindrel": "Witnessed extraordinary study, Brackenford restoration, Moonveil invention; supervisor; respects Azra.",
-      "aldren_harth": "Deep respect for sovereign working alongside farmers and speech.",
-      "ordric_thorne": "Uncomfortable with tax recovery; disputed accusations."
-    }
+      "aldren_harth": "Deep respect; remembers two visits, 700 ha grant, personal work and encouragement of families.",
+      "ordric_thorne": "Uncomfortable with tax recovery; disputed accusations.",
+      "cassian_valerius": "Respects Azra's independence and negotiating ability; recommends ratification; unaware of Moonveil.",
+      "marius_draven": "Pragmatic impression; welcomes joint training.",
+      "garran_voss": "Grateful for wages and gifts and protection of military independence.",
+      "rowan_veyne": "Increased confidence in Azra diplomacy."
+    },
+    "brackenford": {
+      "population": 1330,
+      "area_ha": 1880,
+      "additional_crown_land_ha": 700,
+      "prepared_ha": 1240,
+      "partial_ha": 440,
+      "support_ha": 200,
+      "participants": 487,
+      "loyalty": 98,
+      "fertility": 91,
+      "drainage": 94,
+      "cultivation": 92,
+      "seed_quality": 89,
+      "knowledge": 94,
+      "potential": 93,
+      "projected_annual_tonnes": 6365,
+      "technique": "Verdant Earth Restoration",
+      "cost_gold": 0
+    },
+    "finance": {
+      "debt_principal_paid": 28000,
+      "interest_paid": 293.22,
+      "moonveil_revenue": 34000,
+      "commercial_cost": 850,
+      "military_arrears_paid": 1800,
+      "gifts_gold": 1200,
+      "treasury": 4084.78,
+      "grain_purchased_days": 32,
+      "grain_cost": 1520
+    },
+    "accord": {
+      "name": "Varkessian–Dravenhold Defensive Accord",
+      "status": "pending imperial ratification",
+      "duration_years": 10,
+      "expected_days": [
+        44,
+        49
+      ],
+      "terms": [
+        "mutual sovereignty and territorial integrity",
+        "mutual defence",
+        "non-aggression",
+        "independent command",
+        "no permanent foreign troops or bases",
+        "voluntary joint training",
+        "no offensive war obligations",
+        "five-year Dravenhold intelligence exemption: naturally encountered immediate imperial threats only; Varkessia provides relevant external threat reports",
+        "wartime intelligence voluntary",
+        "confidentiality",
+        "retaliatory aggression eligible for defence",
+        "diplomatic consultation",
+        "no hostile foreign bases",
+        "no economic concessions or obligations"
+      ]
+    },
+    "operations": {
+      "agricultural_surveys": "11 remaining villages, due day 44–47; Azra personal visits authorized",
+      "corruption": "ongoing",
+      "tax_recovery": "ongoing",
+      "moonveil": "stockpile; sales suspended",
+      "military": "arrears and gifts paid",
+      "imperial_delegation": "Cassian requests departure day 38"
+    },
+    "achievements": [
+      "Restorer of Brackenford",
+      "Pioneer of Magical Agriculture",
+      "Founder of Royal Magical Agricultural Industry",
+      "Architect of Agricultural Prosperity",
+      "Sovereign Diplomacy",
+      "Breaker of the Debt Chains",
+      "Honour of the Crown",
+      "Financial Independence"
+    ]
   }
 }
