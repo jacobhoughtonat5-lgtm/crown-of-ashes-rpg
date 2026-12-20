@@ -4,32 +4,32 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 672,
+    "day": 676,
     "year": 848,
     "month": "Mistveil",
     "month_name": "Mistveil",
-    "day_of_month": 12,
+    "day_of_month": 16,
     "season": "Autumn",
-    "time": "17:30",
+    "time": "09:45",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 966810
+    "elapsed_minutes": 972105
   },
-  "completed_turn": 224,
-  "next_turn": 225,
+  "completed_turn": 232,
+  "next_turn": 233,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 232,
-  "last_verified_github_turn": 224,
-  "sync_status": "Consolidated checkpoint through224; supporting individual records and manifest not reconciled.",
+  "next_autosave_turn": 240,
+  "last_verified_github_turn": 232,
+  "sync_status": "Consolidated checkpoint current; supporting files and manifest pending reconciliation",
   "player_id": "azra_franks",
-  "location": "Briarstead, Western Green Marches",
-  "current_scene": "Day67217:30 all agricultural restoration complete, communal feast invitation open, classes resume676",
+  "location": "Blackstone Keep — Military Command Chamber",
+  "current_scene": "Garran asks when to begin proposed rejuvenation and Warseer Eyes implantation; no procedure authorised. Academy classes resume today.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 25316,
     "territory_km2": 2710,
-    "treasury_gold": 815668.18,
+    "treasury_gold": 815248.18,
     "national_debt_gold": 0,
-    "standing_military": 500,
+    "standing_military": 1000,
     "settlements": 26,
     "food_reserve_days": 172,
     "economic_strength": 96,
@@ -39,11 +39,11 @@
     "political_stability": 99,
     "food_security": 99,
     "international_influence": 42,
-    "committed_gold": 434200,
-    "uncommitted_gold": 381468.18,
-    "day": 672,
+    "committed_gold": 469450,
+    "uncommitted_gold": 345798.18,
+    "day": 676,
     "debt_gold": 0,
-    "military": 500,
+    "military": 1000,
     "monthly_revenue": 10486,
     "monthly_expenditure": 2758,
     "monthly_surplus": 7728,
@@ -70,9 +70,9 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day656 report plus treaty incorporation and recorded research/restoration costs; ordinary flows and food reserves pending updated report.",
+    "report_note": "Ordinary flows and food reserves pending reconciliation; final800 previous military commitment retained.",
     "construction_remaining": 386000,
-    "military_remaining": 800,
+    "military_remaining": 36050,
     "immigration": {
       "applications": 1964,
       "settled": 632,
@@ -80,13 +80,13 @@
       "rejected_or_withdrawn": 320
     },
     "projects": {
-      "capital": 27,
-      "water": 39,
-      "hospital": 54,
-      "military_academy": 44,
-      "fortifications": 22,
-      "industry": 31,
-      "keep": 35
+      "capital": 32,
+      "water": 46,
+      "hospital": 64,
+      "military_academy": 53,
+      "fortifications": 28,
+      "industry": 38,
+      "keep": 43
     },
     "keep": {
       "exterior": 43,
@@ -99,8 +99,7 @@
     },
     "recruits": {
       "accepted": 500,
-      "completing": 438,
-      "undergoing": 62
+      "graduated": 500
     },
     "agricultural_land_ha": 35960,
     "restored_agricultural_land_ha": 35960,
@@ -1270,6 +1269,46 @@
         "turn": 224,
         "day": 672,
         "action": "Seven days Western Green Marches restoration Day665–672, Greenhaven2800ha Willowbrook2500 Oakridge950 Meadowford2100 Westmere1650 Fernwick1650 Briarstead750 total12400ha. Restored all fields, existing wells drainage water purification, existing roads bridges buildings, farmer education sustainable forestry. New major roads schools defensive projects remain. Fertility96 drainage94 knowledge94 potential95 existing infrastructure76 water97 loyalty99 stability95. Projected annual51600t vs17400, wheat11200 barley6800 oats3600 roots19400 legumes3200 fodder6500 other900. National restored35960ha 24 villages, projected144900t annual including original79700 northern13600 western51600. Costs4800: agriculture3200 roads850 from commitments, water450 forestry300 free. Treasury815668.18 commitments434200 free381468.18. No immediate harvest. Day67217:30 Briarstead communal feast invitation open. Achievements Sovereign of Fertile Lands, People's King. Classes676, gathering690 invitation open."
+      },
+      {
+        "turn": 225,
+        "day": 672,
+        "action": "Teleported Briarstead to Blackstone Keep; Garran reports 1000 standing military, all 500 recruits graduated, composition 80 guard 500 infantry 250 archers 100 scouts 40 heavy cavalry 30 engineers. Upkeep4200/month; final800 commitment pending reconciliation. Proposed deployment not authorised."
+      },
+      {
+        "turn": 226,
+        "day": 672,
+        "action": "Discussed 500 expansion: 250 infantry,100 scouts,50 Ashwater Bow Company,100 Frostwood Rangers specialised northern light infantry; estimated35250G and2300/month,90–120 days."
+      },
+      {
+        "turn": 227,
+        "day": 672,
+        "action": "Authorised expansion commencing673 target1500, voluntary, Garran commands; Rangers permanent branch, provisional command5 three platoons30 each support5. Treasury815668.18 commitments469450 free346218.18."
+      },
+      {
+        "turn": 228,
+        "day": 676,
+        "action": "Future combat mage group and heavy armour vanguard concepts only. Day672–676 created Warseer Eyes on non-conscious SAHV-01, six abilities and hereditary architecture per magic/hereditary/warseer_eyes.json verified commit5ac7e2b096332a9ee1d61d22f963a4001106d1cc. Cost420G no rare samples. Cellular inheritance models successful, living generations untested. No self enhancement. Projects capital32 water46 hospital64 academy53 forts28 industry38 keep43."
+      },
+      {
+        "turn": 229,
+        "day": 676,
+        "action": "Garran age48, unmarried never married no children, approximately30 years service, receptive to marriage, no hereditary title."
+      },
+      {
+        "turn": 230,
+        "day": 676,
+        "action": "Discussed noble title and hereditary gift; Garran honoured and interested in heirs, reproductive health untested."
+      },
+      {
+        "turn": 231,
+        "day": 676,
+        "action": "Garran accepted in principle eternal House Franks allegiance, hereditary oath upon adulthood, preservation of bloodline, confidentiality, royal authority and family legacy. No formal oath or title."
+      },
+      {
+        "turn": 232,
+        "day": 676,
+        "action": "Explained all Warseer Eyes abilities and proposed biological rejuvenation to Garran. He willingly accepts both subject to safety assessment. Potential biological age28 chronological48 and lifespan extension20 years, not yet researched or performed. Magical aptitude assessment pending. No implantation or ennoblement."
       }
     ],
     "plantation": {
@@ -1472,7 +1511,13 @@
       "artificial_mana_organ_engineering": "Master — Theory",
       "comparative_racial_physiology": "Master",
       "soul_magic": "Expert",
-      "soul_body_synchronisation": "Expert"
+      "soul_body_synchronisation": "Expert",
+      "Ocular Biological Engineering": "Grandmaster",
+      "Hereditary Magical Integration": "Grandmaster",
+      "Artificial Ocular Magic": "Grandmaster",
+      "Ocular Mana Architecture": "Grandmaster",
+      "Ocular Neurological Engineering": "Master",
+      "Hereditary Bloodline Engineering": "Master"
     },
     "grain_offers": [
       {
@@ -1710,7 +1755,10 @@
         "committed_gold": 434200,
         "uncommitted_gold": 381468.18,
         "ordinary_flows_pending": true
-      }
+      },
+      "treasury_gold": 815248.18,
+      "committed_gold": 469450,
+      "uncommitted_gold": 345798.18
     },
     "accord": {
       "name": "Varkessian–Dravenhold Defensive Accord",
@@ -1845,7 +1893,9 @@
       "The Northern Harvest",
       "The King Who Keeps His Word",
       "Sovereign of the Fertile Lands",
-      "The People's King"
+      "The People's King",
+      "Creator of Magical Eyes",
+      "Architect of Bloodlines"
     ],
     "agriculture": {
       "villages": [
@@ -4369,6 +4419,58 @@
         "restored_ha": 35960,
         "annual_projected_tonnes": 144900
       }
+    },
+    "day676_warseer": {
+      "record": "magic/hereditary/warseer_eyes.json",
+      "recipient": "SAHV-01",
+      "cost": 420,
+      "proficiencies": {
+        "Ocular Biological Engineering": "Grandmaster",
+        "Hereditary Magical Integration": "Grandmaster",
+        "Artificial Ocular Magic": "Grandmaster",
+        "Ocular Mana Architecture": "Grandmaster",
+        "Ocular Neurological Engineering": "Master",
+        "Hereditary Bloodline Engineering": "Master"
+      },
+      "garran": {
+        "age": 48,
+        "married": false,
+        "children": 0,
+        "consent": "conditional on safety",
+        "allegiance": "accepted in principle",
+        "rejuvenation": "proposed only",
+        "implantation": false,
+        "noble_title": false
+      }
+    },
+    "day676_military": {
+      "standing": 1000,
+      "target": 1500,
+      "composition": {
+        "guard": 80,
+        "infantry": 500,
+        "archers": 250,
+        "scouts": 100,
+        "cavalry": 40,
+        "engineers": 30
+      },
+      "additional": {
+        "infantry": 250,
+        "scouts": 100,
+        "archers": 50,
+        "frostwood_rangers": 100
+      },
+      "cost": 35250,
+      "additional_upkeep": 2300,
+      "start_day": 673,
+      "completion_days": [
+        763,
+        793
+      ],
+      "future_concepts": [
+        "Combat mage group",
+        "Heavy armour vanguard"
+      ]
     }
   }
 }
