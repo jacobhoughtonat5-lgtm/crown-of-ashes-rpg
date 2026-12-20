@@ -10,19 +10,19 @@
     "month_name": "Seedrise",
     "day_of_month": 11,
     "season": "Spring",
-    "time": "12:15",
+    "time": "17:27",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 705855
+    "elapsed_minutes": 706167
   },
-  "completed_turn": 112,
-  "next_turn": 113,
+  "completed_turn": 120,
+  "next_turn": 121,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 120,
-  "last_verified_github_turn": 112,
+  "next_autosave_turn": 128,
+  "last_verified_github_turn": 120,
   "sync_status": "consolidated_checkpoint_supporting_files_pending",
   "player_id": "azra_franks",
   "location": "Imperial Grand Arcane Academy, Varkenthall",
-  "current_scene": "Day491 12:15 Scholars Terrace lunch with Anastasia, proposed joint research awaiting agreement.",
+  "current_scene": "Day491 17:27 Eastern Training Courtyard with Victoria, Evelyne and Celestine after spar and instruction; group training proposed, awaiting player response.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 18842,
@@ -646,6 +646,46 @@
         "turn": 112,
         "day": 491,
         "action": "Completed optional moving trajectories and centralised field exercises alongside Anastasia; accepted lunch invitation, Scholars Terrace; proposed spatially isolated gravitational field research Day49215:00 awaiting agreement."
+      },
+      {
+        "turn": 113,
+        "day": 491,
+        "action": "Told Anastasia Spatial Magic Expert (actual GM concealed); accepted private educational research Day492 15–17, chamber reservation pending. Anastasia friendliness97 respect95 curiosity100 trust57."
+      },
+      {
+        "turn": 114,
+        "day": 491,
+        "action": "Explained magic as escape from rural work; finished lunch; attended Advanced Spatial Theory with Elowen Starweave, elf112, Master Spatial and Dimensional Theory, Expert Spatial Runecraft and Mana Manipulation. Learned imperial spatial notation; identified third deliberate error privately. Anastasia friendliness98 trust60."
+      },
+      {
+        "turn": 115,
+        "day": 491,
+        "action": "Pretended educated guess correctly identifying coordinate transition synchronisation; Darius dismissive and professor corrected his incomplete explanation. Finished lecture14:30, Advanced Imperial Spatial Notation familiarity. Lysandra introduced herself."
+      },
+      {
+        "turn": 116,
+        "day": 491,
+        "action": "Told Lysandra wandering mage cover story; quietly suggested additional formation issues; Starweave overheard. Four inefficiencies recognised privately: redundant mana circulation, asymmetric boundary reinforcement, inefficient coordinate recalculation, unisolated stabilisation pathways."
+      },
+      {
+        "turn": 117,
+        "day": 491,
+        "action": "Feigning uncertainty, suggested unisolated stabilisation pathways; professor verified vulnerability and recorded observation. Invited to optional Day49514:00 advanced dimensional stability seminar, not accepted. Actual mastery concealed."
+      },
+      {
+        "turn": 118,
+        "day": 491,
+        "action": "Complimented Starweave's teaching and elven elegance; professor amused, maintained professional boundaries. Lysandra invited Edric to library."
+      },
+      {
+        "turn": 119,
+        "day": 491,
+        "action": "Studied with Lysandra15–16, spatial storage efficiency, dimensional anchoring, mana pathways, enchanted object stability and notation. No new spells; departed and arrived Eastern Training Courtyard16:25. Victoria, Evelyne, Celestine present."
+      },
+      {
+        "turn": 120,
+        "day": 491,
+        "action": "Sparred Victoria with wooden swords, no magic/reinforcement, displayed Expert only, won5–1, no injuries. Instructed her16:45–17:25 with consensual physical stance and arm corrections. Counterattacking and distance management advanced; other skills improved within ranks. All three know displayed Expert swordsmanship. Group instruction proposed, not accepted."
       }
     ],
     "plantation": {
@@ -754,7 +794,8 @@
       "gravitational_interference_theory": "Adept",
       "dynamic_gravitational_control": "Advanced practical",
       "centralised_gravitational_field_architecture": "Advanced practical, Expert theory",
-      "gravitational_interference_management": "Advanced practical"
+      "gravitational_interference_management": "Advanced practical",
+      "imperial_spatial_notation": "Advanced familiarity"
     },
     "grain_offers": [
       {
@@ -1994,10 +2035,11 @@
           "height_cm": 173,
           "appearance": "Long straight platinum-blonde hair, deep violet eyes, elegant composed",
           "relationship": {
-            "friendliness": 94,
-            "respect": 91,
+            "friendliness": 98,
+            "respect": 95,
             "curiosity": 100,
-            "trust": 51
+            "trust": 60,
+            "personal_interest": "increasing"
           },
           "proficiencies": {
             "gravity": "Expert",
@@ -2017,9 +2059,12 @@
             "Stated primary interests Spatial and Gravity Magic and Biological Engineering; discussed research connections, Evelyne offered introduction to Professor Ashbourne; orientation approaches.",
             "Expressed hereditary research interest to Evelyne and Ashbourne; attended applied gravity lecture; Darius condescending, Anastasia defended offer of assistance.",
             "Observed Anastasia's centralised field technique, completed three independent 1kg sphere suspension for60 seconds; no interference; Darius reprimanded for unstable sphere.",
-            "Completed optional moving trajectories and centralised field exercises alongside Anastasia; accepted lunch invitation, Scholars Terrace; proposed spatially isolated gravitational field research Day49215:00 awaiting agreement."
+            "Completed optional moving trajectories and centralised field exercises alongside Anastasia; accepted lunch invitation, Scholars Terrace; proposed spatially isolated gravitational field research Day49215:00 awaiting agreement.",
+            "Told Anastasia Spatial Magic Expert (actual GM concealed); accepted private educational research Day492 15–17, chamber reservation pending. Anastasia friendliness97 respect95 curiosity100 trust57.",
+            "Explained magic as escape from rural work; finished lunch; attended Advanced Spatial Theory with Elowen Starweave, elf112, Master Spatial and Dimensional Theory, Expert Spatial Runecraft and Mana Manipulation. Learned imperial spatial notation; identified third deliberate error privately. Anastasia friendliness98 trust60."
           ],
-          "knows_identity": false
+          "knows_identity": false,
+          "perceived_player_spatial": "Expert self-reported"
         },
         {
           "name": "Victoria von Varkess",
@@ -2038,7 +2083,8 @@
             "respect": 74,
             "curiosity": 100,
             "trust": 48,
-            "attraction": 96
+            "attraction": 96,
+            "development": "Increased trust, admiration and personal closeness; numerical changes not assigned"
           },
           "memories": [
             "Greeted Victoria with charm and courtly etiquette; she invited Edric to join lunch and asked about manners.",
@@ -2047,15 +2093,18 @@
             "Complimented imperial family's beauty and expressed interest in observing Anastasia's magic; Victoria introduced Anastasia.",
             "Said Spatial Magic seemed cool to learn and use; Anastasia offered mutual instruction.",
             "Accepted informal academic collaboration with Anastasia; no fixed schedule; she offered personal gravity research journals.",
-            "Stated primary interests Spatial and Gravity Magic and Biological Engineering; discussed research connections, Evelyne offered introduction to Professor Ashbourne; orientation approaches."
+            "Stated primary interests Spatial and Gravity Magic and Biological Engineering; discussed research connections, Evelyne offered introduction to Professor Ashbourne; orientation approaches.",
+            "Sparred Victoria with wooden swords, no magic/reinforcement, displayed Expert only, won5–1, no injuries. Instructed her16:45–17:25 with consensual physical stance and arm corrections. Counterattacking and distance management advanced; other skills improved within ranks. All three know displayed Expert swordsmanship. Group instruction proposed, not accepted."
           ],
           "swordsmanship": {
-            "one_handed": "Advanced",
-            "footwork": "Advanced",
-            "parrying": "Advanced",
-            "offense": "Adept",
+            "one_handed": "Advanced improved",
+            "footwork": "Advanced improved",
+            "parrying": "Advanced improved",
+            "offense": "Adept improved",
             "reinforcement": "Adept",
-            "sparring": "Advanced"
+            "sparring": "Advanced",
+            "counterattacking": "Advanced",
+            "distance_management": "Advanced"
           }
         }
       ],
@@ -2144,21 +2193,28 @@
           "day": 492,
           "time": "15:00",
           "location": "Elite Division research chambers",
-          "status": "awaiting agreement"
+          "status": "accepted; chamber reservation pending",
+          "end_time": "17:00",
+          "ownership": "jointly developed findings only"
         }
       },
       "proposed_spar": {
+        "status": "completed",
         "day": 491,
         "time": "16:30",
-        "location": "Eastern Training Courtyard",
-        "participants": [
-          "Victoria",
+        "score": {
+          "edric": 5,
+          "victoria": 1
+        },
+        "magic": false,
+        "injuries": false,
+        "displayed_player_skill": "Expert",
+        "instruction": "16:45–17:25",
+        "group_instruction": "proposed not accepted",
+        "witnesses": [
           "Evelyne",
-          "Celestine",
-          "Edric"
-        ],
-        "equipment": "wooden practice swords and safety enchantments",
-        "status": "unconfirmed"
+          "Celestine"
+        ]
       },
       "relevant_faculty": [
         {
@@ -2262,14 +2318,86 @@
           "status": "complete",
           "assignment": "three independent 1kg spheres 60 seconds no interference",
           "optional": "moving trajectories and centralised architecture complete"
+        },
+        "spatial": {
+          "status": "complete",
+          "time": "13:00–14:30",
+          "instructor": "Elowen Starweave",
+          "notation": "Advanced familiarity",
+          "additional_discussion": "unisolated stabilisation pathways only"
         }
       },
       "darius_blackthorne": {
         "disposition": "mild hostility and competitive resentment",
         "memories": [
-          "Observed Edric with Anastasia in gravity class; criticised assistance; Anastasia rebuked him; Valcrest told him to stabilise third sphere; saw pair depart together"
+          "Observed Edric with Anastasia in gravity class; criticised assistance; Anastasia rebuked him; Valcrest told him to stabilise third sphere; saw pair depart together",
+          "Pretended educated guess correctly identifying coordinate transition synchronisation; Darius dismissive and professor corrected his incomplete explanation. Finished lecture14:30, Advanced Imperial Spatial Notation familiarity. Lysandra introduced herself."
         ],
         "formal_rivalry": false
+      },
+      "lysandra_valemont": {
+        "age": 17,
+        "race": "Human",
+        "house": "Valemont",
+        "rank": 2,
+        "score": 948,
+        "appearance": "Long dark-brown hair, amber eyes, elegant features",
+        "personality": "Ambitious analytical composed intellectually competitive",
+        "proficiencies": {
+          "magical_theory": "Expert",
+          "spatial": "Advanced",
+          "enchantment": "Expert",
+          "mana_manipulation": "Expert",
+          "spatial_runecraft": "Advanced",
+          "barrier": "Advanced",
+          "dimensional_theory": "Advanced",
+          "concurrent": "Advanced"
+        },
+        "relationship": {
+          "friendliness": 87,
+          "respect": 91,
+          "curiosity": 100,
+          "trust": 43
+        },
+        "memories": [
+          "Pretended educated guess correctly identifying coordinate transition synchronisation; Darius dismissive and professor corrected his incomplete explanation. Finished lecture14:30, Advanced Imperial Spatial Notation familiarity. Lysandra introduced herself.",
+          "Told Lysandra wandering mage cover story; quietly suggested additional formation issues; Starweave overheard. Four inefficiencies recognised privately: redundant mana circulation, asymmetric boundary reinforcement, inefficient coordinate recalculation, unisolated stabilisation pathways.",
+          "Feigning uncertainty, suggested unisolated stabilisation pathways; professor verified vulnerability and recorded observation. Invited to optional Day49514:00 advanced dimensional stability seminar, not accepted. Actual mastery concealed.",
+          "Complimented Starweave's teaching and elven elegance; professor amused, maintained professional boundaries. Lysandra invited Edric to library.",
+          "Studied with Lysandra15–16, spatial storage efficiency, dimensional anchoring, mana pathways, enchanted object stability and notation. No new spells; departed and arrived Eastern Training Courtyard16:25. Victoria, Evelyne, Celestine present."
+        ],
+        "knows_identity": false
+      },
+      "elowen_starweave": {
+        "age": 112,
+        "race": "Elf",
+        "proficiencies": {
+          "spatial": "Master",
+          "dimensional_theory": "Master",
+          "spatial_runecraft": "Expert",
+          "mana_manipulation": "Expert"
+        },
+        "relationship": {
+          "friendliness": 60,
+          "respect": 79,
+          "curiosity": 94
+        },
+        "memories": [
+          "Pretended educated guess correctly identifying coordinate transition synchronisation; Darius dismissive and professor corrected his incomplete explanation. Finished lecture14:30, Advanced Imperial Spatial Notation familiarity. Lysandra introduced herself.",
+          "Told Lysandra wandering mage cover story; quietly suggested additional formation issues; Starweave overheard. Four inefficiencies recognised privately: redundant mana circulation, asymmetric boundary reinforcement, inefficient coordinate recalculation, unisolated stabilisation pathways.",
+          "Feigning uncertainty, suggested unisolated stabilisation pathways; professor verified vulnerability and recorded observation. Invited to optional Day49514:00 advanced dimensional stability seminar, not accepted. Actual mastery concealed.",
+          "Complimented Starweave's teaching and elven elegance; professor amused, maintained professional boundaries. Lysandra invited Edric to library."
+        ],
+        "seminar": {
+          "day": 495,
+          "time": "14:00",
+          "subject": "Advanced dimensional stability",
+          "status": "invited not accepted"
+        }
+      },
+      "valerius_training_update": {
+        "evelyne": "Adept one-handed, Advanced magical swordsmanship, Adept footwork, Advanced reinforcement; witnessed Expert display and increased respect",
+        "celestine": "Intermediate one-handed, Adept footwork, Intermediate parrying and sparring; witnessed Expert display and increased admiration"
       }
     },
     "commercial_audience": {
