@@ -10,19 +10,19 @@
     "month_name": "Rainmere",
     "day_of_month": 21,
     "season": "Spring",
-    "time": "07:00",
+    "time": "21:05",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 676740
+    "elapsed_minutes": 677585
   },
-  "completed_turn": 56,
-  "next_turn": 57,
+  "completed_turn": 64,
+  "next_turn": 65,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 64,
-  "last_verified_github_turn": 56,
+  "next_autosave_turn": 72,
+  "last_verified_github_turn": 64,
   "sync_status": "consolidated_checkpoint_supporting_files_pending",
   "player_id": "azra_franks",
   "location": "blackstone_keep",
-  "current_scene": "Day 471 07:00 private guest suite Valerius Residence, rested; breakfast 08:00, confirmed magic practice 09:00, proposed spar Lucien 14:00 not accepted.",
+  "current_scene": "Day471 21:05 private study with Cassian and Seraphina; intended library study Day472–479, no time skip authorized.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 18842,
@@ -44,9 +44,8 @@
   },
   "active_events": [
     "imperial_education_application_pending",
-    "joint_magical_training_day471",
-    "lucien_spar_invitation_pending",
     "imperial_library_access_active",
+    "library_study_intended_not_started",
     "direwolves",
     "eastern_ruins",
     "criminal_judicial_proceedings"
@@ -367,6 +366,46 @@
         "turn": 56,
         "day": 471,
         "action": "Accept restricted Imperial Royal Library access, particularly Spatial and Gravity; private friendly conversation with Seraphina, compliment youthful appearance; sleep 22:00 to 07:00."
+      },
+      {
+        "turn": 57,
+        "day": 471,
+        "action": "07:00–08:00 shirtless weighted run 40kg 18km witnessed by siblings"
+      },
+      {
+        "turn": 58,
+        "day": 471,
+        "action": "Explained conditioning, washed and breakfast with family"
+      },
+      {
+        "turn": 59,
+        "day": 471,
+        "action": "09:00–10:35 magical lessons with sisters, convincingly demonstrated Adept lightning and barrier, basic concurrent casting"
+      },
+      {
+        "turn": 60,
+        "day": 471,
+        "action": "14:00–14:50 wooden sword spar Lucien, deliberately talented Adept, lost 5–9, no injuries"
+      },
+      {
+        "turn": 61,
+        "day": 471,
+        "action": "15:00–16:30 watched sisters train; 16:30–19:00 private library casual reading, preliminary spatial/gravity theory, history, biology, engineering, commerce, crystallography"
+      },
+      {
+        "turn": 62,
+        "day": 471,
+        "action": "Dinner; received authenticated Imperial Royal Library credentials under Edric alias, open 06:00–23:00"
+      },
+      {
+        "turn": 63,
+        "day": 471,
+        "action": "Declared spatial, gravity, biological engineering interests; private study conversation Cassian amused by children's lessons"
+      },
+      {
+        "turn": 64,
+        "day": 471,
+        "action": "Disclosed multiple Grandmaster magical and weapon/unarmed disciplines to Cassian and Seraphina; enjoyed lessons; intends library study until exams, private chamber arranged; no time skip"
       }
     ],
     "plantation": {
@@ -856,7 +895,7 @@
       "eyes": "pure white, normal visual function",
       "face": "extremely handsome",
       "age": 16,
-      "rest_status": "fully rested, uninjured, mana full; absolute capacity unmeasured"
+      "rest_status": "health stamina and mana full, no injuries"
     },
     "military": {
       "units": {
@@ -1308,19 +1347,19 @@
       "events": [
         {
           "day": 471,
-          "time": "08:00",
-          "event": "household breakfast"
+          "event": "magic practice and Lucien spar completed"
         },
         {
-          "day": 471,
-          "time": "09:00",
-          "event": "confirmed joint magical practice Evelyne and Celestine"
+          "day": 472,
+          "event": "intended library study, not commenced"
         },
         {
-          "day": 471,
-          "time": "14:00",
-          "event": "proposed Lucien spar",
-          "status": "not accepted"
+          "day": 475,
+          "event": "application deadline"
+        },
+        {
+          "day": 480,
+          "event": "entrance examinations begin"
         }
       ],
       "library_access": {
@@ -1341,7 +1380,51 @@
           "biological": 618,
           "advanced_theory": 1460,
           "dimensional": 127
-        }
+        },
+        "credentials_received": true,
+        "credential_name": "Imperial Royal Library Research Credentials",
+        "location": "Imperial Crown District",
+        "hours": "06:00–23:00",
+        "private_chamber": "arranged",
+        "intended_study_days": [
+          472,
+          473,
+          474,
+          475,
+          476,
+          477,
+          478,
+          479
+        ],
+        "study_started": false,
+        "interests": [
+          "Spatial Magic",
+          "Gravity Magic",
+          "Biological Engineering"
+        ]
+      },
+      "public_perceived_proficiency": {
+        "lightning": "Adept",
+        "barrier": "Adept",
+        "concurrent": "Basic",
+        "swordsmanship": "Talented Adept"
+      },
+      "casual_reading": {
+        "day": 471,
+        "location": "Valerius private library",
+        "subjects": [
+          "imperial history",
+          "aristocracy",
+          "spatial theory",
+          "gravity theory",
+          "magical creatures",
+          "magical biology",
+          "fortification",
+          "ancient civilisations",
+          "crystallography",
+          "commerce"
+        ],
+        "new_masteries": []
       }
     },
     "commercial_audience": {
@@ -1366,19 +1449,20 @@
       "cassian": {
         "age": 52,
         "relationship": {
-          "friendliness": 96,
-          "trust": 93,
-          "respect": 97,
+          "friendliness": 100,
+          "trust": 97,
+          "respect": 100,
           "friendship": 85,
-          "diplomatic_confidence": 95,
-          "curiosity": 85
+          "diplomatic_confidence": 98,
+          "curiosity": 98
         },
         "knows_identity": true,
         "memories": [
           "six-day journey developed personal friendship",
           "Azra respectfully observed daughters training",
           "Azra deliberately understates magical capabilities and claims eccentric mage instruction",
-          "shared family teasing about Evelyne library habits"
+          "shared family teasing about Evelyne library habits",
+          "Witnessed convincing Adept magic and sword disguise; amused by children teaching Azra; knows multiple Grandmaster magical and martial disciplines, appreciates genuine enjoyment of lessons; intends library study."
         ]
       },
       "isabelle": {
@@ -1393,17 +1477,18 @@
         "hair": "long chestnut brown",
         "eyes": "emerald green",
         "relationship": {
-          "friendliness": 69,
-          "respect": 51,
-          "curiosity": 72,
-          "trust": 42
+          "friendliness": 74,
+          "respect": 57,
+          "curiosity": 76,
+          "trust": 46
         },
         "memories": [
           "Edric refined charming guest, Cassian friend",
           "claims independent mage and Royal Guard instruction",
           "praises sovereign's agricultural reforms",
           "natural white hair and eyes",
-          "interested in biological engineering for livestock"
+          "interested in biological engineering for livestock",
+          "Knows Edric's weighted running, martial and magical promise, biological engineering interests."
         ]
       },
       "lucien": {
@@ -1422,15 +1507,16 @@
         "swordsmanship": "Expert",
         "magical_swordsmanship": "Advanced",
         "relationship": {
-          "friendliness": 54,
-          "respect": 48,
-          "curiosity": 74,
-          "trust": 32
+          "friendliness": 78,
+          "respect": 89,
+          "curiosity": 98,
+          "trust": 52
         },
         "memories": [
           "Edric claims Royal Guard instruction",
           "proposed friendly spar Day471 14:00 not accepted",
-          "respects Dravenhold reforms"
+          "respects Dravenhold reforms",
+          "Witnessed 40kg 18km run; won wooden longsword spar 9–5 against apparent talented Adept Edric with excellent foundations; offered future training and introductions."
         ]
       },
       "evelyne": {
@@ -1449,10 +1535,10 @@
           "mana_control": "Expert"
         },
         "relationship": {
-          "friendliness": 80,
-          "respect": 63,
-          "curiosity": 96,
-          "trust": 51
+          "friendliness": 95,
+          "respect": 89,
+          "curiosity": 100,
+          "trust": 68
         },
         "knows_identity": false,
         "memories": [
@@ -1464,7 +1550,8 @@
           "Edric compliments health and beauty, playful library teasing",
           "claims Royal Guard swordsmanship training",
           "praises sovereign and natural white pigmentation",
-          "interested in biological engineering; offered professor introduction"
+          "interested in biological engineering; offered professor introduction",
+          "Witnessed exceptional conditioning; taught apparent Adept lightning, believes quick learner; watched spar, enjoyed afternoon company; knows spatial gravity biological engineering ambitions."
         ]
       },
       "celestine": {
@@ -1483,10 +1570,10 @@
           "mana_control": "Advanced"
         },
         "relationship": {
-          "friendliness": 96,
-          "respect": 58,
-          "curiosity": 97,
-          "trust": 62
+          "friendliness": 100,
+          "respect": 85,
+          "curiosity": 100,
+          "trust": 80
         },
         "knows_identity": false,
         "memories": [
@@ -1497,7 +1584,8 @@
           "laughed at library hunch joke and toured estate together",
           "Enjoyed dinner jokes and Edric's company",
           "Edric claims Royal Guard training, praises sovereign, natural white pigmentation",
-          "interested in healthier livestock"
+          "interested in healthier livestock",
+          "Witnessed conditioning; taught apparent Adept barriers, proud of progress; enjoyed afternoon company; proposed daily practice, not accepted."
         ]
       },
       "seraphina": {
@@ -1507,11 +1595,11 @@
         "title": "Grand Chancellor",
         "knows_identity": true,
         "relationship": {
-          "friendliness": 73,
-          "respect": 97,
+          "friendliness": 86,
+          "respect": 100,
           "curiosity": 100,
-          "trust": 61,
-          "diplomatic_confidence": 96
+          "trust": 75,
+          "diplomatic_confidence": 98
         },
         "memories": [
           "Edric unusually refined for commoner cover",
@@ -1519,9 +1607,10 @@
           "Azra approved sovereign protection agreement",
           "Azra disclosed killing eleven ogres, chieftain killed by ten simultaneous lightning spells with negligible exhaustion",
           "Azra interested in Spatial and Gravity Magic; authorised library access",
-          "friendly private conversation about administration and noble houses; amused by youthful appearance compliment"
+          "friendly private conversation about administration and noble houses; amused by youthful appearance compliment",
+          "Witnessed convincing magical disguise; delivered library credentials; knows multiple Grandmaster magical and martial disciplines, not full repertoire or mana; arranged private research chamber."
         ],
-        "known_magic": "potential Grandmaster Lightning and Concurrent Spellcasting; full repertoire and mana unknown"
+        "known_magic": "Disclosed Grandmaster multiple magical disciplines and combat across weapons and unarmed; exact repertoire and mana unknown."
       }
     }
   }
