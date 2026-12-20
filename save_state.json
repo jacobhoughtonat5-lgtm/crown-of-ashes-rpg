@@ -4,26 +4,26 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 677,
+    "day": 690,
     "year": 848,
     "month": "Mistveil",
     "month_name": "Mistveil",
     "day_of_month": 16,
     "season": "Autumn",
-    "time": "20:45",
+    "time": "09:55",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 974205,
-    "date": "17 Mistveil 848 CC"
+    "elapsed_minutes": 992275,
+    "date": "30 Mistveil 848 CC"
   },
-  "completed_turn": 248,
-  "next_turn": 249,
+  "completed_turn": 256,
+  "next_turn": 257,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 256,
-  "last_verified_github_turn": 248,
+  "next_autosave_turn": 264,
+  "last_verified_github_turn": 256,
   "sync_status": "Consolidated checkpoint current; supporting files and manifest pending reconciliation",
   "player_id": "azra_franks",
-  "location": "Western Scholars' Residence — Suite 307",
-  "current_scene": "Evening Day677 after Victoria excursion and Anastasia research and dinner; longevity manuscripts unread; Northern gathering Day690.",
+  "location": "Ancestral Flame Valley, Northern Frostwood",
+  "current_scene": "Invited to five Trial of Iron events; awaiting decision. Kingdom finances and construction since last report unreconciled.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 25316,
@@ -1390,6 +1390,46 @@
         "turn": 248,
         "day": 677,
         "action": "Spent afternoon13:40–17:30 researching with Anastasia, joint Dynamic Spatial–Gravitational Field Architecture test18 moving fields9x gravity0.6% interference, no rank changes. Evening dinner and gardens17:45–20:30, mutual companionship, Anastasia says missed conversations and requests more time. Trust100 from97, friendship/respect100, strong affection emerging romantic interest, no formal courtship. Achievement Beyond Intellectual Equals. Returned Suite30720:45."
+      },
+      {
+        "turn": 249,
+        "day": 677,
+        "action": "At Day67720:30 complimented Anastasia as kind and adorable, warned men are wolves and advised returning home. She teased whether he was a wolf or charming sheep."
+      },
+      {
+        "turn": 250,
+        "day": 678,
+        "action": "Whispered he was the most dangerous wolf in the city, departed to Suite307 and slept. Anastasia privately flustered and attraction strengthened; no courtship. Day67806:00 rested."
+      },
+      {
+        "turn": 251,
+        "day": 688,
+        "action": "Day678–688 studied ten longevity manuscripts 3644 pages and eight supplementary texts, 132h, no cost. Developed Sovereign Eternal Youth Architecture theoretical only, no subject modified. Aldric recommended component testing on artificial vessel."
+      },
+      {
+        "turn": 252,
+        "day": 689,
+        "action": "Day68909:00 collected Victoria's completed sword with her, Balthor confirmed seven enchantments operational, masterwork, 4756G imperial funding, pristine, tested Fire and Wind compatibility."
+      },
+      {
+        "turn": 253,
+        "day": 689,
+        "action": "Named sword Vespera — Blade of the Evening Star; Victoria accepted and Balthor engraved name complimentary."
+      },
+      {
+        "turn": 254,
+        "day": 689,
+        "action": "Day68910:30–12:00 sparred Victoria with wooden training sword against Vespera under protective wards, public Expert skill, scores5–1,5–2,5–1,5–2,5–2 total25–8, no injuries. Victoria counterattacking and weapon adaptability Expert Refined, Vespera familiarity Advanced."
+      },
+      {
+        "turn": 255,
+        "day": 690,
+        "action": "Told Victoria leaving for village event few days, lunch together and goodbye hug, returned residence. Day69007:00 spatial translocation secluded site near Ancestral Flame Valley, northern gathering warm reception, six traditional events scheduled."
+      },
+      {
+        "turn": 256,
+        "day": 690,
+        "action": "Enjoyed Ancestral Flame ceremony Day69008:00, elders Hrogar and Astrid lit hearth, Magnus expressed gratitude for protected traditions. Invited to Trial of Iron at09:50, five competitions no magical assistance, entry undecided. Current09:55."
       }
     ],
     "plantation": {
@@ -1980,7 +2020,8 @@
       "Founder of Noble Houses",
       "Rewarding a Lifetime of Loyalty",
       "Beyond the Crown",
-      "Beyond Intellectual Equals"
+      "Beyond Intellectual Equals",
+      "Architect of Eternal Youth"
     ],
     "agriculture": {
       "villages": [
@@ -4615,7 +4656,7 @@
       "northern_gathering_day": 690
     },
     "longevity_research": {
-      "access": "Granted, unread",
+      "access": "18 texts completed",
       "manuscripts": [
         [
           "The Continuity of Life",
@@ -4659,7 +4700,53 @@
         ]
       ],
       "goal": "Combined permanent age regression, longevity and regenerative maintenance, preserving identity",
-      "fee": 0
+      "fee": 0,
+      "hours": 132,
+      "supplementary": [
+        "Foundations of Cellular Renewal",
+        "The Hereditary Arcane Genome",
+        "Principles of Organ Regeneration",
+        "The Living Mana Network",
+        "Advanced Neurological Preservation",
+        "Comparative Racial Senescence",
+        "The Self-Sustaining Enchantment",
+        "Spiritual Continuity"
+      ],
+      "architecture": {
+        "name": "Sovereign Eternal Youth Architecture",
+        "status": "Grandmaster theoretical, practical pending",
+        "components": [
+          "Biological Age Regression",
+          "Sovereign Cellular Longevity",
+          "Eternal Regenerative Mana Circulation",
+          "Hereditary Longevity Engineering",
+          "Soul–Body Continuity"
+        ],
+        "projected_lifespan_years": {
+          "enhanced": "200–400",
+          "superior": "700–1000",
+          "sovereign": "Several thousand",
+          "perfected": "Indefinite theoretical maintenance, not invulnerability"
+        },
+        "no_modifications": true
+      },
+      "proficiencies": {
+        "grandmaster_theoretical": [
+          "Biological Age Regression",
+          "Cellular Rejuvenation",
+          "Cellular Longevity Engineering",
+          "Biological Age Regulation",
+          "Hereditary Longevity Engineering",
+          "Regenerative Mana Architecture",
+          "Neurological Preservation",
+          "Composite Biological Enhancement"
+        ],
+        "master": [
+          "Soul–Body Preservation (theoretical)",
+          "Soul–Body Synchronisation"
+        ],
+        "soul_magic": "Expert Refined"
+      }
     },
     "day677_academy": {
       "victoria": {
@@ -4670,7 +4757,14 @@
         "romantic_interest": "Growing",
         "courtship": false,
         "favour": "Unclaimed",
-        "identity_known": false
+        "identity_known": false,
+        "sparring_day689": {
+          "score": "25–8",
+          "counterattacking": "Expert Refined",
+          "weapon_adaptability": "Expert Refined",
+          "vespera_familiarity": "Advanced",
+          "injuries": 0
+        }
       },
       "anastasia": {
         "friendship": 100,
@@ -4679,7 +4773,8 @@
         "affection": "Strong",
         "romantic_interest": "Emerging",
         "courtship": false,
-        "identity_known": false
+        "identity_known": false,
+        "private_reaction": "Flustered by wolf remark, attraction strengthened, no formal courtship"
       },
       "joint_research": {
         "name": "Dynamic Spatial–Gravitational Field Architecture",
@@ -4716,9 +4811,103 @@
           687,
           691
         ],
-        "name": null
+        "name": "Vespera — Blade of the Evening Star",
+        "status": "Completed delivered Day689",
+        "quality": "Masterwork",
+        "condition": "Pristine",
+        "appearance": "Silver-white blade faint violet crystalline patterns, silver fittings dark-purple leather grip violet gemstone pommel black leather scabbard silver fittings imperial engravings",
+        "engraving": "Vespera — Blade of the Evening Star",
+        "all_enchantments_operational": true
       },
       "personal_expenditure_gold": 0
+    },
+    "day690_gathering": {
+      "location": "Ancestral Flame Valley",
+      "attendance_estimate": 1850,
+      "duration_days": 3,
+      "ancestral_flame": "Attended",
+      "events": [
+        [
+          "Ancestral Flame",
+          690,
+          "08:00"
+        ],
+        [
+          "Trial of Iron",
+          690,
+          "10:00"
+        ],
+        [
+          "Forging of Heritage",
+          690,
+          "14:00"
+        ],
+        [
+          "Great Northern Hunt",
+          691,
+          "06:00"
+        ],
+        [
+          "Winter Oath",
+          692,
+          "10:00"
+        ],
+        [
+          "Communion of the Wild",
+          692,
+          "16:00"
+        ]
+      ],
+      "trial_of_iron": {
+        "entry": "Undecided",
+        "magic_assistance": false,
+        "events": [
+          "Ancestral Stones 80–300kg expandable",
+          "Iron March two75kg weights200m",
+          "Giant's Throw 40kg",
+          "Northern Wrestling throws pins submission",
+          "Warrior's Trial wooden weapons five clean strikes single elimination"
+        ],
+        "competitors": [
+          [
+            "Bjorn Ironhand",
+            34,
+            208,
+            152,
+            "Strength"
+          ],
+          [
+            "Torvald Stonefist",
+            29,
+            201,
+            138,
+            "Wrestling"
+          ],
+          [
+            "Ragnar Frostborn",
+            32,
+            198,
+            119,
+            "Swordsmanship"
+          ],
+          [
+            "Freya Wolfheart",
+            26,
+            182,
+            88,
+            "Endurance"
+          ],
+          [
+            "Ulfric Bearson",
+            38,
+            211,
+            164,
+            "Strength and grappling; reigning overall champion three years"
+          ]
+        ]
+      },
+      "reception": "Warm",
+      "oath": false
     }
   }
 }
