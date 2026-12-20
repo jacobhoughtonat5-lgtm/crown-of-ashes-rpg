@@ -1,0 +1,56 @@
+{
+  "id": "warseer_eyes",
+  "name": "Warseer Eyes",
+  "creator": "Azra Franks",
+  "created_day": 676,
+  "classification": "Artificial Hereditary Ocular Magic",
+  "rank": "Grandmaster",
+  "type": "Permanent Biological Hereditary Enhancement",
+  "specialisation": [
+    "Combat Perception",
+    "Magical Analysis",
+    "Sensory Enhancement"
+  ],
+  "inheritance": "Specialised Noble Bloodline",
+  "activation": "Voluntary",
+  "appearance": [
+    "Deep crimson irises",
+    "Thin silver concentric rings surrounding crystalline black pupils",
+    "Black angular radial markings",
+    "Subtle crimson luminescence during activation",
+    "Natural appearance when inactive"
+  ],
+  "abilities": {
+    "Absolute Visual Clarity": "Enhanced acuity, depth, distance, low-light and microscopic detail within visual range",
+    "Accelerated Visual Perception": "Accelerated visual processing, rapid movement clarity, simultaneous tracking, visual reaction speed and coordination",
+    "Arcane Perception": "Direct mana and magical energy vision, internal and external circulation, affinities, active spells, reinforcement and invisible magical phenomena",
+    "Magical Structural Analysis": "Analyse spell formations, barriers, enchantments, illusions, instability and imperfections; enhanced comprehension",
+    "Predictive Perception": "Anticipate movements from physical and magical cues, patterns and spatial awareness; not foresight",
+    "Ocular Cognitive Enhancement": "Enhanced visual processing, memory, retention, concentration, awareness and sensory overload resistance"
+  },
+  "hereditary_architecture": [
+    "Permanent biological and hereditary integration",
+    "Stable transmission designed without genetic deterioration",
+    "Specialised ocular mana pathways",
+    "Voluntary activation and deactivation",
+    "Natural neurological compatibility",
+    "Progressive development through training",
+    "No inherent degeneration, blindness or reduced lifespan",
+    "Compatible with naturally inherited affinities",
+    "Inheriting descendants receive complete foundational architecture"
+  ],
+  "bloodline_aptitudes": [
+    "Swordsmanship",
+    "Combat magic",
+    "Magical research",
+    "Military service"
+  ],
+  "limitations": "No direct increase in mana capacity, physical strength or magical output.",
+  "first_recipient": "SAHV-01",
+  "recipient_consciousness": "Inactive",
+  "validation": "Controlled ocular responses and cultivated descendant-cell models successful; actual multigenerational inheritance not yet observed.",
+  "noble_house_founded": false,
+  "azra_implanted": false,
+  "confidentiality": "Confidential royal research",
+  "cost_gold": 420
+}
