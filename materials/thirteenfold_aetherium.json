@@ -1,0 +1,22 @@
+{
+  "name": "Thirteenfold Aetherium",
+  "creator": "Azra Franks",
+  "day": 198,
+  "base": "Aetherium",
+  "folds": 13,
+  "validated": true,
+  "density_g_cm3": 9.2,
+  "melting_c": 3840,
+  "mohs": 9.4,
+  "tensile_mpa": 7200,
+  "compressive_mpa": 12900,
+  "charged_tensile_mpa": 43200,
+  "charged_compressive_mpa": 77400,
+  "mage_reserves_per_kg": 240,
+  "amplification": [
+    5,
+    8
+  ],
+  "conductivity_relative_to_base": 1.8,
+  "properties": "All natural Aetherium properties preserved; improved crystalline uniformity, stability, mana distribution, enchantment compatibility and reduced leakage."
+}
