@@ -10,20 +10,20 @@
     "month_name": "Rainmere",
     "day_of_month": 20,
     "season": "Spring",
-    "time": "13:25",
+    "time": "19:05",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1194085,
+    "elapsed_minutes": 1194425,
     "date": "20 Rainmere 849 CC"
   },
-  "completed_turn": 344,
-  "next_turn": 345,
+  "completed_turn": 352,
+  "next_turn": 353,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 352,
-  "last_verified_github_turn": 344,
-  "sync_status": "Consolidated checkpoint saved through turn344; supporting individual records and manifest reconciliation pending.",
+  "next_autosave_turn": 360,
+  "last_verified_github_turn": 352,
+  "sync_status": "Consolidated checkpoint saved through turn352; supporting individual records and manifest reconciliation pending.",
   "player_id": "azra_franks",
-  "location": "Imperial Arcane Academy — Grand Banquet Hall",
-  "current_scene": "Aurelia asks Edric about future pursuits after graduation; awaiting reply.",
+  "location": "Imperial Arcane Academy — Grand Ballroom",
+  "current_scene": "19:05 opening imperial waltz; Aurelia extends hand and asks Edric to dance; awaiting response.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 25316,
@@ -1870,6 +1870,46 @@
         "turn": 344,
         "day": 830,
         "action": "Gracefully kissed Aurelia's hand and greeted charmingly; impressed by manners, asks future plans and notes no imperial service; awaiting reply."
+      },
+      {
+        "turn": 345,
+        "day": 830,
+        "action": "Told Aurelia uncertain plans, spending time with friends, travelling and perhaps Elarith. Aurelia offered recommendations, mentioned three diplomatic visits and aristocratic connections; asks about ambition."
+      },
+      {
+        "turn": 346,
+        "day": 830,
+        "action": "Said perhaps wants travel and see beautiful things. Aurelia praised striking white eyes and appearance, requested evening dance; no romance established."
+      },
+      {
+        "turn": 347,
+        "day": 830,
+        "action": "Accepted Aurelia evening dance, mentioned 22 spring ball dances. Aurelia permits informal first-name address; Anastasia and Victoria request evening dances."
+      },
+      {
+        "turn": 348,
+        "day": 830,
+        "action": "Offered Aurelia immediate banquet dance, danced imperial waltz with GM proficiency; she asks where and with whom he would travel."
+      },
+      {
+        "turn": 349,
+        "day": 830,
+        "action": "Said location irrelevant with someone special, complimented Empress's three beautiful daughters; Aurelia amused and flattered, asks whether special treatment."
+      },
+      {
+        "turn": 350,
+        "day": 830,
+        "action": "Confirmed special treatment and complimented Emperor's eldest beauty. Dance completed, evening reservation retained. Aurelia strong personal interest, romance unconfirmed."
+      },
+      {
+        "turn": 351,
+        "day": 830,
+        "action": "Danced with Victoria then Anastasia; both enjoyed dances and requested evening dances. Victoria holiday excursion still subject to father permission; Anastasia pleased about fellowship."
+      },
+      {
+        "turn": 352,
+        "day": 830,
+        "action": "Authorised advance from 14:10 to formal graduation ball. Afternoon reception concluded without incident. Attends in Black Imperial Evening Ensemble. At 19:05 Aurelia requests promised opening waltz; awaiting player response. No additional player dialogue or commitments."
       }
     ],
     "plantation": {
@@ -2161,7 +2201,13 @@
         "10:55–11:45 accepted remaining conditions, Northern Frostwood Incorporation Treaty and Northern Ancestral Rights Treaty ratified11:30. Full sovereignty, citizenship, lawful property and mining rights, subordinate local councils, twelve-month transitional taxation, agriculture roads schools protection voluntary recruitment mining forestry industrial modernisation. Clan rights as turn221. Budget31500: agriculture1400 roads210km10500 schools3500 admin1200 security6500 modernisation8400. National territory2710 population25316 settlements26 agriculture35960ha. Total commitments439650 treasury821868.18 free382218.18. Achievements Greater Kingdom, Unification Without Bloodshed, Sovereign of Northern Forests.",
         "Day662 lunch with eight delegates, travelled north with them, three days restoration all five villages using Verdant Earth Restoration Perfected GM. Frosthaven820ha Ironridge420 Pinewatch580 Winterbrook1260 Stonehaven520 total3600. Cost1400 from budget. Projected annual13600t vs4100, wheat1850 barley2100 oats1600 roots4800 legumes650 fodder2200 other400. Fertility94 drainage92 cultivation90 knowledge88 seed87 potential91 loyalty96 confidence97 stability86. Respect/trust Magnus100/98 Helga98/95 Erik97/94 Hrogar100/96 Astrid100/98. Treasury820468.18 commitments438250 free382218.18. Day66516:30 Stonehaven. Achievements Northern Harvest, King Who Keeps His Word.",
         "Seven days Western Green Marches restoration Day665–672, Greenhaven2800ha Willowbrook2500 Oakridge950 Meadowford2100 Westmere1650 Fernwick1650 Briarstead750 total12400ha. Restored all fields, existing wells drainage water purification, existing roads bridges buildings, farmer education sustainable forestry. New major roads schools defensive projects remain. Fertility96 drainage94 knowledge94 potential95 existing infrastructure76 water97 loyalty99 stability95. Projected annual51600t vs17400, wheat11200 barley6800 oats3600 roots19400 legumes3200 fodder6500 other900. National restored35960ha 24 villages, projected144900t annual including original79700 northern13600 western51600. Costs4800: agriculture3200 roads850 from commitments, water450 forestry300 free. Treasury815668.18 commitments434200 free381468.18. No immediate harvest. Day67217:30 Briarstead communal feast invitation open. Achievements Sovereign of Fertile Lands, People's King. Classes676, gathering690 invitation open."
-      ]
+      ],
+      "day830_graduation_ball": {
+        "aurelia": "Told Aurelia uncertain plans, spending time with friends, travelling and perhaps Elarith. Aurelia offered recommendations, mentioned three diplomatic visits and aristocratic connections; asks about ambition. Said perhaps wants travel and see beautiful things. Aurelia praised striking white eyes and appearance, requested evening dance; no romance established. Accepted Aurelia evening dance, mentioned 22 spring ball dances. Aurelia permits informal first-name address; Anastasia and Victoria request evening dances. Offered Aurelia immediate banquet dance, danced imperial waltz with GM proficiency; she asks where and with whom he would travel. Said location irrelevant with someone special, complimented Empress's three beautiful daughters; Aurelia amused and flattered, asks whether special treatment. Confirmed special treatment and complimented Emperor's eldest beauty. Dance completed, evening reservation retained. Aurelia strong personal interest, romance unconfirmed.",
+        "anastasia": "Enjoyed banquet dance, requested evening dance, pleased Edric remains fellow; identity unknown.",
+        "victoria": "Enjoyed banquet dance, requested evening dance, holiday excursion conditional on parental permission; identity unknown.",
+        "cassian_isabelle": "Witnessed courtly dancing and complimented training and proficiency; Cassian retains identity confidentiality."
+      }
     },
     "brackenford": {
       "population": 1330,
@@ -6453,7 +6499,8 @@
         "identity_undecided": true,
         "recommendations_offered": [
           "Aldric",
-          "Elowen"
+          "Elowen",
+          "Aurelia"
         ],
         "evermere_consultation_suggested": true
       },
@@ -6477,14 +6524,18 @@
         "personality": "Composed, diplomatic, perceptive, intelligent",
         "occupation": "Imperial diplomatic representative",
         "unmarried": true,
-        "friendship": 15,
-        "trust": 20,
-        "respect": 65,
-        "personal_impression": 85,
-        "curiosity": 90,
-        "romantic_interest": "Not established",
+        "friendship": 50,
+        "trust": 40,
+        "respect": 88,
+        "personal_impression": 100,
+        "curiosity": 100,
+        "romantic_interest": "Unconfirmed",
         "knows_identity": false,
-        "latest": "Impressed by courtly greeting; asks future plans"
+        "latest": "Approaches Edric at 19:05 graduation ball for promised dance; awaiting response",
+        "personal_interest": "Strong",
+        "informal_first_name": true,
+        "diplomatic_visits_elarith": 3,
+        "elarith_connections": "Several elven aristocrats including royal household; recommendations offered, no introductions arranged"
       },
       "banquet": {
         "guests": 680,
@@ -6492,9 +6543,28 @@
         "next_events": [
           "15:00 family and guest reception",
           "19:00 formal ball"
-        ]
+        ],
+        "completed": true,
+        "reception_completed": true
       },
-      "player_romantic_commitments": "None"
+      "player_romantic_commitments": "None",
+      "ball": {
+        "started": true,
+        "time": "19:05",
+        "location": "Imperial Arcane Academy — Grand Ballroom",
+        "attire": "Black Imperial Evening Ensemble",
+        "dance_reservations": {
+          "aurelia": "Confirmed; opening waltz invitation awaiting response",
+          "anastasia": "Requested",
+          "victoria": "Requested"
+        },
+        "banquet_dances": [
+          "Aurelia",
+          "Victoria",
+          "Anastasia"
+        ],
+        "public_reputation": "White Prince; growing aristocratic recognition"
+      }
     }
   }
 }
