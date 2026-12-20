@@ -4,26 +4,26 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 712,
-    "year": 848,
-    "month": "Darkwane",
-    "month_name": "Darkwane",
-    "day_of_month": 22,
+    "day": 773,
+    "year": 849,
+    "month": "Frostwane",
+    "month_name": "Frostwane",
+    "day_of_month": 23,
     "season": "Autumn",
-    "time": "19:40",
+    "time": "18:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1024540,
-    "date": "22 Darkwane 848 CC"
+    "elapsed_minutes": 1112280,
+    "date": "23 Frostwane 849 CC"
   },
-  "completed_turn": 296,
-  "next_turn": 297,
+  "completed_turn": 304,
+  "next_turn": 305,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 304,
-  "last_verified_github_turn": 296,
+  "next_autosave_turn": 312,
+  "last_verified_github_turn": 304,
   "sync_status": "Consolidated checkpoint current; supporting files and manifest pending reconciliation",
   "player_id": "azra_franks",
-  "location": "Blackstone Keep — Throne Room",
-  "current_scene": "Day71219:40 Azra just ennobled Eleanor Ravenshield and accepted oath, Garran and Eleanor present, courtship established. Commandant active, salary pending. Council financial population food reconciliation pending.",
+  "location": "Western Scholars' Residence — Suite 307",
+  "current_scene": "Day77318:00 Suite307, sealed letter from Elin, Garran and Eleanor engaged (not yet told directly), 57 days academic year remaining.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 25316,
@@ -1630,6 +1630,46 @@
         "turn": 296,
         "day": 712,
         "action": "Recalled Aetherion via Spatial Recall (built-in Dimensional Recall remains dormant), accepted Eleanor voluntary oath, ennobled as Lady Eleanor Ravenshield independent House Ravenshield, thanked future service and teased Garran. Estate heraldry motto specific rank and hereditary succession terms pending. No enhancements. Achievements Founder of House Ravenshield and Pillars of Crown."
+      },
+      {
+        "turn": 297,
+        "day": 712,
+        "action": "Joked about future uncle role and asked Eleanor as friend to keep Garran in line; accepted humorous mutual arrangement. Achievement More Than a Sovereign."
+      },
+      {
+        "turn": 298,
+        "day": 712,
+        "action": "Dismissed couple affectionately, reviewed comprehensive Day712 report: treasury708462.18 commitments363250 free345212.18 revenue14860 expense7420 surplus7440 debt0 population26184 immigration3842 applications1376 settled1784 pending682 rejected/withdrawn grain31840t Moonveil33846.4kg. Council proposals."
+      },
+      {
+        "turn": 299,
+        "day": 712,
+        "action": "Authorised residential42000 agricultural export28000 northern mining36000, Eleanor salary220/month, sale10000kg processed nonviable Royal Moonveil target175/kg gross1750000 expenses43750 net1706250; commitments469250 free239212.18 operating expense7640 surplus7220. Slept until Day71307:00."
+      },
+      {
+        "turn": 300,
+        "day": 713,
+        "action": "Visited Aldric Day713, disclosed courtship, permanent relocation, appointment, oath, ennoblement and family ambitions, not finances."
+      },
+      {
+        "turn": 301,
+        "day": 713,
+        "action": "Joked four children, requested alchemy classes. Aldric proposed Professor Lysandra Evermere, private6h/week scholarship covered."
+      },
+      {
+        "turn": 302,
+        "day": 713,
+        "action": "Accepted, met professor and joked about Aldric hiring beautiful elves. Programme confirmed, identity Edric confidential, ordinary Moonveil assessment."
+      },
+      {
+        "turn": 303,
+        "day": 713,
+        "action": "Full day alchemy instruction, Advanced Alchemy Chemistry Potion Creation Engineering Catalyst Preservation; Expert Herbal Reagent Refinement Biological Runecraft; Intermediate Transmutation Elixir. Experimental ordinary Moonveil potion165% effectiveness140% absorption135% efficiency. Achievement Sovereign Alchemist."
+      },
+      {
+        "turn": 304,
+        "day": 773,
+        "action": "Complimented professor appearance and scholarship; authorised60-day skip Days714–773, alchemy52h private180h independent, joint Anastasia60h, closer friendships with Anastasia Victoria Evelyne Celestine, maintained conditioning. Moonveil sale settled751 net1706250, inventory27506.4kg. Garran proposed742 Eleanor accepted, no marriage. Hospital and academy completed, other projects progressed. Day77318:00 Suite307 sealed letter Elin."
       }
     ],
     "plantation": {
@@ -2249,7 +2289,13 @@
       "The Sovereign's Cupid",
       "A New Pillar of the Kingdom",
       "Founder of House Ravenshield",
-      "Pillars of the Crown"
+      "Pillars of the Crown",
+      "More Than a Sovereign",
+      "The Sovereign Alchemist",
+      "Grandmaster of Alchemy",
+      "Master of Gravitational Conditioning",
+      "The Alchemical Innovator",
+      "A Kingdom in Prosperity"
     ],
     "agriculture": {
       "villages": [
@@ -4864,7 +4910,7 @@
       "respect": 100,
       "gratitude": "Profound",
       "marital_status": "Unmarried",
-      "courtship": "Established with Lady Eleanor Ravenshield Day704, no engagement or marriage; shared desire for children",
+      "courtship": "Engaged to Lady Eleanor Ravenshield Day742, not married",
       "magical_aptitude": "Not assessed",
       "ocular_proficiencies": {
         "Warseer Eyes Control": "Advanced",
@@ -5486,7 +5532,8 @@
         "dravenhold_approval": "Very high",
         "settlement_interest": "Considerably increased",
         "knows_rejuvenation_method": false,
-        "knows_warseer": false
+        "knows_warseer": false,
+        "personal_arrangement": "Friendly mutual support keeping Garran in line; Azra prospective uncle"
       },
       "visit_tour": [
         "Dravenmoor",
@@ -5507,10 +5554,11 @@
         "emotional_connection": 92,
         "romantic_affection": 94,
         "mutual_trust": 93,
-        "engaged": false,
+        "engaged": true,
         "married": false,
         "shared_family_ambitions": true,
-        "matchmaking_awareness": false
+        "matchmaking_awareness": false,
+        "engagement_day": 742
       },
       "title": "Lady Eleanor Ravenshield",
       "noble_house": "House Ravenshield",
@@ -5522,7 +5570,7 @@
         "coordinates_with": "Lord Garran Voss",
         "capacity": 300,
         "proposed_monthly_salary_gold": 220,
-        "salary_confirmed": false,
+        "salary_confirmed": true,
         "responsibilities": [
           "Curriculum and standards",
           "Royal Sovereign Military Doctrine",
@@ -5532,7 +5580,8 @@
           "Civilian protection and evacuation",
           "Construction educational oversight"
         ],
-        "royal_guardian_doctrine": "Proposed, not approved"
+        "royal_guardian_doctrine": "Proposed, not approved",
+        "monthly_salary_gold": 220
       }
     },
     "civic_magic_research": {
@@ -5622,6 +5671,192 @@
       "civic_research": "Theoretical groundwork only",
       "identity": "Edric Turnwell confidential",
       "aldric_knowledge": "Garran rejuvenation and Warseer success, eyes hereditary longevity nonhereditary, no exact methods; told20 years extension canon25"
+    },
+    "day712_financial_report": {
+      "treasury": 708462.18,
+      "commitments": 469250,
+      "uncommitted": 239212.18,
+      "monthly_revenue": 14860,
+      "monthly_expense": 7640,
+      "monthly_surplus": 7220,
+      "debt": 0,
+      "population": 26184,
+      "immigration": {
+        "applications": 3842,
+        "settled": 1376,
+        "pending": 1784,
+        "rejected_withdrawn": 682
+      },
+      "grain_reserve_tonnes": 31840,
+      "moonveil_kg": 33846.4,
+      "transaction_reconciliation": "Outstanding"
+    },
+    "day773": {
+      "date": "23 Frostwane 849 CC",
+      "academic_days_remaining": 57,
+      "construction_percent": {
+        "capital": 72,
+        "water": 94,
+        "hospital": 100,
+        "military_academy": 100,
+        "fortifications": 68,
+        "industry": 82,
+        "keep": 93,
+        "residential": 37,
+        "agricultural_export": 48,
+        "northern_mining": 32
+      },
+      "new_projects": {
+        "residential": {
+          "budget": 42000,
+          "capacity": 2400
+        },
+        "agricultural_export": {
+          "budget": 28000
+        },
+        "northern_mining": {
+          "budget": 36000,
+          "aetherium_excluded": true,
+          "ancestral_rights_protected": true
+        }
+      },
+      "moonveil_sale": {
+        "settled_day": 751,
+        "kg": 10000,
+        "price_per_kg": 175,
+        "gross": 1750000,
+        "expenses": 43750,
+        "net": 1706250,
+        "stored_kg": 27506.4
+      },
+      "treasury": "Day712 balance plus settled proceeds, subsequent operating flows and construction payments pending reconciliation",
+      "letter": "Elin requests visit, sealed letter in Suite307",
+      "physical": "193cm99kg no enhancements; Gravitational Resistance Conditioning Master"
+    },
+    "alchemy": {
+      "instructor": {
+        "name": "Lysandra Evermere",
+        "race": "High Elf",
+        "age": 186,
+        "height_cm": 174,
+        "hair": "Long silver-blonde",
+        "eyes": "Emerald green",
+        "teaching_years": 64,
+        "identity_known": false,
+        "friendliness": 98,
+        "trust": 94,
+        "respect": 100,
+        "academic_interest": 100
+      },
+      "programme": {
+        "start_day": 713,
+        "weekly_private_hours": 6,
+        "tuition": 0,
+        "private_hours_skip": 52,
+        "independent_hours_skip": 180
+      },
+      "ranks": {
+        "Alchemy": "Grandmaster",
+        "Magical Chemistry": "Grandmaster",
+        "Potion Creation": "Grandmaster",
+        "Herbal Alchemy": "Grandmaster",
+        "Magical Reagent Refinement": "Grandmaster",
+        "Biological Alchemy": "Grandmaster",
+        "Alchemical Engineering": "Grandmaster",
+        "Alchemical Runecraft": "Grandmaster",
+        "Magical Catalyst Engineering": "Grandmaster",
+        "Alchemical Preservation": "Grandmaster",
+        "Transmutation Magic": "Master",
+        "Elixir Creation": "Master",
+        "Mineral Alchemy": "Master",
+        "Alchemical Compound Engineering": "Grandmaster",
+        "Alchemical Production Architecture": "Master"
+      },
+      "techniques": [
+        "Absolute Reagent Purification",
+        "Precision Compound Synthesis",
+        "Advanced Magical Transmutation",
+        "Alchemical Biological Integration",
+        "Concentrated Elixir Creation",
+        "Automated Alchemical Architecture",
+        "Composite Catalyst Engineering",
+        "Permanent Alchemical Preservation"
+      ],
+      "experimental_potion": {
+        "ordinary_moonveil": true,
+        "effectiveness_percent": 165,
+        "absorption_percent": 140,
+        "efficiency_percent": 135
+      },
+      "royal_materials_consumed": false
+    },
+    "day773_relationships": {
+      "Anastasia": {
+        "friendship": 100,
+        "trust": 100,
+        "respect": 100,
+        "emotional_closeness": 96,
+        "joint_research_hours": 60,
+        "architecture": "Grandmaster",
+        "fields": 32,
+        "gravity_multiplier": 15,
+        "interference_percent": 0.12,
+        "ranks": {
+          "Gravity": "Master Refined",
+          "Spatial": "Expert Refined",
+          "Integration": "Grandmaster",
+          "Mana": "Master Refined",
+          "Composite": "Master Refined",
+          "Concurrent": "Master"
+        }
+      },
+      "Victoria": {
+        "friendship": 100,
+        "trust": 100,
+        "respect": 100,
+        "emotional_closeness": 98,
+        "favour_unclaimed": true,
+        "ranks": {
+          "Swordsmanship": "Expert Refined",
+          "Defensive_Positioning": "Master",
+          "Footwork": "Master",
+          "Counterattacking": "Master",
+          "Adaptability": "Expert Refined",
+          "Vespera": "Expert",
+          "Magical_Martial_Integration": "Expert",
+          "Conditioning": "Expert"
+        }
+      },
+      "Evelyne": {
+        "friendship": 100,
+        "trust": 100,
+        "respect": 100,
+        "emotional_closeness": 94,
+        "ranks": {
+          "Lightning": "Master Refined",
+          "Wind": "Master Refined",
+          "Mana": "Master Refined",
+          "Barrier": "Master",
+          "Concurrent": "Master",
+          "Elemental_Integration": "Master"
+        }
+      },
+      "Celestine": {
+        "friendship": 100,
+        "trust": 100,
+        "respect": 100,
+        "emotional_closeness": 97,
+        "ranks": {
+          "Fire": "Expert Refined",
+          "Water": "Expert Refined",
+          "Restoration": "Master",
+          "Mana": "Master",
+          "Barrier": "Expert",
+          "Concurrent": "Expert"
+        }
+      },
+      "identity_disclosed": false,
+      "formal_courtship": false
     }
   }
 }
