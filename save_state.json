@@ -4,46 +4,50 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 37,
+    "day": 288,
     "year": 847,
-    "month": 2,
-    "month_name": "Snowmelt",
-    "day_of_month": 7,
-    "season": "Winter",
-    "time": "20:00",
+    "month": 10,
+    "month_name": "Mistveil",
+    "day_of_month": 18,
+    "season": "Autumn",
+    "time": "18:30",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 52560
+    "elapsed_minutes": 413910
   },
-  "completed_turn": 16,
-  "next_turn": 17,
+  "completed_turn": 24,
+  "next_turn": 25,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 24,
-  "last_verified_github_turn": 16,
+  "next_autosave_turn": 32,
+  "last_verified_github_turn": 24,
   "sync_status": "consolidated_checkpoint_supporting_files_pending",
   "player_id": "azra_franks",
   "location": "blackstone_keep",
-  "current_scene": "Private royal quarters; relaxing after debt and military arrears fully settled.",
+  "current_scene": "Royal council chamber; Garran authorized military procurement; council proposals awaiting player decisions.",
   "awaiting_player_action": true,
   "kingdom_summary": {
-    "population": 18400,
+    "population": 18648,
     "territory_km2": 1250,
-    "treasury_gold": 4084.78,
+    "treasury_gold": 86345.78,
     "national_debt_gold": 0,
-    "standing_military": 240,
+    "standing_military": 360,
     "settlements": 14,
-    "food_reserve_days": 22,
-    "economic_strength": 28,
-    "military_strength": 12,
-    "infrastructure": 24,
-    "public_loyalty": 43,
-    "political_stability": 51,
-    "food_security": 43,
-    "international_influence": 9
+    "food_reserve_days": 540,
+    "economic_strength": 89,
+    "military_strength": 48,
+    "infrastructure": 81,
+    "public_loyalty": 98,
+    "political_stability": 96,
+    "food_security": 99,
+    "international_influence": 32,
+    "committed_gold": 14800,
+    "uncommitted_gold": 71545.78
   },
   "active_events": [
-    "imperial_delegation",
-    "tax_defiance",
-    "food_shortage_risk"
+    "military_rearmament",
+    "council_investment_proposals",
+    "foreign_trade_offers",
+    "moonveil_storage_critical",
+    "cassian_audience_request"
   ],
   "records": {
     "rules": "game_rules.json",
@@ -56,7 +60,10 @@
     "world": "world.json",
     "royal_moonveil_plantation": "assets/royal_moonveil_plantation.json",
     "royal_moonveil_location": "locations/royal_moonveil_plantation.json",
-    "royal_moonveil": "items/royal_moonveil.json"
+    "royal_moonveil": "items/royal_moonveil.json",
+    "aetherion": "items/aetherion.json",
+    "aetherium": "materials/aetherium.json",
+    "thirteenfold_aetherium": "materials/thirteenfold_aetherium.json"
   },
   "pending_turns": [],
   "session_checkpoint": {
@@ -158,6 +165,46 @@
         "turn": 16,
         "day": 37,
         "action": "Receive confirmation all debt and military arrears paid; relax remainder of day."
+      },
+      {
+        "turn": 17,
+        "day": 97,
+        "action": "Two months reforming remaining 11 villages; all 12 restored, 19960 ha farmland, 14800 prepared; treasury 5974.78; accord ratified day 46."
+      },
+      {
+        "turn": 18,
+        "day": 157,
+        "action": "Sell 100000 G gross Moonveil (590 kg, net 97500); recruit 120 soldiers; two months offensive/defensive magic study; treasury 99204.78."
+      },
+      {
+        "turn": 19,
+        "day": 187,
+        "action": "Authorize road improvements and free village education; month studying Arcane Regeneration, Absolute Barrier Architecture, smithing and metallurgy; treasury 84173.78."
+      },
+      {
+        "turn": 20,
+        "day": 194,
+        "action": "Seven days reopening Ironhollow Mine; discover magical ore; treasury 77093.78."
+      },
+      {
+        "turn": 21,
+        "day": 197,
+        "action": "Collect 18.6 kg ore, return castle and fully characterize Aetherium; 12.4 kg refined; treasury 76913.78."
+      },
+      {
+        "turn": 22,
+        "day": 198,
+        "action": "Forge unique Aetherion from Thirteenfold Aetherium; seven enchantments validated, Dimensional Recall dormant pending spatial magic; three asset records verified; treasury 76838.78."
+      },
+      {
+        "turn": 23,
+        "day": 288,
+        "action": "90 days intense physical and martial training with soldiers and alone; Aetherion private only; roads and schools completed, great harvest; treasury 86345.78."
+      },
+      {
+        "turn": 24,
+        "day": 288,
+        "action": "Authorize Garran to procure equipment for all soldiers; attend Rowan council; other proposals awaiting decision."
       }
     ],
     "plantation": {
@@ -165,7 +212,7 @@
       "cultivation_ha": 1,
       "greenhouses": 4,
       "planted_ha": 1,
-      "dried_kg": 286.4,
+      "dried_kg": 14756.4,
       "seeds": 38400,
       "staff": 21,
       "supervisor": "Laera Cindrel",
@@ -187,20 +234,38 @@
       "policy": "Crown exclusive; nonviable processed exports only; limited confidential sales to repay debt and modest surplus then stockpile; no seeds or methods exported; further releases require approval.",
       "provisional_surplus_target": 5000,
       "price_per_kg": 165,
-      "sold_kg": 200,
-      "sales_suspended": true
+      "sold_kg": 790,
+      "sales_suspended": true,
+      "monthly_production_kg": 1800,
+      "storage": "critical; temporary secure rooms"
     },
     "proficiencies": {
       "agricultural_science": "Grandmaster",
       "magical_botany": "Grandmaster",
-      "agricultural_magic": "Grandmaster",
-      "agricultural_runecraft": "Master",
-      "enchantment": "Master",
-      "biological_magic": "Master",
-      "barrier_magic": "Advanced",
+      "agricultural_magic": "Grandmaster Refined",
+      "agricultural_runecraft": "Grandmaster",
+      "enchantment": "Grandmaster",
+      "biological_magic": "Grandmaster",
+      "barrier_magic": "Grandmaster",
       "illusion_magic": "Advanced",
-      "mana_manipulation": "Master",
-      "magical_agricultural_engineering": "Grandmaster"
+      "mana_manipulation": "Grandmaster Refined",
+      "magical_agricultural_engineering": "Grandmaster",
+      "agricultural_engineering": "Grandmaster",
+      "agricultural_leadership": "Grandmaster",
+      "agricultural_economics": "Master",
+      "magical_metallurgy": "Grandmaster Refined",
+      "blacksmithing": "Grandmaster",
+      "weaponsmithing": "Grandmaster",
+      "armoursmithing": "Master",
+      "metallurgical_science": "Grandmaster",
+      "alloy_engineering": "Grandmaster",
+      "material_science": "Grandmaster Refined",
+      "magical_mineralogy": "Grandmaster",
+      "mana_reservoir_engineering": "Grandmaster",
+      "arcane_weapon_creation": "Grandmaster",
+      "industrial_enchantment": "Grandmaster",
+      "mining_engineering": "Master",
+      "geological_science": "Master"
     },
     "grain_offers": [
       {
@@ -220,13 +285,15 @@
       }
     ],
     "npc_memories": {
-      "laera_cindrel": "Witnessed extraordinary study, Brackenford restoration, Moonveil invention; supervisor; respects Azra.",
+      "laera_cindrel": "Witnessed magical research, Aetherium and Aetherion creation; knows weapon; plantation supervisor.",
       "aldren_harth": "Deep respect; remembers two visits, 700 ha grant, personal work and encouragement of families.",
       "ordric_thorne": "Uncomfortable with tax recovery; disputed accusations.",
       "cassian_valerius": "Respects Azra's independence and negotiating ability; recommends ratification; unaware of Moonveil.",
       "marius_draven": "Pragmatic impression; welcomes joint training.",
-      "garran_voss": "Grateful for wages and gifts and protection of military independence.",
-      "rowan_veyne": "Increased confidence in Azra diplomacy."
+      "garran_voss": "Grateful for wages, gifts, independence, 90 days shared training and authority to equip soldiers; immense respect.",
+      "rowan_veyne": "Confidence in sovereign; presents prosperity council proposals.",
+      "soren_ash": "Witnessed martial progression; regards Azra exceptionally capable.",
+      "bram_stoneward": "56, 34 years mining experience; grateful for seven-day restoration; guards Aetherium deposit."
     },
     "brackenford": {
       "population": 1330,
@@ -254,13 +321,17 @@
       "commercial_cost": 850,
       "military_arrears_paid": 1800,
       "gifts_gold": 1200,
-      "treasury": 4084.78,
+      "treasury": 86345.78,
       "grain_purchased_days": 32,
-      "grain_cost": 1520
+      "grain_cost": 1520,
+      "committed": 14800,
+      "uncommitted": 71545.78,
+      "additional_moonveil_gross": 100000,
+      "additional_moonveil_net": 97500
     },
     "accord": {
       "name": "Varkessian–Dravenhold Defensive Accord",
-      "status": "pending imperial ratification",
+      "status": "ratified day 46",
       "duration_years": 10,
       "expected_days": [
         44,
@@ -281,15 +352,16 @@
         "diplomatic consultation",
         "no hostile foreign bases",
         "no economic concessions or obligations"
-      ]
+      ],
+      "ratified_day": 46
     },
     "operations": {
-      "agricultural_surveys": "11 remaining villages, due day 44–47; Azra personal visits authorized",
+      "agricultural_surveys": "completed",
       "corruption": "ongoing",
       "tax_recovery": "ongoing",
-      "moonveil": "stockpile; sales suspended",
-      "military": "arrears and gifts paid",
-      "imperial_delegation": "Cassian requests departure day 38"
+      "moonveil": "stockpile; storage critical",
+      "military": "360; rearmament authorized",
+      "imperial_delegation": "Cassian requests return audience"
     },
     "achievements": [
       "Restorer of Brackenford",
@@ -299,7 +371,365 @@
       "Sovereign Diplomacy",
       "Breaker of the Debt Chains",
       "Honour of the Crown",
-      "Financial Independence"
-    ]
+      "Financial Independence",
+      "Father of Dravenhold's Agriculture",
+      "Great Land Reform",
+      "Agricultural Renaissance",
+      "People's Prosperity",
+      "Royal Arcane Grandmaster",
+      "Master of Elemental Destruction",
+      "Master of Arcane Defence",
+      "The Hundred-Thousand-Gold Treasury",
+      "Grandmaster of Arcane Restoration",
+      "Architect of Absolute Defence",
+      "Royal Master Smith",
+      "Grandmaster Metallurgist",
+      "Patron of Universal Village Education",
+      "Restorer of Ironhollow",
+      "Pioneer of Magical Industry",
+      "Founder of Dravenhold's Industrial Renaissance",
+      "Discoverer of Aetherium",
+      "Grandmaster of Magical Materials",
+      "Pioneer of Mana Reservoir Engineering",
+      "Creator of Aetherion",
+      "Pioneer of Thirteenfold Refinement",
+      "Legendary Arcane Weaponsmith",
+      "The Warrior Sovereign",
+      "Grandmaster Swordsman",
+      "Master of Arms",
+      "Founder of Sovereign Swordsmanship",
+      "Founder of Sovereign Martial Arts",
+      "Founder of Sovereign Arcane Combat",
+      "Brother-in-Arms of the Royal Army",
+      "The Great Harvest"
+    ],
+    "agriculture": {
+      "villages": [
+        [
+          "Brackenford",
+          700,
+          1880,
+          98
+        ],
+        [
+          "Greyfield",
+          650,
+          1750,
+          96
+        ],
+        [
+          "Hearthwick",
+          600,
+          1580,
+          97
+        ],
+        [
+          "Mournbrook",
+          650,
+          1700,
+          95
+        ],
+        [
+          "Stonecross",
+          450,
+          1250,
+          94
+        ],
+        [
+          "Ashmere",
+          500,
+          1400,
+          96
+        ],
+        [
+          "Rookvale",
+          750,
+          2050,
+          97
+        ],
+        [
+          "Thornstead",
+          600,
+          1600,
+          95
+        ],
+        [
+          "Blackfen",
+          400,
+          1050,
+          94
+        ],
+        [
+          "Westfall",
+          850,
+          2100,
+          98
+        ],
+        [
+          "Coldreach",
+          500,
+          1300,
+          95
+        ],
+        [
+          "Emberwick",
+          900,
+          2300,
+          98
+        ]
+      ],
+      "total_ha": 19960,
+      "prepared_ha": 14800,
+      "partial_ha": 3460,
+      "support_ha": 1700,
+      "harvest_tonnes": {
+        "wheat": 14820,
+        "barley": 9310,
+        "oats": 4790,
+        "legumes": 4960,
+        "roots": 31800,
+        "fodder": 7960,
+        "other": 1080
+      },
+      "total_harvest": 74720,
+      "food_days": 540,
+      "technique": "Verdant Earth Restoration perfected Grandmaster"
+    },
+    "infrastructure": {
+      "roads_km": 380,
+      "road_cost": 18600,
+      "completed_day": 249,
+      "schools": 12,
+      "teachers": 36,
+      "students": 2164,
+      "adult_students": 486,
+      "magical_aptitude_children": 23,
+      "tuition": "free",
+      "school_monthly_cost": 216
+    },
+    "mine": {
+      "name": "Ironhollow Mine",
+      "foreman": "Bram Stoneward",
+      "staff": 172,
+      "monthly_ore_tonnes": {
+        "iron": 180,
+        "copper": 35,
+        "coal": 120,
+        "limestone": 80,
+        "silver_bearing": 2
+      },
+      "deposits_tonnes": {
+        "iron": 420000,
+        "copper": 68000,
+        "coal": 185000,
+        "limestone": 310000,
+        "silver_bearing": 4800,
+        "aetherium": 2400
+      },
+      "aetherium_extraction": "suspended",
+      "refined_aetherium_kg": 10.1,
+      "wards": [
+        "Structural Reinforcement",
+        "Geological Stability",
+        "Emergency Protective Barrier",
+        "Air Circulation",
+        "Water Displacement",
+        "Arcane Furnace Regulation",
+        "Mana Illumination"
+      ]
+    },
+    "magic": {
+      "grandmaster": [
+        "Infernal Flame",
+        "Thunder Lance",
+        "Earthshatter",
+        "Sovereign Aegis",
+        "Arcane Armament",
+        "Layered Sanctuary",
+        "Permanent Guardian Ward",
+        "Arcane Regeneration",
+        "Absolute Barrier Architecture"
+      ],
+      "master": [
+        "Severing Gale",
+        "Glacial Dominion",
+        "Arcane Impact",
+        "Arcane Rupture",
+        "Spell Dissolution",
+        "Mana Absorption",
+        "Geological Perception"
+      ],
+      "passives": [
+        "Silent Spellcasting",
+        "Accelerated Spell Formation",
+        "Concurrent Spellcasting",
+        "Precision Mana Control",
+        "Elemental Integration",
+        "Adaptive Spell Construction",
+        "Regenerative Mana Circulation"
+      ],
+      "mana_capacity": "unmeasured",
+      "spatial_magic": "not mastered",
+      "regeneration": "wounds, bones, organs, nerves, purification, cells, limbs; self and others; no resurrection",
+      "barrier": "repulsion, impact dispersion, elemental resistance, dissolution, absorption, adaptive resistance, independent layers, restoration, selective permeability, environmental isolation; not proven invulnerable"
+    },
+    "physical": {
+      "height_cm": 192,
+      "weight_kg": 94,
+      "conditioning": "Grandmaster",
+      "strength": "exceptional",
+      "endurance": "exceptional",
+      "agility": "exceptional",
+      "reflexes": "exceptional",
+      "artificial_enhancements": false,
+      "styles": [
+        "Sovereign Swordsmanship",
+        "Sovereign Martial Arts",
+        "Sovereign Arcane Combat"
+      ],
+      "grandmaster_weapons": [
+        "longsword",
+        "single-edged sword",
+        "two-handed sword",
+        "one-handed sword",
+        "dagger",
+        "spear",
+        "quarterstaff",
+        "unarmed"
+      ],
+      "master_weapons": [
+        "greatsword",
+        "dual swords",
+        "halberd",
+        "glaive",
+        "battleaxe",
+        "warhammer",
+        "mace",
+        "sword and shield",
+        "longbow",
+        "crossbow",
+        "throwing weapons",
+        "mounted weapons"
+      ],
+      "aetherion": "private use only; pristine; full charge; recall dormant"
+    },
+    "military": {
+      "units": {
+        "royal_guard": 40,
+        "infantry": 200,
+        "archers": 90,
+        "mounted_scouts": 30
+      },
+      "readiness": 81,
+      "conditioning": 85,
+      "discipline": 91,
+      "coordination": 83,
+      "morale": 98,
+      "loyalty": 99,
+      "equipment": 48,
+      "rearmament": {
+        "authorized": true,
+        "budget": 14800,
+        "completion_days": [
+          45,
+          60
+        ],
+        "aetherium": false,
+        "orders": [
+          "40 plate sets",
+          "200 infantry armor",
+          "90 archer armor",
+          "30 scout armor",
+          "270 swords",
+          "200 spears",
+          "240 shields",
+          "90 longbows",
+          "18000 arrows",
+          "30 riding sets",
+          "360 uniforms boots winter clothing",
+          "spares"
+        ]
+      }
+    },
+    "council": {
+      "pending": true,
+      "proposals": [
+        {
+          "name": "Royal Agricultural Reserve",
+          "cost": 22400,
+          "capacity_tonnes": 36000,
+          "days": [
+            60,
+            90
+          ]
+        },
+        {
+          "name": "Royal Industrial District",
+          "cost": 28500,
+          "jobs": 460,
+          "days": [
+            90,
+            120
+          ]
+        },
+        {
+          "name": "Royal Moonveil Storage Vault",
+          "cost": 6800,
+          "capacity_tonnes": 100,
+          "days": [
+            30,
+            45
+          ]
+        },
+        {
+          "name": "Royal Academy of Dravenhold",
+          "cost": 12600,
+          "students": 300,
+          "staff": 24,
+          "monthly_cost": 480,
+          "days": [
+            60,
+            90
+          ]
+        }
+      ],
+      "trade": {
+        "offers": [
+          [
+            "Varkessia",
+            8000,
+            48000
+          ],
+          [
+            "Valmere",
+            5000,
+            35000
+          ],
+          [
+            "Northern Iron Clans",
+            4000,
+            26000
+          ],
+          [
+            "Solthar",
+            3000,
+            18000
+          ],
+          [
+            "Elarith",
+            2000,
+            16000
+          ]
+        ],
+        "gross": 143000,
+        "farmer_payments": 88000,
+        "transport": 12500,
+        "admin": 2500,
+        "projected_profit": 40000,
+        "accepted": false
+      },
+      "noble_land_ha": 8400,
+      "cassian_audience": "requested"
+    }
   }
 }
