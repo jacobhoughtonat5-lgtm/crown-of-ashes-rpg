@@ -16,5 +16,11 @@
       "amount": "Unmeasured"
     }
   ],
-  "magical_materials": []
+  "magical_materials": [
+    {
+      "id": "royal_moonveil",
+      "name": "Royal Moonveil",
+      "record": "items/royal_moonveil.json"
+    }
+  ]
 }
