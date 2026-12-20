@@ -10,20 +10,20 @@
     "month_name": "Rainmere",
     "day_of_month": 20,
     "season": "Spring",
-    "time": "19:05",
+    "time": "23:45",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1194425,
+    "elapsed_minutes": 1194705,
     "date": "20 Rainmere 849 CC"
   },
-  "completed_turn": 352,
-  "next_turn": 353,
+  "completed_turn": 360,
+  "next_turn": 361,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 360,
-  "last_verified_github_turn": 352,
-  "sync_status": "Consolidated checkpoint saved through turn352; supporting individual records and manifest reconciliation pending.",
+  "next_autosave_turn": 368,
+  "last_verified_github_turn": 360,
+  "sync_status": "Consolidated checkpoint saved through turn360; supporting individual records and manifest reconciliation pending.",
   "player_id": "azra_franks",
   "location": "Imperial Arcane Academy — Grand Ballroom",
-  "current_scene": "19:05 opening imperial waltz; Aurelia extends hand and asks Edric to dance; awaiting response.",
+  "current_scene": "23:45 graduation ball concluded; farewells complete; awaiting next player action, destination not chosen.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 25316,
@@ -1910,6 +1910,46 @@
         "turn": 352,
         "day": 830,
         "action": "Authorised advance from 14:10 to formal graduation ball. Afternoon reception concluded without incident. Attends in Black Imperial Evening Ensemble. At 19:05 Aurelia requests promised opening waltz; awaiting player response. No additional player dialogue or commitments."
+      },
+      {
+        "turn": 353,
+        "day": 830,
+        "action": "Accepted Aurelia opening waltz, danced expressively and gracefully; she asks about upbringing and unusual confidence."
+      },
+      {
+        "turn": 354,
+        "day": 830,
+        "action": "Attributed confidence and talent to self and Cassian/Isabelle's teaching; jokingly asked if she thinks secret nobleman. Aurelia speculates playfully, no discovery."
+      },
+      {
+        "turn": 355,
+        "day": 830,
+        "action": "Joked ambition to charm more women especially older women; Aurelia received as humour, completed dance, Victoria requests next."
+      },
+      {
+        "turn": 356,
+        "day": 830,
+        "action": "Danced with Victoria and Anastasia; both enjoyed dances, existing friendships strengthened, no courtship."
+      },
+      {
+        "turn": 357,
+        "day": 830,
+        "action": "Danced with Evelyne and Celestine; both expressed friendship and future visits, Isabelle requests dance."
+      },
+      {
+        "turn": 358,
+        "day": 830,
+        "action": "Danced with Isabelle, friendly familial gesture; she praised proficiency and welcomed future visits. Six evening dances completed."
+      },
+      {
+        "turn": 359,
+        "day": 830,
+        "action": "Sat and pretended exhausted, talked with group; fatigue negligible. Garden luncheon and group holiday excursion proposed, no acceptance. Victoria private excursion permission pending."
+      },
+      {
+        "turn": 360,
+        "day": 830,
+        "action": "Authorised remainder of evening until ball concludes; enjoyed company and said goodbye to Aurelia, Anastasia, Victoria, Evelyne, Celestine, Isabelle, Cassian and Aldric. At 23:45 ball concluded, no departure destination assumed. Aldric requests wedding dates when finalised."
       }
     ],
     "plantation": {
@@ -2206,7 +2246,17 @@
         "aurelia": "Told Aurelia uncertain plans, spending time with friends, travelling and perhaps Elarith. Aurelia offered recommendations, mentioned three diplomatic visits and aristocratic connections; asks about ambition. Said perhaps wants travel and see beautiful things. Aurelia praised striking white eyes and appearance, requested evening dance; no romance established. Accepted Aurelia evening dance, mentioned 22 spring ball dances. Aurelia permits informal first-name address; Anastasia and Victoria request evening dances. Offered Aurelia immediate banquet dance, danced imperial waltz with GM proficiency; she asks where and with whom he would travel. Said location irrelevant with someone special, complimented Empress's three beautiful daughters; Aurelia amused and flattered, asks whether special treatment. Confirmed special treatment and complimented Emperor's eldest beauty. Dance completed, evening reservation retained. Aurelia strong personal interest, romance unconfirmed.",
         "anastasia": "Enjoyed banquet dance, requested evening dance, pleased Edric remains fellow; identity unknown.",
         "victoria": "Enjoyed banquet dance, requested evening dance, holiday excursion conditional on parental permission; identity unknown.",
-        "cassian_isabelle": "Witnessed courtly dancing and complimented training and proficiency; Cassian retains identity confidentiality."
+        "cassian_isabelle": "Witnessed courtly dancing and complimented training and proficiency; Cassian retains identity confidentiality.",
+        "evening": [
+          "Accepted Aurelia opening waltz, danced expressively and gracefully; she asks about upbringing and unusual confidence.",
+          "Attributed confidence and talent to self and Cassian/Isabelle's teaching; jokingly asked if she thinks secret nobleman. Aurelia speculates playfully, no discovery.",
+          "Joked ambition to charm more women especially older women; Aurelia received as humour, completed dance, Victoria requests next.",
+          "Danced with Victoria and Anastasia; both enjoyed dances, existing friendships strengthened, no courtship.",
+          "Danced with Evelyne and Celestine; both expressed friendship and future visits, Isabelle requests dance.",
+          "Danced with Isabelle, friendly familial gesture; she praised proficiency and welcomed future visits. Six evening dances completed.",
+          "Sat and pretended exhausted, talked with group; fatigue negligible. Garden luncheon and group holiday excursion proposed, no acceptance. Victoria private excursion permission pending.",
+          "Authorised remainder of evening until ball concludes; enjoyed company and said goodbye to Aurelia, Anastasia, Victoria, Evelyne, Celestine, Isabelle, Cassian and Aldric. At 23:45 ball concluded, no departure destination assumed. Aldric requests wedding dates when finalised."
+        ]
       }
     },
     "brackenford": {
@@ -6524,18 +6574,19 @@
         "personality": "Composed, diplomatic, perceptive, intelligent",
         "occupation": "Imperial diplomatic representative",
         "unmarried": true,
-        "friendship": 50,
-        "trust": 40,
-        "respect": 88,
+        "friendship": 63,
+        "trust": 48,
+        "respect": 92,
         "personal_impression": 100,
         "curiosity": 100,
         "romantic_interest": "Unconfirmed",
         "knows_identity": false,
-        "latest": "Approaches Edric at 19:05 graduation ball for promised dance; awaiting response",
+        "latest": "Two dances total including banquet; farewell at graduation ball, reiterated Elarith recommendations, hopes to meet before departure; identity unknown.",
         "personal_interest": "Strong",
         "informal_first_name": true,
         "diplomatic_visits_elarith": 3,
-        "elarith_connections": "Several elven aristocrats including royal household; recommendations offered, no introductions arranged"
+        "elarith_connections": "Several elven aristocrats including royal household; recommendations offered, no introductions arranged",
+        "comfort": "Very high"
       },
       "banquet": {
         "guests": 680,
@@ -6554,16 +6605,33 @@
         "location": "Imperial Arcane Academy — Grand Ballroom",
         "attire": "Black Imperial Evening Ensemble",
         "dance_reservations": {
-          "aurelia": "Confirmed; opening waltz invitation awaiting response",
-          "anastasia": "Requested",
-          "victoria": "Requested"
+          "aurelia": "Completed",
+          "anastasia": "Completed",
+          "victoria": "Completed",
+          "evelyne": "Completed",
+          "celestine": "Completed",
+          "isabelle": "Completed"
         },
         "banquet_dances": [
           "Aurelia",
           "Victoria",
           "Anastasia"
         ],
-        "public_reputation": "White Prince; growing aristocratic recognition"
+        "public_reputation": "White Prince; growing aristocratic recognition",
+        "completed": true,
+        "end_time": "23:45",
+        "evening_dances": [
+          "Aurelia",
+          "Victoria",
+          "Anastasia",
+          "Evelyne",
+          "Celestine",
+          "Isabelle"
+        ],
+        "total_evening_dances": 6,
+        "garden_luncheon": "Proposed, not accepted",
+        "group_holiday_excursion": "Suggested, not accepted",
+        "farewells_completed": true
       }
     }
   }
