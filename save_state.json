@@ -4,25 +4,25 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 461,
+    "day": 470,
     "year": 848,
     "month": 3,
     "month_name": "Rainmere",
-    "day_of_month": 11,
+    "day_of_month": 20,
     "season": "Spring",
-    "time": "10:40",
+    "time": "18:10",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 662560
+    "elapsed_minutes": 675970
   },
-  "completed_turn": 40,
-  "next_turn": 41,
+  "completed_turn": 48,
+  "next_turn": 49,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 48,
-  "last_verified_github_turn": 40,
+  "next_autosave_turn": 56,
+  "last_verified_github_turn": 48,
   "sync_status": "consolidated_checkpoint_supporting_files_pending",
   "player_id": "azra_franks",
   "location": "blackstone_keep",
-  "current_scene": "Day 461 10:40 private audience with Cassian at Blackstone Keep; alias suggestions offered, awaiting selection.",
+  "current_scene": "Day 470 18:10 Valerius Residence library, tour concluded; sisters offer terrace conversation or library exploration; dinner 19:00.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 18842,
@@ -31,7 +31,7 @@
     "national_debt_gold": 0,
     "standing_military": 500,
     "settlements": 14,
-    "food_reserve_days": 367,
+    "food_reserve_days": 358,
     "economic_strength": 96,
     "military_strength": 72,
     "infrastructure": 95,
@@ -43,11 +43,13 @@
     "uncommitted_gold": 119905.78
   },
   "active_events": [
-    "imperial_education_negotiation",
+    "imperial_education_application_pending",
+    "valerius_family_dinner",
+    "seraphina_confidential_briefing_pending",
+    "joint_magical_training_day471",
     "direwolves",
     "eastern_ruins",
-    "criminal_judicial_proceedings",
-    "foreign_agricultural_trade_offers"
+    "criminal_judicial_proceedings"
   ],
   "records": {
     "rules": "game_rules.json",
@@ -285,6 +287,46 @@
         "turn": 40,
         "day": 461,
         "action": "Request extremely common unconventional rural alias suggestions; no alias selected."
+      },
+      {
+        "turn": 41,
+        "day": 461,
+        "action": "Select alias Edric Turnwell; Brackenford milling family cover."
+      },
+      {
+        "turn": 42,
+        "day": 464,
+        "action": "Confirm superior residence scholarship and travel with Cassian after three days; permanent pure white medium hair and pure white eyes; depart."
+      },
+      {
+        "turn": 43,
+        "day": 470,
+        "action": "Six-day journey builds friendship with Cassian; arrive Valerius Residence; guest suite provided."
+      },
+      {
+        "turn": 44,
+        "day": 470,
+        "action": "Ask about children; learn Lucien, Evelyne, Celestine and wife Isabelle."
+      },
+      {
+        "turn": 45,
+        "day": 470,
+        "action": "Observe sisters' magical practice without interruption; courtly charming greeting."
+      },
+      {
+        "turn": 46,
+        "day": 470,
+        "action": "Claim lightning and defensive magic specialty, modest proficiency; compliment sisters' attitudes."
+      },
+      {
+        "turn": 47,
+        "day": 470,
+        "action": "Claim few weeks eccentric mage instruction; accept joint training tomorrow 09:00."
+      },
+      {
+        "turn": 48,
+        "day": 470,
+        "action": "Accept estate tour, joke about Evelyne's library posture; tour ends 18:10; offered terrace or library."
       }
     ],
     "plantation": {
@@ -292,7 +334,7 @@
       "cultivation_ha": 1,
       "greenhouses": 4,
       "planted_ha": 1,
-      "dried_kg": 24486.4,
+      "dried_kg": 25026.4,
       "seeds": 38400,
       "staff": 21,
       "supervisor": "Laera Cindrel",
@@ -319,7 +361,8 @@
       "monthly_production_kg": 1800,
       "storage": "critical; temporary secure rooms",
       "vault_capacity_kg": 100000,
-      "vault_completed_day": 330
+      "vault_completed_day": 330,
+      "inventory_status": "estimated"
     },
     "proficiencies": {
       "agricultural_science": "Grandmaster",
@@ -768,7 +811,11 @@
         "mounted weapons"
       ],
       "aetherion": "private use only; pristine; full charge; recall dormant",
-      "biological_enhancements": []
+      "biological_enhancements": [],
+      "hair": "medium-length pure white",
+      "eyes": "pure white, normal visual function",
+      "face": "extremely handsome",
+      "age": 16
     },
     "military": {
       "units": {
@@ -1026,7 +1073,7 @@
       }
     ],
     "imperial_education": {
-      "status": "negotiation; no application or departure authorized",
+      "status": "arrived in imperial capital; application pending",
       "duration": "approximately one year",
       "primary": "Imperial Grand Arcane Academy",
       "supplementary": [
@@ -1040,12 +1087,12 @@
       ],
       "accelerated": true,
       "identity": {
-        "alias": null,
+        "alias": "Edric Turnwell",
         "nationality": "Dravenhold",
         "class": "rural commoner",
         "actual_age": true,
-        "scholarship": "proposed",
-        "accommodation": null,
+        "scholarship": "confirmed covers residence",
+        "accommodation": "Superior academy residence",
         "suggestions": [
           "Bram Turnip",
           "Tob Hogg",
@@ -1062,7 +1109,16 @@
           "Cedric Tumbleweed",
           "Barnaby Beetroot",
           "Tobias Turnwell"
-        ]
+        ],
+        "hometown": "Brackenford",
+        "family_background": "rural milling and farming family",
+        "cover_instruction": "several weeks with eccentric mage",
+        "public_specialisations": [
+          "Lightning",
+          "Defensive Magic"
+        ],
+        "annual_accommodation_gold": 450,
+        "documents": "issued"
       },
       "calendar": {
         "applications_close": 475,
@@ -1145,7 +1201,69 @@
         "relation": "Cassian younger sister",
         "personality": "pragmatic politically astute discreet authoritative",
         "authority": "civil administration diplomacy judicial oversight"
-      }
+      },
+      "travel": {
+        "departure_day": 464,
+        "arrival_day": 470,
+        "distance_km": 320,
+        "delegation_personnel": 24,
+        "capital": "Varkenthall",
+        "guest_residence": "Valerius Residence",
+        "royal_escort": false
+      },
+      "capital": {
+        "name": "Varkenthall",
+        "population": 400000,
+        "area_km2": 84,
+        "districts": 18,
+        "garrison": 12000,
+        "major_academies": 7
+      },
+      "residence": {
+        "district": "Highcourt",
+        "hectares": 2.8,
+        "floors": 3,
+        "bedrooms": 24,
+        "servants": 36,
+        "guards": 18,
+        "facilities": [
+          "private library",
+          "arcane research chamber",
+          "training courtyard",
+          "gardens",
+          "conservatory",
+          "western terrace",
+          "dining hall",
+          "stables"
+        ],
+        "library": {
+          "total": 8400,
+          "magical_theory": 640,
+          "elemental": 480,
+          "barrier": 310,
+          "runecraft": 225,
+          "restoration_biological": 190,
+          "spatial": 74,
+          "gravity": 42,
+          "soul": 28,
+          "temporal": 16,
+          "other_magic": 395,
+          "nonmagical": 6000
+        },
+        "rare_manuscripts_permission_required": true
+      },
+      "events": [
+        {
+          "day": 470,
+          "time": "19:00",
+          "event": "family dinner and proposed private Seraphina briefing"
+        },
+        {
+          "day": 471,
+          "time": "09:00",
+          "event": "confirmed joint magical practice with Evelyne and Celestine"
+        }
+      ]
     },
     "commercial_audience": {
       "day": 461,
@@ -1163,6 +1281,106 @@
         "price_per_kg": 190,
         "monthly_gold": 95000,
         "origin_known": false
+      }
+    },
+    "valerius_family": {
+      "cassian": {
+        "age": 52,
+        "relationship": {
+          "trust": 91,
+          "respect": 96,
+          "friendship": 85,
+          "diplomatic_confidence": 95
+        },
+        "knows_identity": true,
+        "memories": [
+          "six-day journey developed personal friendship",
+          "Azra respectfully observed daughters training",
+          "Azra deliberately understates magical capabilities and claims eccentric mage instruction",
+          "shared family teasing about Evelyne library habits"
+        ]
+      },
+      "isabelle": {
+        "age": 44,
+        "former_imperial_scholar": true,
+        "magic": [
+          "Restoration",
+          "Enchantment"
+        ],
+        "personality": "warm perceptive sophisticated protective",
+        "knows_identity": false
+      },
+      "lucien": {
+        "age": 23,
+        "institution": "Imperial War Academy",
+        "year": "final",
+        "specialisations": [
+          "military strategy",
+          "magical swordsmanship"
+        ],
+        "personality": "disciplined honourable competitive protective",
+        "aptitude": "High",
+        "knows_identity": false
+      },
+      "evelyne": {
+        "age": 19,
+        "hair": "long dark auburn",
+        "eyes": "emerald green",
+        "institution": "Imperial Grand Arcane Academy",
+        "division": "Advanced",
+        "personality": "intelligent composed ambitious competitive",
+        "aptitude": "Exceptional",
+        "magic": {
+          "lightning_bolt": "Expert",
+          "wind_blade": "Expert",
+          "layered_barrier": "Advanced",
+          "concurrent_spellcasting": "Intermediate",
+          "mana_control": "Expert"
+        },
+        "relationship": {
+          "friendliness": 54,
+          "respect": 47,
+          "curiosity": 80,
+          "trust": 32
+        },
+        "knows_identity": false,
+        "memories": [
+          "Edric courtly refined greeting and unusual white hair and eyes",
+          "claims lightning and defense specialties and few weeks eccentric mage training",
+          "complimented dedication",
+          "accepted joint training",
+          "playful joke about library and hunch; toured estate together"
+        ]
+      },
+      "celestine": {
+        "age": 16,
+        "hair": "shoulder-length golden blonde",
+        "eyes": "sapphire blue",
+        "institution": "Imperial Grand Arcane Academy",
+        "year": "incoming first-year",
+        "personality": "curious outspoken cheerful mischievous",
+        "aptitude": "Exceptional",
+        "magic": {
+          "flame_projectile": "Advanced",
+          "water_manipulation": "Advanced",
+          "restoration": "Advanced",
+          "barrier": "Intermediate",
+          "mana_control": "Advanced"
+        },
+        "relationship": {
+          "friendliness": 75,
+          "respect": 43,
+          "curiosity": 89,
+          "trust": 40
+        },
+        "knows_identity": false,
+        "memories": [
+          "Edric charming courtly greeting and unusual appearance",
+          "complimented her dedication",
+          "claims few weeks eccentric mage instruction",
+          "accepted joint training",
+          "laughed at library hunch joke and toured estate together"
+        ]
       }
     }
   }
