@@ -69,5 +69,8 @@
   "social_classes": {
     "status": "Not yet surveyed"
   },
-  "data_notes": "Blackstone Keep counted separately as an administrative settlement; Ironhollow Mine is a resource site. Settlement names, allocation and economic details are GM-created initialization canon."
+  "data_notes": "Blackstone Keep counted separately as an administrative settlement; Ironhollow Mine is a resource site. Settlement names, allocation and economic details are GM-created initialization canon.",
+  "royal_assets": {
+    "royal_moonveil_plantation": "assets/royal_moonveil_plantation.json"
+  }
 }
