@@ -4,26 +4,26 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 830,
+    "day": 838,
     "year": 849,
     "month": "Rainmere",
     "month_name": "Rainmere",
-    "day_of_month": 20,
+    "day_of_month": 28,
     "season": "Spring",
-    "time": "23:45",
+    "time": "13:45",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1194705,
-    "date": "20 Rainmere 849 CC"
+    "elapsed_minutes": 1205625,
+    "date": "28 Rainmere 849 CC"
   },
-  "completed_turn": 360,
-  "next_turn": 361,
+  "completed_turn": 368,
+  "next_turn": 369,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 368,
-  "last_verified_github_turn": 360,
-  "sync_status": "Consolidated checkpoint saved through turn360; supporting individual records and manifest reconciliation pending.",
+  "next_autosave_turn": 376,
+  "last_verified_github_turn": 368,
+  "sync_status": "Consolidated checkpoint saved through turn368; supporting individual records and manifest reconciliation pending.",
   "player_id": "azra_franks",
-  "location": "Imperial Arcane Academy — Grand Ballroom",
-  "current_scene": "23:45 graduation ball concluded; farewells complete; awaiting next player action, destination not chosen.",
+  "location": "Blackstone Keep — Royal Grand Banquet Hall",
+  "current_scene": "Day838 13:45 best man speech concluded; wedding festivities continue, first dance scheduled15:00.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 25316,
@@ -1950,6 +1950,46 @@
         "turn": 360,
         "day": 830,
         "action": "Authorised remainder of evening until ball concludes; enjoyed company and said goodbye to Aurelia, Anastasia, Victoria, Evelyne, Celestine, Isabelle, Cassian and Aldric. At 23:45 ball concluded, no departure destination assumed. Aldric requests wedding dates when finalised."
+      },
+      {
+        "turn": 361,
+        "day": 831,
+        "action": "Teleported with consenting Aldric from academy at Day830 23:45 to Blackstone Keep; toured renovated castle and 1660m² research complex until 01:20, excluded confidential assets; guest suite; caught up with Elin at 01:40, reports not presented."
+      },
+      {
+        "turn": 362,
+        "day": 831,
+        "action": "Morning wedding update from Elin: proposed Day838 royal gardens ceremony and banquet hall reception, 180 guests, 10000G existing gift provisional allocations, preparation85%, Garran wishes Azra best man."
+      },
+      {
+        "turn": 363,
+        "day": 831,
+        "action": "Visited Garran, congratulated on upcoming wedding; Garran proud of graduation and personally requested Azra as best man."
+      },
+      {
+        "turn": 364,
+        "day": 831,
+        "action": "Accepted best man, embraced Garran and expressed pride and happiness; Eleanor delighted. Achievement A Bond Beyond Blood."
+      },
+      {
+        "turn": 365,
+        "day": 838,
+        "action": "Authorised seven-day skip to wedding morning; couple finalised Day838, preparations complete, Aldric voluntarily extended stay; no additional discretionary spending or research."
+      },
+      {
+        "turn": 366,
+        "day": 838,
+        "action": "Complimented Garran handsome, advanced to ceremony; bridal procession and vows completed, officiant requests rings."
+      },
+      {
+        "turn": 367,
+        "day": 838,
+        "action": "Presented rings joking quietly Last chance; couple exchanged rings and officiant declared marriage at 11:20. Both houses retain legal standing, no surname or succession changes. Achievement The Marshal's Happily Ever After."
+      },
+      {
+        "turn": 368,
+        "day": 838,
+        "action": "Attended 12:30 wedding banquet and delivered user-authorised heartfelt and extremely funny best man speech at 13:30, joked about collar, office hours, no returns, future uncle and cake; praised Garran's mentorship, fatherlike bond, character and loyalty, thanked Eleanor, toasted newlyweds. Guests laughed and applauded; both embraced Azra, Eleanor calls him future favourite uncle. Achievement The King's Toast. At 13:45 celebrations continue, first dance scheduled15:00."
       }
     ],
     "plantation": {
@@ -2257,6 +2297,19 @@
           "Sat and pretended exhausted, talked with group; fatigue negligible. Garden luncheon and group holiday excursion proposed, no acceptance. Victoria private excursion permission pending.",
           "Authorised remainder of evening until ball concludes; enjoyed company and said goodbye to Aurelia, Anastasia, Victoria, Evelyne, Celestine, Isabelle, Cassian and Aldric. At 23:45 ball concluded, no departure destination assumed. Aldric requests wedding dates when finalised."
         ]
+      },
+      "day838_wedding": {
+        "garran": [
+          "Visited Garran, congratulated on upcoming wedding; Garran proud of graduation and personally requested Azra as best man.",
+          "Accepted best man, embraced Garran and expressed pride and happiness; Eleanor delighted. Achievement A Bond Beyond Blood.",
+          "Authorised seven-day skip to wedding morning; couple finalised Day838, preparations complete, Aldric voluntarily extended stay; no additional discretionary spending or research.",
+          "Complimented Garran handsome, advanced to ceremony; bridal procession and vows completed, officiant requests rings.",
+          "Presented rings joking quietly Last chance; couple exchanged rings and officiant declared marriage at 11:20. Both houses retain legal standing, no surname or succession changes. Achievement The Marshal's Happily Ever After.",
+          "Attended 12:30 wedding banquet and delivered user-authorised heartfelt and extremely funny best man speech at 13:30, joked about collar, office hours, no returns, future uncle and cake; praised Garran's mentorship, fatherlike bond, character and loyalty, thanked Eleanor, toasted newlyweds. Guests laughed and applauded; both embraced Azra, Eleanor calls him future favourite uncle. Achievement The King's Toast. At 13:45 celebrations continue, first dance scheduled15:00."
+        ],
+        "eleanor": "Married Garran voluntarily, grateful to Azra for introduction and best man speech, regards him as future favourite uncle.",
+        "elin": "Coordinated wedding preparations, delighted by ceremony and speech.",
+        "aldric": "Guest at Blackstone Keep, attended wedding and praised speech."
       }
     },
     "brackenford": {
@@ -2601,7 +2654,10 @@
       "A Castle Worthy of a Sovereign",
       "Foundations of Prosperity",
       "Master of the Soul",
-      "Beyond Academia"
+      "Beyond Academia",
+      "A Bond Beyond Blood",
+      "The Marshal's Happily Ever After",
+      "The King's Toast"
     ],
     "agriculture": {
       "villages": [
@@ -5823,7 +5879,7 @@
         "Guardian's Intercession Master",
         "Restorative Touch Advanced"
       ],
-      "marital_status": "Unmarried, no romantic relationship",
+      "marital_status": "Married to Lord Garran Voss",
       "ambitions": "Home, family, train warriors, meaningful service under responsible sovereign",
       "relationship": {
         "friendliness": "Very warm",
@@ -5860,11 +5916,13 @@
         "emotional_connection": 92,
         "romantic_affection": 94,
         "mutual_trust": 93,
-        "engaged": true,
-        "married": false,
+        "engaged": false,
+        "married": true,
         "shared_family_ambitions": true,
         "matchmaking_awareness": false,
-        "engagement_day": 742
+        "engagement_day": 742,
+        "marriage_day": 838,
+        "marriage_date": "28 Rainmere 849 CC"
       },
       "title": "Lady Eleanor Ravenshield",
       "noble_house": "House Ravenshield",
@@ -6167,9 +6225,12 @@
     "day788": {
       "wedding": {
         "gift_gold": 10000,
-        "status": "authorised, disbursement unverified",
-        "venue": "couple's choice",
-        "engaged": true
+        "status": "Ceremony complete; gift disbursement unverified",
+        "venue": "Royal Gardens",
+        "engaged": false,
+        "married": true,
+        "marriage_day": 838,
+        "best_man": "Azra Franks"
       },
       "hospital": {
         "beds": 200,
@@ -6633,6 +6694,47 @@
         "group_holiday_excursion": "Suggested, not accepted",
         "farewells_completed": true
       }
+    },
+    "day838": {
+      "wedding": {
+        "day": 838,
+        "date": "28 Rainmere 849 CC",
+        "married": true,
+        "marriage_time": "11:20",
+        "groom": "Lord Garran Voss",
+        "bride": "Lady Eleanor Ravenshield",
+        "best_man": "Azra Franks",
+        "guests": 180,
+        "venue": "Blackstone Keep Royal Gardens",
+        "reception": "Royal Grand Banquet Hall",
+        "budget_gold": 10000,
+        "allocations": {
+          "ceremony": 1200,
+          "banquet": 2800,
+          "attire": 850,
+          "music": 650,
+          "transport_accommodation": 1100,
+          "rings": 400,
+          "reception_decor": 600,
+          "contingency": 400,
+          "remaining_gift": 2000
+        },
+        "finance": "Previously authorised gift; actual disbursement and costs pending reconciliation",
+        "houses": "Independent; no surname or succession change",
+        "children": 0,
+        "pregnancy": "None confirmed",
+        "speech": "Attended 12:30 wedding banquet and delivered user-authorised heartfelt and extremely funny best man speech at 13:30, joked about collar, office hours, no returns, future uncle and cake; praised Garran's mentorship, fatherlike bond, character and loyalty, thanked Eleanor, toasted newlyweds. Guests laughed and applauded; both embraced Azra, Eleanor calls him future favourite uncle. Achievement The King's Toast. At 13:45 celebrations continue, first dance scheduled15:00.",
+        "first_dance": "Scheduled 15:00"
+      },
+      "aldric": {
+        "arrival_day": 830,
+        "guest": true,
+        "extended_visit": true,
+        "tour": "Renovated keep and research facilities; confidential materials excluded",
+        "capital_visit": "Explored Dravenmoor during intervening week",
+        "wedding_attended": true
+      },
+      "current_scene": "13:45 banquet following best man speech"
     }
   }
 }
