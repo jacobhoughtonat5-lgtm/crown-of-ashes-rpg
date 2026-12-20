@@ -4,25 +4,25 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 510,
+    "day": 511,
     "year": 848,
-    "month": 4,
+    "month": "Bloomtide",
     "month_name": "Seedrise",
-    "day_of_month": 30,
+    "day_of_month": 1,
     "season": "Spring",
-    "time": "20:13",
+    "time": "13:55",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 733693
+    "elapsed_minutes": 734755
   },
-  "completed_turn": 160,
-  "next_turn": 161,
+  "completed_turn": 168,
+  "next_turn": 169,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 168,
-  "last_verified_github_turn": 160,
-  "sync_status": "Consolidated checkpoint through turn160; supporting individual records and manifest not reconciled.",
+  "next_autosave_turn": 176,
+  "last_verified_github_turn": 168,
+  "sync_status": "Consolidated checkpoint through turn168; supporting individual records and manifest not reconciled.",
   "player_id": "azra_franks",
-  "location": "Imperial Academy Grand Ballroom",
-  "current_scene": "Day51020:13 eight dances completed, Victoria second dance finished, Celestine joking about unequal dance count; no further commitment.",
+  "location": "Valerius Residence — Drawing Room",
+  "current_scene": "Day51113:55 discussing elven civilisation with Cassian, Isabelle, Evelyne and Celestine; fully rested; no travel or research commitment.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 18842,
@@ -886,6 +886,46 @@
         "turn": 160,
         "day": 510,
         "action": "20:02–20:13 remarked dancing has no racial bounds, accepted Victoria second dance, flawless Imperial Slow Waltz20:04–20:11 incorporating elven transitions. Victoria delighted, said evening more enjoyable than predictable receptions. Returned sidelines, Celestine jokingly protested unequal dance count. No further acceptance."
+      },
+      {
+        "turn": 161,
+        "day": 510,
+        "action": "Day51020:13–20:46 second dances with Celestine Imperial Waltz20:15–22, Evelyne Imperial Viennese Waltz20:25–32, Anastasia Imperial Slow Waltz20:35–43, all flawless. Anastasia mentioned further joint research, no appointment accepted."
+      },
+      {
+        "turn": 162,
+        "day": 510,
+        "action": "Day51020:46–20:58 accepted Amelia Ravenscroft, flawless Imperial Waltz20:48–55. Amelia17 human168cm chestnut hair hazel eyes ivory gold floral gown Advanced Restoration/Enchantment, sociable cheerful curious considerate. Hopes further acquaintance. Rosalie invited."
+      },
+      {
+        "turn": 163,
+        "day": 510,
+        "action": "Day51020:58–22:43 fulfilled all ten outstanding requests, all flawless no magic. Rosalie Wintermere17 golden blonde green eyes noble Advanced Imperial Waltz21:00–07; Cecilia Dawnwood18 auburn blue noble Advanced Imperial Slow Waltz21:10–17; Helena Ashbourne19 black grey noble Elite Elven Spring Waltz21:20–27; Arabella Thornfield17 dark brown hazel noble Advanced Imperial Viennese Waltz21:30–37; Sophia Westmere16 light brown blue noble Advanced Imperial Waltz21:40–47; Charlotte Everhart18 platinum blonde green noble Elite Imperial Slow Waltz21:50–57; Emilia Silvercrest17 silver blonde grey noble Advanced Court Promenade22:00–07; Adelaide Rosewood19 crimson auburn amber noble Elite Imperial Waltz22:10–17; Freya Millbrook17 chestnut brown common-born Standard Imperial Waltz22:20–27; Eleanor Whitfield16 black green merchant family Advanced Imperial Slow Waltz22:30–37. Equal courtesy, 22 dances18 partners, mild physical fatigue, all requests fulfilled. Achievements Sovereign of the Ballroom, A Gentleman Without Distinction, The Unwearied Prince."
+      },
+      {
+        "turn": 164,
+        "day": 510,
+        "action": "Day51022:43–22:53 said only food drinks beautiful women were not dreadful, socially exhausted. Friends supportive, Anastasia said no need pretend enjoyment, Victoria suggested market outing, no commitment. Reception concluding."
+      },
+      {
+        "turn": 165,
+        "day": 510,
+        "action": "Day51022:53–Day51107:30 asked Anastasia prevent Victoria breaking into room; she promised and ensured Victoria returned palace. Said goodnight, returned Suite30723:08, stored formal attire, washed, slept23:25–07:30 uninterrupted, fully recovered. No ward changes or intrusion."
+      },
+      {
+        "turn": 166,
+        "day": 511,
+        "action": "Day51113:00–13:40 quiet morning then visited Valerius residence ordinary clothing, arrived13:35. Cassian Isabelle Evelyne Celestine present, knew reception from daughters, offered refreshments, no expenditure."
+      },
+      {
+        "turn": 167,
+        "day": 511,
+        "action": "Day51113:40–13:47 joked dreadful high society, understood Cassian drinking wine, magic cannot remove exhaustion. Cassian advised graceful exits, Isabelle said no obligation entertain all, welcome weekends. No wine consumed or new magic."
+      },
+      {
+        "turn": 168,
+        "day": 511,
+        "action": "Day51113:47–13:55 said ladies wonderful and Elowen interesting, wants learn more elves. Cassian shared diplomatic experience Elarith and longevity perspective, Isabelle living architecture, Evelyne biological research. Offered residence library books, suggested Elowen recommendations and translated manuscripts Imperial Royal Library, offered future diplomatic introductions as independent scholar if desired. No travel or research accepted."
       }
     ],
     "plantation": {
@@ -1196,7 +1236,10 @@
       "Triple Crown of the Evening Market",
       "Master of the Ballroom",
       "Sovereign Elegance",
-      "The Fairytale Prince"
+      "The Fairytale Prince",
+      "Sovereign of the Ballroom",
+      "A Gentleman Without Distinction",
+      "The Unwearied Prince"
     ],
     "agriculture": {
       "villages": [
@@ -2887,7 +2930,12 @@
           "19:29–19:49 joked mental magic social conditioning, discussed preliminary Cognitive Equilibrium self-reinforcement concept for cognitive endurance, sensory filtering, concentration and emotional composure without suppressing personality. Not developed or cast. Ate450g beef/chicken plus bread potatoes vegetables fruit two pastries berry cordial, no cost. Elowen teased about faculty dance.",
           "19:49–19:52 invited Elowen courteously, she accepted one professional faculty-student social dance. Orchestra announced unfamiliar traditional Elven Spring Waltz, Elowen demonstrated opening.",
           "19:52–20:02 danced with Elowen, adapted rapidly, final movements flawless. Asked about elves, first elf met. She described lifespan700–1000y maturity20–25y, generally higher magical aptitude, enhanced senses, slow ageing, lower fertility, strong long-term memory, pointed ears, nature/restoration/enchantment/sensory affinity, individual variation. Elarith680k forest cities living architecture biological magic environmental enchantment craftsmanship libraries arts sustainable agriculture; decades-long research normal. Elowen born Elarith age112, spent much adult life empire, offered future travel recommendations. Traditional Elven Spring Waltz Master, Elven Ballroom Conventions Advanced, Elven Cultural Knowledge Foundational. Professional respect increased. Victoria requested second dance.",
-          "20:02–20:13 remarked dancing has no racial bounds, accepted Victoria second dance, flawless Imperial Slow Waltz20:04–20:11 incorporating elven transitions. Victoria delighted, said evening more enjoyable than predictable receptions. Returned sidelines, Celestine jokingly protested unequal dance count. No further acceptance."
+          "20:02–20:13 remarked dancing has no racial bounds, accepted Victoria second dance, flawless Imperial Slow Waltz20:04–20:11 incorporating elven transitions. Victoria delighted, said evening more enjoyable than predictable receptions. Returned sidelines, Celestine jokingly protested unequal dance count. No further acceptance.",
+          "Day51020:13–20:46 second dances with Celestine Imperial Waltz20:15–22, Evelyne Imperial Viennese Waltz20:25–32, Anastasia Imperial Slow Waltz20:35–43, all flawless. Anastasia mentioned further joint research, no appointment accepted.",
+          "Day51020:46–20:58 accepted Amelia Ravenscroft, flawless Imperial Waltz20:48–55. Amelia17 human168cm chestnut hair hazel eyes ivory gold floral gown Advanced Restoration/Enchantment, sociable cheerful curious considerate. Hopes further acquaintance. Rosalie invited.",
+          "Day51020:58–22:43 fulfilled all ten outstanding requests, all flawless no magic. Rosalie Wintermere17 golden blonde green eyes noble Advanced Imperial Waltz21:00–07; Cecilia Dawnwood18 auburn blue noble Advanced Imperial Slow Waltz21:10–17; Helena Ashbourne19 black grey noble Elite Elven Spring Waltz21:20–27; Arabella Thornfield17 dark brown hazel noble Advanced Imperial Viennese Waltz21:30–37; Sophia Westmere16 light brown blue noble Advanced Imperial Waltz21:40–47; Charlotte Everhart18 platinum blonde green noble Elite Imperial Slow Waltz21:50–57; Emilia Silvercrest17 silver blonde grey noble Advanced Court Promenade22:00–07; Adelaide Rosewood19 crimson auburn amber noble Elite Imperial Waltz22:10–17; Freya Millbrook17 chestnut brown common-born Standard Imperial Waltz22:20–27; Eleanor Whitfield16 black green merchant family Advanced Imperial Slow Waltz22:30–37. Equal courtesy, 22 dances18 partners, mild physical fatigue, all requests fulfilled. Achievements Sovereign of the Ballroom, A Gentleman Without Distinction, The Unwearied Prince.",
+          "Day51022:43–22:53 said only food drinks beautiful women were not dreadful, socially exhausted. Friends supportive, Anastasia said no need pretend enjoyment, Victoria suggested market outing, no commitment. Reception concluding.",
+          "Day51022:53–Day51107:30 asked Anastasia prevent Victoria breaking into room; she promised and ensured Victoria returned palace. Said goodnight, returned Suite30723:08, stored formal attire, washed, slept23:25–07:30 uninterrupted, fully recovered. No ward changes or intrusion."
         ],
         "dances": [
           {
@@ -2929,17 +2977,91 @@
             "partner": "Victoria",
             "dance": "Imperial Slow Waltz",
             "performance": "Flawless"
+          },
+          {
+            "partner": "Celestine",
+            "dance": "Imperial Waltz",
+            "performance": "Flawless"
+          },
+          {
+            "partner": "Evelyne",
+            "dance": "Imperial Viennese Waltz",
+            "performance": "Flawless"
+          },
+          {
+            "partner": "Anastasia",
+            "dance": "Imperial Slow Waltz",
+            "performance": "Flawless"
+          },
+          {
+            "partner": "Amelia Ravenscroft",
+            "dance": "Imperial Waltz",
+            "performance": "Flawless"
+          },
+          {
+            "partner": "Rosalie Wintermere",
+            "dance": "Imperial Waltz",
+            "performance": "Flawless"
+          },
+          {
+            "partner": "Cecilia Dawnwood",
+            "dance": "Imperial Slow Waltz",
+            "performance": "Flawless"
+          },
+          {
+            "partner": "Helena Ashbourne",
+            "dance": "Elven Spring Waltz",
+            "performance": "Flawless"
+          },
+          {
+            "partner": "Arabella Thornfield",
+            "dance": "Imperial Viennese Waltz",
+            "performance": "Flawless"
+          },
+          {
+            "partner": "Sophia Westmere",
+            "dance": "Imperial Waltz",
+            "performance": "Flawless"
+          },
+          {
+            "partner": "Charlotte Everhart",
+            "dance": "Imperial Slow Waltz",
+            "performance": "Flawless"
+          },
+          {
+            "partner": "Emilia Silvercrest",
+            "dance": "Court Promenade",
+            "performance": "Flawless"
+          },
+          {
+            "partner": "Adelaide Rosewood",
+            "dance": "Imperial Waltz",
+            "performance": "Flawless"
+          },
+          {
+            "partner": "Freya Millbrook",
+            "dance": "Imperial Waltz",
+            "performance": "Flawless"
+          },
+          {
+            "partner": "Eleanor Whitfield",
+            "dance": "Imperial Slow Waltz",
+            "performance": "Flawless"
           }
         ],
         "pending_invitation": null,
         "victoria_additional_dance_requested": false,
-        "physical_fatigue": "Negligible",
+        "physical_fatigue": "Mild at departure, fully recovered Day511",
         "magic_used": false,
         "romantic_commitments": false,
         "identity_disclosed": false,
-        "additional_dance_requests": 11,
+        "additional_dance_requests": 0,
         "conditional_offer_not_binding": true,
-        "faculty_dance_professional": true
+        "faculty_dance_professional": true,
+        "status": "Attended and departed",
+        "total_dances": 22,
+        "unique_partners": 18,
+        "social_fatigue": "Severe at departure, fully recovered Day511"
       },
       "cognitive_equilibrium": {
         "status": "Preliminary concept only, not developed or activated",
@@ -2963,6 +3085,26 @@
         "general_traits": "Higher average magical aptitude, enhanced senses, slow ageing, lower fertility, strong long-term memory, pointed ears; individual variation",
         "elarith": "Forest cities, living architecture, biological magic, environmental enchantments, craftsmanship, libraries, arts, sustainable agriculture",
         "elowen_birthplace": "Elarith"
+      },
+      "day511_valerius_visit": {
+        "memories": [
+          "Day51113:00–13:40 quiet morning then visited Valerius residence ordinary clothing, arrived13:35. Cassian Isabelle Evelyne Celestine present, knew reception from daughters, offered refreshments, no expenditure.",
+          "Day51113:40–13:47 joked dreadful high society, understood Cassian drinking wine, magic cannot remove exhaustion. Cassian advised graceful exits, Isabelle said no obligation entertain all, welcome weekends. No wine consumed or new magic.",
+          "Day51113:47–13:55 said ladies wonderful and Elowen interesting, wants learn more elves. Cassian shared diplomatic experience Elarith and longevity perspective, Isabelle living architecture, Evelyne biological research. Offered residence library books, suggested Elowen recommendations and translated manuscripts Imperial Royal Library, offered future diplomatic introductions as independent scholar if desired. No travel or research accepted."
+        ],
+        "location": "Drawing room",
+        "elven_research_opportunities": [
+          "Elven biology and longevity",
+          "Biological mana architecture",
+          "Living architecture",
+          "Elven enchantment",
+          "Ancient magical theory",
+          "Magical botany",
+          "Craftsmanship",
+          "History"
+        ],
+        "travel_offer": "Cassian offered future diplomatic introductions to Elarith, not accepted",
+        "library_offer": "Valerius library and Imperial Royal Library translated elven manuscripts; no reading yet"
       }
     },
     "commercial_audience": {
