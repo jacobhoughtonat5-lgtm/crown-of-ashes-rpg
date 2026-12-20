@@ -10,19 +10,19 @@
     "month_name": "Seedrise",
     "day_of_month": 6,
     "season": "Spring",
-    "time": "09:03",
+    "time": "10:25",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 698463
+    "elapsed_minutes": 698545
   },
-  "completed_turn": 72,
-  "next_turn": 73,
+  "completed_turn": 80,
+  "next_turn": 81,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 80,
-  "last_verified_github_turn": 72,
+  "next_autosave_turn": 88,
+  "last_verified_github_turn": 80,
   "sync_status": "consolidated_checkpoint_supporting_files_pending",
   "player_id": "azra_franks",
   "location": "blackstone_keep",
-  "current_scene": "Day486 09:03 Aldric private office; Edric casual, Aldric asks what unrestricted exam score would have been; awaiting player response.",
+  "current_scene": "Day486 10:25 Aldric private office; Aetherion returned to Azra and placed in spatial storage; Aldric asks number and type of ogres; awaiting response.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 18842,
@@ -446,6 +446,46 @@
         "turn": 72,
         "day": 486,
         "action": "Attended 09:00 private meeting casually; perceived office wards; Aldric asks unrestricted score, awaiting response."
+      },
+      {
+        "turn": 73,
+        "day": 486,
+        "action": "Claimed lucky exam result; Aldric demonstrated spatial translocation and asked sphere returned."
+      },
+      {
+        "turn": 74,
+        "day": 486,
+        "action": "Returned sphere with basic Wind Magic exploiting wording; Aldric amused and requested spatial-only demonstration."
+      },
+      {
+        "turn": 75,
+        "day": 486,
+        "action": "Claimed nervousness and suggested lower classes; Aldric confirmed admission secure and offered flexible individual programme."
+      },
+      {
+        "turn": 76,
+        "day": 486,
+        "action": "Joked about frail bones and nervousness; demonstrated two silent gestureless Grandmaster spatial translocations; Aldric offered detailed independent programme, unsigned."
+      },
+      {
+        "turn": 77,
+        "day": 486,
+        "action": "Disclosed 14 Grandmaster-level and 6 Master-level magical disciplines; Aldric has not independently verified all."
+      },
+      {
+        "turn": 78,
+        "day": 486,
+        "action": "Said nine days spatial learning and just over year learning magic; established intensive study remains eight days. Used existing Spatial Recall to retrieve Aetherion, voluntarily disclosed true sovereign identity to Aldric, who promised confidentiality."
+      },
+      {
+        "turn": 79,
+        "day": 486,
+        "action": "Explained boredom after kingdom restoration and personally forging Aetherion; permitted nondestructive inspection, no reservoir access; Aldric returned weapon."
+      },
+      {
+        "turn": 80,
+        "day": 486,
+        "action": "Disclosed Aetherium and Thirteenfold Aetherium properties, not deposit or refinement procedure; retrieved sword and placed in spatial storage, mentioned a few ogres; Aldric asks number and type."
       }
     ],
     "plantation": {
@@ -701,7 +741,9 @@
       "Architect of Dimensions",
       "The Calculated Prodigy",
       "Elite Among Nobles",
-      "The Archmage's Curiosity"
+      "The Archmage's Curiosity",
+      "The Archmage's Equal — First Impression",
+      "The Sovereign Scholar"
     ],
     "agriculture": {
       "villages": [
@@ -947,7 +989,7 @@
         ],
         "limits": "mana, complexity, resistance, coordinate accuracy; maximum scale untested",
         "original_spells": [],
-        "aetherion_recall": "prerequisite fulfilled, dormant pending authorization",
+        "aetherion_recall": "built-in Dimensional Recall dormant; existing Spatial Recall successfully used",
         "research": {
           "days": 8,
           "hours": 118,
@@ -1611,7 +1653,7 @@
         "day": 486,
         "time": "09:00",
         "status": "in progress",
-        "question": "What score would you have achieved without restraint?",
+        "question": "How many ogres and what manner of ogres?",
         "wards": {
           "dimensional_stabilisation": "Grandmaster",
           "spatial_intrusion_detection": "Grandmaster",
@@ -1623,16 +1665,93 @@
         "ward_resistance": "untested"
       },
       "aldric_relationship": {
-        "friendliness": 24,
-        "respect": 78,
+        "friendliness": 94,
+        "respect": 100,
         "curiosity": 100,
-        "trust": 12,
+        "trust": 78,
         "academic_interest": 100,
-        "knows_identity": false,
+        "knows_identity": true,
         "memories": [
           "Exact850 score, sophisticated answers with elementary omissions, suspects deliberate restraint",
           "Edric accepted invitation nervously but arrived extremely casually",
-          "Actual proficiency unknown; asked unrestricted score"
+          "Actual proficiency unknown; asked unrestricted score",
+          "Claimed lucky exam result; Aldric demonstrated spatial translocation and asked sphere returned.",
+          "Returned sphere with basic Wind Magic exploiting wording; Aldric amused and requested spatial-only demonstration.",
+          "Claimed nervousness and suggested lower classes; Aldric confirmed admission secure and offered flexible individual programme.",
+          "Joked about frail bones and nervousness; demonstrated two silent gestureless Grandmaster spatial translocations; Aldric offered detailed independent programme, unsigned.",
+          "Disclosed 14 Grandmaster-level and 6 Master-level magical disciplines; Aldric has not independently verified all.",
+          "Said nine days spatial learning and just over year learning magic; established intensive study remains eight days. Used existing Spatial Recall to retrieve Aetherion, voluntarily disclosed true sovereign identity to Aldric, who promised confidentiality.",
+          "Explained boredom after kingdom restoration and personally forging Aetherion; permitted nondestructive inspection, no reservoir access; Aldric returned weapon.",
+          "Disclosed Aetherium and Thirteenfold Aetherium properties, not deposit or refinement procedure; retrieved sword and placed in spatial storage, mentioned a few ogres; Aldric asks number and type."
+        ],
+        "disclosed_disciplines": {
+          "grandmaster": [
+            "Agricultural Magic (Refined)",
+            "Mana Manipulation (Refined)",
+            "Biological Magic",
+            "Restoration Magic",
+            "Fire Magic",
+            "Lightning Magic",
+            "Earth Magic",
+            "Barrier Magic",
+            "Reinforcement Magic",
+            "Enchantment Magic",
+            "Runecraft (specialised branches)",
+            "Illusion Magic",
+            "Mental Magic",
+            "Spatial Magic"
+          ],
+          "master": [
+            "Wind Magic",
+            "Water Magic",
+            "Ice Magic",
+            "Force Magic",
+            "Pure Mana Magic",
+            "Countermagic"
+          ],
+          "verification": "Spatial Translocation observed at Grandmaster; remaining claims not independently verified"
+        },
+        "aetherium_disclosure": {
+          "standard": {
+            "mohs": 9.1,
+            "tensile_mpa": 4800,
+            "charged_tensile_mpa": 24000,
+            "reserves_per_kg": 120,
+            "amplification": "3–5x"
+          },
+          "thirteenfold": {
+            "mohs": 9.4,
+            "tensile_mpa": 7200,
+            "charged_tensile_mpa": 43200,
+            "reserves_per_kg": 240,
+            "amplification": "5–8x"
+          },
+          "other": "ambient absorption, adaptive reinforcement, thermal resistance, minor self-restoration, permanent enchantment compatibility",
+          "deposit_disclosed": false,
+          "refinement_procedure_disclosed": false
+        }
+      },
+      "identity_confidentiality": {
+        "knowers": [
+          "Cassian Valerius",
+          "Seraphina Valerius",
+          "Aldric Vaelthar"
+        ],
+        "public_alias": "Edric Turnwell",
+        "aldric_promise": "No disclosure to faculty or government; public records unchanged",
+        "formal_protection_agreement_amendment": "not made"
+      },
+      "independent_programme": {
+        "status": "offered, unsigned",
+        "provisions": [
+          "Flexible attendance across divisions",
+          "Accelerated qualifications subject to competency",
+          "Independent research and private chambers",
+          "Restricted literature subject to safety protocols",
+          "Personal instruction by mutual availability",
+          "Interdisciplinary education",
+          "Private proficiency assessments",
+          "Existing independent research ownership terms"
         ]
       }
     },
@@ -1827,6 +1946,15 @@
         ],
         "known_magic": "Disclosed Grandmaster multiple magical disciplines and combat across weapons and unarmed; exact repertoire and mana unknown."
       }
+    },
+    "aetherion_status": {
+      "location": "Azra's spatial storage",
+      "condition": "pristine",
+      "reservoir_percent": 100,
+      "sovereign_resonance": "active",
+      "dimensional_recall": "dormant",
+      "inspection": "Aldric nondestructive; superficial diagnostic only; no reservoir access",
+      "owner": "Azra Franks"
     }
   }
 }
