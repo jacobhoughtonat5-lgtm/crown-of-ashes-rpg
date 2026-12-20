@@ -1,0 +1,34 @@
+{
+  "name": "Aetherium",
+  "discovered_day": 197,
+  "discoverer": "Azra Franks",
+  "location": "Ironhollow Mine",
+  "density_g_cm3": 9.2,
+  "melting_c": 3840,
+  "mohs": 9.1,
+  "tensile_mpa": 4800,
+  "compressive_mpa": 8600,
+  "charged_tensile_mpa": 24000,
+  "charged_compressive_mpa": 43000,
+  "mage_reserves_per_kg": 120,
+  "amplification": [
+    3,
+    5
+  ],
+  "properties": [
+    "ambient mana absorption",
+    "stable mana storage",
+    "superior conductivity",
+    "magical amplification",
+    "adaptive mana reinforcement",
+    "magical energy resistance",
+    "crystalline memory and minor self repair",
+    "permanent enchantment compatibility"
+  ],
+  "appearance": "Gunmetal black with violet-silver crystalline veins",
+  "deposit_raw_tonnes": 2400,
+  "refined_potential_tonnes": 1790,
+  "extraction": "suspended",
+  "refined_inventory_kg": 10.1,
+  "raw_samples_kg": 2
+}
