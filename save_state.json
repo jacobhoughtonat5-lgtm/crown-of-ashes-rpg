@@ -4,26 +4,26 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 697,
+    "day": 698,
     "year": 848,
     "month": "Darkwane",
     "month_name": "Darkwane",
-    "day_of_month": 7,
+    "day_of_month": 8,
     "season": "Autumn",
-    "time": "13:25",
+    "time": "16:50",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1002565,
-    "date": "7 Darkwane 848 CC"
+    "elapsed_minutes": 1004210,
+    "date": "8 Darkwane 848 CC"
   },
-  "completed_turn": 280,
-  "next_turn": 281,
+  "completed_turn": 288,
+  "next_turn": 289,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 288,
-  "last_verified_github_turn": 280,
+  "next_autosave_turn": 296,
+  "last_verified_github_turn": 288,
   "sync_status": "Consolidated checkpoint current; supporting files and manifest pending reconciliation",
   "player_id": "azra_franks",
-  "location": "Varkenthall — Imperial Hunters' Association private dining room",
-  "current_scene": "Day69713:25 Azra, Aldric, Eleanor within sound-isolating barrier. Eleanor knows true identity and accepts visit to Dravenhold; awaits proposed date. No Garran disclosure. Council reports pending.",
+  "location": "Imperial Arcane Academy — Headmaster's Office",
+  "current_scene": "Day69816:50 Edric/Azra in Aldric office, thanked him for matchmaking. Aldric asks whether Garran rejuvenated, awaits answer. Eleanor guest in Dravenhold, Garran relationship developing independently. Council reports pending.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 25316,
@@ -1550,6 +1550,46 @@
         "turn": 280,
         "day": 697,
         "action": "Expressed disgust at abandonment of civilians, established sound-isolating barrier, disclosed true identity Azra Franks sovereign Dravenhold, Aldric confirmed. Eleanor accepted confidential invitation to visit, wants villages soldiers administrators and candid questions, no travel date yet. No knowledge Garran or intended matchmaking, no employment or allegiance."
+      },
+      {
+        "turn": 281,
+        "day": 697,
+        "action": "Invited Eleanor immediately, dissolved barrier, thanked Aldric, teleported together to Blackstone Keep (interpreted Berkenhold). Soren greeted them, accommodation pending."
+      },
+      {
+        "turn": 282,
+        "day": 697,
+        "action": "Ordered guest accommodation, toured Dravenmoor, Brackenford, Greyfield, Hearthwick, Greenhaven, Willowbrook, Frosthaven. Eleanor spoke independently with citizens, learned agricultural education and voluntary incorporation protections, Northern Iron Champion and bear hunt. Very favourable impressions, wishes to meet marshal. Guest suite prepared ordinary provisions."
+      },
+      {
+        "turn": 283,
+        "day": 697,
+        "action": "Introduced Eleanor to Lord Garran Voss, described him as uncle-like mentor, recent noble for loyal service. Mutual attraction and professional respect, aligned civilian protection values. Garran disclosed 30 years service and recent youthful appearance but not method or Warseer. Suggested dinner and military tour."
+      },
+      {
+        "turn": 284,
+        "day": 697,
+        "action": "Hosted dinner with Garran and Eleanor, open-ended guest invitation and ordinary food/hospitality. Excused self early with food to research chamber. Proposed civic enchantment concepts water purification sanitation lighting structural preservation environmental regulation fire suppression roads atmospheric purification mana distribution food preservation communications civic barriers; no research commenced."
+      },
+      {
+        "turn": 285,
+        "day": 697,
+        "action": "Informed Elin and Soren of matchmaking, both supportive. Achievement The Royal Matchmaker. Garran and Eleanor independently continued dinner."
+      },
+      {
+        "turn": 286,
+        "day": 697,
+        "action": "Authorised Elin and Soren to facilitate voluntary relationship, redistribute nonessential duties, morning military tour and optional private lunch, essential duties unaffected. Ate and slept21:00–07:00. Independent NPC events: Garran Eleanor dinner until20:35, garden walk, escorted to suite21:45, strong emerging mutual interest no commitment."
+      },
+      {
+        "turn": 287,
+        "day": 698,
+        "action": "Day698 teleported Suite307, morning lessons Ancient Runecraft distributed mana, Soul Magic spiritual preservation, Biological Engineering hereditary stability. Met Anastasia Victoria Evelyne Celestine at lunch. Independent NPC events: Garran military tour08:30–11:30, wooden sword spar10–6,10–7,10–8 Garran wins Warseer inactive, private lunch accepted. No rank advancement."
+      },
+      {
+        "turn": 288,
+        "day": 698,
+        "action": "Finished lunch and afternoon lessons Composite Enchantment shared mana networks, Temporal Magic stable localised fields, independent research. Visited Aldric enthusiastically thanked for matchmaking, described favourable tour and chemistry, Elin/Soren involvement. Aldric supportive asks whether Garran rejuvenated, awaiting answer. Independent NPC events Garran Eleanor inspected military academy construction, Eleanor offered civilian protection training observations, accepted second dinner invitation. No formal courtship."
       }
     ],
     "plantation": {
@@ -2164,7 +2204,8 @@
       "Founder of an Artificial Bloodline",
       "The First Warseer",
       "A Lifetime of Loyalty",
-      "More Than a Council"
+      "More Than a Council",
+      "The Royal Matchmaker"
     ],
     "agriculture": {
       "villages": [
@@ -4779,7 +4820,7 @@
       "respect": 100,
       "gratitude": "Profound",
       "marital_status": "Unmarried",
-      "courtship": "Open to voluntary introduction by Azra; no partner selected by Garran or meeting arranged",
+      "courtship": "Introduced Eleanor Day697, mutual strong attraction, no formal courtship; Elin and Soren authorised to facilitate voluntary opportunities without affecting essential duties",
       "magical_aptitude": "Not assessed",
       "ocular_proficiencies": {
         "Warseer Eyes Control": "Advanced",
@@ -5390,15 +5431,67 @@
       "ambitions": "Home, family, train warriors, meaningful service under responsible sovereign",
       "relationship": {
         "friendliness": "Very warm",
-        "trust": "High",
-        "respect": "Significantly increased",
+        "trust": "Very high",
+        "respect": "Exceptional",
         "knows_identity": true,
         "confidentiality": "Accepted",
-        "knows_garran": false,
-        "visit": "Accepted, date pending; wishes to see villages, soldiers, administrators and ask direct questions",
+        "knows_garran": true,
+        "visit": "Arrived Day697, open-ended royal guest, private suite at Blackstone Keep",
         "employment": "None",
-        "allegiance": "Independent"
+        "allegiance": "Independent",
+        "dravenhold_approval": "Very high",
+        "settlement_interest": "Considerably increased",
+        "knows_rejuvenation_method": false,
+        "knows_warseer": false
+      },
+      "visit_tour": [
+        "Dravenmoor",
+        "Brackenford",
+        "Greyfield",
+        "Hearthwick",
+        "Greenhaven",
+        "Willowbrook",
+        "Frosthaven"
+      ],
+      "garran_relationship": {
+        "mutual_attraction": "Strong",
+        "professional_respect": "Exceptional",
+        "personal_comfort": "Very high",
+        "romantic_interest": "Growing mutually",
+        "formal_courtship": false,
+        "commitment": false,
+        "matchmaking_awareness": false
       }
+    },
+    "civic_magic_research": {
+      "status": "Concepts only, no research commenced",
+      "concepts": [
+        "Sovereign Water Purification",
+        "Arcane Sanitation Network",
+        "Permanent Luminary Inscription",
+        "Structural Preservation Inscription",
+        "Environmental Regulation Array",
+        "Municipal Fire Suppression Array",
+        "Sovereign Road Architecture",
+        "Atmospheric Purification Array",
+        "Municipal Mana Distribution Network",
+        "Public Preservation Inscription",
+        "Municipal Communication Network",
+        "Sovereign Civic Barrier"
+      ],
+      "potential_composite": "Sovereign Civic Enchantment Architecture"
+    },
+    "day698_academy": {
+      "lessons": [
+        "Ancient Runecraft",
+        "Soul Magic",
+        "Biological Engineering",
+        "Composite Enchantment",
+        "Temporal Magic",
+        "Independent Magical Research"
+      ],
+      "rank_changes": [],
+      "aldric": "Thanked enthusiastically for matchmaking; informed of tour, chemistry, Elin and Soren involvement; asks if Garran rejuvenated, not yet confirmed"
     }
   }
 }
