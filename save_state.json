@@ -10,19 +10,19 @@
     "month_name": "Seedrise",
     "day_of_month": 30,
     "season": "Spring",
-    "time": "18:57",
+    "time": "20:13",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 733617
+    "elapsed_minutes": 733693
   },
-  "completed_turn": 152,
-  "next_turn": 153,
+  "completed_turn": 160,
+  "next_turn": 161,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 160,
-  "last_verified_github_turn": 152,
-  "sync_status": "Consolidated checkpoint through turn152; supporting individual records and manifest not reconciled.",
+  "next_autosave_turn": 168,
+  "last_verified_github_turn": 160,
+  "sync_status": "Consolidated checkpoint through turn160; supporting individual records and manifest not reconciled.",
   "player_id": "azra_franks",
   "location": "Imperial Academy Grand Ballroom",
-  "current_scene": "Day51018:57 Spring Reception, four flawless dances completed; Vivienne offers hand, awaiting player response.",
+  "current_scene": "Day51020:13 eight dances completed, Victoria second dance finished, Celestine joking about unequal dance count; no further commitment.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 18842,
@@ -846,6 +846,46 @@
         "turn": 152,
         "day": 510,
         "action": "Day51018:50–18:57 replied secret, limited social stamina, complimented Anastasia as one of world's most beautiful women. She blushed more, accepted secrecy, remains curious. Flawless slow waltz ended18:54, curtsy and thanks, she kept compliment private. Vivienne approached18:57 offering hand; response pending."
+      },
+      {
+        "turn": 153,
+        "day": 510,
+        "action": "18:57–19:08 accepted Vivienne with princely courtesy; flawless Imperial Viennese Waltz18:59–19:05, she delighted, returned to committee. Lysandra invited."
+      },
+      {
+        "turn": 154,
+        "day": 510,
+        "action": "19:08–19:19 complimented Lysandra's burgundy dress and beauty, she blushed; flawless Imperial Waltz19:10–19:16. She reminded him of academic invitation, unanswered."
+      },
+      {
+        "turn": 155,
+        "day": 510,
+        "action": "19:19–19:24 looked to Aldric as approximately18 then23 female students surrounded him, 11 additional dance requests. Amelia Ravenscroft, Rosalie Wintermere, Cecilia Dawnwood, Helena Ashbourne, Arabella Thornfield, Sophia Westmere introduced by name. Aldric and Elowen offered faculty refreshments and academic conversation as escape."
+      },
+      {
+        "turn": 156,
+        "day": 510,
+        "action": "19:24–19:29 complimented Elowen's silver-green gown and elven appearance, she appreciative. Bowed to crowd, conditional offer of conversation/dancing if opportunity arises, no binding commitments. Joined faculty refreshments."
+      },
+      {
+        "turn": 157,
+        "day": 510,
+        "action": "19:29–19:49 joked mental magic social conditioning, discussed preliminary Cognitive Equilibrium self-reinforcement concept for cognitive endurance, sensory filtering, concentration and emotional composure without suppressing personality. Not developed or cast. Ate450g beef/chicken plus bread potatoes vegetables fruit two pastries berry cordial, no cost. Elowen teased about faculty dance."
+      },
+      {
+        "turn": 158,
+        "day": 510,
+        "action": "19:49–19:52 invited Elowen courteously, she accepted one professional faculty-student social dance. Orchestra announced unfamiliar traditional Elven Spring Waltz, Elowen demonstrated opening."
+      },
+      {
+        "turn": 159,
+        "day": 510,
+        "action": "19:52–20:02 danced with Elowen, adapted rapidly, final movements flawless. Asked about elves, first elf met. She described lifespan700–1000y maturity20–25y, generally higher magical aptitude, enhanced senses, slow ageing, lower fertility, strong long-term memory, pointed ears, nature/restoration/enchantment/sensory affinity, individual variation. Elarith680k forest cities living architecture biological magic environmental enchantment craftsmanship libraries arts sustainable agriculture; decades-long research normal. Elowen born Elarith age112, spent much adult life empire, offered future travel recommendations. Traditional Elven Spring Waltz Master, Elven Ballroom Conventions Advanced, Elven Cultural Knowledge Foundational. Professional respect increased. Victoria requested second dance."
+      },
+      {
+        "turn": 160,
+        "day": 510,
+        "action": "20:02–20:13 remarked dancing has no racial bounds, accepted Victoria second dance, flawless Imperial Slow Waltz20:04–20:11 incorporating elven transitions. Victoria delighted, said evening more enjoyable than predictable receptions. Returned sidelines, Celestine jokingly protested unequal dance count. No further acceptance."
       }
     ],
     "plantation": {
@@ -981,7 +1021,10 @@
       "dance_improvisation": "Grandmaster",
       "ballroom_dancing": "Grandmaster",
       "ceremonial_protocol": "Master",
-      "highcourt_contredanse": "Master"
+      "highcourt_contredanse": "Master",
+      "traditional_elven_spring_waltz": "Master",
+      "elven_ballroom_conventions": "Advanced",
+      "elven_cultural_knowledge": "Foundational"
     },
     "grain_offers": [
       {
@@ -2836,7 +2879,15 @@
           "Day51018:17–18:26 accepted Victoria's hand with princely courtesy, flawless Imperial Waltz18:18–18:24, no magic, negligible fatigue. Victoria delighted, said best partner, requested another later. Achievement The Fairytale Prince. Celestine invited next.",
           "Day51018:26–18:45 danced with Celestine Imperial Waltz18:27–18:33 and Evelyne Imperial Viennese Waltz18:36–18:42, same charm and courtesy as Victoria, both flawless and delighted. Anastasia invited next.",
           "Day51018:45–18:50 accepted Anastasia with heightened princely charm, made her blush, slow waltz18:47 onward, conversation. She asked what he wants from life beyond research and education.",
-          "Day51018:50–18:57 replied secret, limited social stamina, complimented Anastasia as one of world's most beautiful women. She blushed more, accepted secrecy, remains curious. Flawless slow waltz ended18:54, curtsy and thanks, she kept compliment private. Vivienne approached18:57 offering hand; response pending."
+          "Day51018:50–18:57 replied secret, limited social stamina, complimented Anastasia as one of world's most beautiful women. She blushed more, accepted secrecy, remains curious. Flawless slow waltz ended18:54, curtsy and thanks, she kept compliment private. Vivienne approached18:57 offering hand; response pending.",
+          "18:57–19:08 accepted Vivienne with princely courtesy; flawless Imperial Viennese Waltz18:59–19:05, she delighted, returned to committee. Lysandra invited.",
+          "19:08–19:19 complimented Lysandra's burgundy dress and beauty, she blushed; flawless Imperial Waltz19:10–19:16. She reminded him of academic invitation, unanswered.",
+          "19:19–19:24 looked to Aldric as approximately18 then23 female students surrounded him, 11 additional dance requests. Amelia Ravenscroft, Rosalie Wintermere, Cecilia Dawnwood, Helena Ashbourne, Arabella Thornfield, Sophia Westmere introduced by name. Aldric and Elowen offered faculty refreshments and academic conversation as escape.",
+          "19:24–19:29 complimented Elowen's silver-green gown and elven appearance, she appreciative. Bowed to crowd, conditional offer of conversation/dancing if opportunity arises, no binding commitments. Joined faculty refreshments.",
+          "19:29–19:49 joked mental magic social conditioning, discussed preliminary Cognitive Equilibrium self-reinforcement concept for cognitive endurance, sensory filtering, concentration and emotional composure without suppressing personality. Not developed or cast. Ate450g beef/chicken plus bread potatoes vegetables fruit two pastries berry cordial, no cost. Elowen teased about faculty dance.",
+          "19:49–19:52 invited Elowen courteously, she accepted one professional faculty-student social dance. Orchestra announced unfamiliar traditional Elven Spring Waltz, Elowen demonstrated opening.",
+          "19:52–20:02 danced with Elowen, adapted rapidly, final movements flawless. Asked about elves, first elf met. She described lifespan700–1000y maturity20–25y, generally higher magical aptitude, enhanced senses, slow ageing, lower fertility, strong long-term memory, pointed ears, nature/restoration/enchantment/sensory affinity, individual variation. Elarith680k forest cities living architecture biological magic environmental enchantment craftsmanship libraries arts sustainable agriculture; decades-long research normal. Elowen born Elarith age112, spent much adult life empire, offered future travel recommendations. Traditional Elven Spring Waltz Master, Elven Ballroom Conventions Advanced, Elven Cultural Knowledge Foundational. Professional respect increased. Victoria requested second dance.",
+          "20:02–20:13 remarked dancing has no racial bounds, accepted Victoria second dance, flawless Imperial Slow Waltz20:04–20:11 incorporating elven transitions. Victoria delighted, said evening more enjoyable than predictable receptions. Returned sidelines, Celestine jokingly protested unequal dance count. No further acceptance."
         ],
         "dances": [
           {
@@ -2858,14 +2909,60 @@
             "partner": "Anastasia",
             "dance": "Imperial Slow Waltz",
             "performance": "Flawless"
+          },
+          {
+            "partner": "Vivienne",
+            "dance": "Imperial Viennese Waltz",
+            "performance": "Flawless"
+          },
+          {
+            "partner": "Lysandra",
+            "dance": "Imperial Waltz",
+            "performance": "Flawless"
+          },
+          {
+            "partner": "Elowen",
+            "dance": "Traditional Elven Spring Waltz",
+            "performance": "Excellent initially, flawless final sequence"
+          },
+          {
+            "partner": "Victoria",
+            "dance": "Imperial Slow Waltz",
+            "performance": "Flawless"
           }
         ],
-        "pending_invitation": "Vivienne Ashcroft",
-        "victoria_additional_dance_requested": true,
+        "pending_invitation": null,
+        "victoria_additional_dance_requested": false,
         "physical_fatigue": "Negligible",
         "magic_used": false,
         "romantic_commitments": false,
-        "identity_disclosed": false
+        "identity_disclosed": false,
+        "additional_dance_requests": 11,
+        "conditional_offer_not_binding": true,
+        "faculty_dance_professional": true
+      },
+      "cognitive_equilibrium": {
+        "status": "Preliminary concept only, not developed or activated",
+        "functions": [
+          "Cognitive endurance",
+          "Sensory filtering",
+          "Concentration",
+          "Emotional composure without suppressing personality"
+        ]
+      },
+      "elven_cultural_lore": {
+        "source": "Elowen Starweave, Day510",
+        "lifespan_years": [
+          700,
+          1000
+        ],
+        "maturity_years": [
+          20,
+          25
+        ],
+        "general_traits": "Higher average magical aptitude, enhanced senses, slow ageing, lower fertility, strong long-term memory, pointed ears; individual variation",
+        "elarith": "Forest cities, living architecture, biological magic, environmental enchantments, craftsmanship, libraries, arts, sustainable agriculture",
+        "elowen_birthplace": "Elarith"
       }
     },
     "commercial_audience": {
