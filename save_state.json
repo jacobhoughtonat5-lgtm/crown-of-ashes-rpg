@@ -4,25 +4,25 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 507,
+    "day": 510,
     "year": 848,
     "month": 4,
     "month_name": "Seedrise",
-    "day_of_month": 27,
+    "day_of_month": 30,
     "season": "Spring",
-    "time": "16:45",
+    "time": "18:57",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 729165
+    "elapsed_minutes": 733617
   },
-  "completed_turn": 144,
-  "next_turn": 145,
+  "completed_turn": 152,
+  "next_turn": 153,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 152,
-  "last_verified_github_turn": 144,
-  "sync_status": "Consolidated checkpoint through turn144; supporting individual records and manifest not reconciled.",
+  "next_autosave_turn": 160,
+  "last_verified_github_turn": 152,
+  "sync_status": "Consolidated checkpoint through turn152; supporting individual records and manifest not reconciled.",
   "player_id": "azra_franks",
-  "location": "Valerius Residence",
-  "current_scene": "Day507 16:45 returned to Valerius residence after etiquette, dancing and tailoring; reception RSVP pending; three other invitations unopened.",
+  "location": "Imperial Academy Grand Ballroom",
+  "current_scene": "Day51018:57 Spring Reception, four flawless dances completed; Vivienne offers hand, awaiting player response.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 18842,
@@ -806,6 +806,46 @@
         "turn": 144,
         "day": 507,
         "action": "Accepted instruction and completely black elegant attire, hair styling, dancing. Cassian etiquette09:15–11:30, Cassian/Isabelle dancing11:30–12:30, lunch, tailoring13:30–16:45. Ordered all-black ensemble 48G paid by Cassian, completion Day509 morning final fitting required. Hair styling proposed only, no cut. Returned residence16:45."
+      },
+      {
+        "turn": 145,
+        "day": 509,
+        "action": "Day50716:46–Day50916:45 two days intensive etiquette/dance instruction approx24h with Cassian/Isabelle. Grandmaster general etiquette and ballroom dancing, detailed ranks recorded. Day50910:00 final fitting, all-black ensemble delivered in garment case, 48G previously paid by Cassian, no personal cost. RSVP deadline passed unconfirmed. Achievements Master of the Ballroom, Sovereign Elegance."
+      },
+      {
+        "turn": 146,
+        "day": 510,
+        "action": "Day509 late RSVP submitted, Vivienne approved admission. Day51017:30 Isabelle styled natural medium-length white hair swept back, no cut, immaculate all-black outfit. Arrived ballroom18:00, approx720 attendees, widespread attention, Vivienne welcomed18:04. No accessories. Victoria lavender silver gown, Anastasia midnight blue, Celestine pale sapphire blue, Evelyne emerald, Lysandra burgundy, Vivienne crimson. Aldric and Elowen present."
+      },
+      {
+        "turn": 147,
+        "day": 510,
+        "action": "Day51018:04–18:08 complimented event and Vivienne's dress charmingly with eye contact; she flattered, requested later dance, not accepted. Victoria Celestine Evelyne Anastasia arrived, admired appearance. Darius resentful, Elowen favourable."
+      },
+      {
+        "turn": 148,
+        "day": 510,
+        "action": "Day51018:08–18:17 explained first formalwear and lessons from Cassian/Isabelle, joked physical vs social conditioning. Aldric opening address18:12, reception open. Victoria invited opening waltz, others interested."
+      },
+      {
+        "turn": 149,
+        "day": 510,
+        "action": "Day51018:17–18:26 accepted Victoria's hand with princely courtesy, flawless Imperial Waltz18:18–18:24, no magic, negligible fatigue. Victoria delighted, said best partner, requested another later. Achievement The Fairytale Prince. Celestine invited next."
+      },
+      {
+        "turn": 150,
+        "day": 510,
+        "action": "Day51018:26–18:45 danced with Celestine Imperial Waltz18:27–18:33 and Evelyne Imperial Viennese Waltz18:36–18:42, same charm and courtesy as Victoria, both flawless and delighted. Anastasia invited next."
+      },
+      {
+        "turn": 151,
+        "day": 510,
+        "action": "Day51018:45–18:50 accepted Anastasia with heightened princely charm, made her blush, slow waltz18:47 onward, conversation. She asked what he wants from life beyond research and education."
+      },
+      {
+        "turn": 152,
+        "day": 510,
+        "action": "Day51018:50–18:57 replied secret, limited social stamina, complimented Anastasia as one of world's most beautiful women. She blushed more, accepted secrecy, remains curious. Flawless slow waltz ended18:54, curtsy and thanks, she kept compliment private. Vivienne approached18:57 offering hand; response pending."
       }
     ],
     "plantation": {
@@ -922,19 +962,26 @@
       "imperial_enchantment_notation": "Expert",
       "imperial_composite_spell_methodology": "Expert",
       "magical_material_science": "Master",
-      "imperial_formal_etiquette": "Expert",
-      "aristocratic_social_customs": "Expert",
-      "formal_introductions": "Expert",
-      "ballroom_etiquette": "Advanced",
-      "imperial_forms_of_address": "Expert",
-      "social_deflection": "Expert",
-      "formal_dining_etiquette": "Expert",
-      "imperial_waltz": "Advanced",
-      "court_promenade": "Advanced",
-      "formal_quadrille": "Adept",
-      "varkessian_minuet": "Adept",
-      "dance_partner_coordination": "Advanced",
-      "musical_rhythm_timing": "Advanced"
+      "imperial_formal_etiquette": "Grandmaster",
+      "aristocratic_social_customs": "Grandmaster",
+      "formal_introductions": "Grandmaster",
+      "ballroom_etiquette": "Grandmaster",
+      "imperial_forms_of_address": "Grandmaster",
+      "social_deflection": "Grandmaster",
+      "formal_dining_etiquette": "Grandmaster",
+      "imperial_waltz": "Grandmaster",
+      "court_promenade": "Grandmaster",
+      "formal_quadrille": "Grandmaster",
+      "varkessian_minuet": "Grandmaster",
+      "dance_partner_coordination": "Grandmaster",
+      "musical_rhythm_timing": "Grandmaster",
+      "courtly_conversation": "Grandmaster",
+      "diplomatic_social_conduct": "Grandmaster",
+      "imperial_viennese_waltz": "Grandmaster",
+      "dance_improvisation": "Grandmaster",
+      "ballroom_dancing": "Grandmaster",
+      "ceremonial_protocol": "Master",
+      "highcourt_contredanse": "Master"
     },
     "grain_offers": [
       {
@@ -1103,7 +1150,10 @@
       "Strength Beyond Measure",
       "The Commoner's Marksmanship",
       "Arcane Precision",
-      "Triple Crown of the Evening Market"
+      "Triple Crown of the Evening Market",
+      "Master of the Ballroom",
+      "Sovereign Elegance",
+      "The Fairytale Prince"
     ],
     "agriculture": {
       "villages": [
@@ -2745,7 +2795,7 @@
         "instruction_completed": true,
         "formalwear": {
           "name": "Black Imperial Evening Ensemble",
-          "status": "Ordered, not delivered",
+          "status": "Delivered Day509, worn Day510",
           "coat": "Matte black wool silk, fitted waist, structured shoulders, standing collar, knee-length tails, black-on-black collar and cuff embroidery",
           "shirt": "Black silk standing collar",
           "waistcoat": "Fitted black, black buttons",
@@ -2757,9 +2807,10 @@
           "payer": "Cassian Valerius household",
           "personal_cost": 0,
           "completion_day": 509,
-          "final_fitting_required": true
+          "final_fitting_required": false,
+          "garment_case": true
         },
-        "hair": "Proposed loose swept-back natural white medium-length hair, no cut; not yet styled",
+        "hair": "Styled Day51017:30, natural pure white medium length swept back, no cut",
         "memories": [
           "Visited Aldric with reception invitation; joked White Prince and formal dancing, feared social attention. Aldric amused, 07:32.",
           "Discussed princesses as shields and aristocratic resentment. Aldric advised against strategy, confirmed reception attendance and offered academic conversation refuge; proportionate self-defence rules reiterated. 07:39.",
@@ -2770,7 +2821,51 @@
           "Requested restitution and formal etiquette guidance, showed invitation; disclosed late time with both princesses and White Prince nickname. Cassian offered free instruction and clothing costs, Isabelle offered tailoring. 09:02.",
           "Accepted instruction and completely black elegant attire, hair styling, dancing. Cassian etiquette09:15–11:30, Cassian/Isabelle dancing11:30–12:30, lunch, tailoring13:30–16:45. Ordered all-black ensemble 48G paid by Cassian, completion Day509 morning final fitting required. Hair styling proposed only, no cut. Returned residence16:45."
         ],
-        "attendance": "Undecided; RSVP pending"
+        "attendance": "Confirmed, late RSVP approved by Vivienne",
+        "intensive_training_hours": 24
+      },
+      "spring_reception": {
+        "day": 510,
+        "attendance_approx": 720,
+        "location": "Imperial Academy Grand Ballroom",
+        "memories": [
+          "Day50716:46–Day50916:45 two days intensive etiquette/dance instruction approx24h with Cassian/Isabelle. Grandmaster general etiquette and ballroom dancing, detailed ranks recorded. Day50910:00 final fitting, all-black ensemble delivered in garment case, 48G previously paid by Cassian, no personal cost. RSVP deadline passed unconfirmed. Achievements Master of the Ballroom, Sovereign Elegance.",
+          "Day509 late RSVP submitted, Vivienne approved admission. Day51017:30 Isabelle styled natural medium-length white hair swept back, no cut, immaculate all-black outfit. Arrived ballroom18:00, approx720 attendees, widespread attention, Vivienne welcomed18:04. No accessories. Victoria lavender silver gown, Anastasia midnight blue, Celestine pale sapphire blue, Evelyne emerald, Lysandra burgundy, Vivienne crimson. Aldric and Elowen present.",
+          "Day51018:04–18:08 complimented event and Vivienne's dress charmingly with eye contact; she flattered, requested later dance, not accepted. Victoria Celestine Evelyne Anastasia arrived, admired appearance. Darius resentful, Elowen favourable.",
+          "Day51018:08–18:17 explained first formalwear and lessons from Cassian/Isabelle, joked physical vs social conditioning. Aldric opening address18:12, reception open. Victoria invited opening waltz, others interested.",
+          "Day51018:17–18:26 accepted Victoria's hand with princely courtesy, flawless Imperial Waltz18:18–18:24, no magic, negligible fatigue. Victoria delighted, said best partner, requested another later. Achievement The Fairytale Prince. Celestine invited next.",
+          "Day51018:26–18:45 danced with Celestine Imperial Waltz18:27–18:33 and Evelyne Imperial Viennese Waltz18:36–18:42, same charm and courtesy as Victoria, both flawless and delighted. Anastasia invited next.",
+          "Day51018:45–18:50 accepted Anastasia with heightened princely charm, made her blush, slow waltz18:47 onward, conversation. She asked what he wants from life beyond research and education.",
+          "Day51018:50–18:57 replied secret, limited social stamina, complimented Anastasia as one of world's most beautiful women. She blushed more, accepted secrecy, remains curious. Flawless slow waltz ended18:54, curtsy and thanks, she kept compliment private. Vivienne approached18:57 offering hand; response pending."
+        ],
+        "dances": [
+          {
+            "partner": "Victoria",
+            "dance": "Imperial Waltz",
+            "performance": "Flawless"
+          },
+          {
+            "partner": "Celestine",
+            "dance": "Imperial Waltz",
+            "performance": "Flawless"
+          },
+          {
+            "partner": "Evelyne",
+            "dance": "Imperial Viennese Waltz",
+            "performance": "Flawless"
+          },
+          {
+            "partner": "Anastasia",
+            "dance": "Imperial Slow Waltz",
+            "performance": "Flawless"
+          }
+        ],
+        "pending_invitation": "Vivienne Ashcroft",
+        "victoria_additional_dance_requested": true,
+        "physical_fatigue": "Negligible",
+        "magic_used": false,
+        "romantic_commitments": false,
+        "identity_disclosed": false
       }
     },
     "commercial_audience": {
