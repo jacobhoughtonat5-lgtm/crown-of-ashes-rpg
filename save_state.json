@@ -10,19 +10,19 @@
     "month_name": "Mistveil",
     "day_of_month": 16,
     "season": "Autumn",
-    "time": "09:45",
+    "time": "16:05",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 972105
+    "elapsed_minutes": 972485
   },
-  "completed_turn": 232,
-  "next_turn": 233,
+  "completed_turn": 240,
+  "next_turn": 241,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 240,
-  "last_verified_github_turn": 232,
+  "next_autosave_turn": 248,
+  "last_verified_github_turn": 240,
   "sync_status": "Consolidated checkpoint current; supporting files and manifest pending reconciliation",
   "player_id": "azra_franks",
-  "location": "Blackstone Keep — Military Command Chamber",
-  "current_scene": "Garran asks when to begin proposed rejuvenation and Warseer Eyes implantation; no procedure authorised. Academy classes resume today.",
+  "location": "Imperial Arcane Academy — Archmage Aldric's private office",
+  "current_scene": "Aldric asks intended recipient of Warseer Eyes after detailed disclosure; Day677 appointments Victoria armoury and Anastasia research.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 25316,
@@ -1309,6 +1309,46 @@
         "turn": 232,
         "day": 676,
         "action": "Explained all Warseer Eyes abilities and proposed biological rejuvenation to Garran. He willingly accepts both subject to safety assessment. Potential biological age28 chronological48 and lifespan extension20 years, not yet researched or performed. Magical aptitude assessment pending. No implantation or ennoblement."
+      },
+      {
+        "turn": 233,
+        "day": 676,
+        "action": "Officially ennobled Garran Voss using Aetherion recalled via Spatial Recall, not dormant enchantment. House Voss hereditary military nobility founded Day67609:45–09:55, Garran swore eternal allegiance to House Franks and successors, hereditary oath at adulthood, Crown protection, confidentiality and responsible Warseer preservation. Rank, estate, heraldry, motto pending; no implantation or rejuvenation. Achievements Founder of Noble Houses and Rewarding a Lifetime of Loyalty."
+      },
+      {
+        "turn": 234,
+        "day": 676,
+        "action": "Promised return in a few weeks for rejuvenation and Warseer implantation; joked about ogre-like wife; Garran prefers to seek wife himself. Spatial Translocation to Suite307 at10:00; wards intact. Correspondence Aldric, Anastasia, Victoria, Celestine and timetable."
+      },
+      {
+        "turn": 235,
+        "day": 676,
+        "action": "Read Victoria handwritten letter, private tea invitation Day67615:00, imperial sword reward, requests help choosing, personal favour still owed, asks about charm; no romance change."
+      },
+      {
+        "turn": 236,
+        "day": 676,
+        "action": "Joined Victoria and Anastasia for tea at palace private garden pavilion15:00–15:15, complimentary. Victoria initially surprised sister joined, accepted. Both unaware identity and recent kingdom research."
+      },
+      {
+        "turn": 237,
+        "day": 676,
+        "action": "Offered help choosing or commissioning sword, concealed smithing ability. Victoria budget5000G imperial household, practical sword for martial training duelling magical combat; proposed armoury Day67709:00 and Anastasia research afternoon."
+      },
+      {
+        "turn": 238,
+        "day": 676,
+        "action": "Accepted both appointments, left tea and teleported hallway outside Aldric office, entered15:30. Privacy wards. Aldric offers restricted manuscripts The Continuity of Life, Bloodlines of the First Arcanists, The Architecture of the Living Soul, Beyond the Dimensional Veil, The Unbroken Moment, The Eternal Inscription. Not yet studied or accepted."
+      },
+      {
+        "turn": 239,
+        "day": 676,
+        "action": "Disclosed kingdom expansion, standing1000 and additional500 planned, intended Northern ancestral traditions visit, artificial vessel and hereditary magical eyes creation. Aldric astonished and asks details; no inspection authorised."
+      },
+      {
+        "turn": 240,
+        "day": 676,
+        "action": "Explained SAHV-01 full biological specifications and Warseer Eyes appearance, six abilities, voluntary activation and hereditary architecture, cellular tests and limitations. Aldric knows functions not exact formulas, recipient plans, House Voss or Garran rejuvenation. Recommends Soul Magic before awakening consciousness; suggests rejuvenation, hereditary mana organs, affinities, soul-compatible vessels, multiple traits, ocular evolution, hereditary longevity. Asks intended recipient."
       }
     ],
     "plantation": {
@@ -1895,7 +1935,9 @@
       "Sovereign of the Fertile Lands",
       "The People's King",
       "Creator of Magical Eyes",
-      "Architect of Bloodlines"
+      "Architect of Bloodlines",
+      "Founder of Noble Houses",
+      "Rewarding a Lifetime of Loyalty"
     ],
     "agriculture": {
       "villages": [
@@ -4437,10 +4479,11 @@
         "married": false,
         "children": 0,
         "consent": "conditional on safety",
-        "allegiance": "accepted in principle",
+        "allegiance": "Sworn",
         "rejuvenation": "proposed only",
         "implantation": false,
-        "noble_title": false
+        "noble_title": true,
+        "return_plan": "In a few weeks, no fixed date"
       }
     },
     "day676_military": {
@@ -4471,6 +4514,62 @@
         "Combat mage group",
         "Heavy armour vanguard"
       ]
+    },
+    "house_voss": {
+      "founder": "Garran Voss",
+      "title": "Lord",
+      "founded_day": 676,
+      "founding_turn": 233,
+      "classification": "Hereditary Military Nobility",
+      "allegiance": "House Franks and rightful successors",
+      "oath": "Sworn",
+      "heirs": 0,
+      "rank": null,
+      "estate": null,
+      "heraldry": null,
+      "motto": null,
+      "designated_inheritance": "Warseer Eyes",
+      "implanted": false,
+      "rejuvenated": false,
+      "obligations": [
+        "Hereditary oath of fealty at adulthood",
+        "Crown protection",
+        "Responsible preservation of Warseer bloodline",
+        "Confidentiality of creation",
+        "Royal supremacy"
+      ]
+    },
+    "day676_academy": {
+      "identity": "Edric Turnwell",
+      "return_time": "10:00",
+      "appointments": [
+        {
+          "day": 677,
+          "time": "09:00",
+          "person": "Victoria",
+          "activity": "Imperial armoury sword commission",
+          "budget_gold": 5000,
+          "funding": "Imperial household"
+        },
+        {
+          "day": 677,
+          "time": "afternoon",
+          "person": "Anastasia",
+          "activity": "Collaborative spatial-gravitational research"
+        }
+      ],
+      "victoria_favour": "Unclaimed",
+      "aldric_disclosure": "SAHV-01 and Warseer Eyes specifications, not exact methods or intended recipient",
+      "restricted_manuscripts": [
+        "The Continuity of Life",
+        "Bloodlines of the First Arcanists",
+        "The Architecture of the Living Soul",
+        "Beyond the Dimensional Veil",
+        "The Unbroken Moment",
+        "The Eternal Inscription"
+      ],
+      "archive_access": "Offered, not yet accepted",
+      "northern_gathering_day": 690
     }
   }
 }
