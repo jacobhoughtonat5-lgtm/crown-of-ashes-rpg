@@ -4,25 +4,25 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 491,
+    "day": 507,
     "year": 848,
     "month": 4,
     "month_name": "Seedrise",
-    "day_of_month": 11,
+    "day_of_month": 27,
     "season": "Spring",
-    "time": "21:30",
+    "time": "07:05",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 706410
+    "elapsed_minutes": 728585
   },
-  "completed_turn": 128,
-  "next_turn": 129,
+  "completed_turn": 136,
+  "next_turn": 137,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 136,
-  "last_verified_github_turn": 128,
-  "sync_status": "consolidated_checkpoint_supporting_files_pending",
+  "next_autosave_turn": 144,
+  "last_verified_github_turn": 136,
+  "sync_status": "Consolidated checkpoint through turn136; supporting individual records and manifest not reconciled.",
   "player_id": "azra_franks",
   "location": "Imperial Grand Arcane Academy, Varkenthall",
-  "current_scene": "Day491 21:30 Suite307 with Victoria Evelyne Celestine; visitors ask about private conditioning routine, awaiting response.",
+  "current_scene": "Day507 07:05 Suite307; Spring Reception invitation read, no RSVP; three other invitations unopened.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 18842,
@@ -726,6 +726,46 @@
         "turn": 128,
         "day": 491,
         "action": "Said occasionally exercises privately; Victoria noticed laundry (underwear and sweaty training shirt), briefly embarrassed, others amused. Evelyne and Celestine asked about exercise methods; Victoria interested in conditioning instruction. No private gravity training disclosed."
+      },
+      {
+        "turn": 129,
+        "day": 491,
+        "action": "Complimented Victoria's elegant refined physique, joked about macho gorilla; moved laundry to bathroom. Girls interested in conditioning. 21:38."
+      },
+      {
+        "turn": 130,
+        "day": 491,
+        "action": "Skipped personal exercise; taught Victoria Evelyne Celestine equipment-free full-body circuit: warmup, two rounds squats12, reverse lunges8/leg, pushups8, bridges12, bird dogs8/side, calf raises15, plank30s, lateral steps30s, cooldown. Three times weekly recommended; no rank increases or gravity disclosure. 22:17."
+      },
+      {
+        "turn": 131,
+        "day": 492,
+        "action": "Farewell joked about fathers; guests departed Day49122:23, slept22:30 to Day49207:00 fully recovered."
+      },
+      {
+        "turn": 132,
+        "day": 492,
+        "action": "Attended enchantment and magical theory, independent study, joint research Anastasia 15:00–22:20 chamber6. Developed Expert experimental Spatially Isolated Gravitational Field Architecture jointly; selective boundaries, central distribution, independent adjustment. Lab 12 vs5 fields, interference8%, mana76%, error14% baseline, stability60 vs10min. Anastasia proposed three evenings weekly, unaccepted. Trust76."
+      },
+      {
+        "turn": 133,
+        "day": 492,
+        "action": "Walked with Anastasia, joked about Emperor interrogating him over both daughters; she laughed, learned Victoria visited suite, joked about visiting herself; no visit arranged. Trust81, friendliness/respect/curiosity100. 22:36."
+      },
+      {
+        "turn": 134,
+        "day": 493,
+        "action": "Goodnight Anastasia, returned suite, slept22:45 to07:00; no intrusion."
+      },
+      {
+        "turn": 135,
+        "day": 507,
+        "action": "Authorised 14 days classes Day493–506, 36 sessions: biological6 hereditary5 gravity6 spatial4 enchantment4 theory4 restoration3 materials4. Gravity Master, biological engineering Expert, cellular Master; appearance widely recognised, White Prince nickname. No modifications, optional commitments not accepted. Four invitations delivered Day50707:00."
+      },
+      {
+        "turn": 136,
+        "day": 507,
+        "action": "Opened Student Social Committee invitation Spring Reception Day51018–23 Grand Ballroom, formal wear, free, optional companion/dancing, RSVP Day509 noon, coordinator Vivienne Ashcroft, expected600–800, faculty supervision, weapons restricted. No acceptance. Other invitations unopened. 07:05."
       }
     ],
     "plantation": {
@@ -798,7 +838,7 @@
       "psychic_spellcasting": "Grandmaster",
       "composite_mental_illusion_magic": "Grandmaster",
       "combat_spellcasting": "Grandmaster",
-      "magical_beast_physiology": "Advanced",
+      "magical_beast_physiology": "Expert",
       "sovereign_swordsmanship": "Grandmaster Refined",
       "sovereign_martial_arts": "Grandmaster Refined",
       "sovereign_arcane_combat": "Grandmaster Refined",
@@ -819,23 +859,29 @@
       "spatial_enchantment": "Grandmaster",
       "spatial_combat_integration": "Grandmaster",
       "dimensional_construction": "Master",
-      "gravity_magic": "Expert",
-      "gravitational_theory": "Expert",
-      "gravitational_mana_control": "Expert",
-      "gravitational_field_construction": "Advanced",
-      "spatial_gravity_integration": "Adept",
+      "gravity_magic": "Master",
+      "gravitational_theory": "Master",
+      "gravitational_mana_control": "Master",
+      "gravitational_field_construction": "Master",
+      "spatial_gravity_integration": "Master",
       "gravitational_resistance_conditioning": "Advanced",
-      "biological_engineering": "Advanced general; existing agricultural specialisation retained",
-      "magical_genetics": "Advanced",
-      "cellular_engineering": "Expert",
-      "hereditary_engineering": "Advanced general; agricultural specialisation retained",
-      "biological_mana_architecture": "Adept",
+      "biological_engineering": "Expert general; agricultural specialisation retained",
+      "magical_genetics": "Expert",
+      "cellular_engineering": "Master",
+      "hereditary_engineering": "Expert general; agricultural specialisation retained",
+      "biological_mana_architecture": "Expert",
       "dynamic_gravitational_theory": "Adept",
       "gravitational_interference_theory": "Adept",
-      "dynamic_gravitational_control": "Advanced practical",
-      "centralised_gravitational_field_architecture": "Advanced practical, Expert theory",
-      "gravitational_interference_management": "Advanced practical",
-      "imperial_spatial_notation": "Advanced familiarity"
+      "dynamic_gravitational_control": "Master",
+      "centralised_gravitational_field_architecture": "Expert practical and theory",
+      "gravitational_interference_management": "Master",
+      "imperial_spatial_notation": "Expert",
+      "gravitational_combat_applications": "Expert",
+      "developmental_regulation": "Expert",
+      "genetic_compatibility_analysis": "Expert",
+      "imperial_enchantment_notation": "Expert",
+      "imperial_composite_spell_methodology": "Expert",
+      "magical_material_science": "Master"
     },
     "grain_offers": [
       {
@@ -2524,7 +2570,119 @@
         "Magic precision contest paid10 copper, scored99/100, Evelyne94 Victoria87 Celestine85; won5 gold and enchanted silver mage medallion. Achievements Arcane Precision and Triple Crown of the Evening Market. Actual mastery concealed.",
         "Paid60 copper for shared desserts, returned academy21:15; Victoria Evelyne Celestine entered Suite307 with Edric after he warned about tidying. No permanent access granted, credentials concealed.",
         "Said occasionally exercises privately; Victoria noticed laundry (underwear and sweaty training shirt), briefly embarrassed, others amused. Evelyne and Celestine asked about exercise methods; Victoria interested in conditioning instruction. No private gravity training disclosed."
-      ]
+      ],
+      "day492_research": {
+        "prototype": "Spatially Isolated Gravitational Field Architecture",
+        "rank": "Expert experimental",
+        "creators": [
+          "Edric Turnwell",
+          "Anastasia von Varkess"
+        ],
+        "ownership": "Joint new findings; Anastasia retains original architecture",
+        "functions": [
+          "selectively permeable spatial boundaries",
+          "independent gravitational fields",
+          "central mana distribution",
+          "independent adjustment"
+        ],
+        "laboratory_results": {
+          "stable_fields": 12,
+          "baseline_fields": 5,
+          "relative_interference_percent": 8,
+          "relative_mana_percent": 76,
+          "relative_error_percent": 14,
+          "stability_minutes": 60,
+          "baseline_stability_minutes": 10
+        },
+        "recurring_sessions": "Three evenings weekly proposed, not accepted",
+        "anastasia_progression": {
+          "gravity": "Expert improved",
+          "spatial": "Adept improved",
+          "spatial_gravity": "Advanced",
+          "interference_management": "Expert",
+          "composite_spell_construction": "Expert"
+        },
+        "anastasia_relationship": {
+          "friendliness": 100,
+          "respect": 100,
+          "curiosity": 100,
+          "trust": 81,
+          "comfort": "Very high"
+        },
+        "memories": [
+          "Attended enchantment and magical theory, independent study, joint research Anastasia 15:00–22:20 chamber6. Developed Expert experimental Spatially Isolated Gravitational Field Architecture jointly; selective boundaries, central distribution, independent adjustment. Lab 12 vs5 fields, interference8%, mana76%, error14% baseline, stability60 vs10min. Anastasia proposed three evenings weekly, unaccepted. Trust76.",
+          "Walked with Anastasia, joked about Emperor interrogating him over both daughters; she laughed, learned Victoria visited suite, joked about visiting herself; no visit arranged. Trust81, friendliness/respect/curiosity100. 22:36.",
+          "Goodnight Anastasia, returned suite, slept22:45 to07:00; no intrusion."
+        ]
+      },
+      "day493_506": {
+        "sessions": 36,
+        "gravity_spells_master": [
+          "Gravitational Perception",
+          "Gravity Reduction",
+          "Gravity Amplification",
+          "Gravitational Suspension",
+          "Selective Gravity",
+          "Directional Gravity",
+          "Gravitational Anchor",
+          "Gravitational Field"
+        ],
+        "reputation": {
+          "appearance_recognition": 92,
+          "academic": 81,
+          "female_student_popularity": 88,
+          "martial": 64,
+          "faculty": 76,
+          "aristocratic_acceptance": 49
+        },
+        "nicknames": [
+          "White-Haired Commoner",
+          "White Prince",
+          "Dravenhold Prodigy",
+          "Market Champion",
+          "Commoner Knight"
+        ],
+        "no_biological_modifications": true,
+        "kingdom_updates": "Unconfirmed"
+      },
+      "full_body_conditioning": {
+        "routine": "Skipped personal exercise; taught Victoria Evelyne Celestine equipment-free full-body circuit: warmup, two rounds squats12, reverse lunges8/leg, pushups8, bridges12, bird dogs8/side, calf raises15, plank30s, lateral steps30s, cooldown. Three times weekly recommended; no rank increases or gravity disclosure. 22:17.",
+        "students": [
+          "Victoria",
+          "Evelyne",
+          "Celestine"
+        ]
+      },
+      "invitations": {
+        "spring_reception": {
+          "opened": true,
+          "accepted": false,
+          "day": 510,
+          "time": "18:00–23:00",
+          "venue": "Imperial Academy Grand Ballroom",
+          "attire": "Formal evening wear",
+          "admission": "Complimentary",
+          "rsvp": "Day509 noon",
+          "coordinator": "Vivienne Ashcroft",
+          "expected_attendance": "600–800",
+          "companion_optional": true,
+          "dancing_optional": true,
+          "faculty_supervision": true,
+          "weapons_restricted": true
+        },
+        "anastasia": {
+          "opened": false,
+          "subject": "Further collaborative magical research"
+        },
+        "victoria_celestine": {
+          "opened": false,
+          "subject": "Weekend outing"
+        },
+        "lysandra": {
+          "opened": false,
+          "subject": "Private academic study session"
+        }
+      }
     },
     "commercial_audience": {
       "day": 461,
