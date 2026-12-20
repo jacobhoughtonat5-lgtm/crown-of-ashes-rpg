@@ -4,50 +4,52 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 288,
+    "day": 303,
     "year": 847,
-    "month": 10,
-    "month_name": "Mistveil",
-    "day_of_month": 18,
+    "month": 11,
+    "month_name": "Darkwane",
+    "day_of_month": 3,
     "season": "Autumn",
-    "time": "18:30",
+    "time": "22:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 413910
+    "elapsed_minutes": 435720
   },
-  "completed_turn": 24,
-  "next_turn": 25,
+  "completed_turn": 32,
+  "next_turn": 33,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 32,
-  "last_verified_github_turn": 24,
+  "next_autosave_turn": 40,
+  "last_verified_github_turn": 32,
   "sync_status": "consolidated_checkpoint_supporting_files_pending",
   "player_id": "azra_franks",
   "location": "blackstone_keep",
-  "current_scene": "Royal council chamber; Garran authorized military procurement; council proposals awaiting player decisions.",
+  "current_scene": "Royal Arcane Study; completed fourteen days mastering Illusion and Mental Magic; awaiting action.",
   "awaiting_player_action": true,
   "kingdom_summary": {
-    "population": 18648,
+    "population": 18655,
     "territory_km2": 1250,
-    "treasury_gold": 86345.78,
+    "treasury_gold": 166270.78,
     "national_debt_gold": 0,
     "standing_military": 360,
     "settlements": 14,
-    "food_reserve_days": 540,
-    "economic_strength": 89,
-    "military_strength": 48,
-    "infrastructure": 81,
-    "public_loyalty": 98,
-    "political_stability": 96,
+    "food_reserve_days": 525,
+    "economic_strength": 90,
+    "military_strength": 50,
+    "infrastructure": 83,
+    "public_loyalty": 99,
+    "political_stability": 98,
     "food_security": 99,
-    "international_influence": 32,
-    "committed_gold": 14800,
-    "uncommitted_gold": 71545.78
+    "international_influence": 34,
+    "committed_gold": 66360,
+    "uncommitted_gold": 99910.78
   },
   "active_events": [
     "military_rearmament",
-    "council_investment_proposals",
-    "foreign_trade_offers",
-    "moonveil_storage_critical",
-    "cassian_audience_request"
+    "royal_development_projects",
+    "foreign_agricultural_trade_offers",
+    "cassian_audience_request",
+    "direwolves",
+    "eastern_ruins",
+    "criminal_judicial_proceedings"
   ],
   "records": {
     "rules": "game_rules.json",
@@ -205,6 +207,46 @@
         "turn": 24,
         "day": 288,
         "action": "Authorize Garran to procure equipment for all soldiers; attend Rowan council; other proposals awaiting decision."
+      },
+      {
+        "turn": 25,
+        "day": 288,
+        "action": "Authorize all four council projects, 70300 G total, plus existing 14800 military commitment."
+      },
+      {
+        "turn": 26,
+        "day": 288,
+        "action": "Authorize third Moonveil sale gross 100000 G, 590 kg, net 97500; receive security report: bandits, smugglers, ogres, direwolves, Eastern Ruins."
+      },
+      {
+        "turn": 27,
+        "day": 289,
+        "action": "Order Garran to dismantle bandits and smugglers; ride alone in standard armor with Aetherion to ogres; observe 7 common, 3 greater, 1 chieftain."
+      },
+      {
+        "turn": 28,
+        "day": 289,
+        "action": "Kill three common ogres with magic and one with Aetherion, no injury."
+      },
+      {
+        "turn": 29,
+        "day": 289,
+        "action": "Kill six remaining subordinate ogres with magic; wound chieftain repeatedly; observe innate vitality, reinforcement and regeneration."
+      },
+      {
+        "turn": 30,
+        "day": 289,
+        "action": "Kill chieftain instantly with ten concurrent Thunder Lances; collect 600 ml preserved blood in 12 samples; burn all 11 bodies, livestock unharmed; return keep 17:40."
+      },
+      {
+        "turn": 31,
+        "day": 289,
+        "action": "Research ideas for future magic; no materials consumed; 45 prospective options, none acquired."
+      },
+      {
+        "turn": 32,
+        "day": 303,
+        "action": "Fourteen days mastering Illusion and Mental Magic, both Grandmaster; establish Sovereign Mind Fortress; receive sale and military reports."
       }
     ],
     "plantation": {
@@ -212,7 +254,7 @@
       "cultivation_ha": 1,
       "greenhouses": 4,
       "planted_ha": 1,
-      "dried_kg": 14756.4,
+      "dried_kg": 15006.4,
       "seeds": 38400,
       "staff": 21,
       "supervisor": "Laera Cindrel",
@@ -234,7 +276,7 @@
       "policy": "Crown exclusive; nonviable processed exports only; limited confidential sales to repay debt and modest surplus then stockpile; no seeds or methods exported; further releases require approval.",
       "provisional_surplus_target": 5000,
       "price_per_kg": 165,
-      "sold_kg": 790,
+      "sold_kg": 1380,
       "sales_suspended": true,
       "monthly_production_kg": 1800,
       "storage": "critical; temporary secure rooms"
@@ -247,7 +289,7 @@
       "enchantment": "Grandmaster",
       "biological_magic": "Grandmaster",
       "barrier_magic": "Grandmaster",
-      "illusion_magic": "Advanced",
+      "illusion_magic": "Grandmaster",
       "mana_manipulation": "Grandmaster Refined",
       "magical_agricultural_engineering": "Grandmaster",
       "agricultural_engineering": "Grandmaster",
@@ -265,7 +307,16 @@
       "arcane_weapon_creation": "Grandmaster",
       "industrial_enchantment": "Grandmaster",
       "mining_engineering": "Master",
-      "geological_science": "Master"
+      "geological_science": "Master",
+      "mental_magic": "Grandmaster",
+      "telepathy": "Grandmaster",
+      "sensory_manipulation": "Grandmaster",
+      "mental_defence": "Grandmaster",
+      "memory_magic": "Grandmaster",
+      "psychic_spellcasting": "Grandmaster",
+      "composite_mental_illusion_magic": "Grandmaster",
+      "combat_spellcasting": "Grandmaster",
+      "magical_beast_physiology": "Advanced"
     },
     "grain_offers": [
       {
@@ -285,12 +336,12 @@
       }
     ],
     "npc_memories": {
-      "laera_cindrel": "Witnessed magical research, Aetherium and Aetherion creation; knows weapon; plantation supervisor.",
+      "laera_cindrel": "Knows Aetherion, Aetherium, plantation, ogre samples and assisted illusion/mental studies.",
       "aldren_harth": "Deep respect; remembers two visits, 700 ha grant, personal work and encouragement of families.",
       "ordric_thorne": "Uncomfortable with tax recovery; disputed accusations.",
       "cassian_valerius": "Respects Azra's independence and negotiating ability; recommends ratification; unaware of Moonveil.",
       "marius_draven": "Pragmatic impression; welcomes joint training.",
-      "garran_voss": "Grateful for wages, gifts, independence, 90 days shared training and authority to equip soldiers; immense respect.",
+      "garran_voss": "Respects sovereign's shared training and equipment commitment; knows Azra killed 11 ogres alone without injury; operations against bandits and smugglers successful.",
       "rowan_veyne": "Confidence in sovereign; presents prosperity council proposals.",
       "soren_ash": "Witnessed martial progression; regards Azra exceptionally capable.",
       "bram_stoneward": "56, 34 years mining experience; grateful for seven-day restoration; guards Aetherium deposit."
@@ -321,13 +372,15 @@
       "commercial_cost": 850,
       "military_arrears_paid": 1800,
       "gifts_gold": 1200,
-      "treasury": 86345.78,
+      "treasury": 166270.78,
       "grain_purchased_days": 32,
       "grain_cost": 1520,
-      "committed": 14800,
-      "uncommitted": 71545.78,
+      "committed": 66360,
+      "uncommitted": 99910.78,
       "additional_moonveil_gross": 100000,
-      "additional_moonveil_net": 97500
+      "additional_moonveil_net": 97500,
+      "third_moonveil_gross": 100000,
+      "third_moonveil_net": 97500
     },
     "accord": {
       "name": "Varkessian–Dravenhold Defensive Accord",
@@ -359,9 +412,10 @@
       "agricultural_surveys": "completed",
       "corruption": "ongoing",
       "tax_recovery": "ongoing",
-      "moonveil": "stockpile; storage critical",
-      "military": "360; rearmament authorized",
-      "imperial_delegation": "Cassian requests return audience"
+      "moonveil": "third sale settled; further sales suspended",
+      "military": "rearmament 26%; bandits and smugglers dismantled; judicial proceedings pending",
+      "imperial_delegation": "Cassian requests return audience",
+      "construction": "all four authorized and progressing"
     },
     "achievements": [
       "Restorer of Brackenford",
@@ -401,7 +455,15 @@
       "Founder of Sovereign Martial Arts",
       "Founder of Sovereign Arcane Combat",
       "Brother-in-Arms of the Royal Army",
-      "The Great Harvest"
+      "The Great Harvest",
+      "First Blood of Aetherion",
+      "Ogre Slayer",
+      "The Untouched Sovereign",
+      "Tenfold Thunder",
+      "Sovereign of Illusions",
+      "Grandmaster of the Mind",
+      "Architect of the Mind Fortress",
+      "Protector of Dravenhold"
     ],
     "agriculture": {
       "villages": [
@@ -571,7 +633,40 @@
       "mana_capacity": "unmeasured",
       "spatial_magic": "not mastered",
       "regeneration": "wounds, bones, organs, nerves, purification, cells, limbs; self and others; no resurrection",
-      "barrier": "repulsion, impact dispersion, elemental resistance, dissolution, absorption, adaptive resistance, independent layers, restoration, selective permeability, environmental isolation; not proven invulnerable"
+      "barrier": "repulsion, impact dispersion, elemental resistance, dissolution, absorption, adaptive resistance, independent layers, restoration, selective permeability, environmental isolation; not proven invulnerable",
+      "illusion": {
+        "mastery": "Grandmaster",
+        "spells": {
+          "Phantom Manifestation": "visual and auditory projections",
+          "Absolute Concealment": "appearance, sound, scent, magical presence; not infallible",
+          "Sovereign Mirage": "independent intangible duplicates",
+          "Fivefold Sensory Dominion": "five senses",
+          "Phantasmal Territory": "large-scale illusion field; permanent enchantment compatible"
+        }
+      },
+      "mental": {
+        "mastery": "Grandmaster",
+        "spells": [
+          "Mental Perception",
+          "Telepathy",
+          "Mind Reading",
+          "Memory Examination",
+          "Memory Alteration",
+          "Mental Suggestion",
+          "Mental Dominion",
+          "Mental Paralysis",
+          "Psychic Impact",
+          "Sovereign Mind Sanctuary",
+          "Mental Purification",
+          "Mental Network"
+        ],
+        "limits": "target resistance, consciousness, mana; universal control not demonstrated"
+      },
+      "composite": {
+        "Sovereign Illusory Domain": "external and direct sensory illusions",
+        "Sovereign Mind Fortress": "active permanent multilayered mental defense, detection, adaptation, restoration, selective access; draws mana as needed",
+        "Phantasmal Mindscape": "artificial mental environment, communication education training memory examination; no time manipulation"
+      }
     },
     "physical": {
       "height_cm": 192,
@@ -648,7 +743,8 @@
           "30 riding sets",
           "360 uniforms boots winter clothing",
           "spares"
-        ]
+        ],
+        "progress": 26
       }
     },
     "council": {
@@ -661,7 +757,9 @@
           "days": [
             60,
             90
-          ]
+          ],
+          "authorized": true,
+          "progress": 19
         },
         {
           "name": "Royal Industrial District",
@@ -670,7 +768,9 @@
           "days": [
             90,
             120
-          ]
+          ],
+          "authorized": true,
+          "progress": 12
         },
         {
           "name": "Royal Moonveil Storage Vault",
@@ -679,7 +779,9 @@
           "days": [
             30,
             45
-          ]
+          ],
+          "authorized": true,
+          "progress": 38
         },
         {
           "name": "Royal Academy of Dravenhold",
@@ -690,7 +792,9 @@
           "days": [
             60,
             90
-          ]
+          ],
+          "authorized": true,
+          "progress": 17
         }
       ],
       "trade": {
@@ -729,7 +833,82 @@
         "accepted": false
       },
       "noble_land_ha": 8400,
-      "cassian_audience": "requested"
+      "cassian_audience": "requested",
+      "remaining": [
+        "agricultural exports",
+        "aristocratic reform",
+        "Cassian audience"
+      ]
+    },
+    "security": {
+      "ogres": {
+        "status": "resolved",
+        "killed": 11,
+        "player_injuries": 0,
+        "livestock": "recovered",
+        "chieftain": {
+          "height_m": 4.6,
+          "weight_kg": 1350,
+          "abilities": [
+            "Ogre Vitality",
+            "Primal Reinforcement",
+            "Primal Regeneration"
+          ],
+          "estimated_multipliers": {
+            "muscle": 3.4,
+            "bone": 2.8,
+            "connective": 3.1,
+            "skin": 2.6,
+            "regeneration": 18
+          }
+        }
+      },
+      "bandits": {
+        "status": "dismantled",
+        "leader": "Roderic Blackthorn",
+        "leader_age": 38,
+        "confirmed": 63,
+        "killed": 19,
+        "captured": 39,
+        "escaped": 5,
+        "soldiers_wounded": 7,
+        "recovered_goods_gold": 2460,
+        "recovered_coin_gold": 780
+      },
+      "smugglers": {
+        "status": "dismantled",
+        "identified": 23,
+        "arrested": 21,
+        "escaped": 2,
+        "vessels": 3,
+        "soldiers_wounded": 2,
+        "merchants_under_investigation": 2,
+        "bandit_connection": "confirmed"
+      },
+      "direwolves": {
+        "status": "unresolved",
+        "estimated": "20–30",
+        "location": "Western Blackwood"
+      },
+      "eastern_ruins": {
+        "status": "uninvestigated",
+        "reports": [
+          "violet lights",
+          "mana fluctuations",
+          "unidentified figures",
+          "three missing treasure hunters"
+        ]
+      }
+    },
+    "research_materials": {
+      "ogre_chieftain_blood": {
+        "volume_ml": 600,
+        "samples": 12,
+        "preserved": true,
+        "consumed_ml": 0
+      },
+      "refined_aetherium_kg": 10.1,
+      "raw_aetherium_kg": 2
     }
   }
 }
