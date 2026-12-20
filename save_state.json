@@ -4,26 +4,26 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 773,
+    "day": 788,
     "year": 849,
-    "month": "Frostwane",
-    "month_name": "Frostwane",
-    "day_of_month": 23,
-    "season": "Autumn",
-    "time": "18:00",
+    "month": "Snowmelt",
+    "month_name": "Snowmelt",
+    "day_of_month": 8,
+    "season": "Winter",
+    "time": "12:15",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1112280,
-    "date": "23 Frostwane 849 CC"
+    "elapsed_minutes": 1133535,
+    "date": "8 Snowmelt 849 CC"
   },
-  "completed_turn": 304,
-  "next_turn": 305,
+  "completed_turn": 312,
+  "next_turn": 313,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 312,
-  "last_verified_github_turn": 304,
-  "sync_status": "Consolidated checkpoint current; supporting files and manifest pending reconciliation",
+  "next_autosave_turn": 320,
+  "last_verified_github_turn": 312,
+  "sync_status": "Consolidated checkpoint current; supporting individual files and manifest pending reconciliation",
   "player_id": "azra_franks",
-  "location": "Western Scholars' Residence — Suite 307",
-  "current_scene": "Day77318:00 Suite307, sealed letter from Elin, Garran and Eleanor engaged (not yet told directly), 57 days academic year remaining.",
+  "location": "Blackstone Keep — Private Research Laboratory",
+  "current_scene": "Sovereign Lifebloom research complete; awaiting player action",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 25316,
@@ -71,7 +71,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Ordinary flows and food reserves pending reconciliation; final800 previous military commitment retained.",
+    "report_note": "Historical summary stale; Day712 report and Day773 sale in checkpoint; Day788 wedding commitment 10000 and research expenditure 1480 plus hospital/academy operating costs require reconciliation.",
     "construction_remaining": 386000,
     "military_remaining": 36050,
     "immigration": {
@@ -1670,6 +1670,46 @@
         "turn": 304,
         "day": 773,
         "action": "Complimented professor appearance and scholarship; authorised60-day skip Days714–773, alchemy52h private180h independent, joint Anastasia60h, closer friendships with Anastasia Victoria Evelyne Celestine, maintained conditioning. Moonveil sale settled751 net1706250, inventory27506.4kg. Garran proposed742 Eleanor accepted, no marriage. Hospital and academy completed, other projects progressed. Day77318:00 Suite307 sealed letter Elin."
+      },
+      {
+        "turn": 305,
+        "day": 773,
+        "action": "Teleported castle; Elin confirmed engagement Day742, ring white gold emerald two diamonds 480G personal, wedding after academic year preferred castle gardens, three or four children tentative."
+      },
+      {
+        "turn": 306,
+        "day": 774,
+        "action": "Hugged Elin, authorised 10000G wedding gift and venue of couple's choice; slept to Day774; inspected Grand Royal Hospital 200 beds 95 staff director Helena Whitestone age46 Master Restoration Medicine Surgery Expert Biological Magic Medical Alchemy Administration; 68 inpatients 47 daily outpatient average 2850G monthly."
+      },
+      {
+        "turn": 307,
+        "day": 774,
+        "action": "Visited Royal Military Academy, Eleanor thanked for gift; 120/300 cadets 48 staff 12ha 1850G monthly; Royal Guardian Doctrine draft presented."
+      },
+      {
+        "turn": 308,
+        "day": 774,
+        "action": "Approved Royal Guardian Doctrine nationwide 45–60d integration Eleanor and Garran; mentioned Warseer Eyes to Eleanor."
+      },
+      {
+        "turn": 309,
+        "day": 774,
+        "action": "Disclosed Garran chronological48 rejuvenation and hereditary Warseer Eyes to Eleanor."
+      },
+      {
+        "turn": 310,
+        "day": 774,
+        "action": "Explained six Warseer abilities and safety; informed Garran, who accepted disclosure and demonstrated eyes; Eleanor agreed confidentiality; natural inheritance untested."
+      },
+      {
+        "turn": 311,
+        "day": 774,
+        "action": "Compiled botanical catalogue: established Silverleaf Bloodroot Moonveil Sunblossom Aetherbloom Sovereign's Root Royal Moonveil; new candidates including Lifeheart Blossom and Marrowroot, availability/prices estimates."
+      },
+      {
+        "turn": 312,
+        "day": 788,
+        "action": "14-day research combining Sunblossom Silverleaf Lifeheart Blossom Marrowroot into Sovereign Lifebloom; successful stable hereditary plant, 1480G expenditure, 2400 seeds 120 mature plants 18kg processed; no industrial cultivation or sales authorised."
       }
     ],
     "plantation": {
@@ -2295,7 +2335,10 @@
       "Grandmaster of Alchemy",
       "Master of Gravitational Conditioning",
       "The Alchemical Innovator",
-      "A Kingdom in Prosperity"
+      "A Kingdom in Prosperity",
+      "From Matchmaking to Matrimony",
+      "The Guardian's Legacy",
+      "Sovereign Botanist"
     ],
     "agriculture": {
       "villages": [
@@ -5857,6 +5900,94 @@
       },
       "identity_disclosed": false,
       "formal_courtship": false
+    },
+    "day788": {
+      "wedding": {
+        "gift_gold": 10000,
+        "status": "authorised, disbursement unverified",
+        "venue": "couple's choice",
+        "engaged": true
+      },
+      "hospital": {
+        "beds": 200,
+        "staff": 95,
+        "director": "Helena Whitestone",
+        "monthly_cost": 2850,
+        "inpatients": 68,
+        "outpatient_daily": 47
+      },
+      "military_academy": {
+        "capacity": 300,
+        "cadets": 120,
+        "staff": 48,
+        "hectares": 12,
+        "monthly_cost": 1850,
+        "guardian_doctrine": {
+          "approved_day": 774,
+          "integration_days": [
+            45,
+            60
+          ],
+          "components": [
+            "Guardian Formation Architecture",
+            "Collective Barrier Defence",
+            "Defensive Counteroffensive",
+            "Civilian Protection Protocols",
+            "Battlefield Evacuation",
+            "Adaptive Defensive Command",
+            "Fortress Defence",
+            "Guardian Leadership"
+          ]
+        }
+      },
+      "eleanor_knowledge": "Garran age48, rejuvenation, all six Warseer abilities, safety, hereditary potential, witnessed activation; confidentiality agreed; methods and lifespan extension undisclosed",
+      "research": {
+        "name": "Sovereign Lifebloom",
+        "parents": [
+          "Sunblossom",
+          "Silverleaf",
+          "Lifeheart Blossom",
+          "Marrowroot"
+        ],
+        "creator": "Azra Franks",
+        "owner": "House Franks",
+        "classification": "Artificial Hereditary Magical Herb, Legendary engineered",
+        "appearance": "45–60cm perennial, silver-green leaves golden veins ivory-white gold-edged petals crimson centre ivory roots faint golden luminescence",
+        "potency_percent": {
+          "vitality": 220,
+          "tissue": 260,
+          "cellular": 240,
+          "organ": 230,
+          "skeletal": 250,
+          "marrow": 225,
+          "immune": 210,
+          "inflammation": 235
+        },
+        "growth_days": [
+          24,
+          30
+        ],
+        "enriched_days": [
+          10,
+          12
+        ],
+        "accelerated_hours": [
+          24,
+          36
+        ],
+        "dry_yield_kg_ha": 280,
+        "mana_absorption_percent": 320,
+        "seed_viability_percent": 98,
+        "seeds": 2400,
+        "mature_plants": 120,
+        "processed_kg": 18,
+        "cost_gold": 1480,
+        "estimated_wholesale_gold_kg": [
+          850,
+          1200
+        ],
+        "status": "laboratory validated, confidential; no clinical trials, industrial cultivation or sales authorised"
+      }
     }
   }
 }
