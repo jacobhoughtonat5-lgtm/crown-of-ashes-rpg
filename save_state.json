@@ -4,35 +4,36 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1022,
+    "day": 1110,
     "year": 849,
-    "month": "Darkwane",
-    "month_name": "Darkwane",
-    "day_of_month": 2,
-    "season": "Autumn",
-    "time": "10:20",
+    "month": "Snowwane",
+    "month_name": "Snowwane",
+    "day_of_month": 30,
+    "season": "Winter",
+    "time": "18:15",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1470380,
-    "date": "2 Darkwane 849 CC"
+    "elapsed_minutes": 1597575,
+    "date": "30 Snowwane 849 CC",
+    "calendar_note": "Retains displayed session date; month/year inconsistent with original 360-day chronology, reconciliation pending. Day counter authoritative."
   },
-  "completed_turn": 472,
-  "next_turn": 473,
+  "completed_turn": 504,
+  "next_turn": 505,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 480,
-  "last_verified_github_turn": 472,
-  "sync_status": "Consolidated checkpoint updated; supporting files and manifest reconciliation pending",
+  "next_autosave_turn": 512,
+  "last_verified_github_turn": 504,
+  "sync_status": "Consolidated checkpoint includes turns 473–504; standalone historical records, exact treasury/census, calendar, manifest and separate turn-log files remain unreconciled.",
   "player_id": "azra_franks",
-  "location": "Blackstone Keep — Royal Council Chamber",
-  "current_scene": "Day1022 10:20 royal council chamber, western acquisition delegations being organised, awaiting player",
+  "location": "Imperial Palace — Grand Sovereign Ballroom",
+  "current_scene": "Day 1110 18:15. King Azra publicly revealed as Edric, Emperor accepts apology, asks how long he planned to keep secret; awaiting Azra's response. Imperial family, Cassian, Aldric and ballroom guests present.",
   "awaiting_player_action": true,
   "kingdom_summary": {
-    "population": 48936,
-    "territory_km2": 9110,
-    "treasury_gold": 51340000,
+    "population": 99842,
+    "territory_km2": 25310,
+    "treasury_gold": 83251440,
     "national_debt_gold": 0,
     "standing_military": 1500,
-    "settlements": 54,
-    "food_reserve_days": 172,
+    "settlements": null,
+    "food_reserve_days": null,
     "economic_strength": 96,
     "military_strength": 72,
     "infrastructure": 95,
@@ -40,27 +41,28 @@
     "political_stability": 99,
     "food_security": 99,
     "international_influence": 42,
-    "committed_gold": null,
-    "uncommitted_gold": null,
-    "day": 1022,
+    "committed_gold": 3785000,
+    "uncommitted_gold": 79466440,
+    "day": 1110,
     "debt_gold": 0,
     "military": 1500,
     "monthly_revenue": 52180,
     "monthly_expenditure": 21940,
     "monthly_surplus": 30240,
-    "food_days": 172,
+    "food_days": null,
     "moonveil_kg": 22446.4,
     "moonveil_monthly_kg": 1800,
     "moonveil_capacity_kg": 100000,
     "academy_students": 289,
     "stats": {
-      "economy": 99,
-      "military": 94,
-      "infrastructure": 89,
-      "loyalty": 100,
+      "economy": 100,
+      "military": 96,
+      "infrastructure": 94,
+      "loyalty": 99,
       "stability": 99,
       "food": 100,
-      "influence": 91
+      "influence": 96,
+      "commercial_prosperity": 98
     },
     "readiness": {
       "combat": 97,
@@ -71,7 +73,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Estimated treasury, reconciliation pending; new reservations 11880000 before existing commitments",
+    "report_note": "Latest treasury estimate dated Day 1105; 1800G attire cost incurred subsequently, other expenditure and exact census/ledger pending. Settlement total and food stocks not recounted after western acquisition; earlier snapshot values not current.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -93,34 +95,43 @@
       "northern_mining": 100,
       "lifebloom": 100,
       "alchemical_facility": 100,
-      "trade_district": 53
+      "trade_district": 100,
+      "trade_district_phase_ii": 60,
+      "northern_civilian_development": 100,
+      "frostwood_legion": 99,
+      "western_development": 85,
+      "northern_administrative_preparation": 100
     },
     "keep": {
-      "exterior": 43,
-      "government": 36,
-      "private": 39,
-      "research": 26,
-      "gardens": 28,
-      "utilities": 48,
-      "security": 32
+      "exterior": 100,
+      "government": 100,
+      "private": 100,
+      "research": 100,
+      "gardens": 100,
+      "utilities": 100,
+      "security": 100
     },
     "recruits": {
       "accepted": 500,
       "graduated": 500
     },
-    "agricultural_land_ha": 65460,
-    "restored_agricultural_land_ha": 65460,
-    "annual_projected_agriculture_tonnes": 260200,
+    "agricultural_land_ha": 112460,
+    "restored_agricultural_land_ha": 112460,
+    "annual_projected_agriculture_tonnes": null,
     "treasury_estimated": true,
-    "capital_population": 12864
+    "capital_population": 15286
   },
   "active_events": [
     "elite_academy_admission_confirmed",
-    "aldric_private_meeting_in_progress",
     "imperial_library_access_active",
     "direwolves",
     "eastern_ruins",
-    "criminal_judicial_proceedings"
+    "criminal_judicial_proceedings",
+    "imperial_winter_ball_identity_revelation",
+    "western_development",
+    "trade_district_phase_ii",
+    "frostwood_legion_completion_pending",
+    "northern_region_unification_conditional"
   ],
   "records": {
     "rules": "game_rules.json",
@@ -136,7 +147,9 @@
     "royal_moonveil": "items/royal_moonveil.json",
     "aetherion": "items/aetherion.json",
     "aetherium": "materials/aetherium.json",
-    "thirteenfold_aetherium": "materials/thirteenfold_aetherium.json"
+    "thirteenfold_aetherium": "materials/thirteenfold_aetherium.json",
+    "house_franks_heraldry": "heraldry/house_franks.json",
+    "obsidian_sovereign": "wardrobe/obsidian_sovereign.json"
   },
   "pending_turns": [],
   "session_checkpoint": {
@@ -2518,6 +2531,166 @@
         "turn": 472,
         "day": 1022,
         "action": "Day1022 10:05 authorises western purchases: Greater Western Marches, Valmere Frontier, Silverwater Basin, Western Highland Territories. Reserve10600000G estimated, no payments until agreed ratified transfers. Potential16200km²49700 people, total25310km²98636 people. Terms full citizenship property ancestral rights local administration Crown authority agricultural infrastructure education peaceful integration. Four delegations organised Rowan leads Valmere, negotiations estimated10–25d. No borders changed. Remaining39460000 before existing commitments."
+      },
+      {
+        "turn": 473,
+        "day": 1047,
+        "action": "Authorised western purchases; 25 days negotiations, four ratified acquisitions at 10.6M G: Greater Western Marches 4800km²/18600, Valmere Frontier District 3200/12400, Silverwater Basin 2600/8900, Western Highland Territories 5600/9800. Added 16200km² and 49700 people; totals 25310km², 98636 acquisition-adjusted population. Prominent western lords met at Blackstone Keep, trust/respect 100, collective initial loyalty 98, allegiance to House Franks. Day1037 Panacea profit 15734180; estimated treasury 56474180 before reconciliation. Achievements Sovereign of the West, Unifying Monarch."
+      },
+      {
+        "turn": 474,
+        "day": 1047,
+        "action": "Authorised 7M G western development reservation: roads1450000 agriculture1200000 industry1100000 housing800000 healthcare650000 education550000 water450000 mining350000 military300000 markets150000. Regional allocations Marches2400000 Valmere1750000 Silverwater1350000 Highlands1500000; provisional 6–12 months."
+      },
+      {
+        "turn": 475,
+        "day": 1061,
+        "action": "14 days personally developing west: restored38600ha, reclaimed8400ha, roads286km, bridges34, irrigation192km, settlements assisted46, foundations380, mines12, reservoirs8. Disbursed1240000, remaining5760000, estimated savings1860000; noble trust/loyalty100, public approval97 loyalty95. Returned to keep; trade district97%, revised completion1064."
+      },
+      {
+        "turn": 476,
+        "day": 1061,
+        "action": "Ordered international opening invitations, opening Day1069, Marcelle to preside, Rowan diplomacy, Garran discreet security; attend without announcement or speech or portrait."
+      },
+      {
+        "turn": 477,
+        "day": 1069,
+        "action": "Trade district finished1064 and opened1069 10:00 with Marcelle presiding. Northern civilian programme completed by1067; Frostwood Legion67%. Attendance468 invited reps, approx8400 visitors; businesses412 occupancy84% jobs2840, projected annual Crown revenue1.8–2.6M. Achievement Gateway of Continental Commerce. Royal appearance not disclosed."
+      },
+      {
+        "turn": 478,
+        "day": 1069,
+        "action": "Hooded incognito market visit 10:30–17:30, no purchases. Offered ore4800, spatial manuscript12500, botanicals3200, gravity weights8600, biological journal18000, metallic artefact6400; no acquisition."
+      },
+      {
+        "turn": 479,
+        "day": 1069,
+        "action": "Private evening drinks/meal with Garran, Marcelle, Rowan, Laera; recalled kingdom recovery, friendship/trust/loyalty100 reported; Garran asked about academy relationships at21:15."
+      },
+      {
+        "turn": 480,
+        "day": 1069,
+        "action": "Joked about waiting to be an uncle and stealing hearts of all three imperial princesses; Garran amused, no pregnancy announcement. Eleanor joined21:45; six celebrated to23:55. Private shared memories, no formal courtship or disclosure abroad."
+      },
+      {
+        "turn": 481,
+        "day": 1070,
+        "action": "Slept then inspected north with Ingrid, Eirik, Torvald, Ragnhild. Civilian infrastructure complete; northern farmland33100ha, annual projection129700t; mines/forge/refining operational, Nivalsteel restricted. Legion69%, recruitment complete, target500 (300 vanguard,100 existing rangers,40 battlemages,60 support); projected standing1900, not active yet. Achievement Northern Renaissance."
+      },
+      {
+        "turn": 482,
+        "day": 1070,
+        "action": "Proposed administrative unification of Frostwood forests and clan territories; leader undecided. Four leaders supportive, Ragnhild requests cultural protections; no appointments."
+      },
+      {
+        "turn": 483,
+        "day": 1070,
+        "action": "Deferred unidentified mineral research; Torvald to catalogue and secure samples for next visit. Leaders continue duties."
+      },
+      {
+        "turn": 484,
+        "day": 1084,
+        "action": "14 days kingdom management. Day1067 Panacea shipment paid, five shipments cumulative operating profit78670900. Trade district486 businesses, occupancy96%, jobs3460, transaction value3840000, gross174900 net145500 first15 days. Reported provisional treasury69543860, western spent3430000 remaining3570000, other reserved650000, free65323860; territory25310, population99842 capital15286, restored112460ha; army1500; western55%, legion82%, keep76%. Railway, Panacea expansion proposed only."
+      },
+      {
+        "turn": 485,
+        "day": 1084,
+        "action": "Authorised immediate accelerated trade district phase II budget2400000 (incl600000 acceleration), target1129, premises1200 target and employment8500; keep acceleration350000 target1105. Ordered Northern Region established only after Legion actually completed, ruler/capital/noble houses undecided. Free estimate62573860."
+      },
+      {
+        "turn": 486,
+        "day": 1091,
+        "action": "Teleported Suite307 as Edric, week catching up with Victoria, Anastasia, Aurelia, Valerius family, Aldric. No formal commitments or new spells. Victoria/Anastasia friendship trust respect100; Aurelia friendship100 trust90 respect100. PhaseII16%, keep84%, legion87%, west63%."
+      },
+      {
+        "turn": 487,
+        "day": 1105,
+        "action": "Explained to princesses helping king, may stay month; 14 days classes and friends. Spatial, gravity, biological engineering, enchantment, combat theoretical refinement, no new spells/modifications. Aurelia trust97, all three strong affection, identity unknown. Day1097 Panacea paid sixth shipment, cumulative profit94405080. Keep expansion complete1105; legion97%, north preparations100%, west79%, phaseII49%. Trade506 businesses occupancy100%, jobs3598, waiting327. Estimated treasury83251440, reserved3785000, free79466440; next shipment1127. Victoria and Anastasia invite dinner with Aurelia."
+      },
+      {
+        "turn": 488,
+        "day": 1105,
+        "action": "Accepted dinner invitation, arrived Silver Magnolia with princesses at17:10; asked whether met king, no response yet."
+      },
+      {
+        "turn": 489,
+        "day": 1105,
+        "action": "Said still had not met king, busy west/north; ate dinner, exact order and cost unrecorded. Aurelia offered Winter Ball invitation for Edric, not accepted. Ball Day1110."
+      },
+      {
+        "turn": 490,
+        "day": 1105,
+        "action": "Asked if King Azra attending and previously visited Empire officially. No official visit or invitation yet. Aurelia suggested inviting monarch."
+      },
+      {
+        "turn": 491,
+        "day": 1105,
+        "action": "Discussed allies, Panacea and trade, relative size of kingdom; Aurelia decided to speak to Emperor next day about personal invitation."
+      },
+      {
+        "turn": 492,
+        "day": 1105,
+        "action": "Said citizens protect king's privacy and rumours extremely handsome, steals hearts with glance; princesses amused, no recognition. Aurelia suggests discreet audience."
+      },
+      {
+        "turn": 493,
+        "day": 1105,
+        "action": "Asked attendance. Ball approximately1200 expected, invited royalty24 upper nobles186 counts/viscounts320 lesser210 foreign110 officers90 merchants80 mages65 students115. Reception17:00 opening18:00 banquet19:00 dancing20:30, Grand Sovereign Ballroom."
+      },
+      {
+        "turn": 494,
+        "day": 1106,
+        "action": "Asked Aldric and Cassian about ball, both attending; Valerius household attending. Cassian cautioned public announcement may end cover."
+      },
+      {
+        "turn": 495,
+        "day": 1106,
+        "action": "Privately told Cassian princesses are asking Emperor to invite Azra, might attend. Cassian amused and confidentiality maintained."
+      },
+      {
+        "turn": 496,
+        "day": 1106,
+        "action": "Privately considered deliberately revealing identity at allies' ball after years in shadows; discussed white or black attire with Cassian, no choice yet."
+      },
+      {
+        "turn": 497,
+        "day": 1106,
+        "action": "Told Cassian intends spectacular late arrival; teleported Blackstone Keep, inspected completed expansion; legion98%, west80%, phaseII51%. No invitation yet."
+      },
+      {
+        "turn": 498,
+        "day": 1106,
+        "action": "Established permanent retroactive royal heraldry, exact design in heraldry/house_franks.json, verified commit13176d14. Black/white/silver crowned eagle, motto Above All, Sovereign. No cost or physical replacement required."
+      },
+      {
+        "turn": 499,
+        "day": 1106,
+        "action": "Commissioned Obsidian Sovereign for ball as true king; exact design wardrobe/obsidian_sovereign.json verified commit95e61d82. Black/silver left shoulder ankle mantle, high collared tunic, no crown/weapon; estimate1800G, target1108, fitting1109."
+      },
+      {
+        "turn": 500,
+        "day": 1108,
+        "action": "Outfit completed pristine, all enchantments applied, cost1800G. Imperial personal invitation received10:15, accepted, Rowan dispatched sealed response10:45. No portrait/physical description or intended late arrival disclosed. Legion99%, west83%, phaseII56%."
+      },
+      {
+        "turn": 501,
+        "day": 1110,
+        "action": "Final fitting1109 perfect, no adjustments; ball day prepared and met council. Acknowledgment received, royal honours arranged. Keep100%, legion99%, western85%, phaseII60%. Obsidian Sovereign equipped, hair immaculate, no crown or weapon. At17:05 awaiting departure."
+      },
+      {
+        "turn": 502,
+        "day": 1110,
+        "action": "Joked teleport takes long time; waited until18:10, teleported outside palace reception. Princesses notice Edric and king both absent; Cassian and Aldric remain discreet. Official asks name18:11."
+      },
+      {
+        "turn": 503,
+        "day": 1110,
+        "action": "Identified self as King Azra Franks, apologised for lateness and joked about formalwear fitting. Invitation and signet authenticated. Public herald announcement18:13: His Majesty King Azra Franks Sovereign of Dravenhold and Head of Royal House of Franks. Victoria, Anastasia, Aurelia, Emperor, Empress, Valerius family recognise Edric; Cassian, Seraphina and Aldric already knew. Emperor welcomes and remarks met before."
+      },
+      {
+        "turn": 504,
+        "day": 1110,
+        "action": "Smiled and respectfully greeted Emperor and Empress: 'I believe we have met before your imperial majesty, I apologise for the deception but I rather enjoyed living as a commoner within your empire.' Emperor laughed, accepted apology, extended hand, welcomed as fellow sovereign/ally. Empress amused; Victoria incredulous over absences, Anastasia connects research/absences, Aurelia amused invitation prank. Nobility witnesses revelation; Emperor asks how long planned to keep secret. Await player, no further response assumed."
       }
     ],
     "plantation": {
@@ -3042,7 +3215,55 @@
         "Day1022 09:15 authorises acceleration northern programme extra580000 (roads100000 water45000 hospitals65000 forts100000 mining85000 forge120000 smithing35000 markets30000), trade district extra450000 total850000 workers3600, both target1067. Authorises expanded Frostwood Legion500:300 Vanguard100 existing Rangers40 battlemages60 support;400 new recruits total, projected military1900 when incorporated; extra250000 (recruits25000 training40000 equipment90000 battlemages35000 logistics25000 HQ35000), target1112 subject materials/training. Nivalsteel10500kg steel10290 Nivalium210 raw300 estimated. Total extra reserved1280000 not spent, remaining50060000 before existing commitments. No noble founder appointed.",
         "Day1022 09:40 asks buy land expand borders. Rowan presents preliminary prospects Greater Western Marches4800km²18600pop2400000G, Valmere Frontier3200/12400/3600000, Silverwater Basin2600/8900/1800000, Southern Ashlands3800/6200/1400000, Emerald Borderlands2100/5400/2200000, Western Highlands5600/9800/2800000. Availability unconfirmed.",
         "Day1022 10:05 authorises western purchases: Greater Western Marches, Valmere Frontier, Silverwater Basin, Western Highland Territories. Reserve10600000G estimated, no payments until agreed ratified transfers. Potential16200km²49700 people, total25310km²98636 people. Terms full citizenship property ancestral rights local administration Crown authority agricultural infrastructure education peaceful integration. Four delegations organised Rowan leads Valmere, negotiations estimated10–25d. No borders changed. Remaining39460000 before existing commitments."
-      ]
+      ],
+      "day1110_updates": {
+        "garran": [
+          "Day1069 private celebration; Azra wants to be uncle, jokes about three princesses' hearts; no pregnancy announced.",
+          "Day1110 privately jokes about delayed entrance."
+        ],
+        "eleanor": [
+          "Day1069 joined celebrations, discussed Azra as future honorary uncle."
+        ],
+        "marcelle": [
+          "Hosted opening1069, celebrated privately with council, knows ball plan."
+        ],
+        "rowan": [
+          "Led western integration and invitations, sent formal royal acceptance1108; knows private plan."
+        ],
+        "laera": [
+          "Private celebration1069 and ball preparations1110."
+        ],
+        "northern_leaders": [
+          "Day1070 visited by Azra, support unified region, cultural protections, no appointee; Torvald holds samples."
+        ],
+        "victoria": [
+          "Weeks together1084–1105; Edric said busy helping king, claimed never met him; joked king handsome; recognised him publicly1110 and incredulous."
+        ],
+        "anastasia": [
+          "Research discussions1084–1105; previously believed Edric commoner; publicly recognised him as king1110 and connects prior absences."
+        ],
+        "aurelia": [
+          "Spent time1086 onward; urged Emperor to invite King Azra, Edric joked about king's looks, recognised him1110 as king and amused."
+        ],
+        "cassian": [
+          "Private discussion1106: Azra considering reveal, intends late entrance; witnessed announcement and laughed."
+        ],
+        "aldric": [
+          "Week catch-up1108-era (actual Day1088); already knew identity; confirmed ball attendance1106, witnessed reveal1110."
+        ],
+        "emperor": [
+          "Invited Azra personally, accepted diplomatic visit; recognised Edric during announcement; accepted apology and welcomed him, asks duration of secrecy."
+        ],
+        "empress": [
+          "Recognised previous luncheon guest; amused by revelation and earlier conversation about daughters."
+        ],
+        "seraphina": [
+          "Existing confidential knowledge; witnessed announcement, maintained composure."
+        ],
+        "valerius_household": [
+          "Lucien, Evelyne, Celestine, Isabelle witnessed announcement and expressed astonishment."
+        ]
+      }
     },
     "brackenford": {
       "population": 1330,
@@ -9056,6 +9277,137 @@
         "southern_and_emerald": "Not authorised"
       },
       "scene": "Day1022 10:20 royal council chamber, western acquisition delegations being organised, awaiting player"
+    },
+    "day1110": {
+      "authoritative_day": 1110,
+      "finance": {
+        "last_report_day": 1105,
+        "treasury_estimate": 83251440,
+        "reserved": 3785000,
+        "free_estimate": 79466440,
+        "attire_cost_since_report": 1800,
+        "reconciliation_pending": true
+      },
+      "western": {
+        "ratified_day": 1047,
+        "territories": [
+          [
+            "Greater Western Marches",
+            4800,
+            18600,
+            2400000
+          ],
+          [
+            "Valmere Frontier District",
+            3200,
+            12400,
+            3600000
+          ],
+          [
+            "Silverwater Basin",
+            2600,
+            8900,
+            1800000
+          ],
+          [
+            "Western Highland Territories",
+            5600,
+            9800,
+            2800000
+          ]
+        ],
+        "purchase_cost": 10600000,
+        "development_budget": 7000000,
+        "last_expenditure_report_day": 1084,
+        "spent_at_report": 3430000,
+        "remaining_at_report": 3570000,
+        "progress": 85,
+        "land_restored_and_reclaimed_ha": 47000,
+        "noble_trust": 100,
+        "noble_loyalty": 100
+      },
+      "north": {
+        "civilian_complete": true,
+        "legion_progress": 99,
+        "legion_target_day": 1112,
+        "legion_target": 500,
+        "current_standing": 1500,
+        "projected_standing": 1900,
+        "unification": "Northern Region on confirmed Legion completion; no ruler, capital or hereditary appointment yet",
+        "minerals": "Torvald securely stores unidentified samples for future research"
+      },
+      "trade": {
+        "phase_i_complete_day": 1064,
+        "opening_day": 1069,
+        "host": "Marcelle",
+        "latest_report_day": 1105,
+        "businesses": 506,
+        "occupancy": 100,
+        "jobs": 3598,
+        "waiting_list": 327,
+        "phase_ii_budget": 2400000,
+        "phase_ii_progress": 60,
+        "target_day": 1129
+      },
+      "panacea": {
+        "monthly_production": 89600,
+        "export": 62720,
+        "gross": 16872800,
+        "net_receipts": 16450980,
+        "production_cost": 716800,
+        "operating_profit": 15734180,
+        "paid_shipments": [
+          947,
+          977,
+          1007,
+          1037,
+          1067,
+          1097
+        ],
+        "cumulative_profit": 94405080,
+        "next_shipment": 1127
+      },
+      "keep": {
+        "complete_day": 1105
+      },
+      "identity": {
+        "true_name": "King Azra Franks",
+        "alias": "Edric Turnwell",
+        "publicly_revealed": true,
+        "revealed_day": 1110,
+        "time": "18:13",
+        "public_announcement": true,
+        "known_to": [
+          "Emperor",
+          "Empress",
+          "Victoria",
+          "Anastasia",
+          "Aurelia",
+          "Valerius household",
+          "Aldric",
+          "ballroom attendees who heard or recognised"
+        ],
+        "no_assumed_global_knowledge": true,
+        "private_research_and_ability_secrets_still_protected": true
+      },
+      "ball": {
+        "invitation_received_day": 1108,
+        "accepted": true,
+        "attire": "Obsidian Sovereign",
+        "no_crown_or_weapon": true,
+        "arrival": "18:10",
+        "announced": "18:13",
+        "next_question": "How long were you planning to keep this secret?",
+        "no_formal_courtship": true
+      },
+      "appearance": {
+        "height_cm": 193,
+        "hair": "Pure white, immaculately styled",
+        "eyes": "Pure white",
+        "face": "Exceptionally handsome, unfathomably perfect as player specified",
+        "attire": "wardrobe/obsidian_sovereign.json"
+      },
+      "scene": "Day 1110 18:15. King Azra publicly revealed as Edric, Emperor accepts apology, asks how long he planned to keep secret; awaiting Azra's response. Imperial family, Cassian, Aldric and ballroom guests present."
     }
   }
 }
