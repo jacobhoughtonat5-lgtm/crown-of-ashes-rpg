@@ -10,17 +10,21 @@
   "compatibility": "Warseer Eyes",
   "complementary_record": "magic/hereditary/warseer_eyes.json",
   "innate_elemental_affinity": "Lightning",
-  "status": "Completed and validated in arcane laboratory models; ready for voluntary implantation, no living recipient yet",
+  "status": "Completed and successfully implemented in Garran Voss and Eleanor Ravenshield, Day1187; active and hereditary",
   "source_materials": [
     {
       "name": "Sovereign Thunder Dragon Neural Tissue",
-      "used_g": 60,
-      "remaining_g": 180
+      "used_g": 80,
+      "remaining_g": 160,
+      "research_used_g": 60,
+      "implementation_used_g": 20
     },
     {
       "name": "Sovereign Thunder Dragon Blood",
-      "used_ml": 25,
-      "remaining_ml": 75
+      "used_ml": 35,
+      "remaining_ml": 65,
+      "research_used_ml": 25,
+      "implementation_used_ml": 10
     }
   ],
   "architecture": {
@@ -108,12 +112,70 @@
   },
   "implementation": {
     "eligible": [
-      "Garran Voss (existing Warseer Eyes bearer and House Voss founder)",
-      "Future eligible House Voss descendants"
+      "Garran Voss",
+      "Eleanor Ravenshield (explicit royal authorisation as Garran's spouse; independent House Ravenshield retained)",
+      "Future inheriting House Voss descendants"
     ],
-    "implanted_recipients": [],
-    "consent": "Required before individual implementation; no consent/action assumed",
-    "confidentiality": "Restricted royal research; no disclosure to Garran, Eleanor, Magnus, or other NPCs assumed",
-    "limitations": "No numeric multipliers or lifespan added without in-world assessment; no autonomous biological electrical system; no new eye abilities."
-  }
+    "implanted_recipients": [
+      {
+        "name": "Lord Garran Voss",
+        "character_id": "garran_voss",
+        "day": 1187,
+        "time": "19:10",
+        "consent": true,
+        "biological_age": 24,
+        "implanted": true,
+        "permanent": true,
+        "lightning_affinity": "Innate, hereditary",
+        "existing_affinities": "Preserved",
+        "warseer_eyes": "Existing separate ability unchanged; synchronisation validated in living recipient",
+        "anatomy": "Human, appearance preserved",
+        "fertility": "Preserved in magical compatibility assessment",
+        "result": "Stable; successful",
+        "source_use": {
+          "neural_g": 10,
+          "blood_ml": 5
+        }
+      },
+      {
+        "name": "Lady Eleanor Ravenshield",
+        "character_id": "eleanor_ravenshield",
+        "day": 1187,
+        "time": "20:40",
+        "consent": true,
+        "biological_age": 25,
+        "implanted": true,
+        "permanent": true,
+        "lightning_affinity": "Innate, hereditary",
+        "existing_affinities": "Preserved",
+        "warseer_eyes": "Not implanted; compatible architecture remains present",
+        "anatomy": "Human, appearance preserved",
+        "fertility": "Preserved in magical compatibility assessment",
+        "result": "Stable; successful",
+        "source_use": {
+          "neural_g": 10,
+          "blood_ml": 5
+        }
+      }
+    ],
+    "consent": "Both recipients voluntarily consented before procedure",
+    "confidentiality": "Restricted royal research; disclosed to Garran and Eleanor only (other NPCs not newly informed)",
+    "limitations": "No numeric multipliers or lifespan added without in-world assessment; no autonomous biological electrical system; no new eye abilities.",
+    "completed_day": 1187,
+    "completed_turn": 569,
+    "validation": {
+      "neural": "Passed in both living recipients",
+      "cardiovascular": "Passed in both living recipients",
+      "physical": "Controlled coordination, strength, speed and movement tests passed; no numeric multipliers assigned",
+      "regeneration": "Arcane non-injurious cellular vitality tests passed",
+      "mana_circulation": "Passed, prior abilities and affinities preserved",
+      "lightning_affinity": "Innate lightning affinity confirmed in both; proficiency still requires training",
+      "warseer_compatibility": "Garran's existing Warseer Eyes synchronised successfully; Eleanor does not possess eyes",
+      "fertility": "Magical assessment indicates normal reproductive compatibility; no pregnancy or offspring confirmed",
+      "hereditary_stability": "Completed lineage architecture validated in descendant-cell models; actual multigenerational inheritance not yet observed",
+      "appearance": "Normal human proportions and natural hereditary appearance preserved",
+      "activation": "Permanent, passive, no upkeep"
+    }
+  },
+  "inheritance_status": "Both living recipients successfully integrated with hereditary architecture; complete physiology and lightning affinity passed to inheritors through normal reproduction, actual descendants not yet observed. Eleanor's legal dynasty remains independent. Warseer Eyes remain separate hereditary trait from Garran."
 }
