@@ -1,0 +1,81 @@
+{
+  "name": "Obsidian Sovereign — Royal Ballroom Attire",
+  "owner": "King Azra Franks",
+  "classification": "Royal Formal Attire",
+  "occasion": "Imperial Winter Ball",
+  "colour_scheme": "Obsidian black with refined silver accents",
+  "style": "Elegant, aristocratic and commanding",
+  "mantle": [
+    "Luxurious obsidian-black silk cape attached exclusively to left shoulder",
+    "Ankle length; drapes over left shoulder and back, chest and right arm unobstructed",
+    "Polished silver crowned eagle brooch of House Franks",
+    "Two delicate silver ornamental chains extending from brooch",
+    "Intricate silver embroidery along outer edges and lower hem",
+    "Large white and silver crowned eagle embroidered across back",
+    "Lightweight flowing construction, subtle satin sheen",
+    "No hood, fur lining or additional shoulder coverings"
+  ],
+  "tunic": [
+    "Immaculate obsidian-black fitted hip-length formal tunic",
+    "High-standing collar with intricate silver embroidery",
+    "Tailored to broad shoulders, athletic physique and narrow waist",
+    "Concealed front fastenings",
+    "Long fitted sleeves with silver-embroidered cuffs",
+    "Small silver House Franks crowned eagle over left breast",
+    "Silver ornamental patterns along shoulders, front edges and lower hem",
+    "Subtle black-on-black fabric patterns",
+    "Luxurious black silk interior lining",
+    "Straight elegant hemline without coat tails"
+  ],
+  "trousers": [
+    "Tailored obsidian-black formal trousers",
+    "Refined tapered silhouette",
+    "Concealed seams and fastenings",
+    "Comfortable unrestricted movement"
+  ],
+  "footwear": [
+    "Polished black leather ankle boots",
+    "Elegant streamlined silhouette",
+    "Concealed fastenings",
+    "Matching black soles and heels"
+  ],
+  "accessories": [
+    "Fitted black silk formal gloves",
+    "Silver royal signet ring bearing crowned eagle of House Franks",
+    "Small diamond cufflinks set in polished silver"
+  ],
+  "excluded": [
+    "Crown",
+    "Weapon",
+    "Ceremonial armour",
+    "Excessive jewellery"
+  ],
+  "materials": "Exceptionally luxurious enchanted silk, premium black fabric and refined leather",
+  "enchantments": [
+    "Permanent resistance to stains, dirt and discolouration",
+    "Automatic wrinkle prevention",
+    "Passive temperature regulation",
+    "Enhanced fabric durability",
+    "Exceptional comfort and unrestricted movement",
+    "Permanent preservation of deep obsidian-black colour",
+    "Subtle satin sheen under ballroom lighting"
+  ],
+  "appearance": "Striking contrast against naturally white hair, white eyes and exceptionally handsome facial features. Ankle-length single-shoulder cape creates majestic commanding silhouette; fitted high-collared tunic accentuates athletic physique and refined aristocratic appearance. Silver embroidery and crowned white eagle reflect official heraldic colours. Understated luxury, sophistication, absolute confidence and sovereign authority without a crown.",
+  "heraldry_reference": "heraldry/house_franks.json",
+  "canon": {
+    "permanent": true,
+    "preserve_design_materials_enchantments_heraldry": true,
+    "wardrobe": "Royal",
+    "commissioned_for_true_identity": true
+  },
+  "commission": {
+    "day": 1106,
+    "turn": 499,
+    "status": "commissioned",
+    "target_completion_day": 1108,
+    "final_fitting_day": 1109,
+    "ball_day": 1110,
+    "estimated_cost_gold": 1800,
+    "quantity": 1
+  }
+}
