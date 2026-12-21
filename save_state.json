@@ -4,34 +4,34 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 891,
+    "day": 899,
     "year": 849,
     "month": "Bloomtide",
     "month_name": "Bloomtide",
-    "day_of_month": 21,
+    "day_of_month": 29,
     "season": "Spring",
-    "time": "14:30",
+    "time": "08:10",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1281990,
-    "date": "21 Bloomtide 849 CC"
+    "elapsed_minutes": 1293130,
+    "date": "29 Bloomtide 849 CC"
   },
-  "completed_turn": 408,
-  "next_turn": 409,
+  "completed_turn": 416,
+  "next_turn": 417,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 416,
-  "last_verified_github_turn": 408,
-  "sync_status": "Consolidated checkpoint through turn408; supporting individual records and manifest reconciliation pending.",
+  "next_autosave_turn": 424,
+  "last_verified_github_turn": 416,
+  "sync_status": "Consolidated checkpoint through turn416; supporting individual records and manifest reconciliation pending.",
   "player_id": "azra_franks",
   "location": "Frosthaven — Community Hall",
-  "current_scene": "Day891 14:30 with Garran and northern leaders; ore sample acquired, summit invitations authorised, feast invitation pending",
+  "current_scene": "Day899 08:10 breakfast with northern leaders following ratified unification and festival",
   "awaiting_player_action": true,
   "kingdom_summary": {
-    "population": 32684,
-    "territory_km2": 2710,
-    "treasury_gold": 2063901.18,
+    "population": 44184,
+    "territory_km2": 9110,
+    "treasury_gold": 2063626.18,
     "national_debt_gold": 0,
     "standing_military": 1500,
-    "settlements": 26,
+    "settlements": 54,
     "food_reserve_days": 172,
     "economic_strength": 96,
     "military_strength": 72,
@@ -41,8 +41,8 @@
     "food_security": 99,
     "international_influence": 42,
     "committed_gold": 1116800,
-    "uncommitted_gold": 947101.18,
-    "day": 891,
+    "uncommitted_gold": 946826.18,
+    "day": 899,
     "debt_gold": 0,
     "military": 1500,
     "monthly_revenue": 52180,
@@ -71,7 +71,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day891 official report; new production costs and trade district reserved, sales pending. Ordinary monthly budget excludes new panacea production.",
+    "report_note": "Day891 financial report less275G research costs; routine elapsed-day accounts, production and export settlements not yet reported. Day898 incorporation population provisional; new development not yet costed.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -2196,6 +2196,46 @@
         "turn": 408,
         "day": 891,
         "action": "Accepted420g unidentified Blackfang ore free for research; requested regional leaders invited to Frosthaven next week for voluntary incorporation on existing northern terms; proposed Day89810:00, attendance pending."
+      },
+      {
+        "turn": 409,
+        "day": 894,
+        "action": "Feast with Garran in Frosthaven, returned castle22:40 Day891; three days researched Blackfang ore, discovered provisional Nivalium; 294g refined from420g,30g testing,264g remaining;95G."
+      },
+      {
+        "turn": 410,
+        "day": 897,
+        "action": "Collected20kg northern ore, recovered14.7kg iron; refined Northern Steel; three days alloy research, created Nivalsteel; retrospective revision to98% steel2% Nivalium, no extra time/cost;180G; Forge of the North achievement."
+      },
+      {
+        "turn": 411,
+        "day": 898,
+        "action": "Teleported alone to Frosthaven summit; all four leaders attended."
+      },
+      {
+        "turn": 412,
+        "day": 898,
+        "action": "Offered same incorporation terms as existing northern territories; leaders expressed concerns and willingness."
+      },
+      {
+        "turn": 413,
+        "day": 898,
+        "action": "Guaranteed ancestral rights, culture, sacred grounds, local development, agricultural restoration and self-sufficiency; unanimous agreement in principle."
+      },
+      {
+        "turn": 414,
+        "day": 898,
+        "action": "Proposed festival and possible annual holiday; friendly teasing with leaders."
+      },
+      {
+        "turn": 415,
+        "day": 898,
+        "action": "Signed and ratified all four incorporation treaties with delegated clan endorsements at12:15; effective immediately; territory9110km² population44184 provisional settlements54; festival began, communal contributions; Unifier of the North achievement."
+      },
+      {
+        "turn": 416,
+        "day": 899,
+        "action": "Partied with northern leaders until03:20, slept guest chamber, breakfast07:30; leaders offered visits, current08:10."
       }
     ],
     "plantation": {
@@ -2884,7 +2924,9 @@
       "The Stormslayer",
       "Beginner's Fortune",
       "Emperor Slayer",
-      "The Purger of Grimroot"
+      "The Purger of Grimroot",
+      "Forge of the North",
+      "Unifier of the North"
     ],
     "agriculture": {
       "villages": [
@@ -7641,6 +7683,157 @@
         "nobility": "Possible future northern house and hereditary bloodline; no appointment or modification",
         "feast_invitation": "Pending"
       }
+    },
+    "day899": {
+      "research": {
+        "nivalium": {
+          "name": "Nivalium",
+          "provisional": true,
+          "classification": "Legendary Magical Metal",
+          "origin": "Blackfang Mountain",
+          "appearance": "Graphite-black with ice-blue crystalline veins",
+          "yield": 0.7,
+          "density": 10.4,
+          "melting_c": 4280,
+          "mohs": 9.3,
+          "tensile_mpa": 6400,
+          "compressive_mpa": 14200,
+          "reinforced_tensile": 32000,
+          "reinforced_compressive": 85200,
+          "toughness_multiple": 8.5,
+          "mana_reserves_per_kg": 45,
+          "amplification": "3–4x physical reinforcement",
+          "properties": [
+            "Kinetic Energy Distribution",
+            "Adaptive Structural Reinforcement",
+            "Kinetic Mana Conversion",
+            "Gravitational Enchantment Compatibility",
+            "Environmental Stability",
+            "Reinforcement Enchantment Amplification",
+            "Ambient Mana Absorption"
+          ],
+          "refinement": "Arcane Forge Control, Metallic Purification, Crystalline Refinement, Precision Mana Manipulation, Controlled Thermal Regulation, Mana Lattice Stabilisation",
+          "deposit_size": "Unknown"
+        },
+        "northern_iron": {
+          "ore_kg": 20,
+          "iron_content_pct": 74.2,
+          "purified_kg": 14.7
+        },
+        "northern_steel": {
+          "density": 7.82,
+          "mohs": 7.8,
+          "tensile_mpa": 2400,
+          "compressive_mpa": 4200,
+          "toughness_multiple": 2.8
+        },
+        "nivalsteel": {
+          "name": "Nivalsteel — Northern Sovereign Alloy",
+          "provisional": true,
+          "classification": "Legendary Engineered Magical Alloy",
+          "composition": {
+            "refined_northern_steel_pct": 98,
+            "nivalium_pct": 2
+          },
+          "supersedes": "97:3 formulation",
+          "density": 7.86,
+          "melting_c": 2050,
+          "mohs": 8.6,
+          "tensile_mpa": 4500,
+          "compressive_mpa": 9400,
+          "reinforced_tensile": 22500,
+          "reinforced_compressive": 56400,
+          "toughness_multiple": 5.9,
+          "mana_reserves_per_kg": 12,
+          "amplification": "2–2.5x",
+          "appearance": "Dark charcoal-black with fine ice-blue veins",
+          "properties": "All seven Nivalium inherent properties retained",
+          "manufacturing": "Enchanted furnaces, crystalline integration arrays and mana regulation; trained smiths can reproduce after setup",
+          "industrial_production": false
+        },
+        "inventory": {
+          "refined_nivalium_g": 84,
+          "nivalsteel_kg": 3,
+          "experimental_alloy_kg": 2.5,
+          "northern_steel_kg": 6,
+          "purified_iron_kg": 2,
+          "residue_g": 126,
+          "nivalium_testing_g": 30,
+          "note": "Last stated inventory retained; retrospective composition revision did not explicitly reconcile specimen masses."
+        },
+        "cost_gold": 275,
+        "proficiencies": {
+          "Magical Metallurgy": "Grandmaster Refined",
+          "Crystalline Refinement": "Grandmaster Refined",
+          "Magical Material Science": "Grandmaster Refined",
+          "Kinetic Mana Conversion": "Master",
+          "Kinetic Material Engineering": "Master",
+          "Gravitational Metallurgy": "Master Refined",
+          "Nivalium Refinement": "Grandmaster",
+          "Magical Alloy Engineering": "Grandmaster",
+          "Nivalsteel Manufacturing": "Grandmaster",
+          "Crystalline Lattice Integration": "Grandmaster",
+          "Industrial Magical Metallurgy": "Grandmaster"
+        }
+      },
+      "unification": {
+        "effective_day": 898,
+        "time": "12:15",
+        "regions": [
+          [
+            "Upper Frostwood",
+            "Eirik Snowmantle",
+            1200,
+            2400,
+            6
+          ],
+          [
+            "Whitefang Highlands",
+            "Torvald Ironwolf",
+            1850,
+            3100,
+            8
+          ],
+          [
+            "Winterveil Valley",
+            "Ingrid Wintermere",
+            950,
+            4200,
+            9
+          ],
+          [
+            "Deepwinter Forest",
+            "Ragnhild Frostbane",
+            2400,
+            1800,
+            5
+          ]
+        ],
+        "ratified": true,
+        "terms": "Full sovereignty, equal citizenship, local administration under Crown, ancestral rights and sacred grounds protected, cultural preservation, lawful property preserved, agricultural restoration, infrastructure by consultation, royal security, voluntary merit-based recruitment, regional self-sufficiency, equivalent transitional taxation",
+        "national_territory": 9110,
+        "national_population": 44184,
+        "population_provisional": true,
+        "settlements": 54,
+        "northern_territory": 7240,
+        "northern_settlements": 33,
+        "military": 1500,
+        "development_budgets": "Not authorised",
+        "annual_holiday": "Northern Unity Day 28 Bloomtide proposed not declared",
+        "festival": "Communal contributions; no royal expenditure"
+      },
+      "relationships": {
+        "Magnus": "Close friend",
+        "Hrogar": "Close friend",
+        "Eirik": "Warm friendship",
+        "Torvald": "Growing friendship and respect",
+        "Ingrid": "Warm and trusting",
+        "Ragnhild": "Growing personal trust",
+        "Helga": "Professional trust",
+        "Astrid": "Strong mutual respect",
+        "Erik": "Strong military respect"
+      },
+      "scene": "Breakfast in Frosthaven; Ingrid offers Winterveil agricultural visit, Torvald Whitefang mineral visit, Ragnhild Deepwinter development visit."
     }
   }
 }
