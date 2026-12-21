@@ -4,33 +4,33 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 838,
+    "day": 848,
     "year": 849,
-    "month": "Rainmere",
+    "month": "Seedrise",
     "month_name": "Rainmere",
-    "day_of_month": 28,
+    "day_of_month": 8,
     "season": "Spring",
-    "time": "13:45",
+    "time": "09:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1205625,
-    "date": "28 Rainmere 849 CC"
+    "elapsed_minutes": 1219740,
+    "date": "8 Seedrise 849 CC"
   },
-  "completed_turn": 368,
-  "next_turn": 369,
+  "completed_turn": 376,
+  "next_turn": 377,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 376,
-  "last_verified_github_turn": 368,
-  "sync_status": "Consolidated checkpoint saved through turn368; supporting individual records and manifest reconciliation pending.",
+  "next_autosave_turn": 384,
+  "last_verified_github_turn": 376,
+  "sync_status": "Consolidated checkpoint saved through turn376; supporting individual records and manifest reconciliation pending.",
   "player_id": "azra_franks",
-  "location": "Blackstone Keep — Royal Grand Banquet Hall",
-  "current_scene": "Day838 13:45 best man speech concluded; wedding festivities continue, first dance scheduled15:00.",
+  "location": "Imperial Hunters Association — private assessment arena",
+  "current_scene": "Day848 09:00 Stage1 A-rank assessment, awaiting weapon selection",
   "awaiting_player_action": true,
   "kingdom_summary": {
-    "population": 25316,
+    "population": 29846,
     "territory_km2": 2710,
-    "treasury_gold": 815248.18,
+    "treasury_gold": 2091482.18,
     "national_debt_gold": 0,
-    "standing_military": 1000,
+    "standing_military": 1500,
     "settlements": 26,
     "food_reserve_days": 172,
     "economic_strength": 96,
@@ -40,27 +40,27 @@
     "political_stability": 99,
     "food_security": 99,
     "international_influence": 42,
-    "committed_gold": 469450,
-    "uncommitted_gold": 345798.18,
-    "day": 676,
+    "committed_gold": 73500,
+    "uncommitted_gold": 2017982.18,
+    "day": 840,
     "debt_gold": 0,
-    "military": 1000,
-    "monthly_revenue": 10486,
-    "monthly_expenditure": 2758,
-    "monthly_surplus": 7728,
+    "military": 1500,
+    "monthly_revenue": 45520,
+    "monthly_expenditure": 20550,
+    "monthly_surplus": 24970,
     "food_days": 172,
     "moonveil_kg": 30486.4,
     "moonveil_monthly_kg": 1800,
     "moonveil_capacity_kg": 100000,
     "academy_students": 289,
     "stats": {
-      "economy": 97,
-      "military": 74,
-      "infrastructure": 96,
-      "loyalty": 99,
-      "stability": 99,
-      "food": 99,
-      "influence": 44
+      "economy": 99,
+      "military": 91,
+      "infrastructure": 98,
+      "loyalty": 100,
+      "stability": 100,
+      "food": 100,
+      "influence": 76
     },
     "readiness": {
       "combat": 97,
@@ -71,7 +71,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Historical summary stale; Day712 report, Day773 sale, Day788 and Day805 developments in checkpoint; national finances and inventories pending reconciliation.",
+    "report_note": "Day840 report and subsequent allocations; Day847 actual balances pending reconciliation",
     "construction_remaining": 386000,
     "military_remaining": 36050,
     "immigration": {
@@ -1990,6 +1990,46 @@
         "turn": 368,
         "day": 838,
         "action": "Attended 12:30 wedding banquet and delivered user-authorised heartfelt and extremely funny best man speech at 13:30, joked about collar, office hours, no returns, future uncle and cake; praised Garran's mentorship, fatherlike bond, character and loyalty, thanked Eleanor, toasted newlyweds. Guests laughed and applauded; both embraced Azra, Eleanor calls him future favourite uncle. Achievement The King's Toast. At 13:45 celebrations continue, first dance scheduled15:00."
+      },
+      {
+        "turn": 369,
+        "day": 838,
+        "action": "Celebrated wedding until 23:50; joked to Garran about becoming uncle in nine months. Couple intend family soon, no pregnancy confirmed."
+      },
+      {
+        "turn": 370,
+        "day": 839,
+        "action": "Joked to Elin to prepare several nurseries, not an order; retired slightly intoxicated, slept until Day839 09:30 recovered."
+      },
+      {
+        "turn": 371,
+        "day": 840,
+        "action": "Reviewed all national reports; new simulated treasury 2091482.18G, commitments44600, population29846, standing military1500, revenue45520/month, expenses20550/month, surplus24970/month. See day840 report; arithmetic reconciliation caveats."
+      },
+      {
+        "turn": 372,
+        "day": 840,
+        "action": "Merged Ashwater Bow Company into Royal Archers and Mounted Scouts into Royal Scouts; authorised large scale Panacea production facility18500G and initial1000 vials8000G; Operation Iron Peace380 troops2400G. No continuous maximum output or sales authorised."
+      },
+      {
+        "turn": 373,
+        "day": 847,
+        "action": "Seven-day social teleportation tour all24 villages Days841–847, returned keep nightly. Requests housing markets workshops clinics winter storage vocational education, no projects authorised. Initial Panacea batch complete Day843, facility34%, Iron Peace ongoing. Aldric returned empire Day841."
+      },
+      {
+        "turn": 374,
+        "day": 847,
+        "action": "Teleported Suite307, visited Imperial Hunters Association, asked Aldric for direct B/A admission under alias."
+      },
+      {
+        "turn": 375,
+        "day": 847,
+        "action": "Accepted direct A-rank examination, prefers not S rank under alias. Aldric sealed recommendation, guildmaster accepted, booked Day84809:00 private arena; prior contract requirement waived, fee5G unpaid."
+      },
+      {
+        "turn": 376,
+        "day": 848,
+        "action": "Said Aetherion used privately only, retired Suite307, arrived guild08:50, presented recommendation, private assessment09:00. Roderic Blackfang S rank58 human GM sword Master reinforcement/barrier; Darius Ironwood A martial, Selene Ashwarden A magic. Stage1 controlled spar first10 clean strikes no offensive magic or reinforcement, weapon selection pending. No fee payment or exam result assumed."
       }
     ],
     "plantation": {
@@ -2310,6 +2350,11 @@
         "eleanor": "Married Garran voluntarily, grateful to Azra for introduction and best man speech, regards him as future favourite uncle.",
         "elin": "Coordinated wedding preparations, delighted by ceremony and speech.",
         "aldric": "Guest at Blackstone Keep, attended wedding and praised speech."
+      },
+      "day847_tour": {
+        "villages": "All24 visited socially; favourable reception; community requests recorded",
+        "aldric": "Recommended Edric for A rank without revealing sovereign identity",
+        "guild": "Knows Edric academic credentials only"
       }
     },
     "brackenford": {
@@ -2657,7 +2702,9 @@
       "Beyond Academia",
       "A Bond Beyond Blood",
       "The Marshal's Happily Ever After",
-      "The King's Toast"
+      "The King's Toast",
+      "From Ruin to Prosperity",
+      "The People's King"
     ],
     "agriculture": {
       "villages": [
@@ -6724,7 +6771,10 @@
         "children": 0,
         "pregnancy": "None confirmed",
         "speech": "Attended 12:30 wedding banquet and delivered user-authorised heartfelt and extremely funny best man speech at 13:30, joked about collar, office hours, no returns, future uncle and cake; praised Garran's mentorship, fatherlike bond, character and loyalty, thanked Eleanor, toasted newlyweds. Guests laughed and applauded; both embraced Azra, Eleanor calls him future favourite uncle. Achievement The King's Toast. At 13:45 celebrations continue, first dance scheduled15:00.",
-        "first_dance": "Scheduled 15:00"
+        "first_dance": "Completed 15:00",
+        "reception_complete": true,
+        "departure": "23:40",
+        "family_intent": "Soon, three or four children tentative"
       },
       "aldric": {
         "arrival_day": 830,
@@ -6732,9 +6782,232 @@
         "extended_visit": true,
         "tour": "Renovated keep and research facilities; confidential materials excluded",
         "capital_visit": "Explored Dravenmoor during intervening week",
-        "wedding_attended": true
+        "wedding_attended": true,
+        "departed_day": 841
       },
       "current_scene": "13:45 banquet following best man speech"
+    },
+    "day840": {
+      "report": {
+        "treasury": 2091482.18,
+        "commitments": 44600,
+        "unallocated": 2046882.18,
+        "debt": 0,
+        "population": 29846,
+        "territory": 2710,
+        "settlements": 26,
+        "revenue_monthly": 45520,
+        "expense_monthly": 20550,
+        "surplus_monthly": 24970,
+        "finance_note": "Reported simulation figures; transaction ledger sums 2091482.18, revenue and expense line items require reconciliation before next report.",
+        "immigration": {
+          "applications": 10482,
+          "settled": 4826,
+          "pending": 3914,
+          "rejected_withdrawn": 1742
+        },
+        "regional_population": {
+          "original": 23842,
+          "western": 3782,
+          "northern": 2222
+        },
+        "capital": {
+          "population": 8420,
+          "capacity": 14000,
+          "commercial_districts": 4,
+          "markets": 6,
+          "paved_km": 38,
+          "gardens": 8,
+          "fountains": 24,
+          "bathhouses": 4
+        },
+        "projects": {
+          "capital": 100,
+          "water": 100,
+          "hospital": 100,
+          "military_academy": 100,
+          "industry": 100,
+          "keep": 100,
+          "fortifications": 94,
+          "residential": 86,
+          "agricultural_export": 96,
+          "northern_mining": 81,
+          "lifebloom": 100
+        },
+        "agriculture": {
+          "hectares": 35960,
+          "annual_projected_tonnes": 144900,
+          "grain_tonnes": 33280,
+          "capacity": 36000
+        },
+        "moonveil_kg": 31526.4,
+        "lifebloom_kg": 2240,
+        "hospital": {
+          "inpatients": 118,
+          "outpatients_daily": 94
+        },
+        "industry": {
+          "facilities": 83,
+          "jobs": 1560,
+          "utilisation": 91,
+          "net_monthly": 15800
+        },
+        "mine_monthly_tonnes": {
+          "iron": 240,
+          "copper": 48,
+          "coal": 165,
+          "limestone": 110,
+          "silver_bearing": 3
+        },
+        "education": {
+          "original": 2386,
+          "expansion": 684,
+          "adult": 642,
+          "royal_academy": 300,
+          "military_academy": 224
+        },
+        "stats": {
+          "economy": 99,
+          "military": 91,
+          "infrastructure": 98,
+          "loyalty": 100,
+          "stability": 99,
+          "food": 100,
+          "influence": 76
+        }
+      },
+      "military": {
+        "total": 1500,
+        "guard": 80,
+        "infantry": 750,
+        "archers": 300,
+        "scouts": 200,
+        "mounted_scouts_included": 100,
+        "cavalry": 40,
+        "engineers": 30,
+        "rangers": 100,
+        "monthly_upkeep": 6500,
+        "integration_complete_day": 843,
+        "guardian_doctrine": "Fully implemented",
+        "cadets": 224
+      },
+      "panacea": {
+        "facility_cost": 18500,
+        "facility_m2": 1200,
+        "staff": 42,
+        "target_day": 861,
+        "capacity_monthly": 89600,
+        "cost_per_vial": 8,
+        "initial_batch": 1000,
+        "initial_cost": 8000,
+        "continuous_maximum_output_authorised": false,
+        "sales_authorised": false
+      },
+      "iron_peace": {
+        "troops": 380,
+        "infantry": 180,
+        "archers": 60,
+        "scouts": 80,
+        "cavalry": 20,
+        "rangers": 40,
+        "budget": 2400,
+        "start": 841,
+        "target": 862
+      },
+      "commitments_after_orders": 73500,
+      "unallocated_after_orders": 2017982.18
+    },
+    "day847": {
+      "tour": {
+        "days": [
+          841,
+          847
+        ],
+        "all24": true,
+        "transport": "Spatial Translocation",
+        "requests": [
+          "housing",
+          "regional markets",
+          "artisan workshops",
+          "northern clinics",
+          "winter warehouses",
+          "vocational education"
+        ],
+        "no_new_projects": true
+      },
+      "panacea": {
+        "sealed_vials": 1099,
+        "partial_ml": 40,
+        "initial_batch_completed": 843,
+        "lifebloom_consumed_kg": 25,
+        "cost_paid": 8000,
+        "clinical_validation": "Pending",
+        "facility_progress": 34
+      },
+      "iron_peace": {
+        "encampments": 3,
+        "bandit_suspects": 24,
+        "smuggling_suspects": 17,
+        "warehouses": 4,
+        "military_fatalities": 0,
+        "minor_injuries": 3,
+        "civilian_casualties": 0,
+        "status": "Ongoing"
+      },
+      "aldric_departed": 841,
+      "finance": "Day847 treasury and plantation inventories pending reconciliation",
+      "guild": {
+        "alias": "Edric Turnwell",
+        "recommendation": "Aldric sealed recommendation",
+        "rank_requested": "A",
+        "prior_contracts_waived": true,
+        "fee_gold": 5,
+        "fee_paid": false,
+        "exam_day": 848,
+        "exam_time": "09:00",
+        "private": true,
+        "rank_granted": false
+      }
+    },
+    "day848": {
+      "guild_exam": {
+        "location": "Imperial Hunters Association private arena",
+        "arena_m": [
+          60,
+          40
+        ],
+        "guildmaster": {
+          "name": "Roderic Blackfang",
+          "age": 58,
+          "rank": "S",
+          "swordsmanship": "Grandmaster",
+          "reinforcement": "Master",
+          "barrier": "Master"
+        },
+        "examiners": [
+          {
+            "name": "Darius Ironwood",
+            "rank": "A",
+            "role": "Martial"
+          },
+          {
+            "name": "Selene Ashwarden",
+            "rank": "A",
+            "role": "Magical"
+          }
+        ],
+        "stages": [
+          "Martial",
+          "Magic",
+          "Combined",
+          "Adventuring judgement"
+        ],
+        "stage": 1,
+        "rules": "First to ten clean strikes, no offensive magic or physical reinforcement; victory not required",
+        "weapon": "Pending player selection",
+        "rank_granted": false,
+        "fee_paid": false
+      }
     }
   }
 }
