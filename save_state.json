@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "11:35",
+    "time": "11:40",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1621655,
+    "elapsed_minutes": 1621660,
     "date": "Day 1127 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 544,
-  "next_turn": 545,
+  "completed_turn": 545,
+  "next_turn": 546,
   "autosave_interval_turns": 8,
   "next_autosave_turn": 552,
-  "last_verified_github_turn": 544,
-  "sync_status": "Regular eight-turn checkpoint updated through turn544. Supporting historical files, separate turn logs, treasury/census, calendar and manifest remain unreconciled.",
+  "last_verified_github_turn": 545,
+  "sync_status": "Permanent authorisation checkpoint updated early at turn545; regular eight-turn autosave remains due552. Historical ledger/census/calendar and supporting records remain unreconciled.",
   "player_id": "azra_franks",
   "location": "Blackstone Keep — Royal Council Chamber",
-  "current_scene": "Day1127 11:35, Blackstone Keep Royal Council Chamber. Council submitted Western Legion proposal: 550 personnel, 600 combat/reserve mounts separate from24 research founders, military complex 800 stall capacity, 24t Nivalsteel preliminary estimate, 1.23m G budget, conditional completion Day1217–1247. Await Azra authorisation. No recruitment, procurement, construction or expenditure authorised.",
+  "current_scene": "Day1127 11:40 Blackstone Keep Royal Council Chamber. Azra authorises total2m G Western Legion project, extra770k directed to complex, orders mobilisation. Recruitment/acquisition, surveys/design, forge planning initiated; no accepted recruits or delivered horses yet, exact spending pending. Await player.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -73,7 +73,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day1127 physical western development reported complete, Phase II estimated96%; final project costs and census pending. Treasury field remains dated Day1105 estimate; known adjustments only in day1127.finance. Day1127 Panacea payment recorded; 12400G new horse research expense. Standing1900 verified Day1112; Western Legion proposed only.",
+    "report_note": "Day1127 physical western development reported complete, Phase II estimated96%; final project costs and census pending. Treasury field remains dated Day1105 estimate; known adjustments only in day1127.finance. Day1127 Panacea payment recorded; 12400G new horse research expense. Standing1900 verified Day1112; Western Legion proposed only. Day1127 2m G Western Legion appropriation newly authorised, actual disbursements and consolidated reserves pending reconciliation.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -133,8 +133,10 @@
     "imperial_visit_planning",
     "academy_public_identity_aftermath",
     "western_development_final_inspection_pending",
-    "western_legion_planning",
-    "warhorse_founder_breeding_validation_pending"
+    "warhorse_founder_breeding_validation_pending",
+    "western_legion_recruitment_and_procurement",
+    "western_royal_military_complex_development",
+    "western_legion_equipment_production"
   ],
   "records": {
     "rules": "game_rules.json",
@@ -2895,6 +2897,11 @@
         "turn": 544,
         "day": 1127,
         "action": "11:00–11:35 visited council to request requirements for Western Legion. Garran/Marcelle proposed 550 personnel as approved composition (300 heavy,200 horse archers,50 support), 360 Ironstride and 240 Windstrider including20% reserve; 24 original founders separate. Adult horse acquisition and batch engineering proposed, natural breeding would take years. Western Royal Military Complex with800 stable capacity, breeding estates, barracks, training grounds, fodder, equine care/workshops. Equipment estimates 300 heavy armour/barding/spears/longswords/bows,200 light armour/recurves/sabres,600 saddle sets; 24000kg Nivalsteel (23520 steel/480 Nivalium) provisional. Budget1230000G (180k horses,180k engineering,320k equipment,260k infrastructure,145k recruitment/training,65k supplies,80k contingency). Concurrent target90–120d Day1217–1247 conditional. Marcelle notes budget below8% monthly Panacea profit, treasury reconciliation pending. No programme expenditure or mobilisation authorised; awaiting Azra decision."
+      },
+      {
+        "turn": 545,
+        "day": 1127,
+        "action": "11:35–11:40 Azra approved Western Legion programme and increased total investment from1.23m to2m G, extra770k assigned entirely to Western Royal Military Complex (complex budget now1.03m). Other budget lines unchanged. Marcelle earmarked2m new commitment not actual full disbursement; council issued mobilisation orders for recruitment/adult horse acquisition, complex survey/design, equipment and forge planning. 550 personnel and 600 mounts targets unchanged, founders24 protected; enhanced complex design with expandable barracks/covered arena, grazing, equine hospital/isolation, workshops, water/fodder/staff housing; initial800 stable capacity, further expansion design pending. Engineering schedule requires Azra and suitable horses. No new accepted recruits or delivered horses yet; conditional Day1217–1247 target unchanged until survey."
       }
     ],
     "plantation": {
@@ -3549,10 +3556,10 @@
         "ball_nobility": "Informal courtship approaches politely declined without commitments; only attendees who heard or recognised identity know directly; news begins spreading organically."
       },
       "day1127_updates": {
-        "garran": "Observed Azra defeat68 controlled sparring opponents, address and feast with Northern Legion; discussed and revised cavalry composition, no battlemages, 550 total; knows authorised Western Legion Nivalsteel use and successful initial warhorse research. Await decisions. Presented Western Legion cost, facility, mount and equipment estimates to Azra; awaiting authorisation.",
+        "garran": "Observed Azra defeat68 controlled sparring opponents, address and feast with Northern Legion; discussed and revised cavalry composition, no battlemages, 550 total; knows authorised Western Legion Nivalsteel use and successful initial warhorse research. Await decisions. Presented Western Legion cost, facility, mount and equipment estimates to Azra; awaiting authorisation. Azra approved total2m G programme, directed extra funding to complex, mobilisation orders issued.",
         "northern_legion": "Personally heard king's exhortation to trust comrades, minds and self rather than armour; remembers sparring and shared feast, loyalty/cohesion strengthened.",
         "royal_stable_personnel": "Assisted with controlled research and care for 24 founders, authorised care/testing knowledge only; no dissemination of genetic methods.",
-        "marcelle": "Records Day1127 Panacea payment and new project expense; complete financial reconciliation pending. Presented 1.23m G proposed budget, not committed."
+        "marcelle": "Records Day1127 Panacea payment and new project expense; complete financial reconciliation pending. Presented 1.23m G proposed budget, not committed. Recorded new2m G commitment with additional770k to complex; spending pending."
       }
     },
     "brackenford": {
@@ -9845,7 +9852,7 @@
       "imperial_visit": "Agreed in principle approximately Day1200; exact dates and duration not fixed; northern visit of interest."
     },
     "day1127": {
-      "scene": "Day1127 11:35, Blackstone Keep Royal Council Chamber. Council submitted Western Legion proposal: 550 personnel, 600 combat/reserve mounts separate from24 research founders, military complex 800 stall capacity, 24t Nivalsteel preliminary estimate, 1.23m G budget, conditional completion Day1217–1247. Await Azra authorisation. No recruitment, procurement, construction or expenditure authorised.",
+      "scene": "Day1127 11:40 Blackstone Keep Royal Council Chamber. Azra authorises total2m G Western Legion project, extra770k directed to complex, orders mobilisation. Recruitment/acquisition, surveys/design, forge planning initiated; no accepted recruits or delivered horses yet, exact spending pending. Await player.",
       "western_legion": {
         "planned_total": 550,
         "heavy_cavalry": 300,
@@ -9862,7 +9869,7 @@
         "assigned_horses": 0,
         "projected_army_if_completed": 2450,
         "nivalsteel_authorised": true,
-        "production_authorised": false,
+        "production_authorised": true,
         "record": "assets/western_legion_engineered_warhorse_programme.json",
         "expansion_proposal": {
           "status": "Proposed only; awaiting authorisation",
@@ -9962,7 +9969,66 @@
           "current_recruits": 0,
           "current_assigned_horses": 0,
           "projected_standing": 2450
-        }
+        },
+        "authorisation": {
+          "day": 1127,
+          "time": "11:40",
+          "total_gold": 2000000,
+          "original_proposed_gold": 1230000,
+          "additional_complex_funding": 770000,
+          "budget_gold": {
+            "adult_horses": 180000,
+            "engineering_validation": 180000,
+            "equipment": 320000,
+            "complex_breeding_estates": 1030000,
+            "recruitment_training": 145000,
+            "initial_supplies": 65000,
+            "contingency": 80000,
+            "total": 2000000,
+            "authorised": true
+          },
+          "status": "Authorised; mobilisation initiated",
+          "funding": "2,000,000G new earmarked commitment; actual disbursements pending ledger; do not subtract as spent",
+          "complex": {
+            "proposed_name": "Western Royal Military Complex",
+            "stable_capacity": 800,
+            "components": [
+              "headquarters",
+              "barracks",
+              "royal breeding estates",
+              "stables",
+              "grazing pastures",
+              "fodder storage",
+              "cavalry and mounted archery training grounds",
+              "equine medical and magical restoration facilities",
+              "saddlery, armour maintenance and farrier workshops",
+              "civilian estate worker accommodation"
+            ],
+            "site_selection_pending": true,
+            "improvements": [
+              "Expandable stone barracks and covered riding arenas",
+              "Larger protected grazing and breeding areas",
+              "Improved equine hospital and isolation stables",
+              "Expanded secure armour, saddle and maintenance workshops",
+              "Improved water, drainage, fodder reserves and civilian staff accommodation"
+            ],
+            "initial_capacity": 800,
+            "expansion_capacity_pending_design": true
+          },
+          "milestones": {
+            "recruitment": "Recruitment orders issued; zero new accepted as of authorisation",
+            "horse_acquisition": "Procurement orders authorised; no horses delivered yet",
+            "engineering": "Batch conversion schedule pending Azra involvement and qualified stock",
+            "complex": "Survey and design orders issued; site not yet selected or built",
+            "equipment": "Forge planning and production orders authorised, quantities subject final design and capacity",
+            "target_days": [
+              1217,
+              1247
+            ],
+            "conditional": true
+          }
+        },
+        "status": "Authorised and mobilisation initiated"
       },
       "warhorse_programme": {
         "record": "assets/western_legion_engineered_warhorse_programme.json",
@@ -10171,8 +10237,11 @@
           "Legion final costs",
           "feast expenses",
           "western and trade district actual spending",
-          "current reserves"
-        ]
+          "current reserves",
+          "Western Legion 2m appropriation and actual disbursements"
+        ],
+        "new_western_legion_commitment": 2000000,
+        "new_western_legion_disbursement": null
       },
       "panacea": {
         "monthly_production": 89600,
