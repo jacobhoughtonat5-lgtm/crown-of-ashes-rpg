@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1238,
+    "day": 1270,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "11:05",
+    "time": "08:48",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1781465,
-    "date": "Day 1238 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1827408,
+    "date": "Day 1270 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 672,
-  "next_turn": 673,
+  "completed_turn": 680,
+  "next_turn": 681,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 680,
-  "last_verified_github_turn": 672,
+  "next_autosave_turn": 688,
+  "last_verified_github_turn": 680,
   "sync_status": "synced",
   "player_id": "azra_franks",
   "location": "Blackstone Keep — Royal Council Chamber",
-  "current_scene": "Heavy Spellknight target200 approved; council meeting continues.",
+  "current_scene": "Eralith cultural visit arrangements; awaiting player action",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -3652,6 +3652,54 @@
         "day": 1238,
         "time": "11:05",
         "action": "Authorises 200 Heavy Spellknights, command structure1/4/10/185, equipment targets200 each, national target6900; budget1.7M proposed pending approval; no active recruits yet."
+      },
+      {
+        "turn": 673,
+        "day": 1268,
+        "time": "17:35",
+        "action": "Declines Light Spellknights for now; spends30 days training recruits. Active2450, training4147, vacancies303, target6900. Day1247 Panacea gross16872800; receipts and treasury pending reconciliation."
+      },
+      {
+        "turn": 674,
+        "day": 1268,
+        "time": "17:43",
+        "action": "Teleports imperial palace for casual visit with Emperor."
+      },
+      {
+        "turn": 675,
+        "day": 1269,
+        "time": "07:00",
+        "action": "Purely social conversation, dinner with imperial family, Empress insists overnight; sleeps22:35 wakes07:00."
+      },
+      {
+        "turn": 676,
+        "day": 1269,
+        "time": "11:38",
+        "action": "Breakfast then trains Victoria08:50–11:35; improved Expert swordsmanship, no rank change."
+      },
+      {
+        "turn": 677,
+        "day": 1269,
+        "time": "16:36",
+        "action": "Advises Victoria months of varied sparring, possible Garran instruction; lunch sisters and Empress; afternoon with Aurelia, asks wife's governance role."
+      },
+      {
+        "turn": 678,
+        "day": 1269,
+        "time": "16:40",
+        "action": "Welcomes capable wife's voluntary governance participation; Aurelia expresses interest in administration diplomacy and meaningful contribution, asks about family time."
+      },
+      {
+        "turn": 679,
+        "day": 1270,
+        "time": "08:42",
+        "action": "Affirms family time, farewells Aurelia, teleports home17:15, sleeps22:00; next morning asks council arrange Eralith visit."
+      },
+      {
+        "turn": 680,
+        "day": 1270,
+        "time": "08:48",
+        "action": "Rejects rigid formal itinerary; approves monarch audience and banquet only, cultural visit with free exploration. Rowan prepares revised correspondence; acceptance/date/escort pending."
       }
     ],
     "plantation": {
@@ -13436,7 +13484,7 @@
         "personnel": {
           "target": 200,
           "active": 0,
-          "recruits": 0,
+          "recruits": 48,
           "roster": [],
           "command_structure": {
             "commander": 1,
@@ -13473,6 +13521,99 @@
       "additional_budget_proposed": 6500000,
       "heavy_spellknights_record": "military/heavy_spellknights.json",
       "heavy_spellknights_target": 200
+    },
+    "day1268": {
+      "military": {
+        "active": 2450,
+        "training": 4147,
+        "target": 6900,
+        "vacancies": 303,
+        "training_by_unit": {
+          "royal_guard": 20,
+          "royal_infantry": 1750,
+          "royal_archers": 950,
+          "royal_scouts": 365,
+          "royal_heavy_cavalry": 260,
+          "royal_engineers": 52,
+          "northern_vanguard": 172,
+          "frostwood_rangers": 86,
+          "western_heavy_cavalry": 180,
+          "western_horse_archers": 264,
+          "heavy_spellknights": 48
+        },
+        "training_progress_percent": {
+          "royal_guard": 61,
+          "royal_infantry": 46,
+          "royal_archers": 49,
+          "royal_scouts": 43,
+          "royal_heavy_cavalry": 48,
+          "royal_engineers": 32,
+          "northern_vanguard": 36,
+          "frostwood_rangers": 39,
+          "western_heavy_cavalry": 34,
+          "western_horse_archers": 37,
+          "heavy_spellknights": 21
+        },
+        "spellknight_assessments": {
+          "applications": 386,
+          "martial_pass": 114,
+          "magic_pass": 67,
+          "all_pass": 48
+        },
+        "capital_budgets_pending": 8200000
+      },
+      "panacea": {
+        "day": 1247,
+        "gross": 16872800,
+        "receipts_pending_reconciliation": true
+      }
+    },
+    "day1269": {
+      "victoria": {
+        "training": "08:50–11:35",
+        "rank": "Expert",
+        "improvements": [
+          "defensive transitions",
+          "footwork",
+          "counterattack timing",
+          "anticipation",
+          "stamina management",
+          "recovery"
+        ],
+        "possible_dravenhold_visit": "informal only"
+      },
+      "aurelia": {
+        "private_afternoon": "13:20–17:10 approximately",
+        "knows_azra_welcomes_capable_voluntary_spousal_governance": true,
+        "knows_azra_will_make_family_time": true,
+        "interests": [
+          "administration",
+          "diplomacy",
+          "economics",
+          "governance",
+          "international relations"
+        ],
+        "formal_courtship": false
+      }
+    },
+    "day1270": {
+      "eralith_visit": {
+        "status": "correspondence prepared for dispatch",
+        "purpose": "cultural goodwill visit",
+        "formal_engagements": [
+          "monarch audience",
+          "welcoming banquet"
+        ],
+        "no_compulsory_negotiations": true,
+        "free_exploration": true,
+        "acceptance": null,
+        "arrival_date": null,
+        "escort": null,
+        "trade": {
+          "monthly_vials": 8000,
+          "price": 275
+        }
+      }
     }
   }
 }
