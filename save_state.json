@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1236,
+    "day": 1238,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "21:30",
+    "time": "11:05",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1779210,
-    "date": "Day 1236 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1781465,
+    "date": "Day 1238 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 664,
-  "next_turn": 665,
+  "completed_turn": 672,
+  "next_turn": 673,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 672,
-  "last_verified_github_turn": 664,
+  "next_autosave_turn": 680,
+  "last_verified_github_turn": 672,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Blackstone Keep — Royal Dining Hall",
-  "current_scene": "Celebratory dinner with council and friends after Valmere settlement; evening conversation.",
+  "location": "Blackstone Keep — Royal Council Chamber",
+  "current_scene": "Heavy Spellknight target200 approved; council meeting continues.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -176,43 +176,7 @@
     "garran_voss": "characters/garran_voss.json",
     "eleanor_ravenshield": "characters/eleanor_ravenshield.json"
   },
-  "pending_turns": [
-    {
-      "turn": 665,
-      "day": 1237,
-      "action": "Checked rare specimens; unchanged."
-    },
-    {
-      "turn": 666,
-      "day": 1238,
-      "action": "Northern expansion assessment 63800 km², no claims."
-    },
-    {
-      "turn": 667,
-      "day": 1238,
-      "action": "Inland expansion options; east145000 and south96000 km²."
-    },
-    {
-      "turn": 668,
-      "day": 1238,
-      "action": "Military expansion discussed; 20000 proposal not authorised."
-    },
-    {
-      "turn": 669,
-      "day": 1238,
-      "action": "Reviewed existing 2450 active and 4180 target."
-    },
-    {
-      "turn": 670,
-      "day": 1238,
-      "action": "Authorised revised target6700: Royal Guard100 Infantry2500 Archers1250 Scouts600 Heavy Cavalry300 Engineers100; Northern Vanguard500 Rangers200 Battlemages40 support60; Western Heavy Cavalry500 Horse Archers500 support50. Budget6.5M pending."
-    },
-    {
-      "turn": 671,
-      "day": 1238,
-      "action": "Established Heavy Spellknights; specifications registered, target and budget pending."
-    }
-  ],
+  "pending_turns": [],
   "session_checkpoint": {
     "turns": [
       {
@@ -3640,6 +3604,54 @@
         "day": 1236,
         "time": "21:30",
         "action": "Azra regrets no fight, hosts celebratory dinner with Garran, Eleanor, Rowan, Marcelle and Elara from18:30; no new policy orders; dinner cost not reconciled."
+      },
+      {
+        "turn": 665,
+        "day": 1237,
+        "action": "Checked rare specimens; unchanged.",
+        "time": "08:10"
+      },
+      {
+        "turn": 666,
+        "day": 1238,
+        "action": "Northern expansion assessment 63800 km², no claims.",
+        "time": "09:25"
+      },
+      {
+        "turn": 667,
+        "day": 1238,
+        "action": "Inland expansion options; east145000 and south96000 km².",
+        "time": "09:45"
+      },
+      {
+        "turn": 668,
+        "day": 1238,
+        "action": "Military expansion discussed; 20000 proposal not authorised.",
+        "time": "10:15"
+      },
+      {
+        "turn": 669,
+        "day": 1238,
+        "action": "Reviewed existing 2450 active and 4180 target.",
+        "time": "10:22"
+      },
+      {
+        "turn": 670,
+        "day": 1238,
+        "action": "Authorised revised target6700: Royal Guard100 Infantry2500 Archers1250 Scouts600 Heavy Cavalry300 Engineers100; Northern Vanguard500 Rangers200 Battlemages40 support60; Western Heavy Cavalry500 Horse Archers500 support50. Budget6.5M pending.",
+        "time": "10:35"
+      },
+      {
+        "turn": 671,
+        "day": 1238,
+        "action": "Established Heavy Spellknights; specifications registered, target and budget pending.",
+        "time": "10:55"
+      },
+      {
+        "turn": 672,
+        "day": 1238,
+        "time": "11:05",
+        "action": "Authorises 200 Heavy Spellknights, command structure1/4/10/185, equipment targets200 each, national target6900; budget1.7M proposed pending approval; no active recruits yet."
       }
     ],
     "plantation": {
@@ -13422,10 +13434,16 @@
         "academy": "Royal Military Academy dedicated division",
         "production": "Royal military production facilities",
         "personnel": {
-          "target": null,
+          "target": 200,
           "active": 0,
           "recruits": 0,
-          "roster": []
+          "roster": [],
+          "command_structure": {
+            "commander": 1,
+            "captains": 4,
+            "lieutenants": 10,
+            "spellknights": 185
+          }
         },
         "equipment_inventory": {
           "armour_sets": 0,
@@ -13433,20 +13451,28 @@
           "daggers": 0
         },
         "budget": null,
-        "development_status": "Commissioned; target, budget and schedule pending royal decision"
+        "development_status": "Personnel target authorised; recruitment assessments begin; budget pending explicit approval; estimated 4–6 months",
+        "equipment_targets": {
+          "armour_sets": 200,
+          "primary_weapons": 200,
+          "daggers": 200,
+          "underlayers": 200,
+          "cloaks": 200
+        },
+        "proposed_budget": 1700000
       },
       "record_path": "military/heavy_spellknights.json",
-      "record_sha": "2835fb1b8257594d81cfaa5341bfc198bce2649d"
+      "record_sha": "845b073e791e38b508406756b74bea77603dc793"
     },
     "military_expansion_day1238": {
       "active": 2450,
-      "target": 6700,
+      "target": 6900,
       "royal": 4850,
       "northern": 800,
       "western": 1050,
       "additional_budget_proposed": 6500000,
       "heavy_spellknights_record": "military/heavy_spellknights.json",
-      "heavy_spellknights_target": null
+      "heavy_spellknights_target": 200
     }
   }
 }
