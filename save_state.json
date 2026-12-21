@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "11:15",
+    "time": "11:25",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1696515,
+    "elapsed_minutes": 1696525,
     "date": "Day 1179 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 549,
-  "next_turn": 550,
+  "completed_turn": 550,
+  "next_turn": 551,
   "autosave_interval_turns": 8,
   "next_autosave_turn": 552,
-  "last_verified_github_turn": 549,
-  "sync_status": "Early permanent governance naming checkpoint saved through turn549; regular autosave remains due552. Historical separate records still pending reconciliation.",
+  "last_verified_github_turn": 550,
+  "sync_status": "Permanent appointment and dynastic oath saved through turn550; regular autosave due552. Separate historical records remain pending reconciliation.",
   "player_id": "azra_franks",
   "location": "Frosthaven — Community Hall",
-  "current_scene": "Day1179 11:15, Frosthaven Community Hall, joint assembly of old Frostwood and incorporated northern clans. Azra formally names already unified region Northern Territory of Dravenhold and requests Northern Guardian nominees. Six nominees presented, appointment and capital/hereditary house unresolved. Await Azra.",
+  "current_scene": "Day1179 11:25 Frosthaven Community Hall. Magnus accepted appointment as Northern Guardian and swore enduring House Frostward loyalty to House Franks, lawful successors, Kingdom of Dravenhold and Northern Territory; clan leaders publicly welcomed appointment. Heraldry, estate, capital, hereditary office succession and magical bloodline not established. Await Azra.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -125,9 +125,10 @@
     "capital_population": 15286,
     "northern_territory": {
       "official_name": "Northern Territory of Dravenhold",
-      "guardian": null,
+      "guardian": "Magnus Frostward",
       "capital": null,
-      "hereditary_house": null
+      "hereditary_house": "House Frostward",
+      "automatic_hereditary_guardian_succession": null
     }
   },
   "active_events": [
@@ -146,7 +147,7 @@
     "grand_residential_district_construction",
     "western_legion_advanced_mounted_training",
     "imperial_academy_final_exams",
-    "northern_territory_guardian_selection_pending"
+    "northern_territory_capital_and_administrative_arrangements_pending"
   ],
   "records": {
     "rules": "game_rules.json",
@@ -2932,6 +2933,11 @@
         "turn": 549,
         "day": 1179,
         "action": "Day1179 10:00–11:15 convened joint northern clan assembly at Frosthaven Community Hall (Magnus Frostward,Hrogar Stonefist,Helga Ironhand,Erik Winterborn,Astrid Wolfheart,Eirik Snowmantle,Torvald Ironwolf,Ingrid Wintermere,Ragnhild Frostbane). Azra announced Northern Territory of Dravenhold as formal designation of Day1112 unified region, all ancestral rights protected; requested nominations for Northern Guardian overseeing territory under Crown. Joint assembly presented Magnus Frostward, Torvald Ironwolf, Ingrid Wintermere, Eirik Snowmantle, Ragnhild Frostbane, Hrogar Stonefist. Magnus stresses impartiality; Torvald Crown authority and public responsibility; Hrogar willing if needed but younger candidates could serve longer. No Guardian appointed, no new hereditary house/capital or territorial acquisition."
+      },
+      {
+        "turn": 550,
+        "day": 1179,
+        "action": "11:15–11:25 publicly offered Magnus Frostward appointment as Northern Guardian conditional upon acceptance and his house swearing complete loyalty to House Franks, Dravenhold and north. Magnus accepted, knelt and publicly swore enduring allegiance for House Frostward to Azra, House Franks/rightful successors and kingdom, protect people, ancestral traditions, Crown law and govern impartially. Hrogar led cheers, Torvald/Ingrid/Ragnhild supported. House Frostward recognised, Magnus first Guardian, day1179. No magical bloodline, estate, heraldry, motto, capital or automatic hereditary office succession specified. Existing Crown military chain unchanged."
       }
     ],
     "plantation": {
@@ -3600,7 +3606,8 @@
         "marcelle": "Recorded authorised40k residential district plus provisional2.4m allocation; progress15%; combined programme costs and outstanding commitments reported. Treasury reconciliation pending."
       },
       "day1179_updates": {
-        "northern_assembly": "Heard Azra formally designate combined lands Northern Territory, requested nominees for Guardian; no selection yet. Magnus endorsed unity and impartiality; Ragnhild insists ancestral protections; Hrogar supports Magnus and willing if needed but notes younger candidates; Helga endorses Torvald industrial/military insight; Magnus endorses Ingrid welfare; Astrid endorses Eirik knowledge; Ingrid endorses Ragnhild stewardship; Torvald states Crown authority and responsibility to people."
+        "northern_assembly": "Heard Azra formally designate combined lands Northern Territory, requested nominees for Guardian; no selection yet. Magnus endorsed unity and impartiality; Ragnhild insists ancestral protections; Hrogar supports Magnus and willing if needed but notes younger candidates; Helga endorses Torvald industrial/military insight; Magnus endorses Ingrid welfare; Astrid endorses Eirik knowledge; Ingrid endorses Ragnhild stewardship; Torvald states Crown authority and responsibility to people. Witnessed Magnus acceptance and oath; Hrogar led cheers, Torvald/Ingrid/Ragnhild voiced support. No appointments for other leaders.",
+        "magnus": "Deeply moved by Azra's public appointment; accepted, knelt, swore complete dynastic oath for House Frostward and remembers original agricultural restoration, protection of traditions, support of children. Committed to impartial governance and Crown loyalty."
       }
     },
     "brackenford": {
@@ -10677,7 +10684,7 @@
       }
     },
     "day1179": {
-      "scene": "Day1179 11:15, Frosthaven Community Hall, joint assembly of old Frostwood and incorporated northern clans. Azra formally names already unified region Northern Territory of Dravenhold and requests Northern Guardian nominees. Six nominees presented, appointment and capital/hereditary house unresolved. Await Azra.",
+      "scene": "Day1179 11:25 Frosthaven Community Hall. Magnus accepted appointment as Northern Guardian and swore enduring House Frostward loyalty to House Franks, lawful successors, Kingdom of Dravenhold and Northern Territory; clan leaders publicly welcomed appointment. Heraldry, estate, capital, hereditary office succession and magical bloodline not established. Await Azra.",
       "northern_territory": {
         "official_name": "Northern Territory of Dravenhold",
         "previous_designation": "Northern Region",
@@ -10686,7 +10693,7 @@
         "territories": "Northern Frostwood and incorporated northern clans (Upper Frostwood, Whitefang Highlands, Winterveil Valley, Deepwinter Forest)",
         "ancestral_rights_preserved": true,
         "guardian_title": "Northern Guardian",
-        "guardian": null,
+        "guardian": "Magnus Frostward",
         "nominees": [
           {
             "name": "Magnus Frostward",
@@ -10720,7 +10727,7 @@
           }
         ],
         "capital": null,
-        "hereditary_house": null,
+        "hereditary_house": "House Frostward (dynastic oath; automatic hereditary Guardian succession not specified)",
         "assembly_attendees": [
           "Magnus Frostward",
           "Hrogar Stonefist",
@@ -10732,8 +10739,47 @@
           "Ingrid Wintermere",
           "Ragnhild Frostbane"
         ],
-        "principles": "Entire territory represented impartially, Crown authority, community welfare and ancestral protection"
+        "principles": "Entire territory represented impartially, Crown authority, community welfare and ancestral protection",
+        "guardian_appointment_day": 1179,
+        "governing_house": "House Frostward",
+        "guardian_succession": "Not specified; appointment by Crown",
+        "guardian_duties": [
+          "Oversee entire Northern Territory",
+          "Protect people",
+          "Preserve ancestral rights and traditions",
+          "Uphold Crown law and authority",
+          "Govern impartially"
+        ],
+        "military_command": "Not separately transferred; existing Crown command remains"
       }
+    },
+    "house_frostward": {
+      "name": "House Frostward",
+      "head": "Magnus Frostward",
+      "established_day": 1179,
+      "recognised_by": "King Azra Franks",
+      "office": "Northern Guardian",
+      "territory": "Northern Territory of Dravenhold",
+      "allegiance": "House Franks, its rightful successors, Kingdom of Dravenhold and Northern Territory",
+      "dynastic_oath": "Accepted publicly by Magnus; enduring loyalty through prosperity and hardship, peace and war; uphold Crown law, protect people, preserve traditions, govern impartially",
+      "heraldry": null,
+      "estate": null,
+      "motto": null,
+      "hereditary_magical_bloodline": null,
+      "automatic_hereditary_office_succession": null,
+      "capital": null,
+      "witnesses": [
+        "Magnus Frostward",
+        "Hrogar Stonefist",
+        "Helga Ironhand",
+        "Erik Winterborn",
+        "Astrid Wolfheart",
+        "Eirik Snowmantle",
+        "Torvald Ironwolf",
+        "Ingrid Wintermere",
+        "Ragnhild Frostbane"
+      ],
+      "other_clan_leaders_supportive": true
     }
   }
 }
