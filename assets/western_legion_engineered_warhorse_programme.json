@@ -293,8 +293,8 @@
   },
   "facilities": {
     "current": "Existing royal stables adapted for supervised founder research at Blackstone Keep; royal biological research facilities and controlled exercise grounds",
-    "permanent_large_scale": "Not commissioned",
-    "equipment_production": "Not begun"
+    "permanent_large_scale": "Authorised Day1127, construction underway as part of Western Royal Military Complex; 35% total complex progress Day1157",
+    "equipment_production": "Authorised Day1127, initial production underway; not issued to active Western Legion"
   },
   "military": {
     "heavy_cavalry_target": 300,
@@ -302,13 +302,30 @@
     "support_target": 50,
     "battlemages": 0,
     "total_target": 550,
-    "current_recruits": 0,
+    "current_recruits": 510,
     "combat_mounts_assigned": 0,
-    "nivalsteel_policy": "Authorised Northern Vanguard and Western Legion equipment only; Crown-controlled manufacturing and no unrestricted/foreign distribution. No mass production yet."
+    "nivalsteel_policy": "Authorised Northern Vanguard and Western Legion equipment only; Crown-controlled manufacturing and no unrestricted/foreign distribution. Initial Western equipment manufacturing underway.",
+    "recruit_status": "Accepted and undergoing foundation training, not active standing troops"
   },
   "cross_references": {
     "campaign": "save_state.json",
     "heraldry": "heraldry/house_franks.json",
     "military": "military.json"
+  },
+  "latest_development": {
+    "day": 1157,
+    "founders_healthy": 24,
+    "live_offspring_confirmed": 0,
+    "conventional_adults_acquired": {
+      "intended_ironstride": 288,
+      "intended_windstrider": 192,
+      "total": 480
+    },
+    "procurement_target": 600,
+    "unconverted": 480,
+    "assigned_engineered_combat_mounts": 0,
+    "engineering_status": "Await Azra; all newly acquired mounts conventional",
+    "complex_status": "Under construction, temporary suitable accommodation for acquired stock; 35% progress provisional",
+    "breeding_estate_status": "Under construction and preparation; no full-scale output yet"
   }
 }
