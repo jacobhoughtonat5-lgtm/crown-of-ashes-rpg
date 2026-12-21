@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1313,
+    "day": 1362,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "08:35",
+    "time": "17:35",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1889315,
-    "date": "Day 1313 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1960415,
+    "date": "Day 1362 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 736,
-  "next_turn": 737,
+  "completed_turn": 744,
+  "next_turn": 745,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 744,
-  "last_verified_github_turn": 736,
+  "next_autosave_turn": 752,
+  "last_verified_github_turn": 744,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Varkessian Imperial Palace — Eastern Royal Guest Suite",
-  "current_scene": "Awake after uninterrupted sleep; private royal breakfast scheduled 09:00",
+  "location": "Dravenhold — Royal Research Laboratory",
+  "current_scene": "Second elixir dose results completed; all three subjects stable",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -4042,6 +4042,54 @@
         "day": 1313,
         "time": "08:35",
         "action": "Empress jokes daughters may visit suite during night, Azra chuckles. Sleeps00:35–08:35 uninterrupted, no princess visits. Awakens rested in eastern royal guest suite, breakfast09:00."
+      },
+      {
+        "turn": 737,
+        "day": 1313,
+        "time": "09:05",
+        "action": "Cleans up, wears Obsidian Sovereign, joins imperial family breakfast."
+      },
+      {
+        "turn": 738,
+        "day": 1313,
+        "time": "09:10",
+        "action": "Plans week in Empire before returning to secret research; imperial family unaware item identity; guest suite reserved."
+      },
+      {
+        "turn": 739,
+        "day": 1317,
+        "time": "18:30",
+        "action": "Completes week including academy days, spends time with princesses, city visits Aurelia, theory with Anastasia, sparring/riding Victoria, family meals, Eltharin 5250 words, conversation/reading/arcane Expert, pronunciation Expert, overall/writing/grammar Advanced, High Advanced, Ancient Intermediate. No classified disclosure or courtship."
+      },
+      {
+        "turn": 740,
+        "day": 1353,
+        "time": "09:00",
+        "action": "Teleports home Day1317 20:15. Orchard completed1323 remaining92400 paid; propagates400 trees including prototype, original natural sapling preserved. Thirty-day maturation, first harvest16000 fruits 5600kg Day1353 next1368. Eltharin12450 words overall Expert, conversation pronunciation reading arcane Master, writing grammar High Expert, Ancient Advanced. Treasury reconciliation outstanding; capacity and propagation assumptions."
+      },
+      {
+        "turn": 741,
+        "day": 1353,
+        "time": "16:30",
+        "action": "Authorises experimental manufacturing budget25000 G, five 50ml elixirs made using25 fruit,25g Moonveil extract,125ml water,50ml neutral essence. Fruit15975."
+      },
+      {
+        "turn": 742,
+        "day": 1354,
+        "time": "16:50",
+        "action": "Azra consumes first dose1353 16:45; 24h results capacity+2.4%, regen+0.8%, circulation+0.9%, no adverse effects."
+      },
+      {
+        "turn": 743,
+        "day": 1360,
+        "time": "16:45",
+        "action": "Garran and Eleanor voluntarily take first doses1354 17:30; Garran +2.8/+0.9/+1.0%, Eleanor +2.9/+1.0/+0.9%, no adverse effects, hereditary enhancements preserved. Eltharin13650 words Ancient Expert, other ranks unchanged. Azra seven-day stability confirmed."
+      },
+      {
+        "turn": 744,
+        "day": 1362,
+        "time": "17:35",
+        "action": "Manufactures sixth elixir using5 fruit,5g Moonveil extract,25ml water,10ml essence. Azra second dose1360 16:45, Garran/Eleanor1361 17:30. Second dose capacity/regen/circulation Azra2.2/0.7/0.8%, Garran2.6/0.8/0.9%, Eleanor2.7/0.9/0.8%. Cumulative compound percentages Azra4.6528/1.5056/1.7072, Garran5.4728/1.7072/1.909, Eleanor5.6783/1.909/1.7072. No observed adverse effects. Fruit15970 elixirs0, next doses1367/1368/1368. Maximum threshold unknown."
       }
     ],
     "plantation": {
@@ -14610,6 +14658,97 @@
       },
       "breakfast": "09:00 private imperial family breakfast",
       "overnight_visitors": 0
+    },
+    "day1362": {
+      "orchard": {
+        "status": "operational",
+        "completed_day": 1323,
+        "trees": 400,
+        "first_harvest_day": 1353,
+        "first_harvest_fruit": 16000,
+        "fruit_inventory": 15970,
+        "next_harvest_day": 1368,
+        "original_natural_sapling": "preserved in lab",
+        "remaining_construction_paid": 92400,
+        "assumptions": "theoretical capacity and successful propagation, expenses unreconciled"
+      },
+      "elixir": {
+        "manufactured": 6,
+        "consumed": 6,
+        "inventory": 0,
+        "budget_authorised": 25000,
+        "fruit_used": 30,
+        "moonveil_extract_g": 30,
+        "water_ml": 150,
+        "neutral_essence_ml": 60,
+        "classification": "Crown Absolute Top Secret",
+        "subjects": [
+          {
+            "name": "Azra",
+            "first": [
+              2.4,
+              0.8,
+              0.9
+            ],
+            "second": [
+              2.2,
+              0.7,
+              0.8
+            ],
+            "next_day": 1367
+          },
+          {
+            "name": "Garran",
+            "first": [
+              2.8,
+              0.9,
+              1
+            ],
+            "second": [
+              2.6,
+              0.8,
+              0.9
+            ],
+            "next_day": 1368
+          },
+          {
+            "name": "Eleanor",
+            "first": [
+              2.9,
+              1,
+              0.9
+            ],
+            "second": [
+              2.7,
+              0.9,
+              0.8
+            ],
+            "next_day": 1368
+          }
+        ],
+        "metric_order": [
+          "capacity",
+          "regeneration",
+          "circulation"
+        ],
+        "cumulative_method": "compound",
+        "adverse_effects": "none observed",
+        "limits": "unknown",
+        "general_population": "untested"
+      },
+      "eltharin": {
+        "vocabulary": 13650,
+        "overall": "Expert",
+        "conversation": "Master",
+        "pronunciation": "Master",
+        "reading": "Master",
+        "writing": "Expert",
+        "grammar": "Expert",
+        "arcane": "Master",
+        "high": "Expert",
+        "ancient": "Expert"
+      },
+      "treasury": "unreconciled since time skip; no new audited balance"
     }
   }
 }
