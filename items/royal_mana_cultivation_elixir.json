@@ -1,0 +1,73 @@
+{
+  "id": "royal_mana_cultivation_elixir",
+  "name": "Royal Mana Cultivation Elixir",
+  "creator": "King Azra Franks",
+  "rank": "Legendary",
+  "owner": "Crown of Dravenhold",
+  "security": "Crown Absolute — Top Secret",
+  "design_completed_day": 1309,
+  "volume_ml": 50,
+  "appearance": "Translucent pearlescent gold with fine luminous silver particles",
+  "container": "Enchanted crystalline vial",
+  "affinity": "Universal neutral",
+  "recipe": {
+    "royal_mana_fruit": 5,
+    "royal_moonveil_extract_g": 5,
+    "purified_mana_infused_water_ml": 25,
+    "refined_neutral_mana_essence_ml": 10,
+    "final_volume_ml": 50
+  },
+  "ingredient_records": [
+    "items/royal_mana_fruit.json",
+    "items/royal_moonveil.json"
+  ],
+  "target_permanent_improvements_percent": {
+    "maximum_mana": [
+      1,
+      3
+    ],
+    "natural_regeneration": [
+      0.5,
+      1
+    ],
+    "circulation_efficiency": [
+      0.5,
+      1
+    ]
+  },
+  "effects": {
+    "capacity": "Expands biological mana storage",
+    "regeneration": "Improves environmental mana absorption refinement and recovery",
+    "circulation": "Reduces transmission losses and improves spellcasting tolerance",
+    "stabilisation": "Synchronises storage and circulation adaptation, preserves affinities genetics and hereditary abilities"
+  },
+  "proposed_interval_days": 7,
+  "absorption_hours": 24,
+  "cumulative": "Subject to individual biological adaptation limits",
+  "hereditary_alteration": false,
+  "process": [
+    "Extract cultivation essence",
+    "Separate temporary restoration compounds",
+    "Mana-assisted concentration",
+    "Integrate Royal Moonveil stabiliser",
+    "Controlled magical refinement",
+    "Seal in enchanted vial"
+  ],
+  "status": "Formulation and manufacturing design complete; physical prototype awaiting first fruit harvest; live potency testing pending",
+  "inventory": 0,
+  "manufactured": 0,
+  "expenditure_G": 0,
+  "distribution": "Crown-authorised only; no commercial sale or external distribution proposed",
+  "proposed_testing": {
+    "days": 7,
+    "budget_G": 25000,
+    "fruit": 25,
+    "vials": 5,
+    "authorised": false
+  },
+  "theoretical_max_production": {
+    "monthly": 6400,
+    "annual": 76800,
+    "assumptions": "400 mature trees, all fruit allocated, before processing losses"
+  }
+}
