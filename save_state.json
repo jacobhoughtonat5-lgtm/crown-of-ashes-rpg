@@ -4,31 +4,31 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 899,
+    "day": 953,
     "year": 849,
-    "month": "Bloomtide",
-    "month_name": "Bloomtide",
-    "day_of_month": 29,
-    "season": "Spring",
-    "time": "08:10",
+    "month": "Goldleaf",
+    "month_name": "Goldleaf",
+    "day_of_month": 23,
+    "season": "Summer",
+    "time": "18:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1293130,
-    "date": "29 Bloomtide 849 CC"
+    "elapsed_minutes": 1371480,
+    "date": "23 Goldleaf 849 CC"
   },
-  "completed_turn": 416,
-  "next_turn": 417,
+  "completed_turn": 424,
+  "next_turn": 425,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 424,
-  "last_verified_github_turn": 416,
-  "sync_status": "Consolidated checkpoint through turn416; supporting individual records and manifest reconciliation pending.",
+  "next_autosave_turn": 432,
+  "last_verified_github_turn": 424,
+  "sync_status": "Consolidated checkpoint through turn424; supporting records and manifest reconciliation pending.",
   "player_id": "azra_franks",
-  "location": "Frosthaven — Community Hall",
-  "current_scene": "Day899 08:10 breakfast with northern leaders following ratified unification and festival",
+  "location": "Blackstone Keep — Royal Residence",
+  "current_scene": "Day953 18:00 Marcelle confirms first Panacea contractual payments after week assisting capital construction",
   "awaiting_player_action": true,
   "kingdom_summary": {
-    "population": 44184,
+    "population": 46218,
     "territory_km2": 9110,
-    "treasury_gold": 2063626.18,
+    "treasury_gold": 20400000,
     "national_debt_gold": 0,
     "standing_military": 1500,
     "settlements": 54,
@@ -40,27 +40,27 @@
     "political_stability": 99,
     "food_security": 99,
     "international_influence": 42,
-    "committed_gold": 1116800,
-    "uncommitted_gold": 946826.18,
-    "day": 899,
+    "committed_gold": null,
+    "uncommitted_gold": null,
+    "day": 953,
     "debt_gold": 0,
     "military": 1500,
     "monthly_revenue": 52180,
     "monthly_expenditure": 21940,
     "monthly_surplus": 30240,
     "food_days": 172,
-    "moonveil_kg": 34586.4,
+    "moonveil_kg": 18306.4,
     "moonveil_monthly_kg": 1800,
     "moonveil_capacity_kg": 100000,
     "academy_students": 289,
     "stats": {
       "economy": 99,
       "military": 94,
-      "infrastructure": 100,
+      "infrastructure": 82,
       "loyalty": 100,
-      "stability": 100,
+      "stability": 99,
       "food": 100,
-      "influence": 81
+      "influence": 85
     },
     "readiness": {
       "combat": 97,
@@ -71,7 +71,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day891 financial report less275G research costs; routine elapsed-day accounts, production and export settlements not yet reported. Day898 incorporation population provisional; new development not yet costed.",
+    "report_note": "Day953 approximate treasury 20.4m; exact ledger and tax refunds pending. Day939 reported treasury differs from itemized sum.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -108,9 +108,10 @@
       "accepted": 500,
       "graduated": 500
     },
-    "agricultural_land_ha": 35960,
-    "restored_agricultural_land_ha": 35960,
-    "annual_projected_agriculture_tonnes": 144900
+    "agricultural_land_ha": 65460,
+    "restored_agricultural_land_ha": 65460,
+    "annual_projected_agriculture_tonnes": 260200,
+    "treasury_estimated": true
   },
   "active_events": [
     "elite_academy_admission_confirmed",
@@ -2236,6 +2237,46 @@
         "turn": 416,
         "day": 899,
         "action": "Partied with northern leaders until03:20, slept guest chamber, breakfast07:30; leaders offered visits, current08:10."
+      },
+      {
+        "turn": 417,
+        "day": 901,
+        "action": "Disclosed alloy existence and superiority to base sword material; travelled with Ingrid to Winterveil; two days restored 8600ha across nine villages."
+      },
+      {
+        "turn": 418,
+        "day": 908,
+        "action": "Seven days cultivated6400 additional ha, total15000ha, projected60000t/year; irrigation42+86km drainage64km tracks48km reservoirs12; no sacred land cleared; Breadbasket of the North."
+      },
+      {
+        "turn": 419,
+        "day": 908,
+        "action": "Told Ingrid king likes muddy work and wishes to see happy children on return; permanent personal memory and commitment."
+      },
+      {
+        "turn": 420,
+        "day": 938,
+        "action": "Thirty days restored and expanded remaining19 northern villages: Upper Frostwood6500ha/26000t, Whitefang5500ha/19800t, Deepwinter2500ha/9500t. National65460ha/260200t projected. Father of Northern Harvest."
+      },
+      {
+        "turn": 421,
+        "day": 939,
+        "action": "Returned castle Day938; Day939 council reports; Moonveil20000kg and Panacea1000 exports settled; reported treasury4303727.93G, population46218; proposed northern programme862000G."
+      },
+      {
+        "turn": 422,
+        "day": 939,
+        "action": "Approved full northern programme; Nivalsteel exclusive Northern Vanguard; negotiate70% Panacea production monthly; all domestic taxes suspended Goldleaf1–30 with refunds, foreign tariffs retained."
+      },
+      {
+        "turn": 423,
+        "day": 946,
+        "action": "Seven days military training; six recurring Panacea agreements finalised, first shipment947; 86 Legion recruits provisionally accepted; Sovereign of Commerce."
+      },
+      {
+        "turn": 424,
+        "day": 953,
+        "action": "Week relaxing walking capital and assisting construction; trade district27%; first contractual Panacea shipment paid and released Day947; 174 provisional Legion recruits; current18:00 castle."
       }
     ],
     "plantation": {
@@ -2926,7 +2967,10 @@
       "Emperor Slayer",
       "The Purger of Grimroot",
       "Forge of the North",
-      "Unifier of the North"
+      "Unifier of the North",
+      "Breadbasket of the North",
+      "Father of the Northern Harvest",
+      "Sovereign of Commerce"
     ],
     "agriculture": {
       "villages": [
@@ -7834,6 +7878,404 @@
         "Erik": "Strong military respect"
       },
       "scene": "Breakfast in Frosthaven; Ingrid offers Winterveil agricultural visit, Torvald Whitefang mineral visit, Ragnhild Deepwinter development visit."
+    },
+    "day953": {
+      "agriculture": {
+        "winterveil": {
+          "villages": [
+            [
+              "Wintermere",
+              1650,
+              1150,
+              820
+            ],
+            [
+              "Silverbrook",
+              1200,
+              900,
+              610
+            ],
+            [
+              "Greenvale",
+              1100,
+              850,
+              540
+            ],
+            [
+              "Riverwatch",
+              950,
+              750,
+              480
+            ],
+            [
+              "Frostmeadow",
+              900,
+              700,
+              440
+            ],
+            [
+              "Willowmere",
+              850,
+              650,
+              390
+            ],
+            [
+              "Barleyford",
+              750,
+              550,
+              350
+            ],
+            [
+              "Pinefield",
+              650,
+              450,
+              310
+            ],
+            [
+              "Clearwater",
+              550,
+              400,
+              260
+            ]
+          ],
+          "total_ha": 15000,
+          "annual_t": 60000,
+          "irrigation_km": 128,
+          "drainage_km": 64,
+          "tracks_km": 48,
+          "reservoirs": 12
+        },
+        "upper_frostwood": {
+          "villages": [
+            [
+              "Snowhaven",
+              850,
+              650
+            ],
+            [
+              "Pinecrest",
+              700,
+              500
+            ],
+            [
+              "Wolfbrook",
+              650,
+              450
+            ],
+            [
+              "Northwood",
+              600,
+              400
+            ],
+            [
+              "Silverbranch",
+              500,
+              400
+            ],
+            [
+              "Frostgrove",
+              400,
+              400
+            ]
+          ],
+          "total_ha": 6500,
+          "annual_t": 26000
+        },
+        "whitefang": {
+          "villages": [
+            [
+              "Ironwolf",
+              600,
+              400
+            ],
+            [
+              "Whitefang",
+              500,
+              400
+            ],
+            [
+              "Stonepeak",
+              450,
+              350
+            ],
+            [
+              "Highridge",
+              400,
+              300
+            ],
+            [
+              "Hammerfell",
+              350,
+              300
+            ],
+            [
+              "Greyhorn",
+              300,
+              250
+            ],
+            [
+              "Coldstone",
+              250,
+              250
+            ],
+            [
+              "Mountainrest",
+              200,
+              200
+            ]
+          ],
+          "total_ha": 5500,
+          "annual_t": 19800,
+          "prospects": [
+            "Ironwolf Mountain high-grade iron/magnetite",
+            "Silverfang Ridge silver",
+            "Thunderpeak electrically reactive unidentified mineral",
+            "Hollow Mountain dense unidentified ore",
+            "Whitefang Caverns mana crystals"
+          ]
+        },
+        "deepwinter": {
+          "villages": [
+            [
+              "Frostbane",
+              450,
+              250
+            ],
+            [
+              "Elderwood",
+              350,
+              250
+            ],
+            [
+              "Moonpine",
+              300,
+              200
+            ],
+            [
+              "Wintershade",
+              250,
+              150
+            ],
+            [
+              "Deepgrove",
+              200,
+              100
+            ]
+          ],
+          "total_ha": 2500,
+          "annual_t": 9500
+        },
+        "other_infrastructure": {
+          "irrigation_km": 94,
+          "drainage_km": 78,
+          "tracks_km": 112,
+          "reservoirs": 18,
+          "terraces_ha": 1280
+        },
+        "national_ha": 65460,
+        "national_annual_t": 260200,
+        "northern_ha": 33100,
+        "northern_annual_t": 129700,
+        "restored_villages": 52
+      },
+      "relationships": {
+        "Ingrid": {
+          "friendship": 100,
+          "trust": 100,
+          "respect": 100,
+          "loyalty": 100,
+          "memory": "Azra personally spent nine days restoring and expanding farmland; wants to see happy children when he returns; Ingrid personally committed to families' welfare."
+        },
+        "Eirik": {
+          "friendship": 100,
+          "trust": 100,
+          "respect": 100,
+          "loyalty": 100
+        },
+        "Torvald": {
+          "friendship": 97,
+          "trust": 100,
+          "respect": 100,
+          "loyalty": 100,
+          "wrestling": "Future invitation; no match yet"
+        },
+        "Ragnhild": {
+          "friendship": 96,
+          "trust": 100,
+          "respect": 100,
+          "loyalty": 100
+        }
+      },
+      "census": {
+        "day": 939,
+        "population": 46218,
+        "capital": 11482,
+        "regions": [
+          27780,
+          4184,
+          2514,
+          2448,
+          3152,
+          4286,
+          1854
+        ]
+      },
+      "finance": {
+        "day939_reported_treasury": 4303727.93,
+        "day939_ledger": [
+          2063901.18,
+          83488,
+          -35104,
+          3446625,
+          265443.75,
+          -1146880,
+          -373471,
+          -275
+        ],
+        "ledger_discrepancy_note": "Reported total differs from listed ledger sum; reconcile next financial report, do not silently alter.",
+        "existing_commitments_day939": 956800,
+        "northern_budget": 862000,
+        "uncommitted_day939": 2484927.93,
+        "day947_net_receipt": 16450980,
+        "day953_treasury_estimate": 20400000,
+        "exact_day953_pending": true,
+        "tax_relief": {
+          "month": "Goldleaf 849",
+          "days": "1–30",
+          "all_domestic_taxes": true,
+          "refunds": true,
+          "foreign_tariffs_retained": true,
+          "resume": "1 Harvestfall"
+        }
+      },
+      "panacea": {
+        "monthly_production": 89600,
+        "monthly_export": 62720,
+        "monthly_retained": 26880,
+        "monthly_cost": 716800,
+        "monthly_gross": 16872800,
+        "monthly_net": 16450980,
+        "monthly_operating_surplus": 15734180,
+        "contracts": [
+          [
+            "Varkessian Empire",
+            20000,
+            250
+          ],
+          [
+            "Republic of Valmere",
+            15000,
+            280
+          ],
+          [
+            "Adventurer organisations",
+            10000,
+            300
+          ],
+          [
+            "Dominion of Elarith",
+            8000,
+            275
+          ],
+          [
+            "Holy Kingdom of Solthar",
+            7000,
+            260
+          ],
+          [
+            "Northern Iron Clans",
+            2720,
+            240
+          ]
+        ],
+        "term_months": 12,
+        "renewable": true,
+        "payment_before_release": true,
+        "first_paid_shipment_day": 947,
+        "next_shipment_day": 977,
+        "confidentiality": "No manufacturing knowledge or living specimens/viable seeds",
+        "inventory": 122552,
+        "moonveil_kg": 18306.4,
+        "lifebloom_kg": 6023
+      },
+      "development": {
+        "approved_day": 939,
+        "projects": [
+          [
+            "roads",
+            120000,
+            6
+          ],
+          [
+            "water",
+            65000,
+            9
+          ],
+          [
+            "hospitals",
+            85000,
+            7
+          ],
+          [
+            "schools",
+            42000,
+            15
+          ],
+          [
+            "reserve",
+            32000,
+            17
+          ],
+          [
+            "forts",
+            95000,
+            7
+          ],
+          [
+            "mining",
+            75000,
+            5
+          ],
+          [
+            "forge",
+            110000,
+            5
+          ],
+          [
+            "smithing_academy",
+            28000,
+            7
+          ],
+          [
+            "markets",
+            55000,
+            9
+          ],
+          [
+            "legion",
+            155000,
+            9
+          ]
+        ],
+        "trade_district_progress": 27,
+        "trade_district_budget": 400000,
+        "trade_district_day939_spent": 373471
+      },
+      "military": {
+        "standing": 1500,
+        "legion_target": 400,
+        "new_recruits_required": 300,
+        "provisional_accepted": 174,
+        "fully_trained": 0,
+        "vanguard": 200,
+        "rangers_existing": 100,
+        "battlemages": 40,
+        "support": 60,
+        "nivalsteel_equipment": 0,
+        "nivalsteel_exclusivity": "Northern Vanguard aka Frostwood Vanguard only; Crown controlled manufacturing, no sales/export, authorised research and production personnel only",
+        "training": "Seven days Day940–946; Sovereign Swordsmanship/Martial Arts/Arcane Combat/Physical Conditioning/Military Instruction/Battlefield Coordination GM Refined; Gravitational Resistance Conditioning Master Refined"
+      },
+      "scene": "Marcelle presents first contractual payment confirmation at royal residence."
     }
   }
 }
