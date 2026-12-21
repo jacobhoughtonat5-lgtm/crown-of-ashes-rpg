@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "10:45",
+    "time": "11:35",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1621605,
+    "elapsed_minutes": 1621655,
     "date": "Day 1127 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 543,
-  "next_turn": 544,
+  "completed_turn": 544,
+  "next_turn": 545,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 544,
-  "last_verified_github_turn": 543,
-  "sync_status": "Permanent development checkpoint saved early through turn 543; regular eight-turn autosave remains due at 544. Supporting historical files, separate turn logs, treasury/census, calendar and manifest remain unreconciled.",
+  "next_autosave_turn": 552,
+  "last_verified_github_turn": 544,
+  "sync_status": "Regular eight-turn checkpoint updated through turn544. Supporting historical files, separate turn logs, treasury/census, calendar and manifest remain unreconciled.",
   "player_id": "azra_franks",
-  "location": "Blackstone Keep — Royal Biological Research Facilities",
-  "current_scene": "Day1127 10:45, Blackstone Keep royal research facilities/stables. Ironstride and Windstrider foundering programme completed initial validation with 24 healthy founders; no mass production or troop recruitment. Garran and Marcelle present progress. Await player action.",
+  "location": "Blackstone Keep — Royal Council Chamber",
+  "current_scene": "Day1127 11:35, Blackstone Keep Royal Council Chamber. Council submitted Western Legion proposal: 550 personnel, 600 combat/reserve mounts separate from24 research founders, military complex 800 stall capacity, 24t Nivalsteel preliminary estimate, 1.23m G budget, conditional completion Day1217–1247. Await Azra authorisation. No recruitment, procurement, construction or expenditure authorised.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -2890,6 +2890,11 @@
         "turn": 543,
         "day": 1127,
         "action": "Day1113 10:20–Day1127 10:20 fourteen days creating Western Legion Engineered Warhorse Programme. Two breeds established through established arcane biological/genetic disciplines: Ironstride 183cm950kg black silver-grey eyes sprint75km/h carry350kg expected60yr; Windstrider163cm520kg white silver-grey eyes sprint100km/h carry180kg expected60yr. Full designs in assets/western_legion_engineered_warhorse_programme.json; 12 mature founders each,4 stallions8 mares,24 total, initially healthy/temperament/fertility passed, controlled arcane inheritance models stable, live progeny/multigenerational and longevity unverified. Existing royal stables adapted, no full scale breeding or equipment production; no assignments/recruitment. New research expense12400G, other ledger entries unresolved. Day1127 Panacea scheduled contractual shipment paid, operating profit15734180, cumulative110139260, next1157. Western development physical completion reported, final expenditure/inspection pending; trade phase II estimated96% target1129. Garran and Marcelle provide updates; at10:45 royal research facilities, awaiting Azra."
+      },
+      {
+        "turn": 544,
+        "day": 1127,
+        "action": "11:00–11:35 visited council to request requirements for Western Legion. Garran/Marcelle proposed 550 personnel as approved composition (300 heavy,200 horse archers,50 support), 360 Ironstride and 240 Windstrider including20% reserve; 24 original founders separate. Adult horse acquisition and batch engineering proposed, natural breeding would take years. Western Royal Military Complex with800 stable capacity, breeding estates, barracks, training grounds, fodder, equine care/workshops. Equipment estimates 300 heavy armour/barding/spears/longswords/bows,200 light armour/recurves/sabres,600 saddle sets; 24000kg Nivalsteel (23520 steel/480 Nivalium) provisional. Budget1230000G (180k horses,180k engineering,320k equipment,260k infrastructure,145k recruitment/training,65k supplies,80k contingency). Concurrent target90–120d Day1217–1247 conditional. Marcelle notes budget below8% monthly Panacea profit, treasury reconciliation pending. No programme expenditure or mobilisation authorised; awaiting Azra decision."
       }
     ],
     "plantation": {
@@ -3544,10 +3549,10 @@
         "ball_nobility": "Informal courtship approaches politely declined without commitments; only attendees who heard or recognised identity know directly; news begins spreading organically."
       },
       "day1127_updates": {
-        "garran": "Observed Azra defeat68 controlled sparring opponents, address and feast with Northern Legion; discussed and revised cavalry composition, no battlemages, 550 total; knows authorised Western Legion Nivalsteel use and successful initial warhorse research. Await decisions.",
+        "garran": "Observed Azra defeat68 controlled sparring opponents, address and feast with Northern Legion; discussed and revised cavalry composition, no battlemages, 550 total; knows authorised Western Legion Nivalsteel use and successful initial warhorse research. Await decisions. Presented Western Legion cost, facility, mount and equipment estimates to Azra; awaiting authorisation.",
         "northern_legion": "Personally heard king's exhortation to trust comrades, minds and self rather than armour; remembers sparring and shared feast, loyalty/cohesion strengthened.",
         "royal_stable_personnel": "Assisted with controlled research and care for 24 founders, authorised care/testing knowledge only; no dissemination of genetic methods.",
-        "marcelle": "Records Day1127 Panacea payment and new project expense; complete financial reconciliation pending."
+        "marcelle": "Records Day1127 Panacea payment and new project expense; complete financial reconciliation pending. Presented 1.23m G proposed budget, not committed."
       }
     },
     "brackenford": {
@@ -9840,7 +9845,7 @@
       "imperial_visit": "Agreed in principle approximately Day1200; exact dates and duration not fixed; northern visit of interest."
     },
     "day1127": {
-      "scene": "Day1127 10:45, Blackstone Keep royal research facilities/stables. Ironstride and Windstrider foundering programme completed initial validation with 24 healthy founders; no mass production or troop recruitment. Garran and Marcelle present progress. Await player action.",
+      "scene": "Day1127 11:35, Blackstone Keep Royal Council Chamber. Council submitted Western Legion proposal: 550 personnel, 600 combat/reserve mounts separate from24 research founders, military complex 800 stall capacity, 24t Nivalsteel preliminary estimate, 1.23m G budget, conditional completion Day1217–1247. Await Azra authorisation. No recruitment, procurement, construction or expenditure authorised.",
       "western_legion": {
         "planned_total": 550,
         "heavy_cavalry": 300,
@@ -9858,7 +9863,106 @@
         "projected_army_if_completed": 2450,
         "nivalsteel_authorised": true,
         "production_authorised": false,
-        "record": "assets/western_legion_engineered_warhorse_programme.json"
+        "record": "assets/western_legion_engineered_warhorse_programme.json",
+        "expansion_proposal": {
+          "status": "Proposed only; awaiting authorisation",
+          "day": 1127,
+          "personnel": {
+            "heavy_cavalry": 300,
+            "horse_archers": 200,
+            "medical": 10,
+            "logistics": 15,
+            "stable": 15,
+            "maintenance": 10,
+            "total": 550,
+            "battlemages": 0
+          },
+          "warhorses": {
+            "ironstride": {
+              "assigned": 300,
+              "reserve": 60,
+              "total": 360
+            },
+            "windstrider": {
+              "assigned": 200,
+              "reserve": 40,
+              "total": 240
+            },
+            "total": 600,
+            "founders_separate": 24,
+            "method": "Acquire and engineer suitable adults in batches if Azra authorises and participates; natural breeding alone years to maturity; no procurement or conversion authorised"
+          },
+          "facilities": {
+            "proposed_name": "Western Royal Military Complex",
+            "stable_capacity": 800,
+            "components": [
+              "headquarters",
+              "barracks",
+              "royal breeding estates",
+              "stables",
+              "grazing pastures",
+              "fodder storage",
+              "cavalry and mounted archery training grounds",
+              "equine medical and magical restoration facilities",
+              "saddlery, armour maintenance and farrier workshops",
+              "civilian estate worker accommodation"
+            ],
+            "site_selection_pending": true
+          },
+          "equipment": {
+            "heavy_cavalry_armour": 300,
+            "heavy_barding": 300,
+            "spears": 300,
+            "longswords": 300,
+            "compact_bows": 300,
+            "light_armour": 200,
+            "composite_recurve_bows": 200,
+            "sabres": 200,
+            "saddles_riding_sets": 600,
+            "nivalsteel_kg_estimate": 24000,
+            "northern_steel_kg": 23520,
+            "nivalium_kg": 480,
+            "estimate_subject_to_design_and_forge_capacity": true
+          },
+          "budget_gold": {
+            "adult_horses": 180000,
+            "engineering_validation": 180000,
+            "equipment": 320000,
+            "complex_breeding_estates": 260000,
+            "recruitment_training": 145000,
+            "initial_supplies": 65000,
+            "contingency": 80000,
+            "total": 1230000,
+            "authorised": false
+          },
+          "time_days": {
+            "recruitment_acquisition": [
+              20,
+              30
+            ],
+            "engineering": "Dependent on Azra's involvement",
+            "construction": [
+              60,
+              90
+            ],
+            "equipment": [
+              60,
+              90
+            ],
+            "training": [
+              90,
+              120
+            ],
+            "projected_completion_days": [
+              1217,
+              1247
+            ],
+            "conditional": true
+          },
+          "current_recruits": 0,
+          "current_assigned_horses": 0,
+          "projected_standing": 2450
+        }
       },
       "warhorse_programme": {
         "record": "assets/western_legion_engineered_warhorse_programme.json",
