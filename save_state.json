@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1227,
+    "day": 1231,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "11:50",
+    "time": "08:45",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1765670,
-    "date": "Day 1227 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1771245,
+    "date": "Day 1231 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 648,
-  "next_turn": 649,
+  "completed_turn": 656,
+  "next_turn": 657,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 656,
-  "last_verified_github_turn": 648,
+  "next_autosave_turn": 664,
+  "last_verified_github_turn": 656,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Imperial Palace — Private Drawing Room",
-  "current_scene": "Victoria asks Azra whether Valmere will accept terms or war is expected; lunch at12:30.",
+  "location": "Varkessian Imperial Palace — Private Council Chamber",
+  "current_scene": "Emperor presents Valmere ratification of35M settlement, proposed Day1236 arrival, asks Azra if satisfied.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -3508,6 +3508,54 @@
         "day": 1227,
         "time": "11:50",
         "action": "Catches up with imperial family, discloses Valmere espionage, arrests, embargo and compensation demands; Aurelia concerned civilians, Anastasia notes liquidity, Victoria asks whether expects war. No detailed confidential military plans disclosed."
+      },
+      {
+        "turn": 649,
+        "day": 1227,
+        "time": "14:10",
+        "action": "Privately accepts minimum Sorell extradition and liquidation plus15M; expresses concern civilian deaths. Imperial luncheon328 guests cost8360G allocated personal funds pending reconciliation."
+      },
+      {
+        "turn": 650,
+        "day": 1229,
+        "time": "08:42",
+        "action": "Spends afternoon with princesses; Anastasia prototype4 fields5x gravity0.9% interference52min, Victoria spar Expert unchanged, gardens dinner, home sleep; Day1228 no specified actions. Returns court; Valmere offers12M plus Sorell shares estimated19.44M on preliminary108M equity valuation."
+      },
+      {
+        "turn": 651,
+        "day": 1229,
+        "time": "08:55",
+        "action": "Final demand35M: consortium10M Crown5M Sorell settlement20M, all prior conditions, price280 if accepted otherwise300 conditional; personal note."
+      },
+      {
+        "turn": 652,
+        "day": 1229,
+        "time": "09:32",
+        "action": "Meets Minister Edmund Varess, Ambassador Adrian Velmont, secretary Cedric Ashbourne and four attendants/guards; delivers terms; Varess asks judicial treatment."
+      },
+      {
+        "turn": 653,
+        "day": 1229,
+        "time": "09:38",
+        "action": "Warns against further bargaining and threatens war if kingdom harmed; delegation forwards terms without amendment, no declaration."
+      },
+      {
+        "turn": 654,
+        "day": 1229,
+        "time": "09:44",
+        "action": "Verbal humiliation threat toward Valmerian king if refusal, dismisses delegation; not formal condition."
+      },
+      {
+        "turn": 655,
+        "day": 1229,
+        "time": "10:08",
+        "action": "Breakfast with Emperor, Empress and Aurelia; Emperor independently orders discreet Varess financial investigation."
+      },
+      {
+        "turn": 656,
+        "day": 1231,
+        "time": "08:45",
+        "action": "Returns home after breakfast Day1229, routine programmes continue, no specific new orders. Returns imperial court Day1231; Valmere ratifies all35M terms, consortium covers liquidation shortfall, extradition and apology accepted, proposed arrival Day1236 with gold and Sorell. Varess undisclosed intermediary investments identified, criminal involvement unproven. Awaiting player confirmation; no payment or transfer yet, embargo remains."
       }
     ],
     "plantation": {
@@ -12983,12 +13031,89 @@
         }
       },
       "luncheon": {
-        "scheduled": "12:30",
-        "guests_estimated": 320,
-        "cost_estimated": 8400,
-        "final_cost_pending": true
+        "guests": 328,
+        "cost": 8360,
+        "allocation": "personal funds",
+        "final_cost_pending": false,
+        "ledger_reconciliation_pending": true
       },
       "imperial_family_knowledge": "Espionage, arrests, embargo, compensation demands; no detailed contingency plans disclosed."
+    },
+    "day1231": {
+      "turns": [
+        {
+          "turn": 649,
+          "day": 1227,
+          "time": "14:10",
+          "action": "Privately accepts minimum Sorell extradition and liquidation plus15M; expresses concern civilian deaths. Imperial luncheon328 guests cost8360G allocated personal funds pending reconciliation."
+        },
+        {
+          "turn": 650,
+          "day": 1229,
+          "time": "08:42",
+          "action": "Spends afternoon with princesses; Anastasia prototype4 fields5x gravity0.9% interference52min, Victoria spar Expert unchanged, gardens dinner, home sleep; Day1228 no specified actions. Returns court; Valmere offers12M plus Sorell shares estimated19.44M on preliminary108M equity valuation."
+        },
+        {
+          "turn": 651,
+          "day": 1229,
+          "time": "08:55",
+          "action": "Final demand35M: consortium10M Crown5M Sorell settlement20M, all prior conditions, price280 if accepted otherwise300 conditional; personal note."
+        },
+        {
+          "turn": 652,
+          "day": 1229,
+          "time": "09:32",
+          "action": "Meets Minister Edmund Varess, Ambassador Adrian Velmont, secretary Cedric Ashbourne and four attendants/guards; delivers terms; Varess asks judicial treatment."
+        },
+        {
+          "turn": 653,
+          "day": 1229,
+          "time": "09:38",
+          "action": "Warns against further bargaining and threatens war if kingdom harmed; delegation forwards terms without amendment, no declaration."
+        },
+        {
+          "turn": 654,
+          "day": 1229,
+          "time": "09:44",
+          "action": "Verbal humiliation threat toward Valmerian king if refusal, dismisses delegation; not formal condition."
+        },
+        {
+          "turn": 655,
+          "day": 1229,
+          "time": "10:08",
+          "action": "Breakfast with Emperor, Empress and Aurelia; Emperor independently orders discreet Varess financial investigation."
+        },
+        {
+          "turn": 656,
+          "day": 1231,
+          "time": "08:45",
+          "action": "Returns home after breakfast Day1229, routine programmes continue, no specific new orders. Returns imperial court Day1231; Valmere ratifies all35M terms, consortium covers liquidation shortfall, extradition and apology accepted, proposed arrival Day1236 with gold and Sorell. Varess undisclosed intermediary investments identified, criminal involvement unproven. Awaiting player confirmation; no payment or transfer yet, embargo remains."
+        }
+      ],
+      "valmere": {
+        "ratified": true,
+        "player_confirmation_pending": true,
+        "compensation": {
+          "consortium": 10000000,
+          "crown": 5000000,
+          "sorell_share_settlement": 20000000,
+          "total": 35000000,
+          "received": 0
+        },
+        "consortium_covers_shortfall": true,
+        "extradition_accepted": true,
+        "extradition_completed": false,
+        "apology_accepted": true,
+        "apology_delivered": false,
+        "proposed_arrival_day": 1236,
+        "venue": "Blackstone Keep",
+        "guards_permitted": true,
+        "embargo_active": true,
+        "panacea_price": 280,
+        "war_declared": false,
+        "varess_investigation": "Undisclosed intermediary investments identified; criminal involvement unproven"
+      },
+      "private_minimum": "Sorell extradition and liquidation plus15M; not disclosed to Valmere"
     }
   }
 }
