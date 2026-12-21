@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "18:15",
+    "time": "19:12",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1597575,
+    "elapsed_minutes": 1597632,
     "date": "30 Snowwane 849 CC",
     "calendar_note": "Retains displayed session date; month/year inconsistent with original 360-day chronology, reconciliation pending. Day counter authoritative."
   },
-  "completed_turn": 504,
-  "next_turn": 505,
+  "completed_turn": 512,
+  "next_turn": 513,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 512,
-  "last_verified_github_turn": 504,
-  "sync_status": "Consolidated checkpoint includes turns 473–504; standalone historical records, exact treasury/census, calendar, manifest and separate turn-log files remain unreconciled.",
+  "next_autosave_turn": 520,
+  "last_verified_github_turn": 512,
+  "sync_status": "Consolidated checkpoint updated through turn 512; supporting historical files, separate turn logs, exact treasury/census, calendar and manifest remain unreconciled.",
   "player_id": "azra_franks",
-  "location": "Imperial Palace — Grand Sovereign Ballroom",
-  "current_scene": "Day 1110 18:15. King Azra publicly revealed as Edric, Emperor accepts apology, asks how long he planned to keep secret; awaiting Azra's response. Imperial family, Cassian, Aldric and ballroom guests present.",
+  "location": "Imperial Palace — Grand Banquet Hall",
+  "current_scene": "Day1110 19:12 imperial banquet, Azra beside Emperor; Empress and three princesses present. Emperor asks ultimate Dravenhold population target following statement of intent for population reforms, more land, food, jobs and safety. Await player.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -2691,6 +2691,46 @@
         "turn": 504,
         "day": 1110,
         "action": "Smiled and respectfully greeted Emperor and Empress: 'I believe we have met before your imperial majesty, I apologise for the deception but I rather enjoyed living as a commoner within your empire.' Emperor laughed, accepted apology, extended hand, welcomed as fellow sovereign/ally. Empress amused; Victoria incredulous over absences, Anastasia connects research/absences, Aurelia amused invitation prank. Nobility witnesses revelation; Emperor asks how long planned to keep secret. Await player, no further response assumed."
+      },
+      {
+        "turn": 505,
+        "day": 1110,
+        "action": "18:15–18:18 explained chose Winter Ball as right time to reveal; formally bowed and charmingly introduced self as King Azra to three sisters. Victoria used true name, Anastasia asked research, Aurelia joked biased handsome rumours. Emperor invited him to imperial banquet table, sisters asked to borrow him, emperor asked if he would accompany."
+      },
+      {
+        "turn": 506,
+        "day": 1110,
+        "action": "18:18–18:22 joked search party needed if king doesn't return, Emperor and Empress amused; followed sisters to gallery. Victoria recalls sparring, sisters laugh about hypothetical title; Anastasia and Aurelia ask how much of Edric was genuine."
+      },
+      {
+        "turn": 507,
+        "day": 1110,
+        "action": "18:22–18:25 dropped royal performance, said dislikes formalwear and acting proper, time with all three genuine and appreciated. Victoria embraced, Anastasia relieved, Aurelia reassured. Sisters express interest in visiting kingdom/research, not formally arranged. Asked if late arrival deliberate."
+      },
+      {
+        "turn": 508,
+        "day": 1110,
+        "action": "18:25–18:28 said maybe, jokingly blamed Cassian for not warning daughters knew princess; Cassian and Aldric joined, teased about perfect exams, White Prince and failed anonymity. Aurelia offered arm to return."
+      },
+      {
+        "turn": 509,
+        "day": 1110,
+        "action": "18:28–18:36 said cannot simply leave after revealing, enjoyed Isabelle and children's reactions; returned to ballroom with sisters, resumed royal act. Greeted Valerius household: Isabelle, Lucien, Evelyne, Celestine, Seraphina. Senior duke and wife greeted him, asked why commoner education."
+      },
+      {
+        "turn": 510,
+        "day": 1110,
+        "action": "18:36–18:50 explained wanted to understand commoner life in Empire after restoring indebted and starving kingdom. Duke, wife, elderly marquess respectfully acknowledge achievements; alchemical guild representative praises Panacea, merchant praises Marcelle and trade opening. Steward requests attendance at imperial table."
+      },
+      {
+        "turn": 511,
+        "day": 1110,
+        "action": "19:00–19:05 followed princesses to banquet, seated beside Emperor at table with Empress and sisters. Seven-course banquet underway; Emperor asks future ambitions."
+      },
+      {
+        "turn": 512,
+        "day": 1110,
+        "action": "19:05–19:12 said possibly just beginning, intends population reforms to boost population given capacity to sustain many times current, more land, keep citizens fed, working and safe. Emperor discusses immigration and family prosperity, Empress supports welfare, princesses discuss jobs and defence. Emperor asks ultimate population target (few hundred thousand, half million or beyond). Await Azra answer; no concrete reform, expenditure, land acquisition or target authorised."
       }
     ],
     "plantation": {
@@ -3262,6 +3302,35 @@
         ],
         "valerius_household": [
           "Lucien, Evelyne, Celestine, Isabelle witnessed announcement and expressed astonishment."
+        ]
+      },
+      "day1110_banquet_updates": {
+        "victoria": [
+          "Formal greeting by true king; called him Azra; relieved he confirmed genuine friendship, hugged him; teased about avoiding princesses; interested in visiting Dravenhold. No formal commitment."
+        ],
+        "anastasia": [
+          "Asked if friendship genuine, reassured; wants to see research facilities, discussed agricultural productivity and future jobs; no new secret knowledge or research commitment."
+        ],
+        "aurelia": [
+          "Amused by invitation and handsome rumours; reassured by genuine friendship, accompanied him to ballroom and banquet; interested in visiting kingdom; no formal arrangement."
+        ],
+        "cassian": [
+          "Azra joked blaming Cassian's failure to warn about princess friendships; Cassian amused, described Isabelle and children's surprise, joined gallery conversation."
+        ],
+        "aldric": [
+          "Teased about failed anonymity, academic excellence and White Prince; already knew identity."
+        ],
+        "valerius_household": [
+          "Formally greeted Azra as king; surprised, friendly, existing personal bonds maintained."
+        ],
+        "emperor": [
+          "Accepted deliberate revelation explanation, invited Azra to table, discussed population ambitions, asks desired ultimate target; no new treaty."
+        ],
+        "empress": [
+          "Amused by reveal and past conversations; approves welfare-oriented ambitions."
+        ],
+        "imperial_nobility": [
+          "Several nobles heard Azra's reasons for learning as commoner and concern for previously starving and indebted kingdom; cordial respect; no blanket loyalty."
         ]
       }
     },
@@ -9398,7 +9467,25 @@
         "arrival": "18:10",
         "announced": "18:13",
         "next_question": "How long were you planning to keep this secret?",
-        "no_formal_courtship": true
+        "no_formal_courtship": true,
+        "banquet": {
+          "started": "19:00",
+          "seating": "Azra beside Emperor, Empress and three princesses at imperial table",
+          "current_time": "19:12",
+          "current_question": "Ultimate population target?",
+          "population_reform_intent": "Boost population substantially, more land, food, employment, safety; no target or policy authorised",
+          "course_menu": [
+            "smoked venison and herbed pastry",
+            "seared scallops with lemon butter",
+            "wild mushroom and black truffle velouté",
+            "butter-poached silverwater trout",
+            "slow-roasted beef tenderloin",
+            "continental cheese and preserved fruits",
+            "imperial chocolate soufflé with snowberry cream"
+          ]
+        },
+        "friends_reassured": true,
+        "visits_proposed_not_arranged": true
       },
       "appearance": {
         "height_cm": 193,
@@ -9407,7 +9494,7 @@
         "face": "Exceptionally handsome, unfathomably perfect as player specified",
         "attire": "wardrobe/obsidian_sovereign.json"
       },
-      "scene": "Day 1110 18:15. King Azra publicly revealed as Edric, Emperor accepts apology, asks how long he planned to keep secret; awaiting Azra's response. Imperial family, Cassian, Aldric and ballroom guests present."
+      "scene": "Day1110 19:12 imperial banquet, Azra beside Emperor; Empress and three princesses present. Emperor asks ultimate Dravenhold population target following statement of intent for population reforms, more land, food, jobs and safety. Await player."
     }
   }
 }
