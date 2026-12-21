@@ -4,26 +4,26 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 848,
+    "day": 861,
     "year": 849,
     "month": "Seedrise",
-    "month_name": "Rainmere",
-    "day_of_month": 8,
+    "month_name": "Seedrise",
+    "day_of_month": 21,
     "season": "Spring",
-    "time": "15:27",
+    "time": "09:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1220127,
-    "date": "8 Seedrise 849 CC"
+    "elapsed_minutes": 1238460,
+    "date": "21 Seedrise 849 CC"
   },
-  "completed_turn": 392,
-  "next_turn": 393,
+  "completed_turn": 400,
+  "next_turn": 401,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 400,
-  "last_verified_github_turn": 392,
-  "sync_status": "Consolidated checkpoint saved through turn392; supporting individual records and manifest reconciliation pending.",
+  "next_autosave_turn": 408,
+  "last_verified_github_turn": 400,
+  "sync_status": "Consolidated checkpoint through turn400; supporting individual records and manifest reconciliation pending.",
   "player_id": "azra_franks",
-  "location": "Grimroot Underground Colony — royal chamber",
-  "current_scene": "Day848 15:27 Emperor dead, all hostiles eliminated,46 living captives protected awaiting evacuation; loot unclaimed",
+  "location": "Imperial Grand Arcane Academy — Suite 307",
+  "current_scene": "Day861 09:00 after five days social outings; Aurelia private dinner invitation pending",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 29846,
@@ -2110,6 +2110,46 @@
         "turn": 392,
         "day": 848,
         "action": "Retrieved Aetherion via established Spatial Recall (not built-in dormant enchantment), channelled Lightning Magic, released royal chamber barrier, killed Emperor in single strike3 seconds, no injury or weapon damage, core intact. All1464 hostiles dead,46 captives protected awaiting evacuation. Loot unclaimed, deceased recovery and guild verification/payment pending."
+      },
+      {
+        "turn": 393,
+        "day": 848,
+        "action": "Collected emperor and royal chamber loot; arranged guild emergency reception hall; evacuated all46 captives alive via Spatial Gate by15:49."
+      },
+      {
+        "turn": 394,
+        "day": 848,
+        "action": "Sold monster loot24200G; transferred seven merchant chests12650G for restitution; received11250 contract net and4600 rescue bounty; cumulative net79195G."
+      },
+      {
+        "turn": 395,
+        "day": 848,
+        "action": "Joked about two bowls and two breads; visited Valerius residence; Isabelle and Celestine discovered A rank."
+      },
+      {
+        "turn": 396,
+        "day": 848,
+        "action": "Casually disclosed wyvern and emperor kills; dinner with Valerius family and Seraphina; accomplishments and earnings discussed; identity preserved."
+      },
+      {
+        "turn": 397,
+        "day": 848,
+        "action": "Discussed rare materials and cursed objects; Cassian supplied catalogue, Seraphina offered auction invitation; no acceptance or purchase."
+      },
+      {
+        "turn": 398,
+        "day": 849,
+        "action": "Returned Suite307 slept; visited Alchemist's Vault and met Veylan Ashcroft68 GM alchemist; inspected catalogue only."
+      },
+      {
+        "turn": 399,
+        "day": 856,
+        "action": "Declined purchases; relaxed seven days, spent155G, funds79040G; Grimroot follow-up confirmed46 alive,38 discharged; White Hunter nickname; auction missed."
+      },
+      {
+        "turn": 400,
+        "day": 861,
+        "action": "Spent days856–857 individually with Victoria,858–859 individually with Anastasia,860 with Victoria and Aurelia; outings, meals, gardens, museum; Aurelia invited private dinner, no acceptance; no formal courtship or identity disclosure."
       }
     ],
     "plantation": {
@@ -7122,14 +7162,14 @@
         "rank": "A",
         "badge_received": true,
         "solo": true,
-        "completed": 1,
+        "completed": 2,
         "failed": 0,
         "fee_gold": 5,
         "contract_gross": 8500,
         "commission": 850,
         "contract_net": 7650,
         "materials_sale": 31500,
-        "net_personal_earnings": 39145,
+        "net_personal_earnings": 79195,
         "royal_treasury_effect": 0,
         "contract": {
           "name": "Thunder Wyvern Extermination",
@@ -7169,14 +7209,18 @@
           }
         },
         "roderic": {
-          "friendliness": 85,
-          "trust": 82,
+          "friendliness": 96,
+          "trust": 97,
           "respect": 100,
           "curiosity": 100,
           "identity_known": false,
           "suspects_higher_rank": true
         },
-        "future_interest": "Thunder Dragon S rank or higher; no contract accepted"
+        "future_interest": "Thunder Dragon S rank or higher; no contract accepted",
+        "available_personal_funds": 79040,
+        "active_contracts": [],
+        "monsters_eliminated": 1465,
+        "civilians_rescued": 46
       },
       "grimroot": {
         "contract": {
@@ -7185,8 +7229,8 @@
           "net": 11250,
           "rescue_bounty_each": 100,
           "deadline_day": 855,
-          "status": "Extermination complete; evacuation and verification pending",
-          "paid": false
+          "status": "Completed, verified and paid",
+          "paid": true
         },
         "location": "Grimroot Forest,178km northwest of Varkenthall",
         "complex": {
@@ -7215,8 +7259,11 @@
           "serious": 17,
           "stable": 20,
           "alive": 46,
-          "evacuated": 0,
-          "protected": true
+          "evacuated": 46,
+          "protected": true,
+          "discharged": 38,
+          "under_medical_supervision": 8,
+          "post_rescue_deaths": 0
         },
         "deceased_civilians": {
           "count_unknown": true,
@@ -7236,14 +7283,17 @@
           "strikes": 1
         },
         "loot": {
-          "claimed": false,
+          "claimed": true,
           "core": 1,
           "damaged_armour": 1,
           "greatsword": 1,
           "merchant_chests": 7,
           "unidentified_artefacts": 4,
           "assorted_weapons_armour": 38,
-          "biological_specimen": 1
+          "biological_specimen": 1,
+          "sold_monster_loot_gold": 24200,
+          "merchant_property_restitution_gold": 12650,
+          "materials_retained": false
         },
         "player": {
           "health": "Excellent",
@@ -7252,8 +7302,62 @@
           "weapon": "Aetherion",
           "weapon_damage": false
         },
-        "potential_net_payment": 15850
+        "potential_net_payment": 15850,
+        "followup": "Inspection confirmed extermination; complex secured; restitution ongoing; deceased recovery outcome not reported."
       }
+    },
+    "day861": {
+      "personal_funds_last_confirmed": 79040,
+      "outing_expenses": "Not itemised; no additional debit established",
+      "relationships": {
+        "victoria": {
+          "friendship": 100,
+          "trust": 100,
+          "respect": 100,
+          "interest": "Deep affection"
+        },
+        "anastasia": {
+          "friendship": 100,
+          "trust": 100,
+          "respect": 100,
+          "interest": "Strong romantic interest",
+          "elarith_trip": "Previously agreed, timing pending"
+        },
+        "aurelia": {
+          "friendship": 82,
+          "trust": 65,
+          "respect": 97,
+          "interest": "Strong and growing",
+          "private_dinner_invitation": "Pending"
+        }
+      },
+      "identity_concealed": true,
+      "royal_progress_day856_provisional": {
+        "alchemical_facility": 76,
+        "fortifications": 97,
+        "residential": 92,
+        "agricultural_export": 100,
+        "northern_mining": 89,
+        "iron_peace": "Ongoing"
+      },
+      "shops": {
+        "alchemist_vault": {
+          "proprietor": "Veylan Ashcroft",
+          "age": 68,
+          "experience_years": 46,
+          "offers_direct_specimen_purchase": true,
+          "inventory": "24 advertised items; no purchases"
+        },
+        "other": [
+          "Gilded Chimera",
+          "Obsidian Reliquary",
+          "Starfall Emporium",
+          "Forgotten Archive",
+          "Imperial Grand Auction House"
+        ],
+        "auction_day851": "Not attended"
+      },
+      "npc_memory": "Valerius family knows A rank, kills, rescue and earnings; only Cassian and Seraphina know identity within family. Princesses unaware."
     }
   }
 }
