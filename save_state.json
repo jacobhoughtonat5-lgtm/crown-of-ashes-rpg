@@ -4,26 +4,26 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 953,
+    "day": 954,
     "year": 849,
     "month": "Goldleaf",
     "month_name": "Goldleaf",
-    "day_of_month": 23,
+    "day_of_month": 24,
     "season": "Summer",
-    "time": "18:00",
+    "time": "12:15",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1371480,
-    "date": "23 Goldleaf 849 CC"
+    "elapsed_minutes": 1372575,
+    "date": "24 Goldleaf 849 CC"
   },
-  "completed_turn": 424,
-  "next_turn": 425,
+  "completed_turn": 432,
+  "next_turn": 433,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 432,
-  "last_verified_github_turn": 424,
-  "sync_status": "Consolidated checkpoint through turn424; supporting records and manifest reconciliation pending.",
+  "next_autosave_turn": 440,
+  "last_verified_github_turn": 432,
+  "sync_status": "Consolidated checkpoint updated; supporting files and manifest reconciliation pending",
   "player_id": "azra_franks",
-  "location": "Blackstone Keep — Royal Residence",
-  "current_scene": "Day953 18:00 Marcelle confirms first Panacea contractual payments after week assisting capital construction",
+  "location": "Imperial Grand Arcane Academy — Gardens",
+  "current_scene": "Day95412:15 academy gardens with Victoria, awaiting response to lunch invitation",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 46218,
@@ -42,7 +42,7 @@
     "international_influence": 42,
     "committed_gold": null,
     "uncommitted_gold": null,
-    "day": 953,
+    "day": 954,
     "debt_gold": 0,
     "military": 1500,
     "monthly_revenue": 52180,
@@ -71,7 +71,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day953 approximate treasury 20.4m; exact ledger and tax refunds pending. Day939 reported treasury differs from itemized sum.",
+    "report_note": "Day953 approximate treasury 20.4m; exact ledger and tax refunds pending. Day939 ledger verified to sum 4303727.93.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -2277,6 +2277,46 @@
         "turn": 424,
         "day": 953,
         "action": "Week relaxing walking capital and assisting construction; trade district27%; first contractual Panacea shipment paid and released Day947; 174 provisional Legion recruits; current18:00 castle."
+      },
+      {
+        "turn": 425,
+        "day": 953,
+        "action": "Joked with Marcelle about swimming in gold and imperial payments; dinner and sleep; Day95406:00."
+      },
+      {
+        "turn": 426,
+        "day": 954,
+        "action": "Teleported to Suite307, visited Aldric; discussed academic year and Panacea imperial distribution; disclosed authorship."
+      },
+      {
+        "turn": 427,
+        "day": 954,
+        "action": "Disclosed northern unification, holiday, new alloy, one month tax relief, over16m monthly Panacea sales and continued Moonveil; confirmed Northern Unity Day annually28 Bloomtide."
+      },
+      {
+        "turn": 428,
+        "day": 954,
+        "action": "Showed Aldric Nivalsteel specimen, compared Aetherium, disclosed properties and Vanguard exclusivity; retained sample; composition/process/source undisclosed."
+      },
+      {
+        "turn": 429,
+        "day": 954,
+        "action": "Stated probable300 Vanguard target; planned Legion500, 400 new recruits including existing100 Rangers; additional spending not authorised."
+      },
+      {
+        "turn": 430,
+        "day": 954,
+        "action": "Disclosed intended trusted northern noble household with hereditary bloodline, House Voss for capital, west and possible south expansion, caution toward Iron Clans; no appointments or claims."
+      },
+      {
+        "turn": 431,
+        "day": 954,
+        "action": "Confirmed distinct hereditary bloodlines for trusted houses, spoke of citizen affection and food gifts; Aldric requested personal visit."
+      },
+      {
+        "turn": 432,
+        "day": 954,
+        "action": "Invited Aldric to visit after commercial district completion, recalled wedding visit; found Victoria training, spent morning together and helped refine swordsmanship; lunch invitation pending."
       }
     ],
     "plantation": {
@@ -2611,6 +2651,41 @@
         "aldric": "Knows A rank exam, wyvern hunt and sale, interest in Thunder Dragons and goblin rescue; identity known",
         "roderic": "Edric accepted urgent Grimroot contract solo; arranged medical assistance on return; identity unknown",
         "captives": "White-haired rescuer secured chambers, stabilised critical patients, promised safety and extermination; awaiting evacuation"
+      },
+      "day954_updates": {
+        "aldric": {
+          "knowledge": [
+            "Teleported to Suite307, visited Aldric; discussed academic year and Panacea imperial distribution; disclosed authorship.",
+            "Disclosed northern unification, holiday, new alloy, one month tax relief, over16m monthly Panacea sales and continued Moonveil; confirmed Northern Unity Day annually28 Bloomtide.",
+            "Showed Aldric Nivalsteel specimen, compared Aetherium, disclosed properties and Vanguard exclusivity; retained sample; composition/process/source undisclosed.",
+            "Stated probable300 Vanguard target; planned Legion500, 400 new recruits including existing100 Rangers; additional spending not authorised.",
+            "Disclosed intended trusted northern noble household with hereditary bloodline, House Voss for capital, west and possible south expansion, caution toward Iron Clans; no appointments or claims.",
+            "Confirmed distinct hereditary bloodlines for trusted houses, spoke of citizen affection and food gifts; Aldric requested personal visit."
+          ],
+          "relationship": 100,
+          "visit": "Invited after commercial district completed; previously attended Day838 wedding; no date",
+          "confidential": "Identity protected; no Warseer disclosure, alloy formula or manufacturing methods"
+        },
+        "victoria": {
+          "friendship": 100,
+          "trust": 100,
+          "affection": "Deep",
+          "identity_known": false,
+          "training": "10:30–11:45 observed and helped refine swordsmanship",
+          "proficiencies": {
+            "swordsmanship": "Expert Refined",
+            "defence": "Master",
+            "footwork": "Master",
+            "counterattack": "Master",
+            "adaptability": "Expert Refined",
+            "integration": "Expert Refined",
+            "conditioning": "Expert"
+          },
+          "tournament_intent": true,
+          "excursion_reminder": true,
+          "lunch_invitation_pending": true
+        },
+        "marcelle": "Joked with Marcelle about swimming in gold and imperial payments; dinner and sleep; Day95406:00."
       }
     },
     "brackenford": {
@@ -8132,7 +8207,7 @@
           -373471,
           -275
         ],
-        "ledger_discrepancy_note": "Reported total differs from listed ledger sum; reconcile next financial report, do not silently alter.",
+        "ledger_discrepancy_note": "Correction: listed ledger sums exactly to 4303727.93; Day953 estimate still pending exact reconciliation.",
         "existing_commitments_day939": 956800,
         "northern_budget": 862000,
         "uncommitted_day939": 2484927.93,
@@ -8276,6 +8351,117 @@
         "training": "Seven days Day940–946; Sovereign Swordsmanship/Martial Arts/Arcane Combat/Physical Conditioning/Military Instruction/Battlefield Coordination GM Refined; Gravitational Resistance Conditioning Master Refined"
       },
       "scene": "Marcelle presents first contractual payment confirmation at royal residence."
+    },
+    "day954": {
+      "holiday": {
+        "name": "Northern Unity Day",
+        "annual": "28 Bloomtide",
+        "confirmed": true
+      },
+      "military_plan": {
+        "vanguard": 300,
+        "legion": 500,
+        "rangers": 100,
+        "battlemages": 40,
+        "support": 60,
+        "new_recruits": 400,
+        "nivalsteel_kg": 10500,
+        "steel_kg": 10290,
+        "nivalium_kg": 210,
+        "raw_ore_kg": 300,
+        "additional_funding_authorised": false
+      },
+      "noble_plans": {
+        "north": "One trusted noble household with unique hereditary bloodline, founder not selected",
+        "capital": "House Voss",
+        "expansion": "West substantially, possibly south; avoid provoking Northern Iron Clans",
+        "status": "Intentions only"
+      },
+      "aldric": {
+        "knowledge": [
+          "Teleported to Suite307, visited Aldric; discussed academic year and Panacea imperial distribution; disclosed authorship.",
+          "Disclosed northern unification, holiday, new alloy, one month tax relief, over16m monthly Panacea sales and continued Moonveil; confirmed Northern Unity Day annually28 Bloomtide.",
+          "Showed Aldric Nivalsteel specimen, compared Aetherium, disclosed properties and Vanguard exclusivity; retained sample; composition/process/source undisclosed.",
+          "Stated probable300 Vanguard target; planned Legion500, 400 new recruits including existing100 Rangers; additional spending not authorised.",
+          "Disclosed intended trusted northern noble household with hereditary bloodline, House Voss for capital, west and possible south expansion, caution toward Iron Clans; no appointments or claims.",
+          "Confirmed distinct hereditary bloodlines for trusted houses, spoke of citizen affection and food gifts; Aldric requested personal visit."
+        ],
+        "relationship": 100,
+        "visit": "Invited after commercial district completed; previously attended Day838 wedding; no date",
+        "confidential": "Identity protected; no Warseer disclosure, alloy formula or manufacturing methods"
+      },
+      "academy": {
+        "year_start": 850,
+        "new_students": 480,
+        "elite": 24,
+        "advanced": 96,
+        "recess": 1015,
+        "finals": [
+          1175,
+          1185
+        ],
+        "end": 1190,
+        "tournament": {
+          "start": 980,
+          "duration": 7,
+          "academies": 7,
+          "expected_competitors": 336,
+          "spectators": 18000,
+          "eligible": true,
+          "registered": false
+        },
+        "students": {
+          "Anastasia": "Graduated independent research",
+          "Victoria": "Second-year Advanced",
+          "Celestine": "Second-year Advanced",
+          "Evelyne": "Graduated advanced elemental studies",
+          "Lysandra": "Second-year Elite",
+          "Lucien": "War Academy graduate"
+        }
+      },
+      "imperial_panacea": {
+        "allocation": [
+          7000,
+          6000,
+          4000,
+          2000,
+          1000
+        ],
+        "recipients": [
+          "military",
+          "hospitals",
+          "provincial institutions",
+          "strategic reserve",
+          "academic research"
+        ],
+        "prices": [
+          "250 export",
+          "285–325 institutional",
+          "350–450 private",
+          "500–650 resale"
+        ],
+        "findings": "Preliminary favourable trauma, organ, fracture, stabilisation and restoration compatibility; no serious reactions identified in monitored use"
+      },
+      "victoria": {
+        "friendship": 100,
+        "trust": 100,
+        "affection": "Deep",
+        "identity_known": false,
+        "training": "10:30–11:45 observed and helped refine swordsmanship",
+        "proficiencies": {
+          "swordsmanship": "Expert Refined",
+          "defence": "Master",
+          "footwork": "Master",
+          "counterattack": "Master",
+          "adaptability": "Expert Refined",
+          "integration": "Expert Refined",
+          "conditioning": "Expert"
+        },
+        "tournament_intent": true,
+        "excursion_reminder": true,
+        "lunch_invitation_pending": true
+      },
+      "scene": "Day95412:15 academy gardens with Victoria, awaiting response to lunch invitation"
     }
   }
 }
