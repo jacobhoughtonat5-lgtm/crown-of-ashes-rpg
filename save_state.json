@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "17:40",
+    "time": "20:40",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1708420,
+    "elapsed_minutes": 1708600,
     "date": "Day 1187 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 568,
-  "next_turn": 569,
+  "completed_turn": 569,
+  "next_turn": 570,
   "autosave_interval_turns": 8,
   "next_autosave_turn": 576,
-  "last_verified_github_turn": 568,
-  "sync_status": "Scheduled autosave checkpoint turn568; next scheduled autosave576. Prior separate ledger/calendar/census records remain unreconciled.",
+  "last_verified_github_turn": 569,
+  "sync_status": "Early permanent enhancement checkpoint turn569; next scheduled autosave576. Older separate financial/census/calendar records pending reconciliation.",
   "player_id": "azra_franks",
   "location": "Blackstone Keep — Royal Research Laboratory",
-  "current_scene": "Day1187 17:40, Blackstone Keep private royal research laboratory. Azra reassured couple he can teach their future children lightning magic; escorted both to lab. Eleanor accepted biological age25 after voluntary confirmation and successful compatibility assessment; Azra used established Sovereign Eternal Youth Architecture age regression exclusively, preserving natural appearance, memories, soul continuity, fertility and existing abilities. Stable post-procedure checks. Neither recipient yet received Voss Warseer Physiology; ready for next procedure. Await player.",
+  "current_scene": "Day1187 20:40, Blackstone Keep private royal research laboratory. Azra successfully implanted completed legendary Voss Warseer Physiology in consenting Garran Voss and Eleanor Ravenshield; living recipient checks passed, both permanent human-compatible architecture and lightning affinities active, Garran's Warseer Eyes preserved and synchronised, Eleanor has no Warseer Eyes. Both healthy and remain naturally human; fertility preserved in arcane assessments. No children or pregnancy confirmed; actual multigenerational transmission not yet observed. Await player.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -148,7 +148,7 @@
     "western_legion_advanced_mounted_training",
     "northern_territory_capital_and_administrative_arrangements_pending",
     "house_frostward_bloodline_design_pending",
-    "voss_warseer_physiology_voluntary_implementation_pending"
+    "house_voss_lightning_training_and_first_generation_inheritance_pending"
   ],
   "records": {
     "rules": "game_rules.json",
@@ -169,7 +169,10 @@
     "obsidian_sovereign": "wardrobe/obsidian_sovereign.json",
     "western_legion_engineered_warhorse_programme": "assets/western_legion_engineered_warhorse_programme.json",
     "voss_warseer_physiology": "magic/hereditary/voss_warseer_physiology.json",
-    "warseer_eyes": "magic/hereditary/warseer_eyes.json"
+    "warseer_eyes": "magic/hereditary/warseer_eyes.json",
+    "house_voss": "dynasties/house_voss.json",
+    "garran_voss": "characters/garran_voss.json",
+    "eleanor_ravenshield": "characters/eleanor_ravenshield.json"
   },
   "pending_turns": [],
   "session_checkpoint": {
@@ -3031,6 +3034,11 @@
         "turn": 568,
         "day": 1187,
         "action": "Day1187 17:40, Blackstone Keep private royal research laboratory. Azra reassured couple he can teach their future children lightning magic; escorted both to lab. Eleanor accepted biological age25 after voluntary confirmation and successful compatibility assessment; Azra used established Sovereign Eternal Youth Architecture age regression exclusively, preserving natural appearance, memories, soul continuity, fertility and existing abilities. Stable post-procedure checks. Neither recipient yet received Voss Warseer Physiology; ready for next procedure. Await player."
+      },
+      {
+        "turn": 569,
+        "day": 1187,
+        "action": "Day1187 20:40, Blackstone Keep private royal research laboratory. Azra successfully implanted completed legendary Voss Warseer Physiology in consenting Garran Voss and Eleanor Ravenshield; living recipient checks passed, both permanent human-compatible architecture and lightning affinities active, Garran's Warseer Eyes preserved and synchronised, Eleanor has no Warseer Eyes. Both healthy and remain naturally human; fertility preserved in arcane assessments. No children or pregnancy confirmed; actual multigenerational transmission not yet observed. Await player. Implementation consumed 10g Thunder Dragon neural tissue and5ml blood each (20g/10ml total); remaining160g/65ml. No extra rejuvenation, no other specimens used."
       }
     ],
     "plantation": {
@@ -3711,9 +3719,9 @@
       },
       "day1187_updates": {
         "roderic": "Azra said he was doing two special things before departing; no specific project disclosed.",
-        "garran": "Continued Western Legion mounted training during king's private research week; no knowledge of physiology or consent assumed. Later Azra privately teased him about Eleanor and future bloodline work. Garran knows only Azra may have another enhancement idea, laughed at the joke, reported no known pregnancy, and asked what it is. No consent or detailed disclosure. Azra explained completed Voss Warseer Physiology privately, source Sovereign Thunder Dragon Neural Tissue and Blood, neural/blood/physical improvements, lightning affinity, Warseer synchronisation, hereditary human architecture, and laboratory validation. Garran impressed, grateful for family's future, asks safety and procedure questions; no implantation and final consent pending. Azra reassured him of safety and offered timing choice. Garran wants treatment today but will speak to Eleanor first out of respect for their shared future; thanked Azra for offering choice. No consultation yet. Azra offered Eleanor the physiology and optional modest rejuvenation as his wife; Garran appreciates gesture, wants Eleanor to decide freely and notes her independent house. Eleanor has not yet been informed. Accompanied Azra to Eleanor; jointly discussed offer, Garran confirmed willing to proceed after consultation, joked about powerful children. Accompanied Eleanor to lab, witnessed her voluntary successful age regression to25 and stable condition; delighted, thanked Azra. Both await physiology.",
+        "garran": "Continued Western Legion mounted training during king's private research week; no knowledge of physiology or consent assumed. Later Azra privately teased him about Eleanor and future bloodline work. Garran knows only Azra may have another enhancement idea, laughed at the joke, reported no known pregnancy, and asked what it is. No consent or detailed disclosure. Azra explained completed Voss Warseer Physiology privately, source Sovereign Thunder Dragon Neural Tissue and Blood, neural/blood/physical improvements, lightning affinity, Warseer synchronisation, hereditary human architecture, and laboratory validation. Garran impressed, grateful for family's future, asks safety and procedure questions; no implantation and final consent pending. Azra reassured him of safety and offered timing choice. Garran wants treatment today but will speak to Eleanor first out of respect for their shared future; thanked Azra for offering choice. No consultation yet. Azra offered Eleanor the physiology and optional modest rejuvenation as his wife; Garran appreciates gesture, wants Eleanor to decide freely and notes her independent house. Eleanor has not yet been informed. Accompanied Azra to Eleanor; jointly discussed offer, Garran confirmed willing to proceed after consultation, joked about powerful children. Accompanied Eleanor to lab, witnessed her voluntary successful age regression to25 and stable condition; delighted, thanked Azra. Both await physiology. Voluntarily received Voss Warseer Physiology from17:40–19:10, passed living compatibility tests; eyes now synchronised with body, natural lightning affinity confirmed. Grateful and excited to learn lightning magic and train; no mastered spells assumed.",
         "magnus": "Continues northern administrative consultations; no new message concerning promised enhancement.",
-        "eleanor": "Azra and Garran privately explained Voss Warseer Physiology including source, enhancement, permanent innate lightning, hereditary implications and complementary Warseer Eyes, model validation and optional rejuvenation. Eleanor appreciates inclusion, willing in principle to receive both after compatibility check; asks about age26–27, preserved fertility and natural appearance. Independent House Ravenshield status unchanged; no implantation or rejuvenation yet. Azra said he mastered lightning magic early and their future children are in good hands. Followed both to private laboratory, agreed to target age25 after clarification; successful rejuvenation, feels refreshed and grateful. No Warseer Physiology received yet."
+        "eleanor": "Azra and Garran privately explained Voss Warseer Physiology including source, enhancement, permanent innate lightning, hereditary implications and complementary Warseer Eyes, model validation and optional rejuvenation. Eleanor appreciates inclusion, willing in principle to receive both after compatibility check; asks about age26–27, preserved fertility and natural appearance. Independent House Ravenshield status unchanged; no implantation or rejuvenation yet. Azra said he mastered lightning magic early and their future children are in good hands. Followed both to private laboratory, agreed to target age25 after clarification; successful rejuvenation, feels refreshed and grateful. No Warseer Physiology received yet. Voluntarily received Voss Warseer Physiology from19:10–20:40 after rejuvenation; tests passed, human appearance and existing skills/affinities preserved, innate lightning affinity confirmed. Delighted at improvements and eager to learn; no Warseer Eyes or new spell mastery granted."
       }
     },
     "brackenford": {
@@ -4659,8 +4667,9 @@
         "purchase_day": 1180,
         "cost_gold": 360000,
         "storage": "Royal research laboratory, arcane-preserved",
-        "consumed_g": 60,
-        "claimed_properties": "Powerful lightning-aligned bioelectrical characteristics, potential neural transmission, reflex and hereditary engineering applications; unverified"
+        "consumed_g": 80,
+        "claimed_properties": "Powerful lightning-aligned bioelectrical characteristics, potential neural transmission, reflex and hereditary engineering applications; unverified",
+        "research_verified": "Arcane human-compatible adaptation validated for Voss Warseer Physiology"
       },
       "sovereign_thunder_dragon_blood": {
         "name": "Sovereign Thunder Dragon Blood",
@@ -4669,9 +4678,10 @@
         "owned": true,
         "purchase_day": 1180,
         "condition": "Arcane-preserved",
-        "consumed_ml": 25,
+        "consumed_ml": 35,
         "storage": "Royal research laboratory, arcane-preserved",
-        "claimed_properties": "Potential compatibility with Sovereign Thunder Dragon Neural Tissue; not independently tested"
+        "claimed_properties": "Potential compatibility with Sovereign Thunder Dragon Neural Tissue; not independently tested",
+        "research_verified": "Arcane human-compatible adaptation validated for Voss Warseer Physiology"
       },
       "primordial_frost_giant_reproductive_cell_sample": {
         "name": "Primordial Frost Giant Reproductive Cell Sample",
@@ -6721,7 +6731,10 @@
       "estate": null,
       "heraldry": null,
       "motto": null,
-      "designated_inheritance": "Warseer Eyes",
+      "designated_inheritance": [
+        "Warseer Eyes",
+        "Voss Warseer Physiology"
+      ],
       "implanted": true,
       "rejuvenated": true,
       "obligations": [
@@ -6746,7 +6759,7 @@
       "gratitude": "Profound",
       "marital_status": "Married to Lady Eleanor Ravenshield Day838",
       "courtship": "Marriage concluded Day838; independent houses",
-      "magical_aptitude": "Not assessed",
+      "magical_aptitude": "Innate lightning affinity confirmed, proficiency not assigned",
       "ocular_proficiencies": {
         "Warseer Eyes Control": "Advanced",
         "Enhanced Visual Tracking": "Advanced Refined",
@@ -6783,24 +6796,81 @@
         "record": "magic/hereditary/voss_warseer_physiology.json",
         "completed_day": 1187,
         "founder_eligible": "Garran Voss",
-        "implanted": false,
-        "lightning_affinity": "Guaranteed for inheritors, not yet conferred on Garran",
-        "inheritance": "Exclusive House Voss; lab-model validated; actual generations unobserved",
+        "implanted": true,
+        "lightning_affinity": "Innate, hereditary, active in Garran and Eleanor",
+        "inheritance": "Both living recipients successfully integrated with hereditary architecture; complete physiology and lightning affinity passed to inheritors through normal reproduction, actual descendants not yet observed. Eleanor's legal dynasty remains independent. Warseer Eyes remain separate hereditary trait from Garran.",
         "disclosed_to": [
           "Garran Voss",
           "Eleanor Ravenshield"
         ],
-        "consent_status": "Garran voluntarily agrees to implementation after consultation; Eleanor willing in principle pending her personal compatibility checks and answers",
+        "consent_status": "Both voluntarily consented; successfully implemented",
         "potential_additional_recipient": {
           "name": "Eleanor Ravenshield",
-          "status": "Eleanor consented to rejuvenation to25, successfully completed; physiology compatible and voluntary agreement, implantation pending"
+          "status": "Eleanor received complete permanent physiology voluntarily; Warseer Eyes not implanted; House Ravenshield legal standing retained"
+        },
+        "implementation_day": 1187,
+        "recipients": [
+          {
+            "name": "Lord Garran Voss",
+            "character_id": "garran_voss",
+            "day": 1187,
+            "time": "19:10",
+            "consent": true,
+            "biological_age": 24,
+            "implanted": true,
+            "permanent": true,
+            "lightning_affinity": "Innate, hereditary",
+            "existing_affinities": "Preserved",
+            "warseer_eyes": "Existing separate ability unchanged; synchronisation validated in living recipient",
+            "anatomy": "Human, appearance preserved",
+            "fertility": "Preserved in magical compatibility assessment",
+            "result": "Stable; successful",
+            "source_use": {
+              "neural_g": 10,
+              "blood_ml": 5
+            }
+          },
+          {
+            "name": "Lady Eleanor Ravenshield",
+            "character_id": "eleanor_ravenshield",
+            "day": 1187,
+            "time": "20:40",
+            "consent": true,
+            "biological_age": 25,
+            "implanted": true,
+            "permanent": true,
+            "lightning_affinity": "Innate, hereditary",
+            "existing_affinities": "Preserved",
+            "warseer_eyes": "Not implanted; compatible architecture remains present",
+            "anatomy": "Human, appearance preserved",
+            "fertility": "Preserved in magical compatibility assessment",
+            "result": "Stable; successful",
+            "source_use": {
+              "neural_g": 10,
+              "blood_ml": 5
+            }
+          }
+        ],
+        "validation": {
+          "neural": "Passed in both living recipients",
+          "cardiovascular": "Passed in both living recipients",
+          "physical": "Controlled coordination, strength, speed and movement tests passed; no numeric multipliers assigned",
+          "regeneration": "Arcane non-injurious cellular vitality tests passed",
+          "mana_circulation": "Passed, prior abilities and affinities preserved",
+          "lightning_affinity": "Innate lightning affinity confirmed in both; proficiency still requires training",
+          "warseer_compatibility": "Garran's existing Warseer Eyes synchronised successfully; Eleanor does not possess eyes",
+          "fertility": "Magical assessment indicates normal reproductive compatibility; no pregnancy or offspring confirmed",
+          "hereditary_stability": "Completed lineage architecture validated in descendant-cell models; actual multigenerational inheritance not yet observed",
+          "appearance": "Normal human proportions and natural hereditary appearance preserved",
+          "activation": "Permanent, passive, no upkeep"
         }
       },
       "family_status_day1187": {
         "known_pregnancy": false,
         "confirmation": "Garran reports no pregnancy known; not a medical determination",
         "children_confirmed": 0
-      }
+      },
+      "innate_elemental_affinity": "Lightning"
     },
     "day676_academy": {
       "identity": "Edric Turnwell",
@@ -7444,10 +7514,10 @@
       },
       "pending_enhancement": {
         "record": "magic/hereditary/voss_warseer_physiology.json",
-        "physiology": "Not implanted; compatibility screening successful and voluntary interest confirmed",
+        "physiology": "Completed successfully, permanently active",
         "rejuvenation": "Completed to biological age25",
-        "warseer_eyes": "Not offered; separate",
-        "individual_consent": "Rejuvenation completed with consent; physiology voluntary agreement, separate procedure pending"
+        "warseer_eyes": "Not implanted; separate",
+        "individual_consent": "Both rejuvenation and physiology voluntarily completed"
       },
       "biological_age": 25,
       "chronological_age_recorded": 31,
@@ -7466,7 +7536,43 @@
         "condition": "Stable; conscious, healthy",
         "cost_gold": null,
         "cost_note": "Lab operating costs not yet reconciled; no rare specimen consumed."
-      }
+      },
+      "warseer_physiology": {
+        "record": "magic/hereditary/voss_warseer_physiology.json",
+        "name": "Lady Eleanor Ravenshield",
+        "character_id": "eleanor_ravenshield",
+        "day": 1187,
+        "time": "20:40",
+        "consent": true,
+        "biological_age": 25,
+        "implanted": true,
+        "permanent": true,
+        "lightning_affinity": "Innate, hereditary",
+        "existing_affinities": "Preserved",
+        "warseer_eyes": "Not implanted; compatible architecture remains present",
+        "anatomy": "Human, appearance preserved",
+        "fertility": "Preserved in magical compatibility assessment",
+        "result": "Stable; successful",
+        "source_use": {
+          "neural_g": 10,
+          "blood_ml": 5
+        },
+        "validation": {
+          "neural": "Passed in both living recipients",
+          "cardiovascular": "Passed in both living recipients",
+          "physical": "Controlled coordination, strength, speed and movement tests passed; no numeric multipliers assigned",
+          "regeneration": "Arcane non-injurious cellular vitality tests passed",
+          "mana_circulation": "Passed, prior abilities and affinities preserved",
+          "lightning_affinity": "Innate lightning affinity confirmed in both; proficiency still requires training",
+          "warseer_compatibility": "Garran's existing Warseer Eyes synchronised successfully; Eleanor does not possess eyes",
+          "fertility": "Magical assessment indicates normal reproductive compatibility; no pregnancy or offspring confirmed",
+          "hereditary_stability": "Completed lineage architecture validated in descendant-cell models; actual multigenerational inheritance not yet observed",
+          "appearance": "Normal human proportions and natural hereditary appearance preserved",
+          "activation": "Permanent, passive, no upkeep"
+        },
+        "house_status": "Independent House Ravenshield member and spouse of House Voss founder; eligible by explicit royal grant"
+      },
+      "innate_elemental_affinity": "Lightning"
     },
     "civic_magic_research": {
       "status": "Concepts only, no research commenced",
@@ -11399,7 +11505,7 @@
       }
     },
     "day1187": {
-      "scene": "Day1187 17:40, Blackstone Keep private royal research laboratory. Azra reassured couple he can teach their future children lightning magic; escorted both to lab. Eleanor accepted biological age25 after voluntary confirmation and successful compatibility assessment; Azra used established Sovereign Eternal Youth Architecture age regression exclusively, preserving natural appearance, memories, soul continuity, fertility and existing abilities. Stable post-procedure checks. Neither recipient yet received Voss Warseer Physiology; ready for next procedure. Await player.",
+      "scene": "Day1187 20:40, Blackstone Keep private royal research laboratory. Azra successfully implanted completed legendary Voss Warseer Physiology in consenting Garran Voss and Eleanor Ravenshield; living recipient checks passed, both permanent human-compatible architecture and lightning affinities active, Garran's Warseer Eyes preserved and synchronised, Eleanor has no Warseer Eyes. Both healthy and remain naturally human; fertility preserved in arcane assessments. No children or pregnancy confirmed; actual multigenerational transmission not yet observed. Await player.",
       "elapsed_days": 7,
       "research": {
         "record": "magic/hereditary/voss_warseer_physiology.json",
@@ -11612,6 +11718,72 @@
         "condition": "Stable; conscious, healthy",
         "cost_gold": null,
         "cost_note": "Lab operating costs not yet reconciled; no rare specimen consumed."
+      },
+      "physiology_implementation": {
+        "record": "magic/hereditary/voss_warseer_physiology.json",
+        "recipients": [
+          {
+            "name": "Lord Garran Voss",
+            "character_id": "garran_voss",
+            "day": 1187,
+            "time": "19:10",
+            "consent": true,
+            "biological_age": 24,
+            "implanted": true,
+            "permanent": true,
+            "lightning_affinity": "Innate, hereditary",
+            "existing_affinities": "Preserved",
+            "warseer_eyes": "Existing separate ability unchanged; synchronisation validated in living recipient",
+            "anatomy": "Human, appearance preserved",
+            "fertility": "Preserved in magical compatibility assessment",
+            "result": "Stable; successful",
+            "source_use": {
+              "neural_g": 10,
+              "blood_ml": 5
+            }
+          },
+          {
+            "name": "Lady Eleanor Ravenshield",
+            "character_id": "eleanor_ravenshield",
+            "day": 1187,
+            "time": "20:40",
+            "consent": true,
+            "biological_age": 25,
+            "implanted": true,
+            "permanent": true,
+            "lightning_affinity": "Innate, hereditary",
+            "existing_affinities": "Preserved",
+            "warseer_eyes": "Not implanted; compatible architecture remains present",
+            "anatomy": "Human, appearance preserved",
+            "fertility": "Preserved in magical compatibility assessment",
+            "result": "Stable; successful",
+            "source_use": {
+              "neural_g": 10,
+              "blood_ml": 5
+            }
+          }
+        ],
+        "checks": {
+          "neural": "Passed in both living recipients",
+          "cardiovascular": "Passed in both living recipients",
+          "physical": "Controlled coordination, strength, speed and movement tests passed; no numeric multipliers assigned",
+          "regeneration": "Arcane non-injurious cellular vitality tests passed",
+          "mana_circulation": "Passed, prior abilities and affinities preserved",
+          "lightning_affinity": "Innate lightning affinity confirmed in both; proficiency still requires training",
+          "warseer_compatibility": "Garran's existing Warseer Eyes synchronised successfully; Eleanor does not possess eyes",
+          "fertility": "Magical assessment indicates normal reproductive compatibility; no pregnancy or offspring confirmed",
+          "hereditary_stability": "Completed lineage architecture validated in descendant-cell models; actual multigenerational inheritance not yet observed",
+          "appearance": "Normal human proportions and natural hereditary appearance preserved",
+          "activation": "Permanent, passive, no upkeep"
+        },
+        "additional_materials": {
+          "neural_g": 20,
+          "blood_ml": 10
+        },
+        "remaining": {
+          "neural_g": 160,
+          "blood_ml": 65
+        }
       }
     }
   }
