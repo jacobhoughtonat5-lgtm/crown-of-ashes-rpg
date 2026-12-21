@@ -1,0 +1,42 @@
+{
+  "id": "royal_mana_fruit_tree",
+  "name": "Royal Mana Fruit Tree",
+  "creator": "King Azra Franks",
+  "rank": "Legendary",
+  "owner": "Crown of Dravenhold",
+  "security": "Crown Absolute — Top Secret",
+  "original_species": "Sovereign Mana Fruit Tree",
+  "height_m": [
+    5,
+    6
+  ],
+  "canopy_m": [
+    3.5,
+    4
+  ],
+  "bark": "Silver-white",
+  "leaves": "Deep emerald with golden veins",
+  "affinity": "Neutral",
+  "projected_lifespan_years": 5000,
+  "projected_maturation_days": 30,
+  "harvest_interval_days": 15,
+  "fruit_per_harvest": 40,
+  "fruit_per_360_day_year": 960,
+  "fruit_item": "items/royal_mana_fruit.json",
+  "enhancements": {
+    "mana_absorption": "Atmospheric and soil absorption, efficient refinement, passive collection, fluctuation resistance, local depletion regulation",
+    "growth": "Accelerated cellular division, compact structure, regeneration, disease parasite and stress resistance",
+    "reservoir": "Crystalline storage in trunk branches roots, refinement and distribution, stable fruit concentration",
+    "production": "Continuous nonseasonal fruiting, consistent size and concentration, reduced expenditure, rapid recovery",
+    "heredity": "Integrated stable inheritance design, fertility, mutation resistance, seed propagation and cloning, no repeated modification"
+  },
+  "prototype_saplings": 1,
+  "original_saplings": 1,
+  "storage": "Royal Research Laboratory controlled botanical chamber",
+  "research_days": [
+    1303,
+    1309
+  ],
+  "research_cost_G": 18400,
+  "validation": "Cellular and circulation tests successful, accelerated growth models validated; actual maturation, harvest, potency, lifespan and multigenerational inheritance unverified"
+}
