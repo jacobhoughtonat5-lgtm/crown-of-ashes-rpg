@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1270,
+    "day": 1283,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "08:48",
+    "time": "21:15",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1827408,
-    "date": "Day 1270 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1846875,
+    "date": "Day 1283 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 680,
-  "next_turn": 681,
+  "completed_turn": 688,
+  "next_turn": 689,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 688,
-  "last_verified_github_turn": 680,
+  "next_autosave_turn": 696,
+  "last_verified_github_turn": 688,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Blackstone Keep — Royal Council Chamber",
-  "current_scene": "Eralith cultural visit arrangements; awaiting player action",
+  "location": "Eralith Royal Palace — Grand Banquet Hall",
+  "current_scene": "Welcoming banquet concluding; royal family conversation",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -3700,6 +3700,54 @@
         "day": 1270,
         "time": "08:48",
         "action": "Rejects rigid formal itinerary; approves monarch audience and banquet only, cultural visit with free exploration. Rowan prepares revised correspondence; acceptance/date/escort pending."
+      },
+      {
+        "turn": 681,
+        "day": 1270,
+        "time": "08:54",
+        "action": "Chooses independent overland travel, no escort."
+      },
+      {
+        "turn": 682,
+        "day": 1282,
+        "time": "11:24",
+        "action": "Eralith accepts Day1279; departs Day1280 07:00 on white Windstrider stallion in casual clothes; reaches border."
+      },
+      {
+        "turn": 683,
+        "day": 1283,
+        "time": "14:25",
+        "action": "Identifies himself to border guards, invitation verified; reaches capital after overnight elven inn."
+      },
+      {
+        "turn": 684,
+        "day": 1283,
+        "time": "14:52",
+        "action": "Meets King Aeltharion Sylvaris privately; cultural access public areas, sacred sites restricted."
+      },
+      {
+        "turn": 685,
+        "day": 1283,
+        "time": "15:04",
+        "action": "Explains academy first elf encounter and participation in northern ancestral rites; invited to Festival of Silver Leaves Day1284 evening."
+      },
+      {
+        "turn": 686,
+        "day": 1283,
+        "time": "15:10",
+        "action": "Discloses age (exact current age unresolved in records), expresses festival interest."
+      },
+      {
+        "turn": 687,
+        "day": 1283,
+        "time": "19:08",
+        "action": "Mentions broad magical studies and Aldric assistance; prepares and attends banquet in Obsidian Sovereign attire; meets queen and three princesses."
+      },
+      {
+        "turn": 688,
+        "day": 1283,
+        "time": "21:15",
+        "action": "Enjoys traditional elven banquet and casual conversation; no proprietary knowledge or agreements disclosed."
       }
     ],
     "plantation": {
@@ -13614,6 +13662,85 @@
           "price": 275
         }
       }
+    },
+    "eralith_visit": {
+      "status": "in progress",
+      "arrival_day": 1283,
+      "solo": true,
+      "mount": "white Windstrider stallion",
+      "mount_location": "royal stables",
+      "accommodation": "royal guest suite",
+      "royal_family": [
+        {
+          "name": "Aeltharion Sylvaris",
+          "role": "King",
+          "age": 487,
+          "reign_years": 213,
+          "hair": "silver-white",
+          "eyes": "emerald green",
+          "height_cm": 188
+        },
+        {
+          "name": "Elyndra Sylvaris",
+          "role": "Queen Consort",
+          "age": 452,
+          "hair": "platinum blonde",
+          "eyes": "sapphire blue",
+          "interests": "arts and cultural preservation"
+        },
+        {
+          "name": "Aeliriel Sylvaris",
+          "role": "eldest princess",
+          "age": 126,
+          "hair": "silver-white",
+          "eyes": "emerald green",
+          "interests": "governance diplomacy nature magic"
+        },
+        {
+          "name": "Lythienne Sylvaris",
+          "role": "second princess",
+          "age": 98,
+          "hair": "pale golden",
+          "eyes": "violet",
+          "interests": "enchanting arcane research restorative magic"
+        },
+        {
+          "name": "Vaelora Sylvaris",
+          "role": "youngest princess",
+          "age": 74,
+          "hair": "ash blonde",
+          "eyes": "turquoise",
+          "interests": "archery swordsmanship wind magic"
+        }
+      ],
+      "festival": {
+        "name": "Festival of Silver Leaves",
+        "day": 1284,
+        "time": "evening",
+        "participation": "interested, not committed"
+      },
+      "traditions": [
+        "Communion of Roots",
+        "Festival of Silver Leaves",
+        "Living Architecture",
+        "Elven Moonweaving",
+        "Ancestral Remembrance",
+        "Sylvan Archery",
+        "Forest Communion"
+      ],
+      "banquet": {
+        "day": 1283,
+        "attire": "Obsidian Sovereign",
+        "menu": [
+          "Silverwood Mushroom Broth",
+          "Moonberry-Glazed Venison",
+          "Silverstream Trout",
+          "Goldenleaf Bread",
+          "Moonblossom Honey Cream"
+        ],
+        "conversation": "horse, magical innovation, northern cultural traditions; no proprietary disclosures"
+      },
+      "travel_costs_pending": true
     }
   }
 }
