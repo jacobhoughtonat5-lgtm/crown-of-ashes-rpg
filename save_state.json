@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1203,
+    "day": 1204,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "19:52",
+    "time": "08:15",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1731592,
-    "date": "Day 1203 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1732335,
+    "date": "Day 1204 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 616,
-  "next_turn": 617,
+  "completed_turn": 624,
+  "next_turn": 625,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 624,
-  "last_verified_github_turn": 616,
-  "sync_status": "Consolidated autosave turn616; standalone records and treasury reconciliation pending.",
+  "next_autosave_turn": 632,
+  "last_verified_github_turn": 624,
+  "sync_status": "Consolidated autosave turn624; standalone records and treasury reconciliation pending.",
   "player_id": "azra_franks",
   "location": "Blackstone Keep — Royal Dining Hall",
-  "current_scene": "Azra diplomatically deflected by invoking mother's missing daughters; Empress countered spatial visits and daughters' happiness, renewed teasing question; no commitment or formal proposal.",
+  "current_scene": "Azra casually replied 'perhaps' and continued eating. Empress pleased possibility acknowledged, sisters amused and affectionate; no commitment. Breakfast concluded; imperial delegation expects departure09:00, sisters request future visits/research/race.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -3314,6 +3314,54 @@
         "day": 1203,
         "time": "19:52",
         "action": "Azra diplomatically deflected by invoking mother's missing daughters; Empress countered spatial visits and daughters' happiness, renewed teasing question; no commitment or formal proposal."
+      },
+      {
+        "turn": 617,
+        "day": 1203,
+        "time": "19:56",
+        "action": "Azra diplomatically argued imperial nobles would lose princesses to small backwater Dravenhold; Empress countered daughters owe nobles no marriage and noted he had not denied interest."
+      },
+      {
+        "turn": 618,
+        "day": 1203,
+        "time": "20:00",
+        "action": "Azra lamented nobility to Garran and proposed spar; Empress offered champion wager: victory ends questioning tonight, loss requires sincere answer."
+      },
+      {
+        "turn": 619,
+        "day": 1203,
+        "time": "20:05",
+        "action": "Accepted wager; Empress chose Garran and proposed blunted swords, Garran Warseer Eyes and lightning reinforcement allowed, Azra no active magic and one hand behind back, Azra three clean strikes vs Garran one."
+      },
+      {
+        "turn": 620,
+        "day": 1203,
+        "time": "20:20",
+        "action": "Accepted handicaps and won spar 3–0 in 2m34s; Garran nearly landed two strikes, no injuries or rank changes. Emperor officiated; Empress honoured wager until evening ends."
+      },
+      {
+        "turn": 621,
+        "day": 1204,
+        "time": "07:00",
+        "action": "Relaxed evening drawing room, farewell at 22:15, retired22:35 and slept, woke rested7:00. Garran returned home to Eleanor."
+      },
+      {
+        "turn": 622,
+        "day": 1204,
+        "time": "07:48",
+        "action": "Breakfast with imperial family; Empress resumed questions about marriage, genuine friendship versus political convenience."
+      },
+      {
+        "turn": 623,
+        "day": 1204,
+        "time": "07:54",
+        "action": "Azra sincerely stated never marry for political desire, prefers woman who likes him for who he is and accepts muddy sweaty annoying mischievous side. Empress asked whether he would consider courting any or all three daughters."
+      },
+      {
+        "turn": 624,
+        "day": 1204,
+        "time": "08:15",
+        "action": "Azra casually replied 'perhaps' and continued eating. Empress pleased possibility acknowledged, sisters amused and affectionate; no commitment. Breakfast concluded; imperial delegation expects departure09:00, sisters request future visits/research/race."
       }
     ],
     "plantation": {
@@ -12391,6 +12439,30 @@
           "day": 1203,
           "time": "19:52",
           "action": "Azra diplomatically deflected by invoking mother's missing daughters; Empress countered spatial visits and daughters' happiness, renewed teasing question; no commitment or formal proposal."
+        },
+        {
+          "turn": 617,
+          "day": 1203,
+          "time": "19:56",
+          "action": "Azra diplomatically argued imperial nobles would lose princesses to small backwater Dravenhold; Empress countered daughters owe nobles no marriage and noted he had not denied interest."
+        },
+        {
+          "turn": 618,
+          "day": 1203,
+          "time": "20:00",
+          "action": "Azra lamented nobility to Garran and proposed spar; Empress offered champion wager: victory ends questioning tonight, loss requires sincere answer."
+        },
+        {
+          "turn": 619,
+          "day": 1203,
+          "time": "20:05",
+          "action": "Accepted wager; Empress chose Garran and proposed blunted swords, Garran Warseer Eyes and lightning reinforcement allowed, Azra no active magic and one hand behind back, Azra three clean strikes vs Garran one."
+        },
+        {
+          "turn": 620,
+          "day": 1203,
+          "time": "20:20",
+          "action": "Accepted handicaps and won spar 3–0 in 2m34s; Garran nearly landed two strikes, no injuries or rank changes. Emperor officiated; Empress honoured wager until evening ends."
         }
       ],
       "western_cavalry": {
@@ -12438,7 +12510,52 @@
         "interference_percent": 1.2,
         "stability_minutes": 35
       },
-      "departure": "Proposed Day1204 morning"
+      "departure": "Proposed Day1204 morning",
+      "wager": {
+        "winner": "Azra",
+        "score": [
+          3,
+          0
+        ],
+        "duration_seconds": 154,
+        "close_calls": 2,
+        "injuries": false,
+        "active_magic_azra": false,
+        "handicap": "one hand behind back",
+        "garran": "Warseer Eyes and lightning reinforcement",
+        "rank_changes": false
+      }
+    },
+    "day1204": {
+      "imperial_visit": [
+        {
+          "turn": 621,
+          "day": 1204,
+          "time": "07:00",
+          "action": "Relaxed evening drawing room, farewell at 22:15, retired22:35 and slept, woke rested7:00. Garran returned home to Eleanor."
+        },
+        {
+          "turn": 622,
+          "day": 1204,
+          "time": "07:48",
+          "action": "Breakfast with imperial family; Empress resumed questions about marriage, genuine friendship versus political convenience."
+        },
+        {
+          "turn": 623,
+          "day": 1204,
+          "time": "07:54",
+          "action": "Azra sincerely stated never marry for political desire, prefers woman who likes him for who he is and accepts muddy sweaty annoying mischievous side. Empress asked whether he would consider courting any or all three daughters."
+        },
+        {
+          "turn": 624,
+          "day": 1204,
+          "time": "08:15",
+          "action": "Azra casually replied 'perhaps' and continued eating. Empress pleased possibility acknowledged, sisters amused and affectionate; no commitment. Breakfast concluded; imperial delegation expects departure09:00, sisters request future visits/research/race."
+        }
+      ],
+      "departure": "Expected 09:00; not yet departed",
+      "marriage_preferences": "Never political marriage; genuine affection for person not title; accepts everyday and mischievous qualities",
+      "courtship_response": "perhaps; no commitment or formal courtship"
     }
   }
 }
