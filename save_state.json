@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1112,
+    "day": 1127,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "11:24",
+    "time": "10:45",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1600044,
-    "date": "Day 1112 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1621605,
+    "date": "Day 1127 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 536,
-  "next_turn": 537,
+  "completed_turn": 543,
+  "next_turn": 544,
   "autosave_interval_turns": 8,
   "next_autosave_turn": 544,
-  "last_verified_github_turn": 536,
-  "sync_status": "Consolidated checkpoint updated through turn 536; supporting historical files, separate turn logs, treasury/census, calendar and manifest remain unreconciled.",
+  "last_verified_github_turn": 543,
+  "sync_status": "Permanent development checkpoint saved early through turn 543; regular eight-turn autosave remains due at 544. Supporting historical files, separate turn logs, treasury/census, calendar and manifest remain unreconciled.",
   "player_id": "azra_franks",
-  "location": "Northern Region — Frostwood Legion Headquarters",
-  "current_scene": "Day1112 11:24, Northern Region Frostwood Legion headquarters training grounds with Garran. Legion complete and active; Northern Region unification condition fulfilled, no governor/capital/house designated. Garran provided preliminary comparative estimates versus Iron Clan warriors, untested. Await player action.",
+  "location": "Blackstone Keep — Royal Biological Research Facilities",
+  "current_scene": "Day1127 10:45, Blackstone Keep royal research facilities/stables. Ironstride and Windstrider foundering programme completed initial validation with 24 healthy founders; no mass production or troop recruitment. Garran and Marcelle present progress. Await player action.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -43,7 +43,7 @@
     "international_influence": 42,
     "committed_gold": 3785000,
     "uncommitted_gold": 79466440,
-    "day": 1112,
+    "day": 1127,
     "debt_gold": 0,
     "military": 1900,
     "monthly_revenue": 52180,
@@ -73,7 +73,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Latest treasury estimate dated Day 1105; 1800G attire cost incurred subsequently, other expenditure and exact census/ledger pending. Settlement total and food stocks not recounted after western acquisition; earlier snapshot values not current. Day1112 military verified at1900; development costs, current financial balances and fresh population data pending.",
+    "report_note": "Day1127 physical western development reported complete, Phase II estimated96%; final project costs and census pending. Treasury field remains dated Day1105 estimate; known adjustments only in day1127.finance. Day1127 Panacea payment recorded; 12400G new horse research expense. Standing1900 verified Day1112; Western Legion proposed only.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -96,11 +96,12 @@
       "lifebloom": 100,
       "alchemical_facility": 100,
       "trade_district": 100,
-      "trade_district_phase_ii": 60,
+      "trade_district_phase_ii": 96,
       "northern_civilian_development": 100,
       "frostwood_legion": 100,
-      "western_development": 85,
-      "northern_administrative_preparation": 100
+      "western_development": 100,
+      "northern_administrative_preparation": 100,
+      "western_legion": 0
     },
     "keep": {
       "exterior": 100,
@@ -127,11 +128,13 @@
     "direwolves",
     "eastern_ruins",
     "criminal_judicial_proceedings",
-    "western_development",
     "trade_district_phase_ii",
     "northern_region_governance_appointments_pending",
     "imperial_visit_planning",
-    "academy_public_identity_aftermath"
+    "academy_public_identity_aftermath",
+    "western_development_final_inspection_pending",
+    "western_legion_planning",
+    "warhorse_founder_breeding_validation_pending"
   ],
   "records": {
     "rules": "game_rules.json",
@@ -149,7 +152,8 @@
     "aetherium": "materials/aetherium.json",
     "thirteenfold_aetherium": "materials/thirteenfold_aetherium.json",
     "house_franks_heraldry": "heraldry/house_franks.json",
-    "obsidian_sovereign": "wardrobe/obsidian_sovereign.json"
+    "obsidian_sovereign": "wardrobe/obsidian_sovereign.json",
+    "western_legion_engineered_warhorse_programme": "assets/western_legion_engineered_warhorse_programme.json"
   },
   "pending_turns": [],
   "session_checkpoint": {
@@ -2851,6 +2855,41 @@
         "turn": 536,
         "day": 1112,
         "action": "11:20–11:24 Said regional governance decision soon, asked Garran whether fought Iron Clans and how many warriors one Vanguard could kill. Garran has studied military traditions and reports, no full-scale war against clans. Preliminary individual combat equivalence estimates ordinary4–6, experienced3–4, veteran heavy2–3, elite champion approximately1, conditional and unverified not guaranteed kills. Cited enchanted Nivalsteel, conditioning and discipline, stressed formation quality and need for evidence; no actual hostile action or military commitment."
+      },
+      {
+        "turn": 537,
+        "day": 1112,
+        "action": "11:24–16:20 recalled Aetherion, addressed Legion as King Azra, invited voluntary individual sparring to test strength. Controlled sparring with 68 opponents (48 Vanguard,12 Rangers,8 battlemages); 68 victories,0 defeats, no serious injuries/casualties, restraint and Aetherion destructive capabilities suppressed. Legion impressed; instructor requests future personal teaching. Achievement Sovereign of the Northern Warriors."
+      },
+      {
+        "turn": 538,
+        "day": 1112,
+        "action": "16:20–23:48 addressed men: not strongest, do not rely solely on equipment, use minds, trust selves and comrades, blessed to have them. Hosted large communal feast with soldiers/families, food/mead/ale/wine, music, bonfires and friendly contests. Loyalty/cohesion strengthened, celebration expenditure unquantified pending entry. Teleported home with Garran at23:48; Garran returned to Eleanor."
+      },
+      {
+        "turn": 539,
+        "day": 1113,
+        "action": "09:30–09:55 asked Garran about specialised western force. Discussed cataphracts, mounted archers, polearm guard, arcane cavalry, swordguard, bolt riders. Garran suggested 500-person cavalry-focused formation and royal breeding stables, training, workshop. Proposals only."
+      },
+      {
+        "turn": 540,
+        "day": 1113,
+        "action": "09:55–10:05 preferred horse archers and versatile heavy cavalry rather than cataphracts, spears/swords/short bows. Garran proposed mobile articulated heavy plate, partial barding, spear, longsword, compact composite bow; horse archers light armour recurve bow and sabre. Proposed 250 heavy,150 archers,40 mounted mages,60 support, not authorised."
+      },
+      {
+        "turn": 541,
+        "day": 1113,
+        "action": "10:05–10:12 rejected battlemages; confirmed planned Western Legion 550: 300 Heavy Cavalry,200 Horse Archers,50 support. Garran suggested support breakdown10 medical15 logistics15 stable,10 maintenance; total50. Future national standing2450 if all 550 new. No recruitment or expenditure yet."
+      },
+      {
+        "turn": 542,
+        "day": 1113,
+        "action": "10:12–10:20 stated intends engineering horses first; authorised Nivalsteel for Western Legion equipment in addition to Northern Vanguard. Crown-controlled manufacturing and foreign distribution prohibition remain. Garran offered access to breeding stock; no mass equipment production."
+      },
+      {
+        "turn": 543,
+        "day": 1127,
+        "action": "Day1113 10:20–Day1127 10:20 fourteen days creating Western Legion Engineered Warhorse Programme. Two breeds established through established arcane biological/genetic disciplines: Ironstride 183cm950kg black silver-grey eyes sprint75km/h carry350kg expected60yr; Windstrider163cm520kg white silver-grey eyes sprint100km/h carry180kg expected60yr. Full designs in assets/western_legion_engineered_warhorse_programme.json; 12 mature founders each,4 stallions8 mares,24 total, initially healthy/temperament/fertility passed, controlled arcane inheritance models stable, live progeny/multigenerational and longevity unverified. Existing royal stables adapted, no full scale breeding or equipment production; no assignments/recruitment. New research expense12400G, other ledger entries unresolved. Day1127 Panacea scheduled contractual shipment paid, operating profit15734180, cumulative110139260, next1157. Western development physical completion reported, final expenditure/inspection pending; trade phase II estimated96% target1129. Garran and Marcelle provide updates; at10:45 royal research facilities, awaiting Azra."
       }
     ],
     "plantation": {
@@ -3503,6 +3542,12 @@
         "aldric": "Permitted local harmless room illusion/letter ward, not hallway alteration; confirmed room and academic obligations unchanged. Heard Frostwood gathering account.",
         "cassian": "Amused by courtship evasion and academy privacy plans, warm farewell.",
         "ball_nobility": "Informal courtship approaches politely declined without commitments; only attendees who heard or recognised identity know directly; news begins spreading organically."
+      },
+      "day1127_updates": {
+        "garran": "Observed Azra defeat68 controlled sparring opponents, address and feast with Northern Legion; discussed and revised cavalry composition, no battlemages, 550 total; knows authorised Western Legion Nivalsteel use and successful initial warhorse research. Await decisions.",
+        "northern_legion": "Personally heard king's exhortation to trust comrades, minds and self rather than armour; remembers sparring and shared feast, loyalty/cohesion strengthened.",
+        "royal_stable_personnel": "Assisted with controlled research and care for 24 founders, authorised care/testing knowledge only; no dissemination of genetic methods.",
+        "marcelle": "Records Day1127 Panacea payment and new project expense; complete financial reconciliation pending."
       }
     },
     "brackenford": {
@@ -9793,6 +9838,274 @@
       "finance": "No new expenditure quantified; retain prior balances as estimates; reconcile actual project costs.",
       "other_projects": "No new verified Western or Trade II progress report; prior figures remain dated estimates.",
       "imperial_visit": "Agreed in principle approximately Day1200; exact dates and duration not fixed; northern visit of interest."
+    },
+    "day1127": {
+      "scene": "Day1127 10:45, Blackstone Keep royal research facilities/stables. Ironstride and Windstrider foundering programme completed initial validation with 24 healthy founders; no mass production or troop recruitment. Garran and Marcelle present progress. Await player action.",
+      "western_legion": {
+        "planned_total": 550,
+        "heavy_cavalry": 300,
+        "horse_archers": 200,
+        "battlemages": 0,
+        "support": 50,
+        "support_proposed": {
+          "medical": 10,
+          "logistics": 15,
+          "stable": 15,
+          "maintenance": 10
+        },
+        "recruits": 0,
+        "assigned_horses": 0,
+        "projected_army_if_completed": 2450,
+        "nivalsteel_authorised": true,
+        "production_authorised": false,
+        "record": "assets/western_legion_engineered_warhorse_programme.json"
+      },
+      "warhorse_programme": {
+        "record": "assets/western_legion_engineered_warhorse_programme.json",
+        "creator": "King Azra Franks",
+        "research": {
+          "started_day": 1113,
+          "completed_day": 1127,
+          "duration_days": 14,
+          "phases": [
+            "1113–1115 equine biological and genetic compatibility analysis",
+            "1116–1118 Ironstride engineering",
+            "1119–1121 Windstrider engineering",
+            "1122–1124 shared enhancement and hereditary stabilisation",
+            "1125–1127 physical, behavioural and reproductive assessments"
+          ],
+          "status": "Founding breeds successfully engineered; initial validation passed; long-term and live-generation observation ongoing",
+          "cost_gold": 12400,
+          "cost_basis": "New simulated project expense; other treasury entries pending reconciliation",
+          "methods": "Established Grandmaster Biological Engineering, Magical Genetics, Hereditary Engineering, Biological Mana Architecture; fictional arcane methods."
+        },
+        "founders": {
+          "ironstride": {
+            "stallions": 4,
+            "mares": 8,
+            "total": 12,
+            "individual_ids": [
+              {
+                "id": "IS-001",
+                "sex": "stallion",
+                "status": "Healthy research founder; unassigned"
+              },
+              {
+                "id": "IS-002",
+                "sex": "stallion",
+                "status": "Healthy research founder; unassigned"
+              },
+              {
+                "id": "IS-003",
+                "sex": "stallion",
+                "status": "Healthy research founder; unassigned"
+              },
+              {
+                "id": "IS-004",
+                "sex": "stallion",
+                "status": "Healthy research founder; unassigned"
+              },
+              {
+                "id": "IS-005",
+                "sex": "mare",
+                "status": "Healthy research founder; unassigned"
+              },
+              {
+                "id": "IS-006",
+                "sex": "mare",
+                "status": "Healthy research founder; unassigned"
+              },
+              {
+                "id": "IS-007",
+                "sex": "mare",
+                "status": "Healthy research founder; unassigned"
+              },
+              {
+                "id": "IS-008",
+                "sex": "mare",
+                "status": "Healthy research founder; unassigned"
+              },
+              {
+                "id": "IS-009",
+                "sex": "mare",
+                "status": "Healthy research founder; unassigned"
+              },
+              {
+                "id": "IS-010",
+                "sex": "mare",
+                "status": "Healthy research founder; unassigned"
+              },
+              {
+                "id": "IS-011",
+                "sex": "mare",
+                "status": "Healthy research founder; unassigned"
+              },
+              {
+                "id": "IS-012",
+                "sex": "mare",
+                "status": "Healthy research founder; unassigned"
+              }
+            ]
+          },
+          "windstrider": {
+            "stallions": 4,
+            "mares": 8,
+            "total": 12,
+            "individual_ids": [
+              {
+                "id": "WS-001",
+                "sex": "stallion",
+                "status": "Healthy research founder; unassigned"
+              },
+              {
+                "id": "WS-002",
+                "sex": "stallion",
+                "status": "Healthy research founder; unassigned"
+              },
+              {
+                "id": "WS-003",
+                "sex": "stallion",
+                "status": "Healthy research founder; unassigned"
+              },
+              {
+                "id": "WS-004",
+                "sex": "stallion",
+                "status": "Healthy research founder; unassigned"
+              },
+              {
+                "id": "WS-005",
+                "sex": "mare",
+                "status": "Healthy research founder; unassigned"
+              },
+              {
+                "id": "WS-006",
+                "sex": "mare",
+                "status": "Healthy research founder; unassigned"
+              },
+              {
+                "id": "WS-007",
+                "sex": "mare",
+                "status": "Healthy research founder; unassigned"
+              },
+              {
+                "id": "WS-008",
+                "sex": "mare",
+                "status": "Healthy research founder; unassigned"
+              },
+              {
+                "id": "WS-009",
+                "sex": "mare",
+                "status": "Healthy research founder; unassigned"
+              },
+              {
+                "id": "WS-010",
+                "sex": "mare",
+                "status": "Healthy research founder; unassigned"
+              },
+              {
+                "id": "WS-011",
+                "sex": "mare",
+                "status": "Healthy research founder; unassigned"
+              },
+              {
+                "id": "WS-012",
+                "sex": "mare",
+                "status": "Healthy research founder; unassigned"
+              }
+            ]
+          }
+        },
+        "physical_profiles": {
+          "ironstride": {
+            "height_withers_cm": 183,
+            "hands": 18,
+            "weight_kg": 950,
+            "coat": "Pure obsidian black",
+            "mane_tail": "Black",
+            "eyes": "Silver-grey",
+            "physique": "Broad-chested, heavily muscled, proportionately athletic and elegant",
+            "max_sprint_kmh": 75,
+            "max_carry_kg": 350,
+            "expected_lifespan_years": 60
+          },
+          "windstrider": {
+            "height_withers_cm": 163,
+            "hands": 16,
+            "weight_kg": 520,
+            "coat": "Pure snow-white",
+            "mane_tail": "White",
+            "eyes": "Silver-grey",
+            "physique": "Lean, muscular, streamlined Arabian-style",
+            "max_sprint_kmh": 100,
+            "max_carry_kg": 180,
+            "expected_lifespan_years": 60
+          }
+        },
+        "validation": {
+          "physical": "Specified target capabilities attained in controlled tests; sprint ceilings and carrying capacities not sustained performance claims",
+          "health": "All24 founders healthy at initial examination",
+          "temperament": "Initial assessments passed",
+          "fertility": "Reproductive viability passed; no offspring yet",
+          "long_term": "Ongoing"
+        },
+        "facilities": {
+          "current": "Existing royal stables adapted for supervised founder research at Blackstone Keep; royal biological research facilities and controlled exercise grounds",
+          "permanent_large_scale": "Not commissioned",
+          "equipment_production": "Not begun"
+        },
+        "breeding_production": false
+      },
+      "finance": {
+        "new_research_expense": 12400,
+        "day1127_panacea_operating_profit": 15734180,
+        "prior_treasury_report_day": 1105,
+        "prior_treasury_estimate": 83251440,
+        "known_adjusted_subtotal": 98971420,
+        "not_full_treasury_balance": true,
+        "unreconciled": [
+          "ordinary income/expenditure",
+          "Legion final costs",
+          "feast expenses",
+          "western and trade district actual spending",
+          "current reserves"
+        ]
+      },
+      "panacea": {
+        "monthly_production": 89600,
+        "export": 62720,
+        "gross": 16872800,
+        "net_receipts": 16450980,
+        "production_cost": 716800,
+        "operating_profit": 15734180,
+        "paid_shipments": [
+          947,
+          977,
+          1007,
+          1037,
+          1067,
+          1097,
+          1127
+        ],
+        "cumulative_profit": 110139260,
+        "next_shipment": 1157
+      },
+      "western": {
+        "progress": 100,
+        "status": "Physical development completion reported; final expenditure and inspection pending",
+        "budget": 7000000
+      },
+      "trade": {
+        "phase_ii_progress": 96,
+        "estimated": true,
+        "target_day": 1129
+      },
+      "north": {
+        "legion_complete": true,
+        "region_unified": true,
+        "governor": null,
+        "capital": null,
+        "hereditary_house": null
+      }
     }
   }
 }
