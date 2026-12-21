@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1187,
+    "day": 1200,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "20:40",
+    "time": "10:32",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1708600,
-    "date": "Day 1187 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1726712,
+    "date": "Day 1200 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 569,
-  "next_turn": 570,
+  "completed_turn": 576,
+  "next_turn": 577,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 576,
-  "last_verified_github_turn": 569,
-  "sync_status": "Early permanent enhancement checkpoint turn569; next scheduled autosave576. Older separate financial/census/calendar records pending reconciliation.",
+  "next_autosave_turn": 584,
+  "last_verified_github_turn": 576,
+  "sync_status": "Turn576 consolidated autosave; standalone records and economic/calendar reconciliation pending.",
   "player_id": "azra_franks",
-  "location": "Blackstone Keep — Royal Research Laboratory",
-  "current_scene": "Day1187 20:40, Blackstone Keep private royal research laboratory. Azra successfully implanted completed legendary Voss Warseer Physiology in consenting Garran Voss and Eleanor Ravenshield; living recipient checks passed, both permanent human-compatible architecture and lightning affinities active, Garran's Warseer Eyes preserved and synchronised, Eleanor has no Warseer Eyes. Both healthy and remain naturally human; fertility preserved in arcane assessments. No children or pregnancy confirmed; actual multigenerational transmission not yet observed. Await player.",
+  "location": "Blackstone Keep — Royal Throne Room",
+  "current_scene": "10:32 Azra remarked on paperwork, stood, welcomed guests and asked about journey and scenery, noted growth since inheritance. Emperor and Empress praised roads/countryside/capital; princesses warmly greeted him. Emperor appreciates informal reception and asks how small Dravenhold was at inheritance. Await player response.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -137,7 +137,7 @@
     "direwolves",
     "eastern_ruins",
     "criminal_judicial_proceedings",
-    "imperial_visit_planning",
+    "imperial_state_visit_active",
     "academy_public_identity_aftermath",
     "western_development_final_inspection_pending",
     "warhorse_founder_breeding_validation_pending",
@@ -148,7 +148,7 @@
     "western_legion_advanced_mounted_training",
     "northern_territory_capital_and_administrative_arrangements_pending",
     "house_frostward_bloodline_design_pending",
-    "house_voss_lightning_training_and_first_generation_inheritance_pending"
+    "house_voss_first_generation_inheritance_pending"
   ],
   "records": {
     "rules": "game_rules.json",
@@ -3039,6 +3039,41 @@
         "turn": 569,
         "day": 1187,
         "action": "Day1187 20:40, Blackstone Keep private royal research laboratory. Azra successfully implanted completed legendary Voss Warseer Physiology in consenting Garran Voss and Eleanor Ravenshield; living recipient checks passed, both permanent human-compatible architecture and lightning affinities active, Garran's Warseer Eyes preserved and synchronised, Eleanor has no Warseer Eyes. Both healthy and remain naturally human; fertility preserved in arcane assessments. No children or pregnancy confirmed; actual multigenerational transmission not yet observed. Await player. Implementation consumed 10g Thunder Dragon neural tissue and5ml blood each (20g/10ml total); remaining160g/65ml. No extra rejuvenation, no other specimens used."
+      },
+      {
+        "turn": 570,
+        "day": 1188,
+        "action": "Dinner and drinks with Garran and Eleanor, promised lightning instruction tomorrow; slept, woke 07:00."
+      },
+      {
+        "turn": 571,
+        "day": 1195,
+        "action": "Seven days lightning instruction Day1188–1194; both Advanced lightning magic, discharge, bolt, reinforcement; Intermediate Thunder Lance; Expert mana control and sword imbuement. Stable physiology."
+      },
+      {
+        "turn": 572,
+        "day": 1195,
+        "action": "08:10–11:10 three hours dual training sword sparring against Garran and Eleanor, improved teamwork and technique, no rank changes or significant injury."
+      },
+      {
+        "turn": 573,
+        "day": 1196,
+        "action": "Lunch with both, overnight rest; Rowan anticipates imperial visit Day1200, five family members, accommodation Blackstone Keep."
+      },
+      {
+        "turn": 574,
+        "day": 1199,
+        "action": "Ordered casual reception without grand ceremony, discreet security. Three days further training both; Master lightning sword imbuement, Expert lightning physical reinforcement, other ranks unchanged."
+      },
+      {
+        "turn": 575,
+        "day": 1200,
+        "action": "10:30 imperial family arrived, Rowan escorted Emperor, Empress, Aurelia, Anastasia, Victoria to throne room; Azra casually dressed, reclining reading reports."
+      },
+      {
+        "turn": 576,
+        "day": 1200,
+        "action": "10:32 Azra remarked on paperwork, stood, welcomed guests and asked about journey and scenery, noted growth since inheritance. Emperor and Empress praised roads/countryside/capital; princesses warmly greeted him. Emperor appreciates informal reception and asks how small Dravenhold was at inheritance. Await player response."
       }
     ],
     "plantation": {
@@ -11784,6 +11819,74 @@
           "neural_g": 160,
           "blood_ml": 65
         }
+      }
+    },
+    "day1200": {
+      "imperial_visit": {
+        "status": "active",
+        "arrival": "Day1200 10:30",
+        "guests": [
+          "Emperor",
+          "Empress",
+          "Aurelia",
+          "Anastasia",
+          "Victoria"
+        ],
+        "reception": "casual, no parade, discreet security",
+        "location": "Blackstone Keep",
+        "memories": [
+          {
+            "turn": 575,
+            "day": 1200,
+            "action": "10:30 imperial family arrived, Rowan escorted Emperor, Empress, Aurelia, Anastasia, Victoria to throne room; Azra casually dressed, reclining reading reports."
+          },
+          {
+            "turn": 576,
+            "day": 1200,
+            "action": "10:32 Azra remarked on paperwork, stood, welcomed guests and asked about journey and scenery, noted growth since inheritance. Emperor and Empress praised roads/countryside/capital; princesses warmly greeted him. Emperor appreciates informal reception and asks how small Dravenhold was at inheritance. Await player response."
+          }
+        ]
+      },
+      "voss_training": {
+        "recipients": [
+          "Garran Voss",
+          "Eleanor Ravenshield"
+        ],
+        "lightning_magic": "Advanced",
+        "lightning_discharge": "Advanced",
+        "lightning_bolt": "Advanced",
+        "thunder_lance": "Intermediate",
+        "lightning_mana_control": "Expert",
+        "lightning_sword_imbuement": "Master",
+        "lightning_physical_reinforcement": "Expert",
+        "physiology": "stable",
+        "training_history": [
+          {
+            "turn": 570,
+            "day": 1188,
+            "action": "Dinner and drinks with Garran and Eleanor, promised lightning instruction tomorrow; slept, woke 07:00."
+          },
+          {
+            "turn": 571,
+            "day": 1195,
+            "action": "Seven days lightning instruction Day1188–1194; both Advanced lightning magic, discharge, bolt, reinforcement; Intermediate Thunder Lance; Expert mana control and sword imbuement. Stable physiology."
+          },
+          {
+            "turn": 572,
+            "day": 1195,
+            "action": "08:10–11:10 three hours dual training sword sparring against Garran and Eleanor, improved teamwork and technique, no rank changes or significant injury."
+          },
+          {
+            "turn": 573,
+            "day": 1196,
+            "action": "Lunch with both, overnight rest; Rowan anticipates imperial visit Day1200, five family members, accommodation Blackstone Keep."
+          },
+          {
+            "turn": 574,
+            "day": 1199,
+            "action": "Ordered casual reception without grand ceremony, discreet security. Three days further training both; Master lightning sword imbuement, Expert lightning physical reinforcement, other ranks unchanged."
+          }
+        ]
       }
     }
   }
