@@ -1,0 +1,23 @@
+{
+  "id": "royal_mana_fruit",
+  "name": "Royal Mana Fruit",
+  "creator": "King Azra Franks",
+  "rank": "Legendary",
+  "security": "Crown Absolute — Top Secret",
+  "owner": "Crown of Dravenhold",
+  "source": "Royal Mana Fruit Tree",
+  "weight_g": 350,
+  "appearance": "Pearlescent gold",
+  "affinity": "Universal neutral",
+  "properties": {
+    "restoration": "Projected 20% of typical Expert mage maximum mana per fruit",
+    "cultivation": "Potential gradual permanent mana capacity improvement, individual dependent, diminishing returns",
+    "circulation": "Improved circulation, recovery efficiency and tolerance to prolonged magical exertion",
+    "recovery": "Reduced mana exhaustion",
+    "alchemy": "Potential restoration potions, cultivation elixirs, recovery supplements and ingredients; not developed"
+  },
+  "inventory": 0,
+  "distribution_authorised": false,
+  "validation": "Projected properties; no harvested fruit or live consumption tests yet",
+  "created_day": 1309
+}
