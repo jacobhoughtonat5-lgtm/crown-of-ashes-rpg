@@ -1,0 +1,119 @@
+{
+  "id": "voss_warseer_physiology",
+  "name": "Voss Warseer Physiology",
+  "creator": "King Azra Franks",
+  "bloodline": "House Voss",
+  "classification": "Legendary Hereditary Biological Enhancement",
+  "type": "Permanent Engineered Human Physiology",
+  "completed_day": 1187,
+  "completed_turn": 562,
+  "compatibility": "Warseer Eyes",
+  "complementary_record": "magic/hereditary/warseer_eyes.json",
+  "innate_elemental_affinity": "Lightning",
+  "status": "Completed and validated in arcane laboratory models; ready for voluntary implantation, no living recipient yet",
+  "source_materials": [
+    {
+      "name": "Sovereign Thunder Dragon Neural Tissue",
+      "used_g": 60,
+      "remaining_g": 180
+    },
+    {
+      "name": "Sovereign Thunder Dragon Blood",
+      "used_ml": 25,
+      "remaining_ml": 75
+    }
+  ],
+  "architecture": {
+    "Sovereign Draconic Neural Architecture": [
+      "Exceptionally accelerated neural transmission",
+      "Significantly enhanced reflexes and physical reactions",
+      "Advanced parallel neurological processing",
+      "Exceptional hand-eye coordination and movement precision",
+      "Superior muscular recruitment and voluntary control",
+      "Accelerated muscle-memory acquisition and retention",
+      "Enhanced balance, proprioception and spatial awareness",
+      "Resistance to neurological damage, paralysis and electrical overload",
+      "Seamless synchronisation of intent and execution"
+    ],
+    "Sovereign Draconic Blood Architecture": [
+      "Exceptionally enhanced cellular vitality",
+      "Superior oxygen and nutrient transportation",
+      "Accelerated cellular regeneration and wound healing",
+      "Enhanced cardiovascular performance",
+      "Increased disease, toxin and infection resistance",
+      "Superior mana transportation and circulation",
+      "Increased lightning and electrical damage resistance",
+      "Accelerated recovery from physical and magical exhaustion",
+      "Extended natural lifespan and physical prime",
+      "Supports enhanced metabolic, neurological and magical demands"
+    ],
+    "Draconic Physical Architecture": [
+      "Significantly increased muscular strength and explosive power",
+      "Enhanced muscle fibre density and contraction efficiency",
+      "Reinforced skeleton",
+      "Strengthened tendons, ligaments, cartilage and joints",
+      "Superior natural impact absorption",
+      "Exceptional acceleration, agility and endurance",
+      "Enhanced resistance to physical trauma",
+      "Accelerated muscular and skeletal recovery",
+      "Superior metabolic and energy efficiency",
+      "Preserves natural human proportions and flexibility"
+    ],
+    "Sovereign Lightning Affinity": [
+      "Guaranteed innate lightning affinity from birth for every inheritor",
+      "Exceptional natural lightning compatibility",
+      "Enhanced lightning mana manipulation and control",
+      "Increased lightning spell efficiency and potency",
+      "Accelerated learning and mastery",
+      "Superior compatibility with lightning physical reinforcement",
+      "Reduced mana expenditure and biological strain for lightning magic",
+      "Increased natural resistance to lightning magical damage",
+      "Does not suppress or replace other affinities"
+    ],
+    "Warseer Synchronisation": [
+      "Physical reactions keep pace with enhanced ocular perception",
+      "Immediate neurological processing of ocular information",
+      "Rapid responses to predicted movements",
+      "Exceptional precision exploiting perceived weaknesses and openings",
+      "Simultaneous processing of combat movements and magical phenomena",
+      "Seamless sensory, analytical and physical coordination",
+      "All existing Warseer Eyes abilities preserved separately"
+    ]
+  },
+  "inheritance": [
+    "Exclusive to House Voss",
+    "Complete architecture and lightning affinity naturally inherited by inheritors",
+    "Stable successive-generation transmission",
+    "Compatible with existing hereditary characteristics and normal human development",
+    "Preserved fertility and human reproductive compatibility",
+    "Designed to prevent genetic degradation and harmful mutations",
+    "No additional dragon material or continuous mana or intervention required for descendants"
+  ],
+  "appearance": [
+    "Completely human anatomy and natural inherited appearance",
+    "No scales, horns, claws, tails, colour alteration or excessive muscular development",
+    "Natural proportions, facial features and development",
+    "Permanently active without transformation"
+  ],
+  "validation": {
+    "neural": "Passed",
+    "cardiovascular": "Passed",
+    "physical": "Passed in arcane tissue models",
+    "regeneration": "Passed",
+    "mana_circulation": "Passed",
+    "lightning_affinity": "Passed",
+    "hereditary_stability": "Passed simulated descendant-cell models; actual multigenerational transmission not yet observed",
+    "warseer_compatibility": "Passed non-invasive architecture models; actual recipient adaptation pending",
+    "fertility": "Compatible in models; real offspring not yet observed"
+  },
+  "implementation": {
+    "eligible": [
+      "Garran Voss (existing Warseer Eyes bearer and House Voss founder)",
+      "Future eligible House Voss descendants"
+    ],
+    "implanted_recipients": [],
+    "consent": "Required before individual implementation; no consent/action assumed",
+    "confidentiality": "Restricted royal research; no disclosure to Garran, Eleanor, Magnus, or other NPCs assumed",
+    "limitations": "No numeric multipliers or lifespan added without in-world assessment; no autonomous biological electrical system; no new eye abilities."
+  }
+}
