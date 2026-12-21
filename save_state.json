@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "13:55",
+    "time": "14:05",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1698115,
+    "elapsed_minutes": 1698125,
     "date": "Day 1180 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 560,
-  "next_turn": 561,
+  "completed_turn": 561,
+  "next_turn": 562,
   "autosave_interval_turns": 8,
   "next_autosave_turn": 568,
-  "last_verified_github_turn": 560,
-  "sync_status": "Regular autosave verified through turn560; separate historical treasury/census/calendar and supporting records remain unreconciled.",
+  "last_verified_github_turn": 561,
+  "sync_status": "Early permanent acquisition checkpoint through turn561; regular autosave due568. Older financial/census/calendar and separate records pending reconciliation.",
   "player_id": "azra_franks",
   "location": "Varkenthall — Imperial Hunters' Association, Ironward District",
-  "current_scene": "Day1180 13:55 Imperial Hunters Association headquarters, Ironward District, Varkenthall. Thanked curator and Emperor, visited Roderic; Roderic heard identity rumours following ball and recognised Azra, retains Edric A-rank registry pending formal change. Presented12 dragon blood and reproductive specimen offers. All unverified, no purchases. Await player.",
+  "current_scene": "Day1180 14:05 Imperial Hunters Association, Azra bought one standard100ml Sovereign Thunder Dragon Blood and one Primordial Frost Giant Reproductive Cell Sample for560000G. Specimens preserved and unused; remaining merchant stock700ml blood,1 cell sample. Await player.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -73,7 +73,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day1178 standing1900 unchanged, capital population15286 previous estimate, capacity16400 last established; authorised new40k capacity not yet habitable. Western Legion 550 accepted, 600 new mounts converted, 24 protected founders separate. Known treasury subtotal113160600 not reconciled full balance, trade last report Day1157. Day1180 royal research purchases 1480000G; known adjusted subtotal111680600, not reconciled treasury. Day1180 additional360000G purchase, combined research purchases1.84m and known adjusted subtotal111320600.",
+    "report_note": "Day1178 standing1900 unchanged, capital population15286 previous estimate, capacity16400 last established; authorised new40k capacity not yet habitable. Western Legion 550 accepted, 600 new mounts converted, 24 protected founders separate. Known treasury subtotal113160600 not reconciled full balance, trade last report Day1157. Day1180 royal research purchases 1480000G; known adjusted subtotal111680600, not reconciled treasury. Day1180 additional360000G purchase, combined research purchases1.84m and known adjusted subtotal111320600. Day1180 additional Hunters Association purchases560000G, total research purchases2.4m, known subtotal110760600.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -2990,6 +2990,11 @@
         "turn": 560,
         "day": 1180,
         "action": "13:05–13:55 thanked repository curator, returned Imperial Palace to thank Emperor (warm farewell, no new commitments); visited Imperial Hunters Association at13:35. Roderic recognised previous A-rank Edric adventurer and had heard identity rumours following ball; now knows Azra identity via personal recognition, no formal registry change. Requested dragon blood and rare monster reproductive specimens, Roderic listed5 blood offers (Greater Flame2L45k/100ml, Sovereign Thunder800ml110k/100ml, Greater Frost1.5L52k/100ml, Ancient Earth600ml135k/100ml, Abyssal Shadow300ml180k/100ml) and7 reproductive offers (Sovereign Thunder egg1.4m, Tempest Gryphon3 eggs180k each, Moon Sovereign Wolf6 cell samples95k each from3 individuals, Titan Giant4 samples240k each, Ancient Hydra2 eggs520k each, Imperial Phoenix egg2.4m, Primordial Frost Giant2 cell samples450k each). Offers/traits unverified; no purchases, no new outlays."
+      },
+      {
+        "turn": 561,
+        "day": 1180,
+        "action": "13:55–14:05 requested a Sovereign Thunder Dragon Blood and a Primordial Frost Giant Reproductive Cell Sample. Purchased one 100ml standard blood unit110000G and one cell sample450000G, total560000G from royal research funds; ownership transferred in sealed arcane preservation. Total Day1180 purchases2400000G, known treasury subtotal110760600 not reconciled balance. Merchant stock700ml blood,1 cell sample. No research or modification conducted."
       }
     ],
     "plantation": {
@@ -3666,7 +3671,7 @@
         "northern_clans": "Shared massive celebration of unified territory and Magnus appointment until early morning; stronger rapport with Crown and Guardian.",
         "emperor": "Azra visited informally, said absent months due to northern unification and western cavalry special horses/equipment. Asked rare research material suppliers; Emperor offered and arranged supervised imperial reserve viewing. No detailed warhorse or hereditary design disclosed. Personally thanked for repository viewing, friendly farewell.",
         "imperial_repository_curator": "Azra accepted supervised viewing, acquired preserved dragon mana heart and Frost Giant blood for1.48m G, asked about Life Tree seed; curator supplied historical description and price, not sold. Azra additionally bought Thunder Dragon neural tissue and requested further inventory; curator offered additional specimens and suggested three possible relevant specimens; no disclosure of actual bloodline design.",
-        "roderic": "Heard ball rumours of Edric being king; recognised returning Azra, amused and respects skill, offered private sales of dragon blood and rare beast reproductive samples, no purchase nor confidential design disclosed."
+        "roderic": "Heard ball rumours of Edric being king; recognised returning Azra, amused and respects skill, offered private sales of dragon blood and rare beast reproductive samples, no purchase nor confidential design disclosed. Sold Azra100ml Sovereign Thunder Dragon Blood and one Primordial Frost Giant Reproductive Cell Sample; no disclosure of intended project."
       }
     },
     "brackenford": {
@@ -4614,6 +4619,28 @@
         "storage": "Sealed preservation vessel, currently in Azra's possession",
         "consumed_g": 0,
         "claimed_properties": "Powerful lightning-aligned bioelectrical characteristics, potential neural transmission, reflex and hereditary engineering applications; unverified"
+      },
+      "sovereign_thunder_dragon_blood": {
+        "name": "Sovereign Thunder Dragon Blood",
+        "volume_ml": 100,
+        "cost_gold": 110000,
+        "owned": true,
+        "purchase_day": 1180,
+        "condition": "Arcane-preserved",
+        "consumed_ml": 0,
+        "storage": "Sealed container in Azra's possession",
+        "claimed_properties": "Potential compatibility with Sovereign Thunder Dragon Neural Tissue; not independently tested"
+      },
+      "primordial_frost_giant_reproductive_cell_sample": {
+        "name": "Primordial Frost Giant Reproductive Cell Sample",
+        "quantity": 1,
+        "cost_gold": 450000,
+        "owned": true,
+        "purchase_day": 1180,
+        "condition": "Arcane-preserved",
+        "consumed": 0,
+        "storage": "Sealed specimen container in Azra's possession",
+        "claimed_properties": "Hereditary genetic information; not independently tested"
       }
     },
     "development_projects": [
@@ -10917,7 +10944,7 @@
       }
     },
     "day1180": {
-      "scene": "Day1180 13:55 Imperial Hunters Association headquarters, Ironward District, Varkenthall. Thanked curator and Emperor, visited Roderic; Roderic heard identity rumours following ball and recognised Azra, retains Edric A-rank registry pending formal change. Presented12 dragon blood and reproductive specimen offers. All unverified, no purchases. Await player.",
+      "scene": "Day1180 14:05 Imperial Hunters Association, Azra bought one standard100ml Sovereign Thunder Dragon Blood and one Primordial Frost Giant Reproductive Cell Sample for560000G. Specimens preserved and unused; remaining merchant stock700ml blood,1 cell sample. Await player.",
       "celebration": {
         "started_day": 1179,
         "ended_day": 1180,
@@ -11189,7 +11216,7 @@
             {
               "name": "Sovereign Thunder Dragon Blood",
               "rank": "SS",
-              "stock_ml": 800,
+              "stock_ml": 700,
               "price_per_100ml": 110000,
               "claimed": "Potential compatibility with purchased neural tissue, not verified"
             },
@@ -11253,19 +11280,31 @@
             },
             {
               "name": "Primordial Frost Giant Reproductive Cell Samples",
-              "quantity": 2,
+              "quantity": 1,
               "unit_price": 450000,
               "claimed": "Hereditary information beyond blood"
             }
           ],
           "independent_verification": false,
-          "purchases": []
+          "purchases": [
+            {
+              "name": "Sovereign Thunder Dragon Blood",
+              "volume_ml": 100,
+              "cost_gold": 110000
+            },
+            {
+              "name": "Primordial Frost Giant Reproductive Cell Sample",
+              "quantity": 1,
+              "cost_gold": 450000
+            }
+          ],
+          "purchase_total_gold": 560000
         }
       },
       "finance": {
         "prior_known_adjusted_subtotal": 113160600,
-        "royal_research_purchase": 1840000,
-        "known_adjusted_subtotal": 111320600,
+        "royal_research_purchase": 2400000,
+        "known_adjusted_subtotal": 110760600,
         "not_full_balance": true,
         "other_expenses_pending": true
       }
