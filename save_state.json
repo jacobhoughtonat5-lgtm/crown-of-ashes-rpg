@@ -4,31 +4,31 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 961,
+    "day": 1022,
     "year": 849,
-    "month": "Harvestfall",
-    "month_name": "Goldleaf",
-    "day_of_month": 1,
+    "month": "Darkwane",
+    "month_name": "Darkwane",
+    "day_of_month": 2,
     "season": "Autumn",
-    "time": "13:10",
+    "time": "10:20",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1382710,
-    "date": "1 Harvestfall 849 CC"
+    "elapsed_minutes": 1470380,
+    "date": "2 Darkwane 849 CC"
   },
-  "completed_turn": 464,
-  "next_turn": 465,
+  "completed_turn": 472,
+  "next_turn": 473,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 472,
-  "last_verified_github_turn": 464,
+  "next_autosave_turn": 480,
+  "last_verified_github_turn": 472,
   "sync_status": "Consolidated checkpoint updated; supporting files and manifest reconciliation pending",
   "player_id": "azra_franks",
-  "location": "Imperial Palace — Private Dining Room",
-  "current_scene": "Day961 13:10 Imperial Palace private dining room, luncheon concluded, Emperor Empress and three princesses invite Edric to gardens, awaiting response",
+  "location": "Blackstone Keep — Royal Council Chamber",
+  "current_scene": "Day1022 10:20 royal council chamber, western acquisition delegations being organised, awaiting player",
   "awaiting_player_action": true,
   "kingdom_summary": {
-    "population": 46218,
+    "population": 48936,
     "territory_km2": 9110,
-    "treasury_gold": 20400000,
+    "treasury_gold": 51340000,
     "national_debt_gold": 0,
     "standing_military": 1500,
     "settlements": 54,
@@ -42,25 +42,25 @@
     "international_influence": 42,
     "committed_gold": null,
     "uncommitted_gold": null,
-    "day": 961,
+    "day": 1022,
     "debt_gold": 0,
     "military": 1500,
     "monthly_revenue": 52180,
     "monthly_expenditure": 21940,
     "monthly_surplus": 30240,
     "food_days": 172,
-    "moonveil_kg": 18306.4,
+    "moonveil_kg": 22446.4,
     "moonveil_monthly_kg": 1800,
     "moonveil_capacity_kg": 100000,
     "academy_students": 289,
     "stats": {
       "economy": 99,
       "military": 94,
-      "infrastructure": 82,
+      "infrastructure": 89,
       "loyalty": 100,
       "stability": 99,
       "food": 100,
-      "influence": 85
+      "influence": 91
     },
     "readiness": {
       "combat": 97,
@@ -71,7 +71,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day953 approximate treasury 20.4m; exact ledger and tax refunds pending. Day939 ledger verified to sum 4303727.93.",
+    "report_note": "Estimated treasury, reconciliation pending; new reservations 11880000 before existing commitments",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -93,7 +93,7 @@
       "northern_mining": 100,
       "lifebloom": 100,
       "alchemical_facility": 100,
-      "trade_district": 0
+      "trade_district": 53
     },
     "keep": {
       "exterior": 43,
@@ -111,7 +111,8 @@
     "agricultural_land_ha": 65460,
     "restored_agricultural_land_ha": 65460,
     "annual_projected_agriculture_tonnes": 260200,
-    "treasury_estimated": true
+    "treasury_estimated": true,
+    "capital_population": 12864
   },
   "active_events": [
     "elite_academy_admission_confirmed",
@@ -2477,6 +2478,46 @@
         "turn": 464,
         "day": 961,
         "action": "12:52 says king doing best, Dravenhold improving, cites commercial district hospital military academy northern clan unification. Emperor and family discuss peaceful integration ancestral rights tax holiday, possible king invitation and playful matchmaking, no formal plans. Luncheon ends13:10 Emperor expresses enjoyment and invites Edric to gardens, princesses suggest training courtyard or botanical collection. No identity disclosure, no commitments. Awaiting player response."
+      },
+      {
+        "turn": 465,
+        "day": 961,
+        "action": "Day96113:10 accepts gardens invitation, fond of plants and scents. Imperial gardens 8ha, Golden Rose Silvermoon Jasmine Violet Crown Orchid Celestial Wisteria Frostveil Lily Everlasting Camellia Crimson Phoenix Blossom and Imperial Snowblossom trees white golden centres natural12d flowering, enchantments extend. Empress asks year-round flowering feasibility."
+      },
+      {
+        "turn": 466,
+        "day": 961,
+        "action": "Day96113:38 says feasible with research/testing. Everlasting Snowblossom proposed hereditary flowering nutrient mana assimilation seasonal adaptation regeneration floral preservation hereditary stabilisation; preliminary5–10d plus accelerated seasonal tests. Empress offers saplings seeds records, not accepted."
+      },
+      {
+        "turn": 467,
+        "day": 961,
+        "action": "Day96115:40 Emperor asks King appearance, player explicitly delegates masterful evasion: describes muddy fields rather than physical traits, village mothers exaggeration, unreliable description inappropriate, suggests personal meeting. Emperor accepts publicly, private conclusions unknown. Farewell16:00 no identity disclosure or research commitment."
+      },
+      {
+        "turn": 468,
+        "day": 961,
+        "action": "Day96116:00 leaves palace carriage, Suite30716:30 sleeps, wakes Day96207:00 fully rested."
+      },
+      {
+        "turn": 469,
+        "day": 1022,
+        "action": "Day962 teleports Blackstone Keep, 60 days routine governance to Day1022 09:00. Panacea payments977/1007 full, gross33745600 net32901960 production1433600 operating31468360. Treasury estimated51340000, debt0; Moonveil22446.4kg Lifebloom6023 Panacea203192 before domestic withdrawals; next shipment1037. Population48936 capital12864, territory9110 settlements54 farmland65460ha projected260200t. Northern progress roads46 water68 hospitals59 schools100 reserve100 forts43 mining48 forge39 smithing67 markets83 legion45. Trade district53%,1800 workers347 interested merchants. Military1500,300 new Legion recruits training, no completed elite training or Nivalsteel sets. Stats99/94/89/100/99/100/91. Tournament ended986 no participation, fellowship intact, no formal king invitation."
+      },
+      {
+        "turn": 470,
+        "day": 1022,
+        "action": "Day1022 09:15 authorises acceleration northern programme extra580000 (roads100000 water45000 hospitals65000 forts100000 mining85000 forge120000 smithing35000 markets30000), trade district extra450000 total850000 workers3600, both target1067. Authorises expanded Frostwood Legion500:300 Vanguard100 existing Rangers40 battlemages60 support;400 new recruits total, projected military1900 when incorporated; extra250000 (recruits25000 training40000 equipment90000 battlemages35000 logistics25000 HQ35000), target1112 subject materials/training. Nivalsteel10500kg steel10290 Nivalium210 raw300 estimated. Total extra reserved1280000 not spent, remaining50060000 before existing commitments. No noble founder appointed."
+      },
+      {
+        "turn": 471,
+        "day": 1022,
+        "action": "Day1022 09:40 asks buy land expand borders. Rowan presents preliminary prospects Greater Western Marches4800km²18600pop2400000G, Valmere Frontier3200/12400/3600000, Silverwater Basin2600/8900/1800000, Southern Ashlands3800/6200/1400000, Emerald Borderlands2100/5400/2200000, Western Highlands5600/9800/2800000. Availability unconfirmed."
+      },
+      {
+        "turn": 472,
+        "day": 1022,
+        "action": "Day1022 10:05 authorises western purchases: Greater Western Marches, Valmere Frontier, Silverwater Basin, Western Highland Territories. Reserve10600000G estimated, no payments until agreed ratified transfers. Potential16200km²49700 people, total25310km²98636 people. Terms full citizenship property ancestral rights local administration Crown authority agricultural infrastructure education peaceful integration. Four delegations organised Rowan leads Valmere, negotiations estimated10–25d. No borders changed. Remaining39460000 before existing commitments."
       }
     ],
     "plantation": {
@@ -2991,7 +3032,17 @@
           "12:52 says king doing best, Dravenhold improving, cites commercial district hospital military academy northern clan unification. Emperor and family discuss peaceful integration ancestral rights tax holiday, possible king invitation and playful matchmaking, no formal plans. Luncheon ends13:10 Emperor expresses enjoyment and invites Edric to gardens, princesses suggest training courtyard or botanical collection. No identity disclosure, no commitments. Awaiting player response."
         ],
         "relationship_changes": "Emperor increased respect and interest; family warm and amused; no courtship or title accepted"
-      }
+      },
+      "day1022_updates": [
+        "Day96113:10 accepts gardens invitation, fond of plants and scents. Imperial gardens 8ha, Golden Rose Silvermoon Jasmine Violet Crown Orchid Celestial Wisteria Frostveil Lily Everlasting Camellia Crimson Phoenix Blossom and Imperial Snowblossom trees white golden centres natural12d flowering, enchantments extend. Empress asks year-round flowering feasibility.",
+        "Day96113:38 says feasible with research/testing. Everlasting Snowblossom proposed hereditary flowering nutrient mana assimilation seasonal adaptation regeneration floral preservation hereditary stabilisation; preliminary5–10d plus accelerated seasonal tests. Empress offers saplings seeds records, not accepted.",
+        "Day96115:40 Emperor asks King appearance, player explicitly delegates masterful evasion: describes muddy fields rather than physical traits, village mothers exaggeration, unreliable description inappropriate, suggests personal meeting. Emperor accepts publicly, private conclusions unknown. Farewell16:00 no identity disclosure or research commitment.",
+        "Day96116:00 leaves palace carriage, Suite30716:30 sleeps, wakes Day96207:00 fully rested.",
+        "Day962 teleports Blackstone Keep, 60 days routine governance to Day1022 09:00. Panacea payments977/1007 full, gross33745600 net32901960 production1433600 operating31468360. Treasury estimated51340000, debt0; Moonveil22446.4kg Lifebloom6023 Panacea203192 before domestic withdrawals; next shipment1037. Population48936 capital12864, territory9110 settlements54 farmland65460ha projected260200t. Northern progress roads46 water68 hospitals59 schools100 reserve100 forts43 mining48 forge39 smithing67 markets83 legion45. Trade district53%,1800 workers347 interested merchants. Military1500,300 new Legion recruits training, no completed elite training or Nivalsteel sets. Stats99/94/89/100/99/100/91. Tournament ended986 no participation, fellowship intact, no formal king invitation.",
+        "Day1022 09:15 authorises acceleration northern programme extra580000 (roads100000 water45000 hospitals65000 forts100000 mining85000 forge120000 smithing35000 markets30000), trade district extra450000 total850000 workers3600, both target1067. Authorises expanded Frostwood Legion500:300 Vanguard100 existing Rangers40 battlemages60 support;400 new recruits total, projected military1900 when incorporated; extra250000 (recruits25000 training40000 equipment90000 battlemages35000 logistics25000 HQ35000), target1112 subject materials/training. Nivalsteel10500kg steel10290 Nivalium210 raw300 estimated. Total extra reserved1280000 not spent, remaining50060000 before existing commitments. No noble founder appointed.",
+        "Day1022 09:40 asks buy land expand borders. Rowan presents preliminary prospects Greater Western Marches4800km²18600pop2400000G, Valmere Frontier3200/12400/3600000, Silverwater Basin2600/8900/1800000, Southern Ashlands3800/6200/1400000, Emerald Borderlands2100/5400/2200000, Western Highlands5600/9800/2800000. Availability unconfirmed.",
+        "Day1022 10:05 authorises western purchases: Greater Western Marches, Valmere Frontier, Silverwater Basin, Western Highland Territories. Reserve10600000G estimated, no payments until agreed ratified transfers. Potential16200km²49700 people, total25310km²98636 people. Terms full citizenship property ancestral rights local administration Crown authority agricultural infrastructure education peaceful integration. Four delegations organised Rowan leads Valmere, negotiations estimated10–25d. No borders changed. Remaining39460000 before existing commitments."
+      ]
     },
     "brackenford": {
       "population": 1330,
@@ -8878,7 +8929,7 @@
         "writ": "Active, no breach or investigation",
         "contingency": "Declined",
         "player_intent": "Maintain Edric cover",
-        "status": "No confirmed recognition or disclosure; Edric cover intact"
+        "status": "Cover intact; Emperor publicly accepted evasion, private conclusions unknown"
       },
       "valerius_visit": [
         "Day96013:30 travels Valerius estate, private Cassian discussion14:05–14:25. Cassian checks own reports: name title age intelligence agricultural military economic reforms reported, no hair eyes height face portrait or Edric connection. Independent intelligence unknown.",
@@ -8914,7 +8965,97 @@
         "12:27 says love not bound by status, prefers simple independent life, nobility troublesome tiring. Family discusses freedom and duties; Emperor hypothetically offers hereditary title modest estate no compulsory service, no actual grant.",
         "12:42 says accepting would betray own king, unfair village suffers while he prospers. Emperor respects loyalty and political awareness, clarifies no intention undermine alliance. Family informally discusses Dravenhold visit, no arrangements. Emperor asks what Edric would do differently as king.",
         "12:52 says king doing best, Dravenhold improving, cites commercial district hospital military academy northern clan unification. Emperor and family discuss peaceful integration ancestral rights tax holiday, possible king invitation and playful matchmaking, no formal plans. Luncheon ends13:10 Emperor expresses enjoyment and invites Edric to gardens, princesses suggest training courtyard or botanical collection. No identity disclosure, no commitments. Awaiting player response."
+      ],
+      "afternoon": [
+        "Day96113:10 accepts gardens invitation, fond of plants and scents. Imperial gardens 8ha, Golden Rose Silvermoon Jasmine Violet Crown Orchid Celestial Wisteria Frostveil Lily Everlasting Camellia Crimson Phoenix Blossom and Imperial Snowblossom trees white golden centres natural12d flowering, enchantments extend. Empress asks year-round flowering feasibility.",
+        "Day96113:38 says feasible with research/testing. Everlasting Snowblossom proposed hereditary flowering nutrient mana assimilation seasonal adaptation regeneration floral preservation hereditary stabilisation; preliminary5–10d plus accelerated seasonal tests. Empress offers saplings seeds records, not accepted.",
+        "Day96115:40 Emperor asks King appearance, player explicitly delegates masterful evasion: describes muddy fields rather than physical traits, village mothers exaggeration, unreliable description inappropriate, suggests personal meeting. Emperor accepts publicly, private conclusions unknown. Farewell16:00 no identity disclosure or research commitment.",
+        "Day96116:00 leaves palace carriage, Suite30716:30 sleeps, wakes Day96207:00 fully rested."
       ]
+    },
+    "day1022": {
+      "governance": "Day962 teleports Blackstone Keep, 60 days routine governance to Day1022 09:00. Panacea payments977/1007 full, gross33745600 net32901960 production1433600 operating31468360. Treasury estimated51340000, debt0; Moonveil22446.4kg Lifebloom6023 Panacea203192 before domestic withdrawals; next shipment1037. Population48936 capital12864, territory9110 settlements54 farmland65460ha projected260200t. Northern progress roads46 water68 hospitals59 schools100 reserve100 forts43 mining48 forge39 smithing67 markets83 legion45. Trade district53%,1800 workers347 interested merchants. Military1500,300 new Legion recruits training, no completed elite training or Nivalsteel sets. Stats99/94/89/100/99/100/91. Tournament ended986 no participation, fellowship intact, no formal king invitation.",
+      "finance": {
+        "treasury_estimate": 51340000,
+        "debt": 0,
+        "new_development_reservations": 1280000,
+        "western_acquisition_reservation": 10600000,
+        "remaining_before_existing_commitments": 39460000,
+        "reconciliation_pending": true
+      },
+      "inventory": {
+        "moonveil_kg": 22446.4,
+        "lifebloom_kg": 6023,
+        "panacea_before_domestic_withdrawals": 203192,
+        "next_shipment_day": 1037
+      },
+      "development": {
+        "northern_progress": [
+          46,
+          68,
+          59,
+          100,
+          100,
+          43,
+          48,
+          39,
+          67,
+          83,
+          45
+        ],
+        "trade_district_progress": 53,
+        "trade_district_budget": 850000,
+        "trade_workers_target": 3600,
+        "extra_northern": 580000,
+        "extra_trade": 450000,
+        "target_day": 1067
+      },
+      "legion": {
+        "authorised": 500,
+        "vanguard": 300,
+        "rangers_existing": 100,
+        "battlemages": 40,
+        "support": 60,
+        "new_recruits_target": 400,
+        "accepted": 300,
+        "standing_military": 1500,
+        "projected_standing": 1900,
+        "extra_budget": 250000,
+        "target_day": 1112,
+        "completed_equipment": 0
+      },
+      "acquisitions": {
+        "status": "Negotiations authorised, no transfers yet",
+        "western": [
+          [
+            "Greater Western Marches",
+            4800,
+            18600,
+            2400000
+          ],
+          [
+            "Valmere Frontier District",
+            3200,
+            12400,
+            3600000
+          ],
+          [
+            "Silverwater Basin",
+            2600,
+            8900,
+            1800000
+          ],
+          [
+            "Western Highland Territories",
+            5600,
+            9800,
+            2800000
+          ]
+        ],
+        "terms": "Day1022 10:05 authorises western purchases: Greater Western Marches, Valmere Frontier, Silverwater Basin, Western Highland Territories. Reserve10600000G estimated, no payments until agreed ratified transfers. Potential16200km²49700 people, total25310km²98636 people. Terms full citizenship property ancestral rights local administration Crown authority agricultural infrastructure education peaceful integration. Four delegations organised Rowan leads Valmere, negotiations estimated10–25d. No borders changed. Remaining39460000 before existing commitments.",
+        "southern_and_emerald": "Not authorised"
+      },
+      "scene": "Day1022 10:20 royal council chamber, western acquisition delegations being organised, awaiting player"
     }
   }
 }
