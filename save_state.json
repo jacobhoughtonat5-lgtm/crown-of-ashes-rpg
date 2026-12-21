@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1309,
+    "day": 1312,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "23:49",
+    "time": "12:25",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1884469,
-    "date": "Day 1309 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1888105,
+    "date": "Day 1312 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 720,
-  "next_turn": 721,
+  "completed_turn": 728,
+  "next_turn": 729,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 728,
-  "last_verified_github_turn": 720,
+  "next_autosave_turn": 736,
+  "last_verified_github_turn": 728,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Varkessian Empire — Imperial Grand Arcane Academy — Headmaster Aldric's private office",
-  "current_scene": "Private friendly conversation with Aldric; asks about Eralith and personal life",
+  "location": "Varkessian Imperial Palace — Imperial Royal Gardens — Private Dining Pavilion",
+  "current_scene": "Private royal family luncheon, dessert served, Emperor invites afternoon social visit",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -3946,6 +3946,54 @@
         "day": 1309,
         "time": "23:49",
         "action": "Declines to disclose limits and production as king; says elixir will never be commercial, possible occasional auction only, visiting old friend. Aldric respects confidentiality and asks about personal life and Eralith."
+      },
+      {
+        "turn": 721,
+        "day": 1310,
+        "time": "00:25",
+        "action": "Recounts Eralith visit, princesses, archery record, hunt and Eltharin studies to Aldric. Aldric speaks Eltharin, studied decades ago, asks favourite princess."
+      },
+      {
+        "turn": 722,
+        "day": 1310,
+        "time": "08:50",
+        "action": "Jokes Aldric sounds like Empress, one queen trying to marry one or all daughters, possible war joking only. Returns Superior Academy room, sleeps00:50–08:50."
+      },
+      {
+        "turn": 723,
+        "day": 1312,
+        "time": "10:42",
+        "action": "Two days academy training, library, Eltharin study, dinner with Aldric, capital leisure. Vocabulary4350, ranks unchanged. Visits imperial court in Obsidian Sovereign attire. Imperial family present."
+      },
+      {
+        "turn": 724,
+        "day": 1312,
+        "time": "10:46",
+        "action": "Social visit, explains elven princesses taught Eltharin and showed capital, no known proposals or courtship, away from duties. Emperor invites private lunch noon."
+      },
+      {
+        "turn": 725,
+        "day": 1312,
+        "time": "10:58",
+        "action": "Accepts lunch; walks gardens with Anastasia and Victoria, they ask about Eralith and hunt."
+      },
+      {
+        "turn": 726,
+        "day": 1312,
+        "time": "12:18",
+        "action": "Recounts hunt and elven princesses; joins private royal luncheon at noon, Empress asks favourite elven princess."
+      },
+      {
+        "turn": 727,
+        "day": 1312,
+        "time": "12:21",
+        "action": "Says elven princesses resemble imperial daughters, friendly and great personalities, no favourite. Empress asks if same applies to her daughters."
+      },
+      {
+        "turn": 728,
+        "day": 1312,
+        "time": "12:25",
+        "action": "Says all are his favourite. Empress delighted, Aurelia affectionate, Anastasia hopes sincere, Victoria jokes favourite sparring partner. Emperor invites remainder of afternoon. No courtship or marriage commitment."
       }
     ],
     "plantation": {
@@ -14119,7 +14167,8 @@
       "arcane": "Advanced",
       "high": "Intermediate",
       "ancient": "Apprentice",
-      "vocabulary_estimate": 4200
+      "vocabulary_estimate": 4200,
+      "latest_vocabulary": 4350
     },
     "day1297": {
       "military": {
@@ -14467,7 +14516,34 @@
         "private": true,
         "knowledge": "Saw elixir formulation and ingredient list, knows proposed potency and noncommercial policy; possible occasional auction mentioned, not authorised. No orchard location, capacity, security, tree genetics or tablet disclosed. No documents transferred.",
         "relationship": "Old friends, warm private catch-up",
-        "awaiting": "Aldric asks about personal life and Eralith visit"
+        "awaiting": "Aldric asks about personal life and Eralith visit",
+        "followup": "Recounted Eralith visit and joked about marriage rivalry; Aldric speaks Eltharin, studied decades ago; no actual rivalry."
+      }
+    },
+    "day1312": {
+      "academy_visit": {
+        "days": [
+          1310,
+          1311
+        ],
+        "eltharin_vocabulary": 4350,
+        "ranks_unchanged": true
+      },
+      "imperial_visit": {
+        "social": true,
+        "attire": "Obsidian Sovereign",
+        "location": "Private Dining Pavilion, Imperial Royal Gardens",
+        "present": [
+          "Emperor",
+          "Empress",
+          "Aurelia",
+          "Anastasia",
+          "Victoria"
+        ],
+        "knowledge": "Eralith visit, princesses' interests, hunt, archery record, Eltharin study; no classified research disclosed",
+        "player_preference": "No favourite elven princess; all imperial princesses are favourite",
+        "commitments": "None; playful marriage discussion only",
+        "invitation": "Spend remainder of afternoon with imperial family"
       }
     }
   }
