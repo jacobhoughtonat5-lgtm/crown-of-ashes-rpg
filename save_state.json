@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1231,
+    "day": 1236,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "08:45",
+    "time": "21:30",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1771245,
-    "date": "Day 1231 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1779210,
+    "date": "Day 1236 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 656,
-  "next_turn": 657,
+  "completed_turn": 664,
+  "next_turn": 665,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 664,
-  "last_verified_github_turn": 656,
+  "next_autosave_turn": 672,
+  "last_verified_github_turn": 664,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Varkessian Imperial Palace — Private Council Chamber",
-  "current_scene": "Emperor presents Valmere ratification of35M settlement, proposed Day1236 arrival, asks Azra if satisfied.",
+  "location": "Blackstone Keep — Royal Dining Hall",
+  "current_scene": "Celebratory dinner with council and friends after Valmere settlement; evening conversation.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -3556,6 +3556,54 @@
         "day": 1231,
         "time": "08:45",
         "action": "Returns home after breakfast Day1229, routine programmes continue, no specific new orders. Returns imperial court Day1231; Valmere ratifies all35M terms, consortium covers liquidation shortfall, extradition and apology accepted, proposed arrival Day1236 with gold and Sorell. Varess undisclosed intermediary investments identified, criminal involvement unproven. Awaiting player confirmation; no payment or transfer yet, embargo remains."
+      },
+      {
+        "turn": 657,
+        "day": 1236,
+        "time": "15:38",
+        "action": "Day1231 confirms visit; orders Garran Western cavalry escort and100 Northern Vanguard outside keep. Day1236 King Aldemar IV arrives with Varess, Velmont, Chancellor Matthias Renwick,6 treasury officials,40 guards,12 attendants and Sorell; apologises; gold verification begins."
+      },
+      {
+        "turn": 658,
+        "day": 1236,
+        "time": "15:47",
+        "action": "Marcelle counts gold; Garran brings Sorell kneeling; Azra mental magic confirms identity, personal authorisation500k espionage, no successful recruitment or manufacturing theft; extradition documents delivered, custody transferred."
+      },
+      {
+        "turn": 659,
+        "day": 1236,
+        "time": "15:51",
+        "action": "Varess states Valmere high treason maximum death and confiscation; foreign espionage distinction; recommends permanent imprisonment or capital sentence if lawful."
+      },
+      {
+        "turn": 660,
+        "day": 1236,
+        "time": "15:54",
+        "action": "Azra asks about retrospective citizenship and treason; Varess rejects retrospective charge; Aldemar leaves sentencing to Dravenhold."
+      },
+      {
+        "turn": 661,
+        "day": 1236,
+        "time": "15:58",
+        "action": "Azra discusses wilderness or sewage labour; Garran recommends lifelong supervised municipal labour with basic sanitation and medical care."
+      },
+      {
+        "turn": 662,
+        "day": 1236,
+        "time": "16:06",
+        "action": "Royal decree renames Halvern Sorell to Halvern Shitstain, life imprisonment, unpaid dirtiest capital sewage duties, no release; threatened wilderness punishment for refusal requires separate enforcement decision; no such punishment carried out. Guards take prisoner."
+      },
+      {
+        "turn": 663,
+        "day": 1236,
+        "time": "16:50",
+        "action": "Azra restores shipments and price280; Marcelle verifies and credits full35M gold; dismisses Aldemar; Garran arranges return escort. Embargo lifted, settlement fulfilled, no war; additional8.4M potential Panacea sales outstanding, not confirmed arrears."
+      },
+      {
+        "turn": 664,
+        "day": 1236,
+        "time": "21:30",
+        "action": "Azra regrets no fight, hosts celebratory dinner with Garran, Eleanor, Rowan, Marcelle and Elara from18:30; no new policy orders; dinner cost not reconciled."
       }
     ],
     "plantation": {
@@ -13092,28 +13140,113 @@
       ],
       "valmere": {
         "ratified": true,
-        "player_confirmation_pending": true,
+        "player_confirmation_pending": false,
         "compensation": {
           "consortium": 10000000,
           "crown": 5000000,
           "sorell_share_settlement": 20000000,
           "total": 35000000,
-          "received": 0
+          "received": 35000000
         },
         "consortium_covers_shortfall": true,
         "extradition_accepted": true,
-        "extradition_completed": false,
+        "extradition_completed": true,
         "apology_accepted": true,
-        "apology_delivered": false,
+        "apology_delivered": true,
         "proposed_arrival_day": 1236,
         "venue": "Blackstone Keep",
         "guards_permitted": true,
-        "embargo_active": true,
+        "embargo_active": false,
         "panacea_price": 280,
         "war_declared": false,
-        "varess_investigation": "Undisclosed intermediary investments identified; criminal involvement unproven"
+        "varess_investigation": "Undisclosed intermediary investments identified; criminal involvement unproven",
+        "settlement_fulfilled": true,
+        "actual_arrival_day": 1236
       },
       "private_minimum": "Sorell extradition and liquidation plus15M; not disclosed to Valmere"
+    },
+    "day1236": {
+      "turns": [
+        {
+          "turn": 657,
+          "day": 1236,
+          "time": "15:38",
+          "action": "Day1231 confirms visit; orders Garran Western cavalry escort and100 Northern Vanguard outside keep. Day1236 King Aldemar IV arrives with Varess, Velmont, Chancellor Matthias Renwick,6 treasury officials,40 guards,12 attendants and Sorell; apologises; gold verification begins."
+        },
+        {
+          "turn": 658,
+          "day": 1236,
+          "time": "15:47",
+          "action": "Marcelle counts gold; Garran brings Sorell kneeling; Azra mental magic confirms identity, personal authorisation500k espionage, no successful recruitment or manufacturing theft; extradition documents delivered, custody transferred."
+        },
+        {
+          "turn": 659,
+          "day": 1236,
+          "time": "15:51",
+          "action": "Varess states Valmere high treason maximum death and confiscation; foreign espionage distinction; recommends permanent imprisonment or capital sentence if lawful."
+        },
+        {
+          "turn": 660,
+          "day": 1236,
+          "time": "15:54",
+          "action": "Azra asks about retrospective citizenship and treason; Varess rejects retrospective charge; Aldemar leaves sentencing to Dravenhold."
+        },
+        {
+          "turn": 661,
+          "day": 1236,
+          "time": "15:58",
+          "action": "Azra discusses wilderness or sewage labour; Garran recommends lifelong supervised municipal labour with basic sanitation and medical care."
+        },
+        {
+          "turn": 662,
+          "day": 1236,
+          "time": "16:06",
+          "action": "Royal decree renames Halvern Sorell to Halvern Shitstain, life imprisonment, unpaid dirtiest capital sewage duties, no release; threatened wilderness punishment for refusal requires separate enforcement decision; no such punishment carried out. Guards take prisoner."
+        },
+        {
+          "turn": 663,
+          "day": 1236,
+          "time": "16:50",
+          "action": "Azra restores shipments and price280; Marcelle verifies and credits full35M gold; dismisses Aldemar; Garran arranges return escort. Embargo lifted, settlement fulfilled, no war; additional8.4M potential Panacea sales outstanding, not confirmed arrears."
+        },
+        {
+          "turn": 664,
+          "day": 1236,
+          "time": "21:30",
+          "action": "Azra regrets no fight, hosts celebratory dinner with Garran, Eleanor, Rowan, Marcelle and Elara from18:30; no new policy orders; dinner cost not reconciled."
+        }
+      ],
+      "settlement": {
+        "received": 35000000,
+        "treasury_credit": true,
+        "full_balance_reconciliation_pending": true,
+        "panacea_price": 280,
+        "monthly_allocation": 15000,
+        "monthly_revenue": 4200000,
+        "total_monthly_gross": 16872800,
+        "additional_sales_pending": 8400000,
+        "arrears_confirmed": false,
+        "embargo_lifted": true,
+        "war": false
+      },
+      "prisoner": {
+        "original_name": "Halvern Sorell",
+        "decreed_name": "Halvern Shitstain",
+        "sentence": "Life imprisonment, unpaid supervised capital sewage labour, dirtiest duties, basic sanitation and medical provisions, no release",
+        "wilderness_threat": "Separate enforcement decision required; not carried out",
+        "identity_verified": true
+      },
+      "dinner": {
+        "attendees": [
+          "Azra",
+          "Garran",
+          "Eleanor",
+          "Rowan",
+          "Marcelle",
+          "Elara"
+        ],
+        "cost_pending": true
+      }
     }
   }
 }
