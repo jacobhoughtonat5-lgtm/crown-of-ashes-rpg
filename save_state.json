@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1283,
+    "day": 1286,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "21:15",
+    "time": "09:20",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1846875,
-    "date": "Day 1283 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1850480,
+    "date": "Day 1286 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 688,
-  "next_turn": 689,
+  "completed_turn": 696,
+  "next_turn": 697,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 696,
-  "last_verified_github_turn": 688,
+  "next_autosave_turn": 704,
+  "last_verified_github_turn": 696,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Eralith Royal Palace — Grand Banquet Hall",
-  "current_scene": "Welcoming banquet concluding; royal family conversation",
+  "location": "Elderwood Forest",
+  "current_scene": "Royal hunting expedition; Ironhide Boar slain and being processed",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -3748,6 +3748,54 @@
         "day": 1283,
         "time": "21:15",
         "action": "Enjoys traditional elven banquet and casual conversation; no proprietary knowledge or agreements disclosed."
+      },
+      {
+        "turn": 689,
+        "day": 1284,
+        "time": "07:05",
+        "action": "Expresses archery interest, spends evening with royal family, sleeps and wakes."
+      },
+      {
+        "turn": 690,
+        "day": 1284,
+        "time": "12:57",
+        "action": "Explores capital with Vaelora, registers for 128-person five-round archery competition, no magic."
+      },
+      {
+        "turn": 691,
+        "day": 1284,
+        "time": "14:55",
+        "action": "Uses borrowed 180lb Ancient Ironwood Warbow; scores 99,100,100,100,100; wins record 499/500, medal, laurel and 5000 G personal prize."
+      },
+      {
+        "turn": 692,
+        "day": 1285,
+        "time": "00:00",
+        "action": "Explains recreational archery and hunting; returns bow; attends festival with royal family until midnight."
+      },
+      {
+        "turn": 693,
+        "day": 1285,
+        "time": "18:35",
+        "action": "Sleeps then explores capital independently, returns palace terrace."
+      },
+      {
+        "turn": 694,
+        "day": 1286,
+        "time": "08:02",
+        "action": "Dinner with royal family, sleeps, joins ten-person Royal Ranger hunt in Elderwood Forest with Vaelora, Thalion, Sylwen and six Rangers."
+      },
+      {
+        "turn": 695,
+        "day": 1286,
+        "time": "08:48",
+        "action": "Observes Vaelora hunt 486kg Silverhorn stag with one arrow and wind perception; party preserves carcass."
+      },
+      {
+        "turn": 696,
+        "day": 1286,
+        "time": "09:20",
+        "action": "Hunts 872kg male C-rank Ironhide Boar with one arrow to hind leg and finishes with hunting knife; no magic, injuries or environmental damage; Rangers preserve carcass, allocation pending."
       }
     ],
     "plantation": {
@@ -13740,7 +13788,90 @@
         ],
         "conversation": "horse, magical innovation, northern cultural traditions; no proprietary disclosures"
       },
-      "travel_costs_pending": true
+      "travel_costs_pending": true,
+      "archery": {
+        "day": 1284,
+        "competitors": 128,
+        "bow": "borrowed Ancient Ironwood Warbow 180lb, returned",
+        "scores": [
+          99,
+          100,
+          100,
+          100,
+          100
+        ],
+        "total": 499,
+        "record": true,
+        "prizes": [
+          "Silverleaf Champion's Medal",
+          "Champion's Laurel"
+        ],
+        "personal_gold_received": 5000,
+        "personal_balance_reconciliation_pending": true,
+        "opponents": [
+          {
+            "name": "Thalion Windwhisper",
+            "score": 493,
+            "rank": "Grandmaster"
+          },
+          {
+            "name": "Vaelora Sylvaris",
+            "score": 488,
+            "rank": "Master"
+          },
+          {
+            "name": "Sylwen Moonbranch",
+            "score": 481
+          },
+          {
+            "name": "Eryndor Silverleaf",
+            "score": 477
+          },
+          {
+            "name": "Faelith Dawnwood",
+            "score": 462
+          }
+        ]
+      },
+      "festival_attended": true,
+      "landmarks": [
+        "Ancient Botanical Gardens",
+        "Artisan Quarter",
+        "Grand Market",
+        "Grand Sylvan Library",
+        "Elevated Canopy Walkways",
+        "Silverwater Promenade"
+      ],
+      "hunt": {
+        "day": 1286,
+        "location": "Elderwood Forest",
+        "party": [
+          "Azra",
+          "Vaelora",
+          "Thalion Windwhisper",
+          "Sylwen Moonbranch",
+          "six Royal Rangers"
+        ],
+        "kills": [
+          {
+            "species": "Silverhorn Stag",
+            "hunter": "Vaelora",
+            "weight_kg": 486,
+            "arrows": 1
+          },
+          {
+            "species": "Ironhide Boar",
+            "hunter": "Azra",
+            "weight_kg": 872,
+            "rank": "C",
+            "arrows": 1,
+            "magic": false,
+            "injuries": false,
+            "materials": "preserved by Rangers; allocation pending"
+          }
+        ]
+      },
+      "relationships": "Warm friendly king and queen; friendly respectful Aeliriel; intellectually curious Lythienne; playfully competitive Vaelora; professional respect Thalion."
     }
   }
 }
