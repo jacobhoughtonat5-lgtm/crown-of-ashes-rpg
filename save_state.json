@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "20:05",
+    "time": "21:42",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1597685,
+    "elapsed_minutes": 1597782,
     "date": "30 Snowwane 849 CC",
     "calendar_note": "Retains displayed session date; month/year inconsistent with original 360-day chronology, reconciliation pending. Day counter authoritative."
   },
-  "completed_turn": 520,
-  "next_turn": 521,
+  "completed_turn": 528,
+  "next_turn": 529,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 528,
-  "last_verified_github_turn": 520,
-  "sync_status": "Consolidated checkpoint updated through turn 520; supporting historical files, separate turn logs, treasury/census, calendar and manifest remain unreconciled.",
+  "next_autosave_turn": 536,
+  "last_verified_github_turn": 528,
+  "sync_status": "Consolidated checkpoint updated through turn 528; supporting historical files, separate turn logs, treasury/census, calendar and manifest remain unreconciled.",
   "player_id": "azra_franks",
-  "location": "Imperial Palace — Grand Banquet Hall, House Blackthorne table",
-  "current_scene": "Day1110 20:05, Azra and three princesses at Blackthorne table. Darius's father asks whether son represented household admirably at academy; Darius visibly nervous. Await player reply. No accusation or confrontation yet.",
+  "location": "Imperial Palace — Grand Sovereign Ballroom",
+  "current_scene": "Day1110 21:42, Imperial Palace Grand Sovereign Ballroom, Azra at imperial table after seventh dance (with Empress). Emperor joked about duel, Victoria volunteered, no duel arranged. Empress suggested drink/rest, attendant approached with refreshments. Await player action.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -2771,6 +2771,46 @@
         "turn": 520,
         "day": 1110,
         "action": "19:48–20:05 Said would reintroduce self to several recognised academy students and perhaps stumble across Darius. Greeted several students/families with dignity, princesses accompanied. Eventually approached Blackthorne table; parents politely introduce themselves, Darius stiffly bows and acknowledges prior acquaintance; father asks if son represented house admirably. Darius pales. Await player reply; no accusation or retaliation yet."
+      },
+      {
+        "turn": 521,
+        "day": 1110,
+        "action": "20:05–20:07 Azra confirmed sharing classes with Darius Blackthorne as commoner, asked Lord Blackthorne whether hardworking subjects should be looked down upon for status/wealth or treated as equals. Lord and wife affirmed dignity, respect and obligations of rank. Darius visibly nervous; parents asked if there was specific reason or anything they should know. No accusation."
+      },
+      {
+        "turn": 522,
+        "day": 1110,
+        "action": "20:07–20:30 Azra said question simply occurred to him, likes other perspectives, wished family good health and departed without accusation. Parents gracious, Darius relieved; father may privately suspect. Greeted more guests and academy students, returned imperial table at 20:25; Victoria recounted encounter and Emperor/Empress praised restraint. Formal dancing began 20:30; all three princesses wanted first dance."
+      },
+      {
+        "turn": 523,
+        "day": 1110,
+        "action": "20:30–20:38 Joked about illusion magic dancing with all simultaneously, chose eldest first; slow romantic dance with Aurelia, who affirmed feelings unchanged by revelation. Affection and trust deepened without formal courtship."
+      },
+      {
+        "turn": 524,
+        "day": 1110,
+        "action": "20:38–20:47 Gracefully invited Anastasia and danced romantically; she recalled joint research, intended Elarith trip and missing his company. Affection deepened; no formal commitment."
+      },
+      {
+        "turn": 525,
+        "day": 1110,
+        "action": "20:47–20:58 Joked no other princesses he knew of, danced with Victoria; she was glad he attended and trusted them, still wants sparring. All three princesses have deep romantic affection without formal commitments. Isabelle asked to dance."
+      },
+      {
+        "turn": 526,
+        "day": 1110,
+        "action": "20:58–21:29 Danced with Isabelle (warm familial friendship; welcome regardless of title), Evelyne (friendship with Cassian household; wants continued visits), Celestine (playful teasing about identity). Friendly social dances, no romance or commitments. Six total dances, negligible fatigue. Seraphina noted stamina."
+      },
+      {
+        "turn": 527,
+        "day": 1110,
+        "action": "21:29–21:32 Joked almost wanted a duel challenge to escape, returned to Emperor. Cassian laughed, Lucien joked volunteering, Seraphina discouraged; Victoria offered challenge, Empress refused. Emperor made veiled reference to firsthand swordsmanship without disclosing private defeat. Empress requested a dance, hand offered. No duel."
+      },
+      {
+        "turn": 528,
+        "day": 1110,
+        "action": "21:32–21:42 Azra sighed and joked 'Four beautiful wolves'; Emperor/Cassian laughed, princesses amused, Empress playfully called it a courageous diplomatic strategy, Emperor agreed then declined elaboration. Azra gracefully invited Empress and danced a waltz with her. She expressed preference for his genuine mischievous self and said daughters' happiness spending time with Edric matters more than wealth or title. Returned imperial table; Emperor joked about arranging duel, Victoria volunteered, Aurelia reproved gently, Cassian joked about treaty to avoid dancing. Empress suggested drink and rest; attendant approached with wines and refreshments. Seven dances total, no duel or formal commitment. Await player action."
       }
     ],
     "plantation": {
@@ -3401,6 +3441,21 @@
         "blackthorne_parents": [
           "Greeted Azra cordially, learned Darius knows him from academy, father asked about son's conduct; no accusation yet."
         ]
+      },
+      "day1110_dance_updates": {
+        "blackthorne_household": "Parents affirmed equal dignity and responsibility of rank; Azra asked question and departed graciously without accusing Darius; Darius remembers anxiety and relief, father may suspect but does not know details.",
+        "aurelia": "Romantic first dance, trust and affection deepened, appreciates genuine Azra; no formal commitment.",
+        "anastasia": "Romantic second dance, remembers research and Elarith trip plans, missed his company; no formal commitment.",
+        "victoria": "Romantic third dance, glad he attended, wishes to spar; twice playfully volunteered for duel; no formal commitment.",
+        "isabelle": "Friendly dance, welcomes him regardless of royal title.",
+        "evelyne": "Friendly dance, values household friendship and hopes visits continue.",
+        "celestine": "Friendly dance, playful teasing about identity.",
+        "empress": "Requested and enjoyed seventh dance, amused by four beautiful wolves joke; prefers genuine mischievous Azra and values daughters' happiness as Edric's friends above wealth and title. Suggested he rest and drink.",
+        "emperor": "Amused by Azra's jokes, offered duel jokingly; private swordsmanship history remains undisclosed.",
+        "cassian": "Laughed at duel and four wolves jokes, teased about military treaty to avoid dance.",
+        "lucien": "Jokingly volunteered for duel.",
+        "seraphina": "Noted stamina, discouraged duel joking.",
+        "aldric": "Amused at imperial family banter."
       }
     },
     "brackenford": {
@@ -9535,13 +9590,13 @@
         "no_crown_or_weapon": true,
         "arrival": "18:10",
         "announced": "18:13",
-        "next_question": "How long were you planning to keep this secret?",
+        "next_question": null,
         "no_formal_courtship": true,
         "banquet": {
           "started": "19:00",
           "seating": "Azra beside Emperor, Empress and three princesses at imperial table",
-          "current_time": "20:05",
-          "current_question": "Darius's father asks whether Darius represented the household admirably.",
+          "current_time": "21:42",
+          "current_question": null,
           "population_reform_intent": "Boost population substantially, more land, food, employment, safety; no target or policy authorised",
           "course_menu": [
             "smoked venison and herbed pastry",
@@ -9551,10 +9606,50 @@
             "slow-roasted beef tenderloin",
             "continental cheese and preserved fruits",
             "imperial chocolate soufflé with snowberry cream"
-          ]
+          ],
+          "completed": true
         },
         "friends_reassured": true,
-        "visits_proposed_not_arranged": true
+        "visits_proposed_not_arranged": true,
+        "dances": {
+          "total": 7,
+          "partners": [
+            {
+              "name": "Aurelia",
+              "time": "20:30–20:38",
+              "nature": "romantic"
+            },
+            {
+              "name": "Anastasia",
+              "time": "20:38–20:47",
+              "nature": "romantic"
+            },
+            {
+              "name": "Victoria",
+              "time": "20:47–20:58",
+              "nature": "romantic"
+            },
+            {
+              "name": "Isabelle",
+              "nature": "friendly"
+            },
+            {
+              "name": "Evelyne",
+              "nature": "friendly"
+            },
+            {
+              "name": "Celestine",
+              "nature": "friendly"
+            },
+            {
+              "name": "Empress",
+              "time": "21:32–21:42",
+              "nature": "formal, warmly friendly"
+            }
+          ],
+          "formal_commitments": false,
+          "duel_arranged": false
+        }
       },
       "appearance": {
         "height_cm": 193,
@@ -9563,7 +9658,7 @@
         "face": "Exceptionally handsome, unfathomably perfect as player specified",
         "attire": "wardrobe/obsidian_sovereign.json"
       },
-      "scene": "Day1110 20:05, Azra and three princesses at Blackthorne table. Darius's father asks whether son represented household admirably at academy; Darius visibly nervous. Await player reply. No accusation or confrontation yet.",
+      "scene": "Day1110 21:42, Imperial Palace Grand Sovereign Ballroom, Azra at imperial table after seventh dance (with Empress). Emperor joked about duel, Victoria volunteered, no duel arranged. Empress suggested drink/rest, attendant approached with refreshments. Await player action.",
       "population_ambitions": {
         "first": 250000,
         "second": 500000,
