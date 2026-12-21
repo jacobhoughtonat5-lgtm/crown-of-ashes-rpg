@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "14:26",
+    "time": "14:27",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1708226,
+    "elapsed_minutes": 1708227,
     "date": "Day 1187 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 565,
-  "next_turn": 566,
+  "completed_turn": 566,
+  "next_turn": 567,
   "autosave_interval_turns": 8,
   "next_autosave_turn": 568,
-  "last_verified_github_turn": 565,
-  "sync_status": "Continuity checkpoint through turn565; next scheduled autosave568. Older separate records pending reconciliation.",
+  "last_verified_github_turn": 566,
+  "sync_status": "Continuity checkpoint through turn566; next scheduled autosave568. Older separate records pending reconciliation.",
   "player_id": "azra_franks",
   "location": "Blackstone Keep — Marshal's office",
-  "current_scene": "Day1187 14:26 Blackstone Keep Marshal's office. Azra reassured Garran the magical procedure is uncomplicated and safe and offered treatment today or consultation with Eleanor first. Garran expressed readiness for treatment today but wishes to inform and consult Eleanor first since the changes affect future children. No procedure undertaken. Await Azra.",
+  "current_scene": "Day1187 14:27, Blackstone Keep Marshal's Office. Azra offered Eleanor the option of Voss Warseer Physiology and a few years of rejuvenation as Garran's wife. Garran pleased, points out she retains House Ravenshield's independent legal standing, will let her decide; no consent or treatment from either. Await player.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -3016,6 +3016,11 @@
         "turn": 565,
         "day": 1187,
         "action": "Day1187 14:26 Blackstone Keep Marshal's office. Azra reassured Garran the magical procedure is uncomplicated and safe and offered treatment today or consultation with Eleanor first. Garran expressed readiness for treatment today but wishes to inform and consult Eleanor first since the changes affect future children. No procedure undertaken. Await Azra."
+      },
+      {
+        "turn": 566,
+        "day": 1187,
+        "action": "Day1187 14:27, Blackstone Keep Marshal's Office. Azra offered Eleanor the option of Voss Warseer Physiology and a few years of rejuvenation as Garran's wife. Garran pleased, points out she retains House Ravenshield's independent legal standing, will let her decide; no consent or treatment from either. Await player."
       }
     ],
     "plantation": {
@@ -3696,7 +3701,7 @@
       },
       "day1187_updates": {
         "roderic": "Azra said he was doing two special things before departing; no specific project disclosed.",
-        "garran": "Continued Western Legion mounted training during king's private research week; no knowledge of physiology or consent assumed. Later Azra privately teased him about Eleanor and future bloodline work. Garran knows only Azra may have another enhancement idea, laughed at the joke, reported no known pregnancy, and asked what it is. No consent or detailed disclosure. Azra explained completed Voss Warseer Physiology privately, source Sovereign Thunder Dragon Neural Tissue and Blood, neural/blood/physical improvements, lightning affinity, Warseer synchronisation, hereditary human architecture, and laboratory validation. Garran impressed, grateful for family's future, asks safety and procedure questions; no implantation and final consent pending. Azra reassured him of safety and offered timing choice. Garran wants treatment today but will speak to Eleanor first out of respect for their shared future; thanked Azra for offering choice. No consultation yet.",
+        "garran": "Continued Western Legion mounted training during king's private research week; no knowledge of physiology or consent assumed. Later Azra privately teased him about Eleanor and future bloodline work. Garran knows only Azra may have another enhancement idea, laughed at the joke, reported no known pregnancy, and asked what it is. No consent or detailed disclosure. Azra explained completed Voss Warseer Physiology privately, source Sovereign Thunder Dragon Neural Tissue and Blood, neural/blood/physical improvements, lightning affinity, Warseer synchronisation, hereditary human architecture, and laboratory validation. Garran impressed, grateful for family's future, asks safety and procedure questions; no implantation and final consent pending. Azra reassured him of safety and offered timing choice. Garran wants treatment today but will speak to Eleanor first out of respect for their shared future; thanked Azra for offering choice. No consultation yet. Azra offered Eleanor the physiology and optional modest rejuvenation as his wife; Garran appreciates gesture, wants Eleanor to decide freely and notes her independent house. Eleanor has not yet been informed.",
         "magnus": "Continues northern administrative consultations; no new message concerning promised enhancement."
       }
     },
@@ -6773,7 +6778,11 @@
         "disclosed_to": [
           "Garran Voss"
         ],
-        "consent_status": "Willing in principle; wishes to consult Eleanor before proceeding"
+        "consent_status": "Willing in principle; wishes to consult Eleanor before proceeding",
+        "potential_additional_recipient": {
+          "name": "Eleanor Ravenshield",
+          "status": "Offered prospect via Garran; Crown can extend to spouse by express authorisation; consent, compatibility check and implementation pending; independent House Ravenshield legal standing preserved"
+        }
       },
       "family_status_day1187": {
         "known_pregnancy": false,
@@ -11353,7 +11362,7 @@
       }
     },
     "day1187": {
-      "scene": "Day1187 14:26 Blackstone Keep Marshal's office. Azra reassured Garran the magical procedure is uncomplicated and safe and offered treatment today or consultation with Eleanor first. Garran expressed readiness for treatment today but wishes to inform and consult Eleanor first since the changes affect future children. No procedure undertaken. Await Azra.",
+      "scene": "Day1187 14:27, Blackstone Keep Marshal's Office. Azra offered Eleanor the option of Voss Warseer Physiology and a few years of rejuvenation as Garran's wife. Garran pleased, points out she retains House Ravenshield's independent legal standing, will let her decide; no consent or treatment from either. Await player.",
       "elapsed_days": 7,
       "research": {
         "record": "magic/hereditary/voss_warseer_physiology.json",
