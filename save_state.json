@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1202,
+    "day": 1203,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "09:40",
+    "time": "10:34",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1729540,
-    "date": "Day 1202 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1731034,
+    "date": "Day 1203 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 600,
-  "next_turn": 601,
+  "completed_turn": 608,
+  "next_turn": 609,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 608,
-  "last_verified_github_turn": 600,
-  "sync_status": "Consolidated autosave turn600; standalone records and financial/census reconciliation pending.",
+  "next_autosave_turn": 616,
+  "last_verified_github_turn": 608,
+  "sync_status": "Consolidated autosave turn608; standalone records and financial/census reconciliation pending.",
   "player_id": "azra_franks",
-  "location": "Northern Legion Headquarters — Training Courtyard",
-  "current_scene": "Ordered military show, declined personal spar, suggested Victoria may fight; Vanguard, Rangers and battlemages demonstrated capabilities. Victoria and veteran Vanguard volunteered for controlled blunted sword spar supervised by Garran; bout not yet begun.",
+  "location": "Western Royal Military Complex — Riding Grounds",
+  "current_scene": "Azra teased Victoria about faster horse then sprinted towards complex; Victoria chased and won, Azra second, Garran third. Remaining family followed comfortably. Victoria requested a horse; no gift or transfer authorised. Emperor's heredity question unanswered.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -3218,6 +3218,54 @@
         "day": 1202,
         "time": "09:40",
         "action": "Ordered military show, declined personal spar, suggested Victoria may fight; Vanguard, Rangers and battlemages demonstrated capabilities. Victoria and veteran Vanguard volunteered for controlled blunted sword spar supervised by Garran; bout not yet begun."
+      },
+      {
+        "turn": 601,
+        "day": 1202,
+        "time": "09:50",
+        "action": "Victoria lost all three controlled sparring rounds against veteran Northern Vanguard (43s shoulder,58s disarm,36s chest); no injuries."
+      },
+      {
+        "turn": 602,
+        "day": 1202,
+        "time": "12:20",
+        "action": "Azra teased Vanguard about drinking, proposed future personal forest training for a few days, toured headquarters and visited unnamed northern clan settlement."
+      },
+      {
+        "turn": 603,
+        "day": 1202,
+        "time": "14:35",
+        "action": "Clan communal lunch then travelled to Frostwoods and met Northern Guardian Magnus Frostward."
+      },
+      {
+        "turn": 604,
+        "day": 1202,
+        "time": "15:35",
+        "action": "Introduced imperial family to Magnus; ancestral grounds and hall tour; traditions remembrance, warrior oath, adulthood, sacred hunt, guardian vigil; hereditary project undisclosed."
+      },
+      {
+        "turn": 605,
+        "day": 1202,
+        "time": "16:50",
+        "action": "Observed ancestral warrior rites, strength, sword dance, hunter trial, vigil; farewell Magnus and Sigrun; teleported castle."
+      },
+      {
+        "turn": 606,
+        "day": 1203,
+        "time": "08:40",
+        "action": "Offered unrestricted research and engineered cavalry visit; dinner, sleep, breakfast, spatial travel with imperial family and Garran to Western Royal Military Complex. Revealed Ironstride and Windstrider; 624 horses, 550 recruits, current project progress unreconciled."
+      },
+      {
+        "turn": 607,
+        "day": 1203,
+        "time": "10:20",
+        "action": "Arranged mounts: Azra/Garran/Emperor Ironstride stallions; Empress/Aurelia/Anastasia Windstrider mares; Victoria Windstrider stallion. Rode western plains, paused overlook. Emperor asked hereditary traits, Victoria proposed race."
+      },
+      {
+        "turn": 608,
+        "day": 1203,
+        "time": "10:34",
+        "action": "Azra teased Victoria about faster horse then sprinted towards complex; Victoria chased and won, Azra second, Garran third. Remaining family followed comfortably. Victoria requested a horse; no gift or transfer authorised. Emperor's heredity question unanswered."
       }
     ],
     "plantation": {
@@ -12185,6 +12233,36 @@
           "day": 1202,
           "time": "09:40",
           "action": "Ordered military show, declined personal spar, suggested Victoria may fight; Vanguard, Rangers and battlemages demonstrated capabilities. Victoria and veteran Vanguard volunteered for controlled blunted sword spar supervised by Garran; bout not yet begun."
+        },
+        {
+          "turn": 601,
+          "day": 1202,
+          "time": "09:50",
+          "action": "Victoria lost all three controlled sparring rounds against veteran Northern Vanguard (43s shoulder,58s disarm,36s chest); no injuries."
+        },
+        {
+          "turn": 602,
+          "day": 1202,
+          "time": "12:20",
+          "action": "Azra teased Vanguard about drinking, proposed future personal forest training for a few days, toured headquarters and visited unnamed northern clan settlement."
+        },
+        {
+          "turn": 603,
+          "day": 1202,
+          "time": "14:35",
+          "action": "Clan communal lunch then travelled to Frostwoods and met Northern Guardian Magnus Frostward."
+        },
+        {
+          "turn": 604,
+          "day": 1202,
+          "time": "15:35",
+          "action": "Introduced imperial family to Magnus; ancestral grounds and hall tour; traditions remembrance, warrior oath, adulthood, sacred hunt, guardian vigil; hereditary project undisclosed."
+        },
+        {
+          "turn": 605,
+          "day": 1202,
+          "time": "16:50",
+          "action": "Observed ancestral warrior rites, strength, sword dance, hunter trial, vigil; farewell Magnus and Sigrun; teleported castle."
         }
       ],
       "northern_legion": {
@@ -12194,7 +12272,43 @@
         "battlemages": 40,
         "support": 60,
         "demonstration_complete": true,
-        "proposed_spar": "Victoria vs unnamed veteran Vanguard, controlled blunted weapons, no offensive magic, Garran supervising, not started"
+        "proposed_spar": "Victoria vs unnamed veteran Vanguard, controlled blunted weapons, no offensive magic, Garran supervising, not started",
+        "spar_result": "Victoria lost all three rounds, no injuries"
+      }
+    },
+    "day1203": {
+      "imperial_visit": [
+        {
+          "turn": 606,
+          "day": 1203,
+          "time": "08:40",
+          "action": "Offered unrestricted research and engineered cavalry visit; dinner, sleep, breakfast, spatial travel with imperial family and Garran to Western Royal Military Complex. Revealed Ironstride and Windstrider; 624 horses, 550 recruits, current project progress unreconciled."
+        },
+        {
+          "turn": 607,
+          "day": 1203,
+          "time": "10:20",
+          "action": "Arranged mounts: Azra/Garran/Emperor Ironstride stallions; Empress/Aurelia/Anastasia Windstrider mares; Victoria Windstrider stallion. Rode western plains, paused overlook. Emperor asked hereditary traits, Victoria proposed race."
+        },
+        {
+          "turn": 608,
+          "day": 1203,
+          "time": "10:34",
+          "action": "Azra teased Victoria about faster horse then sprinted towards complex; Victoria chased and won, Azra second, Garran third. Remaining family followed comfortably. Victoria requested a horse; no gift or transfer authorised. Emperor's heredity question unanswered."
+        }
+      ],
+      "western_cavalry": {
+        "inventory": 624,
+        "ironstride": 372,
+        "windstrider": 252,
+        "recruits": 550,
+        "race": [
+          "Victoria",
+          "Azra",
+          "Garran"
+        ],
+        "horse_request": "Victoria requested one; no transfer authorised",
+        "heredity_question": "Emperor asked; unanswered"
       }
     }
   }
