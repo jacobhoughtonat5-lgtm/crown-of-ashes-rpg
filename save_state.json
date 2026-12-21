@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1213,
+    "day": 1227,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "08:45",
+    "time": "11:50",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1745325,
-    "date": "Day 1213 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1765670,
+    "date": "Day 1227 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 640,
-  "next_turn": 641,
+  "completed_turn": 648,
+  "next_turn": 649,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 648,
-  "last_verified_github_turn": 640,
+  "next_autosave_turn": 656,
+  "last_verified_github_turn": 648,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Varkessian Imperial Palace — Private Council Chamber",
-  "current_scene": "Emperor briefs Azra on Valmere response; Sorell contests allegations; extradition not granted; awaiting player response.",
+  "location": "Imperial Palace — Private Drawing Room",
+  "current_scene": "Victoria asks Azra whether Valmere will accept terms or war is expected; lunch at12:30.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -148,7 +148,9 @@
     "house_voss_first_generation_inheritance_pending",
     "commercial_espionage_investigation_active",
     "valmere_crown_export_embargo",
-    "mercenary_contingency_preparation"
+    "mercenary_contingency_preparation",
+    "royal_military_expansion",
+    "valmere_settlement_counteroffer"
   ],
   "records": {
     "rules": "game_rules.json",
@@ -3458,6 +3460,54 @@
         "day": 1213,
         "time": "08:45",
         "action": "Authorises confidential contingency up to30000 total, 27550 potential mercenaries, estimated8.6M initial1.9M monthly45–60d, no binding contracts or mobilisation. Personally assists Western training six days, operational Day1211 all550 pass, essential infrastructure and combat equipment complete, minor works remain, 624 horses unchanged, readiness94 discipline97 morale100 loyalty100. Standing2450. Visits Emperor Day1213; Valmere denies prior knowledge, opens investigation, six shareholders suspend Sorell authority, relevant accounts frozen, requests evidence and Panacea negotiations; Sorell refuses voluntary surrender and contests allegations; extradition pending domestic proceedings."
+      },
+      {
+        "turn": 641,
+        "day": 1213,
+        "time": "08:52",
+        "action": "Requests Emperor defer contact, return Day1227; embargo maintained."
+      },
+      {
+        "turn": 642,
+        "day": 1213,
+        "time": "09:30",
+        "action": "Authorises permanent expansion guard+20 cavalry+260 infantry+1000 archers+250 scouts+200; target4180 national, preliminary budget1.4M."
+      },
+      {
+        "turn": 643,
+        "day": 1226,
+        "time": "18:15",
+        "action": "Authorises Nivalsteel guard and heavy cavalry, Ironstride cavalry and Windstrider scouts. Trains recruits13 days; accepted1690, vacancies40. Horse candidates550 of840 planned including140 reserves; transformations pending. Revised estimate2.4M. Mercenary availability18400 provisional,9150 negotiating, zero contracted. Day1217 Panacea shipment15000 withheld, remaining gross12672800."
+      },
+      {
+        "turn": 644,
+        "day": 1227,
+        "time": "08:45",
+        "action": "Visits Emperor; Valmere offers5M compensation, apology and potential extradition, Sorell detained, two executives investigated, reserves estimated12–18 days, no mobilisation detected."
+      },
+      {
+        "turn": 645,
+        "day": 1227,
+        "time": "08:51",
+        "action": "Rejects adequacy of offer; intelligence Crown revenue94–118M, expenditure82–103M, reserves38–52M estimated."
+      },
+      {
+        "turn": 646,
+        "day": 1227,
+        "time": "09:05",
+        "action": "Authorises nonnegotiable counteroffer: Sorell extradition,20% consortium valuation gold plus entire18% Sorell share liquidation proceeds,10M Crown gold, personal royal apology at Blackstone Keep with gold and Sorell, guards permitted; embargo lifted and price280 unchanged only on fulfilment. Provisional51.8–63.2M based on asset estimates not verified equity. Imperial dispatch authorised."
+      },
+      {
+        "turn": 647,
+        "day": 1227,
+        "time": "09:28",
+        "action": "Offers lunch for whole imperial court, estimated320 guests8400G, scheduled12:30; joins imperial family drawing room."
+      },
+      {
+        "turn": 648,
+        "day": 1227,
+        "time": "11:50",
+        "action": "Catches up with imperial family, discloses Valmere espionage, arrests, embargo and compensation demands; Aurelia concerned civilians, Anastasia notes liquidity, Victoria asks whether expects war. No detailed confidential military plans disclosed."
       }
     ],
     "plantation": {
@@ -12821,6 +12871,124 @@
         "response": "Denies prior knowledge, investigation opened, Sorell suspended, accounts frozen, extradition not granted",
         "war_declared": false
       }
+    },
+    "day1227": {
+      "turns": [
+        {
+          "turn": 641,
+          "day": 1213,
+          "time": "08:52",
+          "action": "Requests Emperor defer contact, return Day1227; embargo maintained."
+        },
+        {
+          "turn": 642,
+          "day": 1213,
+          "time": "09:30",
+          "action": "Authorises permanent expansion guard+20 cavalry+260 infantry+1000 archers+250 scouts+200; target4180 national, preliminary budget1.4M."
+        },
+        {
+          "turn": 643,
+          "day": 1226,
+          "time": "18:15",
+          "action": "Authorises Nivalsteel guard and heavy cavalry, Ironstride cavalry and Windstrider scouts. Trains recruits13 days; accepted1690, vacancies40. Horse candidates550 of840 planned including140 reserves; transformations pending. Revised estimate2.4M. Mercenary availability18400 provisional,9150 negotiating, zero contracted. Day1217 Panacea shipment15000 withheld, remaining gross12672800."
+        },
+        {
+          "turn": 644,
+          "day": 1227,
+          "time": "08:45",
+          "action": "Visits Emperor; Valmere offers5M compensation, apology and potential extradition, Sorell detained, two executives investigated, reserves estimated12–18 days, no mobilisation detected."
+        },
+        {
+          "turn": 645,
+          "day": 1227,
+          "time": "08:51",
+          "action": "Rejects adequacy of offer; intelligence Crown revenue94–118M, expenditure82–103M, reserves38–52M estimated."
+        },
+        {
+          "turn": 646,
+          "day": 1227,
+          "time": "09:05",
+          "action": "Authorises nonnegotiable counteroffer: Sorell extradition,20% consortium valuation gold plus entire18% Sorell share liquidation proceeds,10M Crown gold, personal royal apology at Blackstone Keep with gold and Sorell, guards permitted; embargo lifted and price280 unchanged only on fulfilment. Provisional51.8–63.2M based on asset estimates not verified equity. Imperial dispatch authorised."
+        },
+        {
+          "turn": 647,
+          "day": 1227,
+          "time": "09:28",
+          "action": "Offers lunch for whole imperial court, estimated320 guests8400G, scheduled12:30; joins imperial family drawing room."
+        },
+        {
+          "turn": 648,
+          "day": 1227,
+          "time": "11:50",
+          "action": "Catches up with imperial family, discloses Valmere espionage, arrests, embargo and compensation demands; Aurelia concerned civilians, Anastasia notes liquidity, Victoria asks whether expects war. No detailed confidential military plans disclosed."
+        }
+      ],
+      "royal_expansion": {
+        "target": 4180,
+        "operational": 2450,
+        "recruits": 1690,
+        "vacancies": 40,
+        "budget_estimate": 2400000,
+        "formations": {
+          "guard": 100,
+          "infantry": 1750,
+          "archers": 550,
+          "scouts": 400,
+          "heavy_cavalry": 300,
+          "engineers": 30
+        },
+        "nivalsteel": [
+          "Royal Guard",
+          "Royal Heavy Cavalry"
+        ],
+        "horse_plan": {
+          "ironstride": 360,
+          "windstrider": 480,
+          "acquired_ironstride_candidates": 240,
+          "acquired_windstrider_candidates": 310,
+          "transformed": 0
+        },
+        "training_percent": {
+          "guard": 18,
+          "infantry": 21,
+          "archers": 23,
+          "cavalry": 14,
+          "scouts": 16
+        }
+      },
+      "mercenary_contingency": {
+        "provisional": 18400,
+        "negotiating": 9150,
+        "contracted": 0,
+        "mobilised": 0
+      },
+      "valmere": {
+        "embargo": true,
+        "shipment_withheld_day": 1217,
+        "vials": 15000,
+        "remaining_gross": 12672800,
+        "sorell": "detained in Valmere",
+        "counteroffer": {
+          "consortium_value_fraction": 0.2,
+          "sorell_share_liquidation": 0.18,
+          "crown_gold": 10000000,
+          "estimated_min": 51800000,
+          "estimated_max": 63200000,
+          "extradition": true,
+          "personal_apology": true,
+          "venue": "Blackstone Keep",
+          "guards_permitted": true,
+          "panacea_price": 280,
+          "accepted": false
+        }
+      },
+      "luncheon": {
+        "scheduled": "12:30",
+        "guests_estimated": 320,
+        "cost_estimated": 8400,
+        "final_cost_pending": true
+      },
+      "imperial_family_knowledge": "Espionage, arrests, embargo, compensation demands; no detailed contingency plans disclosed."
     }
   }
 }
