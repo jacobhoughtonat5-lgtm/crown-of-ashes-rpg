@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "14:55",
+    "time": "17:40",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1708255,
+    "elapsed_minutes": 1708420,
     "date": "Day 1187 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 567,
-  "next_turn": 568,
+  "completed_turn": 568,
+  "next_turn": 569,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 568,
-  "last_verified_github_turn": 567,
-  "sync_status": "Continuity checkpoint through turn567; scheduled autosave568 next. Older separate records pending reconciliation.",
+  "next_autosave_turn": 576,
+  "last_verified_github_turn": 568,
+  "sync_status": "Scheduled autosave checkpoint turn568; next scheduled autosave576. Prior separate ledger/calendar/census records remain unreconciled.",
   "player_id": "azra_franks",
-  "location": "Royal Military Academy — Commandant's office",
-  "current_scene": "Day1187 14:55 Royal Military Academy, Commandant's office. Azra jokingly affirmed Voss lineage, accompanied Garran to Eleanor, explained physiology and source, model validation, hereditary lightning and Warseer synergy, offered optional modest rejuvenation and same physiology. Eleanor interested and voluntarily accepts in principle both provided individual compatibility check, natural appearance and independent house preserved; asks whether to aim at biological age 26 or 27 and whether procedure affects fertility; Garran confirms willing today after consultation. No treatment performed yet.",
+  "location": "Blackstone Keep — Royal Research Laboratory",
+  "current_scene": "Day1187 17:40, Blackstone Keep private royal research laboratory. Azra reassured couple he can teach their future children lightning magic; escorted both to lab. Eleanor accepted biological age25 after voluntary confirmation and successful compatibility assessment; Azra used established Sovereign Eternal Youth Architecture age regression exclusively, preserving natural appearance, memories, soul continuity, fertility and existing abilities. Stable post-procedure checks. Neither recipient yet received Voss Warseer Physiology; ready for next procedure. Await player.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -3026,6 +3026,11 @@
         "turn": 567,
         "day": 1187,
         "action": "Day1187 14:55 Royal Military Academy, Commandant's office. Azra jokingly affirmed Voss lineage, accompanied Garran to Eleanor, explained physiology and source, model validation, hereditary lightning and Warseer synergy, offered optional modest rejuvenation and same physiology. Eleanor interested and voluntarily accepts in principle both provided individual compatibility check, natural appearance and independent house preserved; asks whether to aim at biological age 26 or 27 and whether procedure affects fertility; Garran confirms willing today after consultation. No treatment performed yet."
+      },
+      {
+        "turn": 568,
+        "day": 1187,
+        "action": "Day1187 17:40, Blackstone Keep private royal research laboratory. Azra reassured couple he can teach their future children lightning magic; escorted both to lab. Eleanor accepted biological age25 after voluntary confirmation and successful compatibility assessment; Azra used established Sovereign Eternal Youth Architecture age regression exclusively, preserving natural appearance, memories, soul continuity, fertility and existing abilities. Stable post-procedure checks. Neither recipient yet received Voss Warseer Physiology; ready for next procedure. Await player."
       }
     ],
     "plantation": {
@@ -3706,9 +3711,9 @@
       },
       "day1187_updates": {
         "roderic": "Azra said he was doing two special things before departing; no specific project disclosed.",
-        "garran": "Continued Western Legion mounted training during king's private research week; no knowledge of physiology or consent assumed. Later Azra privately teased him about Eleanor and future bloodline work. Garran knows only Azra may have another enhancement idea, laughed at the joke, reported no known pregnancy, and asked what it is. No consent or detailed disclosure. Azra explained completed Voss Warseer Physiology privately, source Sovereign Thunder Dragon Neural Tissue and Blood, neural/blood/physical improvements, lightning affinity, Warseer synchronisation, hereditary human architecture, and laboratory validation. Garran impressed, grateful for family's future, asks safety and procedure questions; no implantation and final consent pending. Azra reassured him of safety and offered timing choice. Garran wants treatment today but will speak to Eleanor first out of respect for their shared future; thanked Azra for offering choice. No consultation yet. Azra offered Eleanor the physiology and optional modest rejuvenation as his wife; Garran appreciates gesture, wants Eleanor to decide freely and notes her independent house. Eleanor has not yet been informed. Accompanied Azra to Eleanor; jointly discussed offer, Garran confirmed willing to proceed after consultation, joked about powerful children.",
+        "garran": "Continued Western Legion mounted training during king's private research week; no knowledge of physiology or consent assumed. Later Azra privately teased him about Eleanor and future bloodline work. Garran knows only Azra may have another enhancement idea, laughed at the joke, reported no known pregnancy, and asked what it is. No consent or detailed disclosure. Azra explained completed Voss Warseer Physiology privately, source Sovereign Thunder Dragon Neural Tissue and Blood, neural/blood/physical improvements, lightning affinity, Warseer synchronisation, hereditary human architecture, and laboratory validation. Garran impressed, grateful for family's future, asks safety and procedure questions; no implantation and final consent pending. Azra reassured him of safety and offered timing choice. Garran wants treatment today but will speak to Eleanor first out of respect for their shared future; thanked Azra for offering choice. No consultation yet. Azra offered Eleanor the physiology and optional modest rejuvenation as his wife; Garran appreciates gesture, wants Eleanor to decide freely and notes her independent house. Eleanor has not yet been informed. Accompanied Azra to Eleanor; jointly discussed offer, Garran confirmed willing to proceed after consultation, joked about powerful children. Accompanied Eleanor to lab, witnessed her voluntary successful age regression to25 and stable condition; delighted, thanked Azra. Both await physiology.",
         "magnus": "Continues northern administrative consultations; no new message concerning promised enhancement.",
-        "eleanor": "Azra and Garran privately explained Voss Warseer Physiology including source, enhancement, permanent innate lightning, hereditary implications and complementary Warseer Eyes, model validation and optional rejuvenation. Eleanor appreciates inclusion, willing in principle to receive both after compatibility check; asks about age26–27, preserved fertility and natural appearance. Independent House Ravenshield status unchanged; no implantation or rejuvenation yet."
+        "eleanor": "Azra and Garran privately explained Voss Warseer Physiology including source, enhancement, permanent innate lightning, hereditary implications and complementary Warseer Eyes, model validation and optional rejuvenation. Eleanor appreciates inclusion, willing in principle to receive both after compatibility check; asks about age26–27, preserved fertility and natural appearance. Independent House Ravenshield status unchanged; no implantation or rejuvenation yet. Azra said he mastered lightning magic early and their future children are in good hands. Followed both to private laboratory, agreed to target age25 after clarification; successful rejuvenation, feels refreshed and grateful. No Warseer Physiology received yet."
       }
     },
     "brackenford": {
@@ -6788,7 +6793,7 @@
         "consent_status": "Garran voluntarily agrees to implementation after consultation; Eleanor willing in principle pending her personal compatibility checks and answers",
         "potential_additional_recipient": {
           "name": "Eleanor Ravenshield",
-          "status": "Informed; willingly interested in both physiology and optional rejuvenation; pending compatibility check, details and implementation"
+          "status": "Eleanor consented to rejuvenation to25, successfully completed; physiology compatible and voluntary agreement, implantation pending"
         }
       },
       "family_status_day1187": {
@@ -7439,10 +7444,28 @@
       },
       "pending_enhancement": {
         "record": "magic/hereditary/voss_warseer_physiology.json",
-        "physiology": "Interested, pending compatibility",
-        "rejuvenation": "Interested, age26–27 discussed, no procedure",
+        "physiology": "Not implanted; compatibility screening successful and voluntary interest confirmed",
+        "rejuvenation": "Completed to biological age25",
         "warseer_eyes": "Not offered; separate",
-        "individual_consent": "Pending final details"
+        "individual_consent": "Rejuvenation completed with consent; physiology voluntary agreement, separate procedure pending"
+      },
+      "biological_age": 25,
+      "chronological_age_recorded": 31,
+      "rejuvenation": {
+        "day": 1187,
+        "method": "Sovereign Eternal Youth Architecture — Biological Age Regression and Cellular Rejuvenation",
+        "target_biological_age": 25,
+        "previous_recorded_age": 31,
+        "consent": true,
+        "success": true,
+        "identity_preserved": true,
+        "fertility_preserved": true,
+        "existing_ability_preserved": true,
+        "additional_lifespan_extension_years": null,
+        "hereditary": false,
+        "condition": "Stable; conscious, healthy",
+        "cost_gold": null,
+        "cost_note": "Lab operating costs not yet reconciled; no rare specimen consumed."
       }
     },
     "civic_magic_research": {
@@ -11376,7 +11399,7 @@
       }
     },
     "day1187": {
-      "scene": "Day1187 14:55 Royal Military Academy, Commandant's office. Azra jokingly affirmed Voss lineage, accompanied Garran to Eleanor, explained physiology and source, model validation, hereditary lightning and Warseer synergy, offered optional modest rejuvenation and same physiology. Eleanor interested and voluntarily accepts in principle both provided individual compatibility check, natural appearance and independent house preserved; asks whether to aim at biological age 26 or 27 and whether procedure affects fertility; Garran confirms willing today after consultation. No treatment performed yet.",
+      "scene": "Day1187 17:40, Blackstone Keep private royal research laboratory. Azra reassured couple he can teach their future children lightning magic; escorted both to lab. Eleanor accepted biological age25 after voluntary confirmation and successful compatibility assessment; Azra used established Sovereign Eternal Youth Architecture age regression exclusively, preserving natural appearance, memories, soul continuity, fertility and existing abilities. Stable post-procedure checks. Neither recipient yet received Voss Warseer Physiology; ready for next procedure. Await player.",
       "elapsed_days": 7,
       "research": {
         "record": "magic/hereditary/voss_warseer_physiology.json",
@@ -11573,6 +11596,22 @@
       "auction": {
         "day": 1183,
         "status": "Occurred during research week; Azra did not attend or bid; outcomes not known"
+      },
+      "eleanor_rejuvenation": {
+        "day": 1187,
+        "method": "Sovereign Eternal Youth Architecture — Biological Age Regression and Cellular Rejuvenation",
+        "target_biological_age": 25,
+        "previous_recorded_age": 31,
+        "consent": true,
+        "success": true,
+        "identity_preserved": true,
+        "fertility_preserved": true,
+        "existing_ability_preserved": true,
+        "additional_lifespan_extension_years": null,
+        "hereditary": false,
+        "condition": "Stable; conscious, healthy",
+        "cost_gold": null,
+        "cost_note": "Lab operating costs not yet reconciled; no rare specimen consumed."
       }
     }
   }
