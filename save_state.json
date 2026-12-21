@@ -4,26 +4,26 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 954,
+    "day": 958,
     "year": 849,
     "month": "Goldleaf",
     "month_name": "Goldleaf",
-    "day_of_month": 24,
+    "day_of_month": 28,
     "season": "Summer",
-    "time": "12:15",
+    "time": "15:10",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1372575,
-    "date": "24 Goldleaf 849 CC"
+    "elapsed_minutes": 1378510,
+    "date": "28 Goldleaf 849 CC"
   },
-  "completed_turn": 432,
-  "next_turn": 433,
+  "completed_turn": 440,
+  "next_turn": 441,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 440,
-  "last_verified_github_turn": 432,
+  "next_autosave_turn": 448,
+  "last_verified_github_turn": 440,
   "sync_status": "Consolidated checkpoint updated; supporting files and manifest reconciliation pending",
   "player_id": "azra_franks",
-  "location": "Imperial Grand Arcane Academy — Gardens",
-  "current_scene": "Day95412:15 academy gardens with Victoria, awaiting response to lunch invitation",
+  "location": "Varkenthall — Golden Magnolia",
+  "current_scene": "Day95815:10 Golden Magnolia terrace with Aurelia, garden invitation pending",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 46218,
@@ -42,7 +42,7 @@
     "international_influence": 42,
     "committed_gold": null,
     "uncommitted_gold": null,
-    "day": 954,
+    "day": 958,
     "debt_gold": 0,
     "military": 1500,
     "monthly_revenue": 52180,
@@ -2317,6 +2317,46 @@
         "turn": 432,
         "day": 954,
         "action": "Invited Aldric to visit after commercial district completion, recalled wedding visit; found Victoria training, spent morning together and helped refine swordsmanship; lunch invitation pending."
+      },
+      {
+        "turn": 433,
+        "day": 954,
+        "action": "Day95412:15–20:45 spent day with Victoria, lunch, markets, desserts, Silverwater Gardens, dinner; told her plans to spend tomorrow with Anastasia. Victoria reports Emperor busy trade and Panacea, Empress charitable hospital visits and wants proper meeting, Aurelia diplomatic work and asks about Edric, Anastasia research and asks about him. Returned Suite307; identity protected."
+      },
+      {
+        "turn": 434,
+        "day": 955,
+        "action": "Day95508:00–21:20 spent whole day Anastasia, discussed her independent Dynamic Spatial–Gravitational Field Architecture improvements, lunch, conservatory, handholding and head on shoulder, dinner and promenade, cheek kiss farewell; Elarith excursion reiterated, no date or formal courtship."
+      },
+      {
+        "turn": 435,
+        "day": 956,
+        "action": "Told Anastasia may stay week attending classes. Day956 attended Aldric temporal displacement/stability and soul anchoring, Mirelle hereditary expression, Evermere adaptive restoration Panacea lecture (confidentiality maintained). Lunch Celestine, no disclosure. Anastasia dinner invitation16:40."
+      },
+      {
+        "turn": 436,
+        "day": 956,
+        "action": "Day956 teased Anastasia about waiting, accepted dinner, riverside walk and affectionate conversation; she proposes selective temporal acceleration of gravitational array internal adjustments, theoretical only. Returned Suite30721:00."
+      },
+      {
+        "turn": 437,
+        "day": 957,
+        "action": "Day957 attended temporal selective acceleration, biological hereditary physiology, ancient adaptive runecraft, soul hereditary characteristics. No proficiency changes. Victoria and Anastasia waiting16:35, propose shared evening."
+      },
+      {
+        "turn": 438,
+        "day": 957,
+        "action": "Day957 treated both princesses to premium six-course dinner at Celestial Rose, private balcony, riverside walk, paid120G personal funds, returned Suite30721:35. Both friendship/trust/respect100; Victoria affection deep, Anastasia romantic interest very strong. No formal courtship."
+      },
+      {
+        "turn": 439,
+        "day": 958,
+        "action": "Day958 attended temporal independent field regulation, hereditary mana networks, self-sustaining composite enchantments. Unexpected Aurelia encounter gardens13:25; she invites afternoon and private dinner, guards discreet. No proficiency changes."
+      },
+      {
+        "turn": 440,
+        "day": 958,
+        "action": "Day958 jokingly asked whether guards would chase if he ran, courtly bow and hand kiss, invited Aurelia to lunch. Golden Magnolia private terrace13:50; she mentions Dravenhold Panacea and favourable reports, identity unknown. At15:10 lunch concluded, garden invitation pending. Friendship86 trust70 respect98 romantic interest strong increasing."
       }
     ],
     "plantation": {
@@ -2686,6 +2726,46 @@
           "lunch_invitation_pending": true
         },
         "marcelle": "Joked with Marcelle about swimming in gold and imperial payments; dinner and sleep; Day95406:00."
+      },
+      "day958_updates": {
+        "victoria": {
+          "friendship": 100,
+          "trust": 100,
+          "respect": 100,
+          "affection": "Deep",
+          "identity_known": false,
+          "memories": [
+            "Day95412:15–20:45 spent day with Victoria, lunch, markets, desserts, Silverwater Gardens, dinner; told her plans to spend tomorrow with Anastasia. Victoria reports Emperor busy trade and Panacea, Empress charitable hospital visits and wants proper meeting, Aurelia diplomatic work and asks about Edric, Anastasia research and asks about him. Returned Suite307; identity protected.",
+            "Day957 treated both princesses to premium six-course dinner at Celestial Rose, private balcony, riverside walk, paid120G personal funds, returned Suite30721:35. Both friendship/trust/respect100; Victoria affection deep, Anastasia romantic interest very strong. No formal courtship."
+          ]
+        },
+        "anastasia": {
+          "friendship": 100,
+          "trust": 100,
+          "respect": 100,
+          "affection": "Deep",
+          "romantic_interest": "Very strong",
+          "identity_known": false,
+          "memories": [
+            "Day95508:00–21:20 spent whole day Anastasia, discussed her independent Dynamic Spatial–Gravitational Field Architecture improvements, lunch, conservatory, handholding and head on shoulder, dinner and promenade, cheek kiss farewell; Elarith excursion reiterated, no date or formal courtship.",
+            "Told Anastasia may stay week attending classes. Day956 attended Aldric temporal displacement/stability and soul anchoring, Mirelle hereditary expression, Evermere adaptive restoration Panacea lecture (confidentiality maintained). Lunch Celestine, no disclosure. Anastasia dinner invitation16:40.",
+            "Day956 teased Anastasia about waiting, accepted dinner, riverside walk and affectionate conversation; she proposes selective temporal acceleration of gravitational array internal adjustments, theoretical only. Returned Suite30721:00.",
+            "Day957 treated both princesses to premium six-course dinner at Celestial Rose, private balcony, riverside walk, paid120G personal funds, returned Suite30721:35. Both friendship/trust/respect100; Victoria affection deep, Anastasia romantic interest very strong. No formal courtship."
+          ],
+          "elarith": "Mutually desired, no date"
+        },
+        "aurelia": {
+          "friendship": 86,
+          "trust": 70,
+          "respect": 98,
+          "romantic_interest": "Strong increasing",
+          "identity_known": false,
+          "memories": [
+            "Day958 attended temporal independent field regulation, hereditary mana networks, self-sustaining composite enchantments. Unexpected Aurelia encounter gardens13:25; she invites afternoon and private dinner, guards discreet. No proficiency changes.",
+            "Day958 jokingly asked whether guards would chase if he ran, courtly bow and hand kiss, invited Aurelia to lunch. Golden Magnolia private terrace13:50; she mentions Dravenhold Panacea and favourable reports, identity unknown. At15:10 lunch concluded, garden invitation pending. Friendship86 trust70 respect98 romantic interest strong increasing."
+          ],
+          "garden_invitation_pending": true
+        }
       }
     },
     "brackenford": {
@@ -8462,6 +8542,64 @@
         "lunch_invitation_pending": true
       },
       "scene": "Day95412:15 academy gardens with Victoria, awaiting response to lunch invitation"
+    },
+    "day958": {
+      "social": {
+        "victoria": {
+          "friendship": 100,
+          "trust": 100,
+          "respect": 100,
+          "affection": "Deep",
+          "identity_known": false,
+          "memories": [
+            "Day95412:15–20:45 spent day with Victoria, lunch, markets, desserts, Silverwater Gardens, dinner; told her plans to spend tomorrow with Anastasia. Victoria reports Emperor busy trade and Panacea, Empress charitable hospital visits and wants proper meeting, Aurelia diplomatic work and asks about Edric, Anastasia research and asks about him. Returned Suite307; identity protected.",
+            "Day957 treated both princesses to premium six-course dinner at Celestial Rose, private balcony, riverside walk, paid120G personal funds, returned Suite30721:35. Both friendship/trust/respect100; Victoria affection deep, Anastasia romantic interest very strong. No formal courtship."
+          ]
+        },
+        "anastasia": {
+          "friendship": 100,
+          "trust": 100,
+          "respect": 100,
+          "affection": "Deep",
+          "romantic_interest": "Very strong",
+          "identity_known": false,
+          "memories": [
+            "Day95508:00–21:20 spent whole day Anastasia, discussed her independent Dynamic Spatial–Gravitational Field Architecture improvements, lunch, conservatory, handholding and head on shoulder, dinner and promenade, cheek kiss farewell; Elarith excursion reiterated, no date or formal courtship.",
+            "Told Anastasia may stay week attending classes. Day956 attended Aldric temporal displacement/stability and soul anchoring, Mirelle hereditary expression, Evermere adaptive restoration Panacea lecture (confidentiality maintained). Lunch Celestine, no disclosure. Anastasia dinner invitation16:40.",
+            "Day956 teased Anastasia about waiting, accepted dinner, riverside walk and affectionate conversation; she proposes selective temporal acceleration of gravitational array internal adjustments, theoretical only. Returned Suite30721:00.",
+            "Day957 treated both princesses to premium six-course dinner at Celestial Rose, private balcony, riverside walk, paid120G personal funds, returned Suite30721:35. Both friendship/trust/respect100; Victoria affection deep, Anastasia romantic interest very strong. No formal courtship."
+          ],
+          "elarith": "Mutually desired, no date"
+        },
+        "aurelia": {
+          "friendship": 86,
+          "trust": 70,
+          "respect": 98,
+          "romantic_interest": "Strong increasing",
+          "identity_known": false,
+          "memories": [
+            "Day958 attended temporal independent field regulation, hereditary mana networks, self-sustaining composite enchantments. Unexpected Aurelia encounter gardens13:25; she invites afternoon and private dinner, guards discreet. No proficiency changes.",
+            "Day958 jokingly asked whether guards would chase if he ran, courtly bow and hand kiss, invited Aurelia to lunch. Golden Magnolia private terrace13:50; she mentions Dravenhold Panacea and favourable reports, identity unknown. At15:10 lunch concluded, garden invitation pending. Friendship86 trust70 respect98 romantic interest strong increasing."
+          ],
+          "garden_invitation_pending": true
+        }
+      },
+      "academic": {
+        "lectures": [
+          "Told Anastasia may stay week attending classes. Day956 attended Aldric temporal displacement/stability and soul anchoring, Mirelle hereditary expression, Evermere adaptive restoration Panacea lecture (confidentiality maintained). Lunch Celestine, no disclosure. Anastasia dinner invitation16:40.",
+          "Day957 attended temporal selective acceleration, biological hereditary physiology, ancient adaptive runecraft, soul hereditary characteristics. No proficiency changes. Victoria and Anastasia waiting16:35, propose shared evening.",
+          "Day958 attended temporal independent field regulation, hereditary mana networks, self-sustaining composite enchantments. Unexpected Aurelia encounter gardens13:25; she invites afternoon and private dinner, guards discreet. No proficiency changes."
+        ],
+        "proficiency_changes": false,
+        "temporal_gravity_concept": "Selective acceleration of internal gravitational array adjustment, theoretical only"
+      },
+      "personal_finance": {
+        "last_known_funds": 79040,
+        "confirmed_dinner_cost": 120,
+        "remaining_before_unreconciled_incidentals": 78920,
+        "other_meal_costs_pending": true
+      },
+      "scene": "Day95815:10 Golden Magnolia terrace with Aurelia, garden invitation pending"
     }
   }
 }
