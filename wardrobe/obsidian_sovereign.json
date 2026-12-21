@@ -71,11 +71,16 @@
   "commission": {
     "day": 1106,
     "turn": 499,
-    "status": "commissioned",
+    "status": "completed and final fitting verified; equipped at Imperial Winter Ball",
     "target_completion_day": 1108,
     "final_fitting_day": 1109,
     "ball_day": 1110,
     "estimated_cost_gold": 1800,
-    "quantity": 1
+    "quantity": 1,
+    "completed_day": 1108,
+    "final_fitting_completed_day": 1109,
+    "actual_cost_gold": 1800,
+    "equipped_day": 1110,
+    "condition": "pristine"
   }
 }
