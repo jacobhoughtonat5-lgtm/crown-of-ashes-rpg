@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1179,
+    "day": 1180,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "11:25",
+    "time": "10:40",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1696525,
-    "date": "Day 1179 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1697920,
+    "date": "Day 1180 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 550,
-  "next_turn": 551,
+  "completed_turn": 552,
+  "next_turn": 553,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 552,
-  "last_verified_github_turn": 550,
-  "sync_status": "Permanent appointment and dynastic oath saved through turn550; regular autosave due552. Separate historical records remain pending reconciliation.",
+  "next_autosave_turn": 560,
+  "last_verified_github_turn": 552,
+  "sync_status": "Regular autosave through turn552; related historical files and ledger/census/calendar remain pending reconciliation.",
   "player_id": "azra_franks",
-  "location": "Frosthaven — Community Hall",
-  "current_scene": "Day1179 11:25 Frosthaven Community Hall. Magnus accepted appointment as Northern Guardian and swore enduring House Frostward loyalty to House Franks, lawful successors, Kingdom of Dravenhold and Northern Territory; clan leaders publicly welcomed appointment. Heraldry, estate, capital, hereditary office succession and magical bloodline not established. Await Azra.",
+  "location": "Frosthaven — Magnus Frostward's Residence",
+  "current_scene": "Day1180 10:40 Magnus Frostward residence, Frosthaven. Azra slept after feast and visited Magnus, requested age/family/hereditary bloodline; Magnus65, wife Sigrun63, son Alaric39, daughter Freydis36, five grandchildren. Good age-adjusted health, muscular decline/stiffness, mentally sharp, no known bloodline or engineered upgrades; latent genetics not tested. Magnus asks what Azra has in mind. Await player.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -43,7 +43,7 @@
     "international_influence": 42,
     "committed_gold": 3785000,
     "uncommitted_gold": 79466440,
-    "day": 1179,
+    "day": 1180,
     "debt_gold": 0,
     "military": 1900,
     "monthly_revenue": 52180,
@@ -2938,6 +2938,16 @@
         "turn": 550,
         "day": 1179,
         "action": "11:15–11:25 publicly offered Magnus Frostward appointment as Northern Guardian conditional upon acceptance and his house swearing complete loyalty to House Franks, Dravenhold and north. Magnus accepted, knelt and publicly swore enduring allegiance for House Frostward to Azra, House Franks/rightful successors and kingdom, protect people, ancestral traditions, Crown law and govern impartially. Hrogar led cheers, Torvald/Ingrid/Ragnhild supported. House Frostward recognised, Magnus first Guardian, day1179. No magical bloodline, estate, heraldry, motto, capital or automatic hereditary office succession specified. Existing Crown military chain unchanged."
+      },
+      {
+        "turn": 551,
+        "day": 1180,
+        "action": "Day1179 11:25–Day1180 02:15 joked 'you old bastards' and called feast, celebrated at Frosthaven communal feast from14:00 with clan leaders, families, music, food, mead, friendly competitions. Magnus celebrated alongside peers, clan unity and approval strengthened, no major disturbances or injuries. Hrogar/Torvald teased each other. Feast expenditure pending."
+      },
+      {
+        "turn": 552,
+        "day": 1180,
+        "action": "Retired Frosthaven accommodation 02:30, slept until late morning, visited Magnus residence10:40 and examined observable physical condition, asked age/family/hereditary bloodline. Magnus confirmed65 (64 recorded Day662), wife Sigrun63, son Alaric39 involved settlement administration, daughter Freydis36 interested in healing and family welfare, five grandchildren unspecified ages/names. Broad sturdy, good health for age, age-related muscular decline and joint stiffness, sharp mind, no existing known engineered enhancements or recognised hereditary magic. Latent genetics not tested; no intervention authorised. Magnus asked what Azra has in mind."
       }
     ],
     "plantation": {
@@ -3608,6 +3618,10 @@
       "day1179_updates": {
         "northern_assembly": "Heard Azra formally designate combined lands Northern Territory, requested nominees for Guardian; no selection yet. Magnus endorsed unity and impartiality; Ragnhild insists ancestral protections; Hrogar supports Magnus and willing if needed but notes younger candidates; Helga endorses Torvald industrial/military insight; Magnus endorses Ingrid welfare; Astrid endorses Eirik knowledge; Ingrid endorses Ragnhild stewardship; Torvald states Crown authority and responsibility to people. Witnessed Magnus acceptance and oath; Hrogar led cheers, Torvald/Ingrid/Ragnhild voiced support. No appointments for other leaders.",
         "magnus": "Deeply moved by Azra's public appointment; accepted, knelt, swore complete dynastic oath for House Frostward and remembers original agricultural restoration, protection of traditions, support of children. Committed to impartial governance and Crown loyalty."
+      },
+      "day1180_updates": {
+        "magnus": "Remembered Azra's celebration and warm manner, shared age and family with him during breakfast visit, proud of descendants' better childhood thanks to Crown; asked what Azra intends. No consent to enhancement or genetic test given.",
+        "northern_clans": "Shared massive celebration of unified territory and Magnus appointment until early morning; stronger rapport with Crown and Guardian."
       }
     },
     "brackenford": {
@@ -10779,7 +10793,81 @@
         "Ingrid Wintermere",
         "Ragnhild Frostbane"
       ],
-      "other_clan_leaders_supportive": true
+      "other_clan_leaders_supportive": true,
+      "family": {
+        "magnus": {
+          "age": 65,
+          "age_confirmed_day": 1180,
+          "physical": "Broad sturdy, good general health for age, age-related muscular decline and joint stiffness, sharp alert mental faculties",
+          "engineered_enhancements": [],
+          "known_hereditary_magic": null,
+          "latent_genetic_assessment": "Not tested"
+        },
+        "spouse": {
+          "name": "Sigrun Frostward",
+          "age": 63
+        },
+        "children": [
+          {
+            "name": "Alaric Frostward",
+            "age": 39,
+            "occupation": "Assists settlement administration"
+          },
+          {
+            "name": "Freydis Frostward",
+            "age": 36,
+            "interests": "Healing and family welfare"
+          }
+        ],
+        "grandchildren": {
+          "count": 5,
+          "individual_details_pending": true
+        },
+        "source": "Magnus personal account Day1180; new family details established in play"
+      }
+    },
+    "day1180": {
+      "scene": "Day1180 10:40 Magnus Frostward residence, Frosthaven. Azra slept after feast and visited Magnus, requested age/family/hereditary bloodline; Magnus65, wife Sigrun63, son Alaric39, daughter Freydis36, five grandchildren. Good age-adjusted health, muscular decline/stiffness, mentally sharp, no known bloodline or engineered upgrades; latent genetics not tested. Magnus asks what Azra has in mind. Await player.",
+      "celebration": {
+        "started_day": 1179,
+        "ended_day": 1180,
+        "time": "02:15",
+        "unity_strengthened": true,
+        "injuries_or_disturbances": false,
+        "expense_pending": true
+      },
+      "magnus_profile": {
+        "magnus": {
+          "age": 65,
+          "age_confirmed_day": 1180,
+          "physical": "Broad sturdy, good general health for age, age-related muscular decline and joint stiffness, sharp alert mental faculties",
+          "engineered_enhancements": [],
+          "known_hereditary_magic": null,
+          "latent_genetic_assessment": "Not tested"
+        },
+        "spouse": {
+          "name": "Sigrun Frostward",
+          "age": 63
+        },
+        "children": [
+          {
+            "name": "Alaric Frostward",
+            "age": 39,
+            "occupation": "Assists settlement administration"
+          },
+          {
+            "name": "Freydis Frostward",
+            "age": 36,
+            "interests": "Healing and family welfare"
+          }
+        ],
+        "grandchildren": {
+          "count": 5,
+          "individual_details_pending": true
+        },
+        "source": "Magnus personal account Day1180; new family details established in play"
+      },
+      "hereditary_modifications_authorised": false
     }
   }
 }
