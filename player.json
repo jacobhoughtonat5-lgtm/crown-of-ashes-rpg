@@ -32,7 +32,15 @@
     "skills": {},
     "spells": [],
     "disciplines": {},
-    "research": [],
+    "research": [
+      {
+        "name": "Voss Warseer Physiology",
+        "record": "magic/hereditary/voss_warseer_physiology.json",
+        "completed_day": 1187,
+        "classification": "Legendary",
+        "recipient_status": "Pending"
+      }
+    ],
     "achievements": []
   },
   "health": "Healthy",
