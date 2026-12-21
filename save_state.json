@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "12:50",
+    "time": "13:05",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1698050,
+    "elapsed_minutes": 1698065,
     "date": "Day 1180 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 558,
-  "next_turn": 559,
+  "completed_turn": 559,
+  "next_turn": 560,
   "autosave_interval_turns": 8,
   "next_autosave_turn": 560,
-  "last_verified_github_turn": 558,
-  "sync_status": "Early permanent research-material purchase checkpoint through turn558; regular autosave due560; separate historical finances/census/calendar remain unreconciled.",
+  "last_verified_github_turn": 559,
+  "sync_status": "Early permanent research acquisition checkpoint through turn559; regular autosave due560; separate historical finance/census/calendar records unreconciled.",
   "player_id": "azra_franks",
   "location": "Varkenthall — Imperial Strategic Reagent Repository",
-  "current_scene": "Day1180 12:50 Imperial Strategic Reagent Repository, Varkenthall. Azra purchased Ancient Dragon Mana Heart and Primordial Frost Giant Blood for1.48m G, curator explained Primordial Life Tree Seed, price900k, viability unconfirmed; no purchase of seed. Await player.",
+  "current_scene": "Day1180 13:05 Imperial Strategic Reagent Repository. Purchased240g Sovereign Thunder Dragon Neural Tissue360000G, total1.84m royal research purchases. Curator revealed additional rare specimens11–20, no further purchases. Await player.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -73,7 +73,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day1178 standing1900 unchanged, capital population15286 previous estimate, capacity16400 last established; authorised new40k capacity not yet habitable. Western Legion 550 accepted, 600 new mounts converted, 24 protected founders separate. Known treasury subtotal113160600 not reconciled full balance, trade last report Day1157. Day1180 royal research purchases 1480000G; known adjusted subtotal111680600, not reconciled treasury.",
+    "report_note": "Day1178 standing1900 unchanged, capital population15286 previous estimate, capacity16400 last established; authorised new40k capacity not yet habitable. Western Legion 550 accepted, 600 new mounts converted, 24 protected founders separate. Known treasury subtotal113160600 not reconciled full balance, trade last report Day1157. Day1180 royal research purchases 1480000G; known adjusted subtotal111680600, not reconciled treasury. Day1180 additional360000G purchase, combined research purchases1.84m and known adjusted subtotal111320600.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -2980,6 +2980,11 @@
         "turn": 558,
         "day": 1180,
         "action": "12:35–12:50 purchased Ancient Dragon Mana Heart intact preserved organ1 (1200000G) and Primordial Frost Giant Blood500ml (280000G) with containers and research records, total1480000G from royal research expenditure (personal adventurer funds insufficient). Ownership transferred, no consumption or verified biological analysis. Asked Primordial Life Tree; curator reports ancient elven descriptions of150–300m primordial life/nature tree, millennia lifespan, vitality generation, environmental restoration, mana assimilation, regenerative sap, rare life essence fruits, longevity, seed preserved over century faint mana signature, viable/germination unverified. Seed900000G not purchased. Historical properties unverified."
+      },
+      {
+        "turn": 559,
+        "day": 1180,
+        "action": "12:50–13:05 Purchased240g preserved Sovereign Thunder Dragon Neural Tissue for360000G, sealed transport and ownership confirmed (no consumption); royal research total1.84m, known subtotal111320600 not reconciled balance. Asked other items; curator displayed ten additional specimens11–20 including Celestial Lion Heart540k, Titan King's Bone Marrow780k, Ancient Frost Dragon Mana Gland460k, Imperial Tempest Gryphon Muscle Tissue220k, Moon Sovereign Wolf Eyes310k, Primordial Life Essence1.1m, Ancient Hydra Regenerative Tissue390k, Abyssal Leviathan Mana Core1.8m, Everwinter Sovereign Blossom195k, restricted Celestial Dragon Embryonic Specimen. Claims unverified, no additional purchases or reservations."
       }
     ],
     "plantation": {
@@ -3655,7 +3660,7 @@
         "magnus": "Remembered Azra's celebration and warm manner, shared age and family with him during breakfast visit, proud of descendants' better childhood thanks to Crown; asked what Azra intends. No consent to enhancement or genetic test given. Azra promised future hereditary design; disclosed only existence of Garran's hereditary eyes, no formulas or capabilities, no procedures consented. Magnus values merit-based succession.",
         "northern_clans": "Shared massive celebration of unified territory and Magnus appointment until early morning; stronger rapport with Crown and Guardian.",
         "emperor": "Azra visited informally, said absent months due to northern unification and western cavalry special horses/equipment. Asked rare research material suppliers; Emperor offered and arranged supervised imperial reserve viewing. No detailed warhorse or hereditary design disclosed.",
-        "imperial_repository_curator": "Azra accepted supervised viewing, acquired preserved dragon mana heart and Frost Giant blood for1.48m G, asked about Life Tree seed; curator supplied historical description and price, not sold."
+        "imperial_repository_curator": "Azra accepted supervised viewing, acquired preserved dragon mana heart and Frost Giant blood for1.48m G, asked about Life Tree seed; curator supplied historical description and price, not sold. Azra additionally bought Thunder Dragon neural tissue and requested further inventory; curator offered additional specimens and suggested three possible relevant specimens; no disclosure of actual bloodline design."
       }
     },
     "brackenford": {
@@ -4592,6 +4597,17 @@
         "research_records": true,
         "consumed_ml": 0,
         "claimed_properties": "Resilient cellular structure, cold mana affinity; pending verification"
+      },
+      "sovereign_thunder_dragon_neural_tissue": {
+        "name": "Sovereign Thunder Dragon Neural Tissue",
+        "mass_g": 240,
+        "condition": "Arcane-preserved",
+        "owned": true,
+        "purchase_day": 1180,
+        "cost_gold": 360000,
+        "storage": "Sealed preservation vessel, currently in Azra's possession",
+        "consumed_g": 0,
+        "claimed_properties": "Powerful lightning-aligned bioelectrical characteristics, potential neural transmission, reflex and hereditary engineering applications; unverified"
       }
     },
     "development_projects": [
@@ -10893,7 +10909,7 @@
       }
     },
     "day1180": {
-      "scene": "Day1180 12:50 Imperial Strategic Reagent Repository, Varkenthall. Azra purchased Ancient Dragon Mana Heart and Primordial Frost Giant Blood for1.48m G, curator explained Primordial Life Tree Seed, price900k, viability unconfirmed; no purchase of seed. Await player.",
+      "scene": "Day1180 13:05 Imperial Strategic Reagent Repository. Purchased240g Sovereign Thunder Dragon Neural Tissue360000G, total1.84m royal research purchases. Curator revealed additional rare specimens11–20, no further purchases. Await player.",
       "celebration": {
         "started_day": 1179,
         "ended_day": 1180,
@@ -11032,7 +11048,7 @@
           [
             "Sovereign Thunder Dragon Neural Tissue",
             360000,
-            "available"
+            "sold to Azra"
           ],
           [
             "Eternal Winter Elemental Core",
@@ -11052,9 +11068,10 @@
         ],
         "purchases": [
           "Ancient Dragon Mana Heart",
-          "Primordial Frost Giant Blood"
+          "Primordial Frost Giant Blood",
+          "Sovereign Thunder Dragon Neural Tissue"
         ],
-        "purchase_total": 1480000,
+        "purchase_total": 1840000,
         "life_tree": {
           "classification": "Primordial magical botanical organism",
           "historical_description": "Ancient elven accounts; life/nature/vitality, height150–300m, potential millennia lifespan, fertility/environmental restoration, mana assimilation, restorative sap and rare vitality fruits",
@@ -11062,12 +11079,94 @@
           "price": 900000,
           "purchased": false,
           "properties_verified": false
-        }
+        },
+        "additional_repository_offers": [
+          {
+            "name": "Celestial Lion Heart",
+            "price": 540000,
+            "quantity": "1 heart",
+            "claimed_properties": "Cardiovascular mana circulation and physical reinforcement architecture",
+            "status": "available",
+            "independently_verified": false
+          },
+          {
+            "name": "Titan King's Bone Marrow",
+            "price": 780000,
+            "quantity": "350 g",
+            "claimed_properties": "Skeletal progenitor tissue, strength, density, regeneration",
+            "status": "available",
+            "independently_verified": false
+          },
+          {
+            "name": "Ancient Frost Dragon Mana Gland",
+            "price": 460000,
+            "quantity": "1 gland",
+            "claimed_properties": "Cold mana conversion and temperature adaptation",
+            "status": "available",
+            "independently_verified": false
+          },
+          {
+            "name": "Imperial Tempest Gryphon Muscle Tissue",
+            "price": 220000,
+            "quantity": "800 g",
+            "claimed_properties": "Power-to-weight, energy efficiency, explosive contraction",
+            "status": "available",
+            "independently_verified": false
+          },
+          {
+            "name": "Moon Sovereign Wolf Eyes",
+            "price": 310000,
+            "quantity": "1 pair",
+            "claimed_properties": "Low-light, magical sensory perception, tracking",
+            "status": "available",
+            "independently_verified": false
+          },
+          {
+            "name": "Primordial Life Essence",
+            "price": 1100000,
+            "quantity": "100 ml",
+            "claimed_properties": "Restorative and cellular stabilisation, unknown life-aligned source",
+            "status": "available",
+            "independently_verified": false
+          },
+          {
+            "name": "Ancient Hydra Regenerative Tissue",
+            "price": 390000,
+            "quantity": "500 g",
+            "claimed_properties": "Rapid tissue and limb restoration",
+            "status": "available",
+            "independently_verified": false
+          },
+          {
+            "name": "Abyssal Leviathan Mana Core",
+            "price": 1800000,
+            "quantity": "1 core",
+            "claimed_properties": "Organic mana storage architecture",
+            "status": "available",
+            "independently_verified": false
+          },
+          {
+            "name": "Everwinter Sovereign Blossom",
+            "price": 195000,
+            "quantity": "1 living plant",
+            "claimed_properties": "Biological cold adaptation and alchemical preservation",
+            "status": "available",
+            "independently_verified": false
+          },
+          {
+            "name": "Celestial Dragon Embryonic Specimen",
+            "price": null,
+            "quantity": "1 specimen",
+            "claimed_properties": "Restricted, preserved developmental tissue, viability unverified",
+            "status": "restricted imperial approval",
+            "independently_verified": false
+          }
+        ]
       },
       "finance": {
         "prior_known_adjusted_subtotal": 113160600,
-        "royal_research_purchase": 1480000,
-        "known_adjusted_subtotal": 111680600,
+        "royal_research_purchase": 1840000,
+        "known_adjusted_subtotal": 111320600,
         "not_full_balance": true,
         "other_expenses_pending": true
       }
