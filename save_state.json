@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "19:12",
+    "time": "20:05",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1597632,
+    "elapsed_minutes": 1597685,
     "date": "30 Snowwane 849 CC",
     "calendar_note": "Retains displayed session date; month/year inconsistent with original 360-day chronology, reconciliation pending. Day counter authoritative."
   },
-  "completed_turn": 512,
-  "next_turn": 513,
+  "completed_turn": 520,
+  "next_turn": 521,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 520,
-  "last_verified_github_turn": 512,
-  "sync_status": "Consolidated checkpoint updated through turn 512; supporting historical files, separate turn logs, exact treasury/census, calendar and manifest remain unreconciled.",
+  "next_autosave_turn": 528,
+  "last_verified_github_turn": 520,
+  "sync_status": "Consolidated checkpoint updated through turn 520; supporting historical files, separate turn logs, treasury/census, calendar and manifest remain unreconciled.",
   "player_id": "azra_franks",
-  "location": "Imperial Palace — Grand Banquet Hall",
-  "current_scene": "Day1110 19:12 imperial banquet, Azra beside Emperor; Empress and three princesses present. Emperor asks ultimate Dravenhold population target following statement of intent for population reforms, more land, food, jobs and safety. Await player.",
+  "location": "Imperial Palace — Grand Banquet Hall, House Blackthorne table",
+  "current_scene": "Day1110 20:05, Azra and three princesses at Blackthorne table. Darius's father asks whether son represented household admirably at academy; Darius visibly nervous. Await player reply. No accusation or confrontation yet.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -2731,6 +2731,46 @@
         "turn": 512,
         "day": 1110,
         "action": "19:05–19:12 said possibly just beginning, intends population reforms to boost population given capacity to sustain many times current, more land, keep citizens fed, working and safe. Emperor discusses immigration and family prosperity, Empress supports welfare, princesses discuss jobs and defence. Emperor asks ultimate population target (few hundred thousand, half million or beyond). Await Azra answer; no concrete reform, expenditure, land acquisition or target authorised."
+      },
+      {
+        "turn": 513,
+        "day": 1110,
+        "action": "19:12–19:18 Set ambitions first 250000 population then 500000. Spoke of families happily having children, village visits, northern unification, western development, expanded commercial sector, planned large capital housing district due housing shortage. Emperor proposes visiting Dravenhold with family, Empress and daughters interested."
+      },
+      {
+        "turn": 514,
+        "day": 1110,
+        "action": "19:18–19:27 Welcomed Imperial family visit in approximately three months (Day1200), castle renovation provides rooms, promised personal tour. Emperor agrees, smaller delegation and diplomatic coordination, exact date/duration pending. Empress asks about royal household."
+      },
+      {
+        "turn": 515,
+        "day": 1110,
+        "action": "19:27–19:30 Disclosed sole member House Franks, occasional loneliness, councillors friends, Garran uncle/father figure, matchmaking successful marriage to Eleanor Ravenshield, hopes to become honorary uncle. Imperial family sympathetic; Empress asks about future family and succession. No pregnancy announcement."
+      },
+      {
+        "turn": 516,
+        "day": 1110,
+        "action": "19:30–19:33 Said future family is dream, noble options more open than Edric's; Empress asks qualities in queen; sisters amused, no marriage arrangement."
+      },
+      {
+        "turn": 517,
+        "day": 1110,
+        "action": "19:33–19:40 Said wants all qualities but chiefly someone loving him for himself and tolerating antics. Empress approves genuine affection over political marriage; sisters note liked him before reveal. Emperor asks whether academy attendance continues."
+      },
+      {
+        "turn": 518,
+        "day": 1110,
+        "action": "19:40–19:45 Confirmed continued academy attendance, jokes about Aldric and enjoys academy. Mentions brat who looked down on him, wants introduction; Emperor amused, no special privileges requested. Aldric asks name."
+      },
+      {
+        "turn": 519,
+        "day": 1110,
+        "action": "19:45–19:48 Identified Darius Blackthorne, joking he might thank him for motivating dislike of family. Darius and family present, Darius notices and looks away. Emperor cautions distinguish individual's conduct from household. Victoria asks to accompany."
+      },
+      {
+        "turn": 520,
+        "day": 1110,
+        "action": "19:48–20:05 Said would reintroduce self to several recognised academy students and perhaps stumble across Darius. Greeted several students/families with dignity, princesses accompanied. Eventually approached Blackthorne table; parents politely introduce themselves, Darius stiffly bows and acknowledges prior acquaintance; father asks if son represented house admirably. Darius pales. Await player reply; no accusation or retaliation yet."
       }
     ],
     "plantation": {
@@ -3331,6 +3371,35 @@
         ],
         "imperial_nobility": [
           "Several nobles heard Azra's reasons for learning as commoner and concern for previously starving and indebted kingdom; cordial respect; no blanket loyalty."
+        ]
+      },
+      "day1110_late_banquet_updates": {
+        "emperor": [
+          "Heard Azra's population targets250000 then500000, housing, northern and western plans. Proposed state/family visit, accepted in principle for Day1200; exact arrangements pending. Heard Azra is only House Franks member, considers Garran family, desires spouse and children eventually; supports continued academy attendance; advised distinguishing Darius's actions from family."
+        ],
+        "empress": [
+          "Interested in village visits and royal gardens; sympathetic to loneliness and desire for family. Asked desired queen qualities, approves genuine affection. No matchmaking arrangement."
+        ],
+        "victoria": [
+          "Heard future population and visit plans, Garran and Eleanor story, family dream and desired spouse; teased Azra; accompanies student introductions and Blackthorne meeting."
+        ],
+        "anastasia": [
+          "Interested in Dravenhold labs and development, understands genuine family desire; accompanied introductions, observes Darius."
+        ],
+        "aurelia": [
+          "Agreed visit in principle, teased about family aspirations, accompanied introductions and Blackthorne encounter."
+        ],
+        "aldric": [
+          "Azra confirmed academy attendance, joked about disrupting normality; recognised Darius."
+        ],
+        "cassian": [
+          "Amused by plan to reintroduce himself to Darius, identified his presence with family."
+        ],
+        "darius_blackthorne": [
+          "Witnessed or learned Edric is King Azra at Winter Ball, nervous; bowed and acknowledged acquaintance in front of family at20:05; his father asks whether he represented house admirably; no response yet."
+        ],
+        "blackthorne_parents": [
+          "Greeted Azra cordially, learned Darius knows him from academy, father asked about son's conduct; no accusation yet."
         ]
       }
     },
@@ -9471,8 +9540,8 @@
         "banquet": {
           "started": "19:00",
           "seating": "Azra beside Emperor, Empress and three princesses at imperial table",
-          "current_time": "19:12",
-          "current_question": "Ultimate population target?",
+          "current_time": "20:05",
+          "current_question": "Darius's father asks whether Darius represented the household admirably.",
           "population_reform_intent": "Boost population substantially, more land, food, employment, safety; no target or policy authorised",
           "course_menu": [
             "smoked venison and herbed pastry",
@@ -9494,7 +9563,30 @@
         "face": "Exceptionally handsome, unfathomably perfect as player specified",
         "attire": "wardrobe/obsidian_sovereign.json"
       },
-      "scene": "Day1110 19:12 imperial banquet, Azra beside Emperor; Empress and three princesses present. Emperor asks ultimate Dravenhold population target following statement of intent for population reforms, more land, food, jobs and safety. Await player."
+      "scene": "Day1110 20:05, Azra and three princesses at Blackthorne table. Darius's father asks whether son represented household admirably at academy; Darius visibly nervous. Await player reply. No accusation or confrontation yet.",
+      "population_ambitions": {
+        "first": 250000,
+        "second": 500000,
+        "capital_housing": "planned, not commissioned",
+        "reforms": "intent only, not implemented"
+      },
+      "imperial_visit": {
+        "accepted_in_principle": true,
+        "approx_day": 1200,
+        "delegation": [
+          "Emperor",
+          "Empress",
+          "Aurelia",
+          "Anastasia",
+          "Victoria"
+        ],
+        "accommodation": "Blackstone Keep",
+        "tour": "Azra offered personal tour",
+        "exact_dates_duration_pending": true,
+        "confidentiality_preserved": true
+      },
+      "academy_continuation": true,
+      "family_ambition": "Future spouse genuinely loves Azra and tolerates antics; family dream; no courtship or engagement."
     }
   }
 }
