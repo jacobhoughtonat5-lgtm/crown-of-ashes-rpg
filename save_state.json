@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1286,
+    "day": 1289,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "09:20",
+    "time": "21:30",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1850480,
-    "date": "Day 1286 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1855530,
+    "date": "Day 1289 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 696,
-  "next_turn": 697,
+  "completed_turn": 704,
+  "next_turn": 705,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 704,
-  "last_verified_github_turn": 696,
+  "next_autosave_turn": 712,
+  "last_verified_github_turn": 704,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Elderwood Forest",
-  "current_scene": "Royal hunting expedition; Ironhide Boar slain and being processed",
+  "location": "Eralith Royal Palace — Royal Dining Room",
+  "current_scene": "Evening with royal family following two days with princesses",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -3796,6 +3796,54 @@
         "day": 1286,
         "time": "09:20",
         "action": "Hunts 872kg male C-rank Ironhide Boar with one arrow to hind leg and finishes with hunting knife; no magic, injuries or environmental damage; Rangers preserve carcass, allocation pending."
+      },
+      {
+        "turn": 697,
+        "day": 1286,
+        "time": "10:09",
+        "action": "Chooses direwolf hunt; encounters Upper A alpha male 820kg, wind affinity."
+      },
+      {
+        "turn": 698,
+        "day": 1286,
+        "time": "10:14",
+        "action": "Fires three arrows, two miss and third grazes chest; spatially retrieves Aetherion and kills alpha with one strike, unharmed."
+      },
+      {
+        "turn": 699,
+        "day": 1286,
+        "time": "11:40",
+        "action": "Retains intact Upper A wind mana core, reinforced charcoal silver pelt, viable preserved reproductive cell sample; gifts remaining materials to Eralith conditional on meat meal."
+      },
+      {
+        "turn": 700,
+        "day": 1286,
+        "time": "13:40",
+        "action": "Concludes hunt, returns palace and lunches with royal family."
+      },
+      {
+        "turn": 701,
+        "day": 1286,
+        "time": "16:05",
+        "action": "Visits royal forge and bowyer; meets Caelthas Silverforge and Elarion Moonbough."
+      },
+      {
+        "turn": 702,
+        "day": 1287,
+        "time": "17:20",
+        "action": "Receives direwolf dinner previous evening; completes 6.5h practical instruction and 1.5h knowledge exchange; creates excellent 90lb Silverwood recurve with Sylvan Silk string, structural reinforcement and vibration suppression; proprietary alloys undisclosed."
+      },
+      {
+        "turn": 703,
+        "day": 1288,
+        "time": "09:30",
+        "action": "Evening at Silver Stag Tavern, Moonbough Market and Wandering Leaf; spends185G personal funds; sleeps."
+      },
+      {
+        "turn": 704,
+        "day": 1289,
+        "time": "21:30",
+        "action": "Spends two days with princesses riding, research discussion, gardens, Silverleaf Lake picnic and capital exploration; mutual friendship and personal trust deepen without player awareness; no romantic commitments."
       }
     ],
     "plantation": {
@@ -13840,7 +13888,8 @@
         "Grand Market",
         "Grand Sylvan Library",
         "Elevated Canopy Walkways",
-        "Silverwater Promenade"
+        "Silverwater Promenade",
+        "Silverleaf Lake"
       ],
       "hunt": {
         "day": 1286,
@@ -13871,7 +13920,79 @@
           }
         ]
       },
-      "relationships": "Warm friendly king and queen; friendly respectful Aeliriel; intellectually curious Lythienne; playfully competitive Vaelora; professional respect Thalion."
+      "relationships": "Deepening personal friendship and trust with Aeliriel, Lythienne and Vaelora; warm royal parents; no romantic commitments.",
+      "direwolf": {
+        "rank": "Upper A",
+        "weight_kg": 820,
+        "affinity": "Wind",
+        "retained": [
+          {
+            "name": "Alpha Direwolf Mana Core",
+            "quantity": 1,
+            "condition": "intact"
+          },
+          {
+            "name": "Reinforced Direwolf Pelt",
+            "quantity": 1,
+            "condition": "minor chest damage"
+          },
+          {
+            "name": "Alpha Direwolf Reproductive Cell Sample",
+            "quantity": 1,
+            "condition": "viable, enchanted biological stasis"
+          }
+        ],
+        "gift": {
+          "blood_l": 34,
+          "neural_tissue_kg": 1.7,
+          "wind_glands": 2,
+          "bone_kg": 108,
+          "fangs": 4,
+          "claws": 18,
+          "meat_kg": 336,
+          "estimated_value_G": 186400
+        },
+        "meal_received": true
+      },
+      "craftsmanship": {
+        "instructors": [
+          "Caelthas Silverforge",
+          "Elarion Moonbough"
+        ],
+        "techniques": {
+          "Harmonic Mana Forging": "Advanced",
+          "Crystalline Grain Refinement": "Expert",
+          "Resonant Hammering": "Advanced",
+          "Living Mana Tempering": "Advanced",
+          "Elven Enchantment Integration": "Expert",
+          "Precision Thermal Cycling": "Expert",
+          "Elven Timber Selection": "Expert",
+          "Living Timber Cultivation": "Intermediate",
+          "Mana-Guided Grain Alignment": "Advanced",
+          "Composite Limb Construction": "Advanced",
+          "Harmonic Tillering": "Advanced",
+          "Mana-Conductive Bowstring Construction": "Advanced",
+          "Resonant Limb Enchanting": "Expert"
+        },
+        "alloys_studied": [
+          "Sylvarium",
+          "Eldersteel",
+          "Moon Silver",
+          "Verdant Bronze"
+        ],
+        "bow": {
+          "name": "Traditional Silverwood Recurve Bow",
+          "draw_lb": 90,
+          "quality": "Excellent",
+          "string": "Sylvan Silk",
+          "enchantments": [
+            "Structural reinforcement",
+            "Vibration suppression"
+          ]
+        },
+        "proprietary_disclosure": false
+      },
+      "personal_expenses_G": 185
     }
   }
 }
