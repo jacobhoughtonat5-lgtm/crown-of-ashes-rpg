@@ -10,20 +10,20 @@
     "month_name": "Goldleaf",
     "day_of_month": 1,
     "season": "Autumn",
-    "time": "11:50",
+    "time": "13:10",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1382630,
+    "elapsed_minutes": 1382710,
     "date": "1 Harvestfall 849 CC"
   },
-  "completed_turn": 456,
-  "next_turn": 457,
+  "completed_turn": 464,
+  "next_turn": 465,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 464,
-  "last_verified_github_turn": 456,
+  "next_autosave_turn": 472,
+  "last_verified_github_turn": 464,
   "sync_status": "Consolidated checkpoint updated; supporting files and manifest reconciliation pending",
   "player_id": "azra_franks",
-  "location": "Imperial Palace — Private Family Residence entrance",
-  "current_scene": "Day961 11:50 imperial palace private residence entrance, Victoria Anastasia Aurelia greet Edric; Emperor Empress waiting inside",
+  "location": "Imperial Palace — Private Dining Room",
+  "current_scene": "Day961 13:10 Imperial Palace private dining room, luncheon concluded, Emperor Empress and three princesses invite Edric to gardens, awaiting response",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 46218,
@@ -2437,6 +2437,46 @@
         "turn": 456,
         "day": 961,
         "action": "Day96020:35 declines contingency, plans maintain Edric cover and deny king connection. Farewell family, Suite30721:20 prepare and sleep. Day9611 Harvestfall autumn10:45 styles white hair swept back, wears existing black silk standing collar shirt tailored black waistcoat subtle embroidery fitted trousers polished black boots discreet belt no visible weapons or royal insignia. Imperial carriage11:30 with two mounted guards, arrives private eastern palace entrance11:50, Victoria Anastasia Aurelia waiting delighted, Emperor Empress inside. No purchases or identity disclosure."
+      },
+      {
+        "turn": 457,
+        "day": 961,
+        "action": "11:50 sighs says spring ballroom worse and wyvern less stressful. Princesses tease; Empress compliments appearance; Emperor approaches offers handshake, notices white hair eyes, recognition unconfirmed."
+      },
+      {
+        "turn": 458,
+        "day": 961,
+        "action": "11:54 shakes Emperor hand, honours meeting, village stories do not do justice. Emperor knows Brackenford cover, scholarship highest distinction fellowship adventuring, asks if met king."
+      },
+      {
+        "turn": 459,
+        "day": 961,
+        "action": "11:56 says only seen king at distance, reign saved Dravenhold from demise and starvation. Emperor approves, mentions possible invitation to king, no formal invitation. Luncheon noon seating Emperor head, Empress opposite, Edric beside Anastasia across Aurelia, Victoria beside Aurelia. Emperor asks ambitions."
+      },
+      {
+        "turn": 460,
+        "day": 961,
+        "action": "12:05 says adventurer and plans biological engineering healthier tastier livestock, jokes magic disservice if delicious meat cannot be developed. Family amused, no commission or project. Main course beef, Empress asks marriage ambitions."
+      },
+      {
+        "turn": 461,
+        "day": 961,
+        "action": "12:20 says future uncertain, village mothers matchmaking, might become merchant and marry merchant household. Princesses discuss status and compatibility, Aurelia asks hypothetical higher-status love."
+      },
+      {
+        "turn": 462,
+        "day": 961,
+        "action": "12:27 says love not bound by status, prefers simple independent life, nobility troublesome tiring. Family discusses freedom and duties; Emperor hypothetically offers hereditary title modest estate no compulsory service, no actual grant."
+      },
+      {
+        "turn": 463,
+        "day": 961,
+        "action": "12:42 says accepting would betray own king, unfair village suffers while he prospers. Emperor respects loyalty and political awareness, clarifies no intention undermine alliance. Family informally discusses Dravenhold visit, no arrangements. Emperor asks what Edric would do differently as king."
+      },
+      {
+        "turn": 464,
+        "day": 961,
+        "action": "12:52 says king doing best, Dravenhold improving, cites commercial district hospital military academy northern clan unification. Emperor and family discuss peaceful integration ancestral rights tax holiday, possible king invitation and playful matchmaking, no formal plans. Luncheon ends13:10 Emperor expresses enjoyment and invites Edric to gardens, princesses suggest training courtyard or botanical collection. No identity disclosure, no commitments. Awaiting player response."
       }
     ],
     "plantation": {
@@ -2898,6 +2938,59 @@
         ],
         "seraphina": "Day96014:55 accepts consultation and family dinner. Cassian contacts Seraphina, afternoon with Isabelle Lucien Evelyne Celestine, dinner18:30–20:00, family learns luncheon not identity. Private warded study20:15 Seraphina reviews records: white hair in two commercial reports, white eyes one unverified traveller account, no accurate facial description authenticated portrait or ordinary intelligence Edric link. Emperor received strategic briefings but personal reading of supplementary descriptions unknown. Writ valid no investigation or breach. Offers contingency, no disclosure without permission.",
         "princesses": "Day96020:35 declines contingency, plans maintain Edric cover and deny king connection. Farewell family, Suite30721:20 prepare and sleep. Day9611 Harvestfall autumn10:45 styles white hair swept back, wears existing black silk standing collar shirt tailored black waistcoat subtle embroidery fitted trousers polished black boots discreet belt no visible weapons or royal insignia. Imperial carriage11:30 with two mounted guards, arrives private eastern palace entrance11:50, Victoria Anastasia Aurelia waiting delighted, Emperor Empress inside. No purchases or identity disclosure."
+      },
+      "day961_imperial_luncheon": {
+        "emperor": [
+          "11:50 sighs says spring ballroom worse and wyvern less stressful. Princesses tease; Empress compliments appearance; Emperor approaches offers handshake, notices white hair eyes, recognition unconfirmed.",
+          "11:54 shakes Emperor hand, honours meeting, village stories do not do justice. Emperor knows Brackenford cover, scholarship highest distinction fellowship adventuring, asks if met king.",
+          "11:56 says only seen king at distance, reign saved Dravenhold from demise and starvation. Emperor approves, mentions possible invitation to king, no formal invitation. Luncheon noon seating Emperor head, Empress opposite, Edric beside Anastasia across Aurelia, Victoria beside Aurelia. Emperor asks ambitions.",
+          "12:05 says adventurer and plans biological engineering healthier tastier livestock, jokes magic disservice if delicious meat cannot be developed. Family amused, no commission or project. Main course beef, Empress asks marriage ambitions.",
+          "12:20 says future uncertain, village mothers matchmaking, might become merchant and marry merchant household. Princesses discuss status and compatibility, Aurelia asks hypothetical higher-status love.",
+          "12:27 says love not bound by status, prefers simple independent life, nobility troublesome tiring. Family discusses freedom and duties; Emperor hypothetically offers hereditary title modest estate no compulsory service, no actual grant.",
+          "12:42 says accepting would betray own king, unfair village suffers while he prospers. Emperor respects loyalty and political awareness, clarifies no intention undermine alliance. Family informally discusses Dravenhold visit, no arrangements. Emperor asks what Edric would do differently as king.",
+          "12:52 says king doing best, Dravenhold improving, cites commercial district hospital military academy northern clan unification. Emperor and family discuss peaceful integration ancestral rights tax holiday, possible king invitation and playful matchmaking, no formal plans. Luncheon ends13:10 Emperor expresses enjoyment and invites Edric to gardens, princesses suggest training courtyard or botanical collection. No identity disclosure, no commitments. Awaiting player response."
+        ],
+        "empress": [
+          "11:50 sighs says spring ballroom worse and wyvern less stressful. Princesses tease; Empress compliments appearance; Emperor approaches offers handshake, notices white hair eyes, recognition unconfirmed.",
+          "11:54 shakes Emperor hand, honours meeting, village stories do not do justice. Emperor knows Brackenford cover, scholarship highest distinction fellowship adventuring, asks if met king.",
+          "11:56 says only seen king at distance, reign saved Dravenhold from demise and starvation. Emperor approves, mentions possible invitation to king, no formal invitation. Luncheon noon seating Emperor head, Empress opposite, Edric beside Anastasia across Aurelia, Victoria beside Aurelia. Emperor asks ambitions.",
+          "12:05 says adventurer and plans biological engineering healthier tastier livestock, jokes magic disservice if delicious meat cannot be developed. Family amused, no commission or project. Main course beef, Empress asks marriage ambitions.",
+          "12:20 says future uncertain, village mothers matchmaking, might become merchant and marry merchant household. Princesses discuss status and compatibility, Aurelia asks hypothetical higher-status love.",
+          "12:27 says love not bound by status, prefers simple independent life, nobility troublesome tiring. Family discusses freedom and duties; Emperor hypothetically offers hereditary title modest estate no compulsory service, no actual grant.",
+          "12:42 says accepting would betray own king, unfair village suffers while he prospers. Emperor respects loyalty and political awareness, clarifies no intention undermine alliance. Family informally discusses Dravenhold visit, no arrangements. Emperor asks what Edric would do differently as king.",
+          "12:52 says king doing best, Dravenhold improving, cites commercial district hospital military academy northern clan unification. Emperor and family discuss peaceful integration ancestral rights tax holiday, possible king invitation and playful matchmaking, no formal plans. Luncheon ends13:10 Emperor expresses enjoyment and invites Edric to gardens, princesses suggest training courtyard or botanical collection. No identity disclosure, no commitments. Awaiting player response."
+        ],
+        "aurelia": [
+          "11:50 sighs says spring ballroom worse and wyvern less stressful. Princesses tease; Empress compliments appearance; Emperor approaches offers handshake, notices white hair eyes, recognition unconfirmed.",
+          "11:54 shakes Emperor hand, honours meeting, village stories do not do justice. Emperor knows Brackenford cover, scholarship highest distinction fellowship adventuring, asks if met king.",
+          "11:56 says only seen king at distance, reign saved Dravenhold from demise and starvation. Emperor approves, mentions possible invitation to king, no formal invitation. Luncheon noon seating Emperor head, Empress opposite, Edric beside Anastasia across Aurelia, Victoria beside Aurelia. Emperor asks ambitions.",
+          "12:05 says adventurer and plans biological engineering healthier tastier livestock, jokes magic disservice if delicious meat cannot be developed. Family amused, no commission or project. Main course beef, Empress asks marriage ambitions.",
+          "12:20 says future uncertain, village mothers matchmaking, might become merchant and marry merchant household. Princesses discuss status and compatibility, Aurelia asks hypothetical higher-status love.",
+          "12:27 says love not bound by status, prefers simple independent life, nobility troublesome tiring. Family discusses freedom and duties; Emperor hypothetically offers hereditary title modest estate no compulsory service, no actual grant.",
+          "12:42 says accepting would betray own king, unfair village suffers while he prospers. Emperor respects loyalty and political awareness, clarifies no intention undermine alliance. Family informally discusses Dravenhold visit, no arrangements. Emperor asks what Edric would do differently as king.",
+          "12:52 says king doing best, Dravenhold improving, cites commercial district hospital military academy northern clan unification. Emperor and family discuss peaceful integration ancestral rights tax holiday, possible king invitation and playful matchmaking, no formal plans. Luncheon ends13:10 Emperor expresses enjoyment and invites Edric to gardens, princesses suggest training courtyard or botanical collection. No identity disclosure, no commitments. Awaiting player response."
+        ],
+        "anastasia": [
+          "11:50 sighs says spring ballroom worse and wyvern less stressful. Princesses tease; Empress compliments appearance; Emperor approaches offers handshake, notices white hair eyes, recognition unconfirmed.",
+          "11:54 shakes Emperor hand, honours meeting, village stories do not do justice. Emperor knows Brackenford cover, scholarship highest distinction fellowship adventuring, asks if met king.",
+          "11:56 says only seen king at distance, reign saved Dravenhold from demise and starvation. Emperor approves, mentions possible invitation to king, no formal invitation. Luncheon noon seating Emperor head, Empress opposite, Edric beside Anastasia across Aurelia, Victoria beside Aurelia. Emperor asks ambitions.",
+          "12:05 says adventurer and plans biological engineering healthier tastier livestock, jokes magic disservice if delicious meat cannot be developed. Family amused, no commission or project. Main course beef, Empress asks marriage ambitions.",
+          "12:20 says future uncertain, village mothers matchmaking, might become merchant and marry merchant household. Princesses discuss status and compatibility, Aurelia asks hypothetical higher-status love.",
+          "12:27 says love not bound by status, prefers simple independent life, nobility troublesome tiring. Family discusses freedom and duties; Emperor hypothetically offers hereditary title modest estate no compulsory service, no actual grant.",
+          "12:42 says accepting would betray own king, unfair village suffers while he prospers. Emperor respects loyalty and political awareness, clarifies no intention undermine alliance. Family informally discusses Dravenhold visit, no arrangements. Emperor asks what Edric would do differently as king.",
+          "12:52 says king doing best, Dravenhold improving, cites commercial district hospital military academy northern clan unification. Emperor and family discuss peaceful integration ancestral rights tax holiday, possible king invitation and playful matchmaking, no formal plans. Luncheon ends13:10 Emperor expresses enjoyment and invites Edric to gardens, princesses suggest training courtyard or botanical collection. No identity disclosure, no commitments. Awaiting player response."
+        ],
+        "victoria": [
+          "11:50 sighs says spring ballroom worse and wyvern less stressful. Princesses tease; Empress compliments appearance; Emperor approaches offers handshake, notices white hair eyes, recognition unconfirmed.",
+          "11:54 shakes Emperor hand, honours meeting, village stories do not do justice. Emperor knows Brackenford cover, scholarship highest distinction fellowship adventuring, asks if met king.",
+          "11:56 says only seen king at distance, reign saved Dravenhold from demise and starvation. Emperor approves, mentions possible invitation to king, no formal invitation. Luncheon noon seating Emperor head, Empress opposite, Edric beside Anastasia across Aurelia, Victoria beside Aurelia. Emperor asks ambitions.",
+          "12:05 says adventurer and plans biological engineering healthier tastier livestock, jokes magic disservice if delicious meat cannot be developed. Family amused, no commission or project. Main course beef, Empress asks marriage ambitions.",
+          "12:20 says future uncertain, village mothers matchmaking, might become merchant and marry merchant household. Princesses discuss status and compatibility, Aurelia asks hypothetical higher-status love.",
+          "12:27 says love not bound by status, prefers simple independent life, nobility troublesome tiring. Family discusses freedom and duties; Emperor hypothetically offers hereditary title modest estate no compulsory service, no actual grant.",
+          "12:42 says accepting would betray own king, unfair village suffers while he prospers. Emperor respects loyalty and political awareness, clarifies no intention undermine alliance. Family informally discusses Dravenhold visit, no arrangements. Emperor asks what Edric would do differently as king.",
+          "12:52 says king doing best, Dravenhold improving, cites commercial district hospital military academy northern clan unification. Emperor and family discuss peaceful integration ancestral rights tax holiday, possible king invitation and playful matchmaking, no formal plans. Luncheon ends13:10 Emperor expresses enjoyment and invites Edric to gardens, princesses suggest training courtyard or botanical collection. No identity disclosure, no commitments. Awaiting player response."
+        ],
+        "relationship_changes": "Emperor increased respect and interest; family warm and amused; no courtship or title accepted"
       }
     },
     "brackenford": {
@@ -8784,7 +8877,8 @@
         "supplementary_intelligence": "Two commercial reports white hair, one unverified traveller white eyes; no accurate facial description or authenticated portrait; Emperor personal reading unknown",
         "writ": "Active, no breach or investigation",
         "contingency": "Declined",
-        "player_intent": "Maintain Edric cover"
+        "player_intent": "Maintain Edric cover",
+        "status": "No confirmed recognition or disclosure; Edric cover intact"
       },
       "valerius_visit": [
         "Day96013:30 travels Valerius estate, private Cassian discussion14:05–14:25. Cassian checks own reports: name title age intelligence agricultural military economic reforms reported, no hair eyes height face portrait or Edric connection. Independent intelligence unknown.",
@@ -8803,14 +8897,24 @@
           "Anastasia",
           "Victoria"
         ],
-        "status": "Accepted; arrived at palace Day96111:50",
+        "status": "Completed luncheon; afternoon invitation pending",
         "attire": "Informal respectable",
         "carriage": "Day96111:30",
         "venue": "Imperial Palace private family residence"
       },
       "appearance": "Existing black silk shirt, black waistcoat, black trousers, boots, belt; styled swept-back white hair; no visible weapons or royal insignia",
-      "scene": "Day961 11:50 imperial palace private residence entrance, Victoria Anastasia Aurelia greet Edric; Emperor Empress waiting inside",
-      "tax_relief": "Domestic tax relief ended at close of Day960; normal taxes resume Day961; refunds and treasury reconciliation pending"
+      "scene": "Day961 13:10 Imperial Palace private dining room, luncheon concluded, Emperor Empress and three princesses invite Edric to gardens, awaiting response",
+      "tax_relief": "Domestic tax relief ended at close of Day960; normal taxes resume Day961; refunds and treasury reconciliation pending",
+      "luncheon_turns": [
+        "11:50 sighs says spring ballroom worse and wyvern less stressful. Princesses tease; Empress compliments appearance; Emperor approaches offers handshake, notices white hair eyes, recognition unconfirmed.",
+        "11:54 shakes Emperor hand, honours meeting, village stories do not do justice. Emperor knows Brackenford cover, scholarship highest distinction fellowship adventuring, asks if met king.",
+        "11:56 says only seen king at distance, reign saved Dravenhold from demise and starvation. Emperor approves, mentions possible invitation to king, no formal invitation. Luncheon noon seating Emperor head, Empress opposite, Edric beside Anastasia across Aurelia, Victoria beside Aurelia. Emperor asks ambitions.",
+        "12:05 says adventurer and plans biological engineering healthier tastier livestock, jokes magic disservice if delicious meat cannot be developed. Family amused, no commission or project. Main course beef, Empress asks marriage ambitions.",
+        "12:20 says future uncertain, village mothers matchmaking, might become merchant and marry merchant household. Princesses discuss status and compatibility, Aurelia asks hypothetical higher-status love.",
+        "12:27 says love not bound by status, prefers simple independent life, nobility troublesome tiring. Family discusses freedom and duties; Emperor hypothetically offers hereditary title modest estate no compulsory service, no actual grant.",
+        "12:42 says accepting would betray own king, unfair village suffers while he prospers. Emperor respects loyalty and political awareness, clarifies no intention undermine alliance. Family informally discusses Dravenhold visit, no arrangements. Emperor asks what Edric would do differently as king.",
+        "12:52 says king doing best, Dravenhold improving, cites commercial district hospital military academy northern clan unification. Emperor and family discuss peaceful integration ancestral rights tax holiday, possible king invitation and playful matchmaking, no formal plans. Luncheon ends13:10 Emperor expresses enjoyment and invites Edric to gardens, princesses suggest training courtyard or botanical collection. No identity disclosure, no commitments. Awaiting player response."
+      ]
     }
   }
 }
