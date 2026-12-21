@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "14:25",
+    "time": "14:26",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1708225,
+    "elapsed_minutes": 1708226,
     "date": "Day 1187 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 564,
-  "next_turn": 565,
+  "completed_turn": 565,
+  "next_turn": 566,
   "autosave_interval_turns": 8,
   "next_autosave_turn": 568,
-  "last_verified_github_turn": 564,
-  "sync_status": "Continuity checkpoint through turn564; next scheduled autosave568. Older separate records pending reconciliation.",
+  "last_verified_github_turn": 565,
+  "sync_status": "Continuity checkpoint through turn565; next scheduled autosave568. Older separate records pending reconciliation.",
   "player_id": "azra_franks",
   "location": "Blackstone Keep — Marshal's office",
-  "current_scene": "Day1187 14:25, Blackstone Keep Marshal's office. Azra privately explained Voss Warseer Physiology, source Sovereign Thunder Dragon Neural Tissue and Blood, all six enhancement/inheritance categories, preserved human anatomy and Warseer Eyes, model validation and pending living implementation. Garran impressed and grateful; conditionally willing if safe and asks about risks, procedure and inheritance. No implantation or definitive consent yet.",
+  "current_scene": "Day1187 14:26 Blackstone Keep Marshal's office. Azra reassured Garran the magical procedure is uncomplicated and safe and offered treatment today or consultation with Eleanor first. Garran expressed readiness for treatment today but wishes to inform and consult Eleanor first since the changes affect future children. No procedure undertaken. Await Azra.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -3011,6 +3011,11 @@
         "turn": 564,
         "day": 1187,
         "action": "Day1187 14:25, Blackstone Keep Marshal's office. Azra privately explained Voss Warseer Physiology, source Sovereign Thunder Dragon Neural Tissue and Blood, all six enhancement/inheritance categories, preserved human anatomy and Warseer Eyes, model validation and pending living implementation. Garran impressed and grateful; conditionally willing if safe and asks about risks, procedure and inheritance. No implantation or definitive consent yet."
+      },
+      {
+        "turn": 565,
+        "day": 1187,
+        "action": "Day1187 14:26 Blackstone Keep Marshal's office. Azra reassured Garran the magical procedure is uncomplicated and safe and offered treatment today or consultation with Eleanor first. Garran expressed readiness for treatment today but wishes to inform and consult Eleanor first since the changes affect future children. No procedure undertaken. Await Azra."
       }
     ],
     "plantation": {
@@ -3691,7 +3696,7 @@
       },
       "day1187_updates": {
         "roderic": "Azra said he was doing two special things before departing; no specific project disclosed.",
-        "garran": "Continued Western Legion mounted training during king's private research week; no knowledge of physiology or consent assumed. Later Azra privately teased him about Eleanor and future bloodline work. Garran knows only Azra may have another enhancement idea, laughed at the joke, reported no known pregnancy, and asked what it is. No consent or detailed disclosure. Azra explained completed Voss Warseer Physiology privately, source Sovereign Thunder Dragon Neural Tissue and Blood, neural/blood/physical improvements, lightning affinity, Warseer synchronisation, hereditary human architecture, and laboratory validation. Garran impressed, grateful for family's future, asks safety and procedure questions; no implantation and final consent pending.",
+        "garran": "Continued Western Legion mounted training during king's private research week; no knowledge of physiology or consent assumed. Later Azra privately teased him about Eleanor and future bloodline work. Garran knows only Azra may have another enhancement idea, laughed at the joke, reported no known pregnancy, and asked what it is. No consent or detailed disclosure. Azra explained completed Voss Warseer Physiology privately, source Sovereign Thunder Dragon Neural Tissue and Blood, neural/blood/physical improvements, lightning affinity, Warseer synchronisation, hereditary human architecture, and laboratory validation. Garran impressed, grateful for family's future, asks safety and procedure questions; no implantation and final consent pending. Azra reassured him of safety and offered timing choice. Garran wants treatment today but will speak to Eleanor first out of respect for their shared future; thanked Azra for offering choice. No consultation yet.",
         "magnus": "Continues northern administrative consultations; no new message concerning promised enhancement."
       }
     },
@@ -6768,7 +6773,7 @@
         "disclosed_to": [
           "Garran Voss"
         ],
-        "consent_status": "Interested, asks safety/procedure questions; final consent pending"
+        "consent_status": "Willing in principle; wishes to consult Eleanor before proceeding"
       },
       "family_status_day1187": {
         "known_pregnancy": false,
@@ -11348,7 +11353,7 @@
       }
     },
     "day1187": {
-      "scene": "Day1187 14:25, Blackstone Keep Marshal's office. Azra privately explained Voss Warseer Physiology, source Sovereign Thunder Dragon Neural Tissue and Blood, all six enhancement/inheritance categories, preserved human anatomy and Warseer Eyes, model validation and pending living implementation. Garran impressed and grateful; conditionally willing if safe and asks about risks, procedure and inheritance. No implantation or definitive consent yet.",
+      "scene": "Day1187 14:26 Blackstone Keep Marshal's office. Azra reassured Garran the magical procedure is uncomplicated and safe and offered treatment today or consultation with Eleanor first. Garran expressed readiness for treatment today but wishes to inform and consult Eleanor first since the changes affect future children. No procedure undertaken. Await Azra.",
       "elapsed_days": 7,
       "research": {
         "record": "magic/hereditary/voss_warseer_physiology.json",
