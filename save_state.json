@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "23:30",
+    "time": "23:49",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1884450,
+    "elapsed_minutes": 1884469,
     "date": "Day 1309 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 717,
-  "next_turn": 718,
+  "completed_turn": 720,
+  "next_turn": 721,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 720,
-  "last_verified_github_turn": 717,
+  "next_autosave_turn": 728,
+  "last_verified_github_turn": 720,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Dravenhold — Royal Research Laboratory",
-  "current_scene": "Royal Mana Cultivation Elixir formulation complete, awaiting first fruit harvest; orchard under construction",
+  "location": "Varkessian Empire — Imperial Grand Arcane Academy — Headmaster Aldric's private office",
+  "current_scene": "Private friendly conversation with Aldric; asks about Eralith and personal life",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -3928,6 +3928,24 @@
         "day": 1309,
         "time": "23:30",
         "action": "Finalises Royal Mana Cultivation Elixir formulation and manufacturing design; no physical prototype, awaiting first Royal Mana Fruit harvest; no expenditure."
+      },
+      {
+        "turn": 718,
+        "day": 1309,
+        "time": "23:38",
+        "action": "Teleports to Imperial Grand Arcane Academy, visits Aldric privately in his office."
+      },
+      {
+        "turn": 719,
+        "day": 1309,
+        "time": "23:48",
+        "action": "Shows Aldric Royal Mana Cultivation Elixir formulation only, no physical sample or document transfer. Aldric asks cumulative limits and manufacturing capacity."
+      },
+      {
+        "turn": 720,
+        "day": 1309,
+        "time": "23:49",
+        "action": "Declines to disclose limits and production as king; says elixir will never be commercial, possible occasional auction only, visiting old friend. Aldric respects confidentiality and asks about personal life and Eralith."
       }
     ],
     "plantation": {
@@ -14444,6 +14462,12 @@
           "annual": 76800,
           "assumptions": "400 mature trees, all fruit allocated, before processing losses"
         }
+      },
+      "aldric_visit": {
+        "private": true,
+        "knowledge": "Saw elixir formulation and ingredient list, knows proposed potency and noncommercial policy; possible occasional auction mentioned, not authorised. No orchard location, capacity, security, tree genetics or tablet disclosed. No documents transferred.",
+        "relationship": "Old friends, warm private catch-up",
+        "awaiting": "Aldric asks about personal life and Eralith visit"
       }
     }
   }
