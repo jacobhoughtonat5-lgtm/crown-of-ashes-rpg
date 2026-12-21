@@ -4,26 +4,26 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 960,
+    "day": 961,
     "year": 849,
-    "month": "Goldleaf",
+    "month": "Harvestfall",
     "month_name": "Goldleaf",
-    "day_of_month": 30,
-    "season": "Summer",
-    "time": "13:00",
+    "day_of_month": 1,
+    "season": "Autumn",
+    "time": "11:50",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1381260,
-    "date": "30 Goldleaf 849 CC"
+    "elapsed_minutes": 1382630,
+    "date": "1 Harvestfall 849 CC"
   },
-  "completed_turn": 448,
-  "next_turn": 449,
+  "completed_turn": 456,
+  "next_turn": 457,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 456,
-  "last_verified_github_turn": 448,
+  "next_autosave_turn": 464,
+  "last_verified_github_turn": 456,
   "sync_status": "Consolidated checkpoint updated; supporting files and manifest reconciliation pending",
   "player_id": "azra_franks",
-  "location": "Imperial Grand Arcane Academy — Headmaster's Office",
-  "current_scene": "Day96013:00 Headmaster office, Empress extends hand asking agreement to luncheon",
+  "location": "Imperial Palace — Private Family Residence entrance",
+  "current_scene": "Day961 11:50 imperial palace private residence entrance, Victoria Anastasia Aurelia greet Edric; Emperor Empress waiting inside",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 46218,
@@ -42,7 +42,7 @@
     "international_influence": 42,
     "committed_gold": null,
     "uncommitted_gold": null,
-    "day": 960,
+    "day": 961,
     "debt_gold": 0,
     "military": 1500,
     "monthly_revenue": 52180,
@@ -2397,6 +2397,46 @@
         "turn": 448,
         "day": 960,
         "action": "Day96012:58 jokes he considered education grant and rare monster materials for favourite teacher but Aldric throwing him into den of beautiful wolves. Aldric interested, Empress amused, jokes four wolves and guarantees safe passage, protection from questioning and good behaviour except Victoria uncertain. Asks agreement. No grant, materials transfer or luncheon acceptance authorised."
+      },
+      {
+        "turn": 449,
+        "day": 960,
+        "action": "Day96013:00 accepts Empress family luncheon, jokes no cool stuff for Aldric and imperial women scarier than village mothers. Empress arranges carriage Day96111:30, noon private family residence, informal elegant attire. Departs; Aldric privately addresses Azra and teases. No grant or donation."
+      },
+      {
+        "turn": 450,
+        "day": 960,
+        "action": "Day96013:15 tells Aldric monster materials sold guild already, laments failure of inconspicuous commoner student lifestyle and Empress being allied sovereign's wife. Aldric reassures cover remains intact, advises luncheon discretion."
+      },
+      {
+        "turn": 451,
+        "day": 960,
+        "action": "Day96013:20 expresses concern Cassian may have described King Azra's distinctive appearance to Emperor, compares northern festivals and capital population. Aldric notes potential independent reports, offers contact Cassian; no contact by Aldric."
+      },
+      {
+        "turn": 452,
+        "day": 960,
+        "action": "Day96013:30 travels Valerius estate, private Cassian discussion14:05–14:25. Cassian checks own reports: name title age intelligence agricultural military economic reforms reported, no hair eyes height face portrait or Edric connection. Independent intelligence unknown."
+      },
+      {
+        "turn": 453,
+        "day": 960,
+        "action": "Day96014:25 discusses four days with royal women, prosperity northern unification and potential need political training. Cassian describes Emperor as perceptive direct courteous protective father dry humour merit respecting dislikes manipulation; warns sovereign habits may attract notice."
+      },
+      {
+        "turn": 454,
+        "day": 960,
+        "action": "Day96014:45 recounts compliment to Empress as deflection, head in hands. Cassian amused, considers diplomatic evasion effective but memorable; offers confidential Seraphina consultation."
+      },
+      {
+        "turn": 455,
+        "day": 960,
+        "action": "Day96014:55 accepts consultation and family dinner. Cassian contacts Seraphina, afternoon with Isabelle Lucien Evelyne Celestine, dinner18:30–20:00, family learns luncheon not identity. Private warded study20:15 Seraphina reviews records: white hair in two commercial reports, white eyes one unverified traveller account, no accurate facial description authenticated portrait or ordinary intelligence Edric link. Emperor received strategic briefings but personal reading of supplementary descriptions unknown. Writ valid no investigation or breach. Offers contingency, no disclosure without permission."
+      },
+      {
+        "turn": 456,
+        "day": 961,
+        "action": "Day96020:35 declines contingency, plans maintain Edric cover and deny king connection. Farewell family, Suite30721:20 prepare and sleep. Day9611 Harvestfall autumn10:45 styles white hair swept back, wears existing black silk standing collar shirt tailored black waistcoat subtle embroidery fitted trousers polished black boots discreet belt no visible weapons or royal insignia. Imperial carriage11:30 with two mounted guards, arrives private eastern palace entrance11:50, Victoria Anastasia Aurelia waiting delighted, Emperor Empress inside. No purchases or identity disclosure."
       }
     ],
     "plantation": {
@@ -2848,6 +2888,16 @@
         },
         "scene": "Day96013:00 Headmaster office, Empress extends hand asking agreement to luncheon",
         "personal_finance": "Lunch and dinner expenses pending reconciliation; no royal expense authorised"
+      },
+      "day961_updates": {
+        "cassian": [
+          "Day96013:30 travels Valerius estate, private Cassian discussion14:05–14:25. Cassian checks own reports: name title age intelligence agricultural military economic reforms reported, no hair eyes height face portrait or Edric connection. Independent intelligence unknown.",
+          "Day96014:25 discusses four days with royal women, prosperity northern unification and potential need political training. Cassian describes Emperor as perceptive direct courteous protective father dry humour merit respecting dislikes manipulation; warns sovereign habits may attract notice.",
+          "Day96014:45 recounts compliment to Empress as deflection, head in hands. Cassian amused, considers diplomatic evasion effective but memorable; offers confidential Seraphina consultation.",
+          "Day96014:55 accepts consultation and family dinner. Cassian contacts Seraphina, afternoon with Isabelle Lucien Evelyne Celestine, dinner18:30–20:00, family learns luncheon not identity. Private warded study20:15 Seraphina reviews records: white hair in two commercial reports, white eyes one unverified traveller account, no accurate facial description authenticated portrait or ordinary intelligence Edric link. Emperor received strategic briefings but personal reading of supplementary descriptions unknown. Writ valid no investigation or breach. Offers contingency, no disclosure without permission."
+        ],
+        "seraphina": "Day96014:55 accepts consultation and family dinner. Cassian contacts Seraphina, afternoon with Isabelle Lucien Evelyne Celestine, dinner18:30–20:00, family learns luncheon not identity. Private warded study20:15 Seraphina reviews records: white hair in two commercial reports, white eyes one unverified traveller account, no accurate facial description authenticated portrait or ordinary intelligence Edric link. Emperor received strategic briefings but personal reading of supplementary descriptions unknown. Writ valid no investigation or breach. Offers contingency, no disclosure without permission.",
+        "princesses": "Day96020:35 declines contingency, plans maintain Edric cover and deny king connection. Farewell family, Suite30721:20 prepare and sleep. Day9611 Harvestfall autumn10:45 styles white hair swept back, wears existing black silk standing collar shirt tailored black waistcoat subtle embroidery fitted trousers polished black boots discreet belt no visible weapons or royal insignia. Imperial carriage11:30 with two mounted guards, arrives private eastern palace entrance11:50, Victoria Anastasia Aurelia waiting delighted, Emperor Empress inside. No purchases or identity disclosure."
       }
     },
     "brackenford": {
@@ -8699,7 +8749,8 @@
           "Day96012:40 says no favourite, all excellent women and friends. Empress asks most attractive; Edric compliments person they inherited looks from. Empress surprised amused and flattered, invites informal palace family luncheon. Friendship45 trust30 respect65.",
           "Day96012:50 asks whether Aurelia asked her to convince him, jokes fleeing empire. Empress denies, Victoria has requested invitation, Anastasia subtle, Aurelia mentioned reluctance. Offers Day961 noon private palace garden entrance, Emperor Empress three daughters, informal respectable attire. Friendship50 trust35 respect68. Not accepted.",
           "Day96012:55 attempts to invoke temporal lesson as excuse, Aldric jokes postponement, no actual obligation cancelled. Empress repeats invitation, offers seat beside Aurelia, identity confidential.",
-          "Day96012:58 jokes he considered education grant and rare monster materials for favourite teacher but Aldric throwing him into den of beautiful wolves. Aldric interested, Empress amused, jokes four wolves and guarantees safe passage, protection from questioning and good behaviour except Victoria uncertain. Asks agreement. No grant, materials transfer or luncheon acceptance authorised."
+          "Day96012:58 jokes he considered education grant and rare monster materials for favourite teacher but Aldric throwing him into den of beautiful wolves. Aldric interested, Empress amused, jokes four wolves and guarantees safe passage, protection from questioning and good behaviour except Victoria uncertain. Asks agreement. No grant, materials transfer or luncheon acceptance authorised.",
+          "Day96013:00 accepts Empress family luncheon, jokes no cool stuff for Aldric and imperial women scarier than village mothers. Empress arranges carriage Day96111:30, noon private family residence, informal elegant attire. Departs; Aldric privately addresses Azra and teases. No grant or donation."
         ]
       },
       "luncheon": {
@@ -8713,8 +8764,10 @@
           "Anastasia",
           "Victoria"
         ],
-        "status": "Invited, not accepted",
-        "attire": "Informal respectable"
+        "status": "Accepted; arrived at palace Day96111:50",
+        "attire": "Informal respectable",
+        "carriage": "Day96111:30",
+        "venue": "Imperial Palace private family residence"
       },
       "aldric": {
         "identity_protected": true,
@@ -8724,6 +8777,40 @@
       },
       "scene": "Day96013:00 Headmaster office, Empress extends hand asking agreement to luncheon",
       "personal_finance": "Lunch and dinner expenses pending reconciliation; no royal expense authorised"
+    },
+    "day961": {
+      "identity_risk": {
+        "cassian_reports": "No physical description or portrait, no alias connection",
+        "supplementary_intelligence": "Two commercial reports white hair, one unverified traveller white eyes; no accurate facial description or authenticated portrait; Emperor personal reading unknown",
+        "writ": "Active, no breach or investigation",
+        "contingency": "Declined",
+        "player_intent": "Maintain Edric cover"
+      },
+      "valerius_visit": [
+        "Day96013:30 travels Valerius estate, private Cassian discussion14:05–14:25. Cassian checks own reports: name title age intelligence agricultural military economic reforms reported, no hair eyes height face portrait or Edric connection. Independent intelligence unknown.",
+        "Day96014:25 discusses four days with royal women, prosperity northern unification and potential need political training. Cassian describes Emperor as perceptive direct courteous protective father dry humour merit respecting dislikes manipulation; warns sovereign habits may attract notice.",
+        "Day96014:45 recounts compliment to Empress as deflection, head in hands. Cassian amused, considers diplomatic evasion effective but memorable; offers confidential Seraphina consultation.",
+        "Day96014:55 accepts consultation and family dinner. Cassian contacts Seraphina, afternoon with Isabelle Lucien Evelyne Celestine, dinner18:30–20:00, family learns luncheon not identity. Private warded study20:15 Seraphina reviews records: white hair in two commercial reports, white eyes one unverified traveller account, no accurate facial description authenticated portrait or ordinary intelligence Edric link. Emperor received strategic briefings but personal reading of supplementary descriptions unknown. Writ valid no investigation or breach. Offers contingency, no disclosure without permission."
+      ],
+      "luncheon": {
+        "day": 961,
+        "time": "12:00",
+        "location": "Imperial palace private garden entrance",
+        "attendees": [
+          "Emperor",
+          "Empress",
+          "Aurelia",
+          "Anastasia",
+          "Victoria"
+        ],
+        "status": "Accepted; arrived at palace Day96111:50",
+        "attire": "Informal respectable",
+        "carriage": "Day96111:30",
+        "venue": "Imperial Palace private family residence"
+      },
+      "appearance": "Existing black silk shirt, black waistcoat, black trousers, boots, belt; styled swept-back white hair; no visible weapons or royal insignia",
+      "scene": "Day961 11:50 imperial palace private residence entrance, Victoria Anastasia Aurelia greet Edric; Emperor Empress waiting inside",
+      "tax_relief": "Domestic tax relief ended at close of Day960; normal taxes resume Day961; refunds and treasury reconciliation pending"
     }
   }
 }
