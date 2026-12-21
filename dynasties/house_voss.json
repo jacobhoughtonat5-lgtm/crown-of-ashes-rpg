@@ -9,13 +9,62 @@
     "known_members": [
       "garran_voss"
     ],
-    "relationships": []
+    "relationships": [
+      {
+        "type": "marriage",
+        "members": [
+          "garran_voss",
+          "eleanor_ravenshield"
+        ],
+        "day": 838
+      }
+    ]
   },
-  "notes": "Minor martial house",
+  "notes": "Minor martial house; hereditary military nobility sworn to House Franks; Eleanor Ravenshield is founder's spouse and authorised physiology recipient, retains her independent noble house.",
   "heirs": [],
   "succession_law": "Hereditary custom; exact rules not yet codified",
   "cadet_branches": [],
   "claims": [],
-  "marriages": [],
-  "estates": []
+  "marriages": [
+    {
+      "spouses": [
+        "garran_voss",
+        "eleanor_ravenshield"
+      ],
+      "day": 838,
+      "independent_houses_retained": true
+    }
+  ],
+  "estates": [],
+  "hereditary_enhancements": {
+    "warseer_eyes": {
+      "record": "magic/hereditary/warseer_eyes.json",
+      "founder_recipient": "garran_voss",
+      "separate": true
+    },
+    "voss_warseer_physiology": {
+      "record": "magic/hereditary/voss_warseer_physiology.json",
+      "implemented_day": 1187,
+      "recipients": [
+        "garran_voss",
+        "eleanor_ravenshield"
+      ],
+      "lightning_affinity": "Permanent in inheritors",
+      "inheritance": "Both living recipients successfully integrated with hereditary architecture; complete physiology and lightning affinity passed to inheritors through normal reproduction, actual descendants not yet observed. Eleanor's legal dynasty remains independent. Warseer Eyes remain separate hereditary trait from Garran.",
+      "consent": true,
+      "validation": {
+        "neural": "Passed in both living recipients",
+        "cardiovascular": "Passed in both living recipients",
+        "physical": "Controlled coordination, strength, speed and movement tests passed; no numeric multipliers assigned",
+        "regeneration": "Arcane non-injurious cellular vitality tests passed",
+        "mana_circulation": "Passed, prior abilities and affinities preserved",
+        "lightning_affinity": "Innate lightning affinity confirmed in both; proficiency still requires training",
+        "warseer_compatibility": "Garran's existing Warseer Eyes synchronised successfully; Eleanor does not possess eyes",
+        "fertility": "Magical assessment indicates normal reproductive compatibility; no pregnancy or offspring confirmed",
+        "hereditary_stability": "Completed lineage architecture validated in descendant-cell models; actual multigenerational inheritance not yet observed",
+        "appearance": "Normal human proportions and natural hereditary appearance preserved",
+        "activation": "Permanent, passive, no upkeep"
+      }
+    }
+  }
 }
