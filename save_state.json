@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "10:32",
+    "time": "15:45",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1726712,
+    "elapsed_minutes": 1727025,
     "date": "Day 1200 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 576,
-  "next_turn": 577,
+  "completed_turn": 585,
+  "next_turn": 586,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 584,
-  "last_verified_github_turn": 576,
-  "sync_status": "Turn576 consolidated autosave; standalone records and economic/calendar reconciliation pending.",
+  "next_autosave_turn": 592,
+  "last_verified_github_turn": 585,
+  "sync_status": "Catch-up autosave through turn585; standalone records and finances pending reconciliation.",
   "player_id": "azra_franks",
-  "location": "Blackstone Keep — Royal Throne Room",
-  "current_scene": "10:32 Azra remarked on paperwork, stood, welcomed guests and asked about journey and scenery, noted growth since inheritance. Emperor and Empress praised roads/countryside/capital; princesses warmly greeted him. Emperor appreciates informal reception and asks how small Dravenhold was at inheritance. Await player response.",
+  "location": "Royal Military Training Grounds",
+  "current_scene": "Azra ordered Royal Guard spar with Victoria; guard won two controlled bouts, no injuries. Victoria requests Azra spar guard; await player.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -3074,6 +3074,60 @@
         "turn": 576,
         "day": 1200,
         "action": "10:32 Azra remarked on paperwork, stood, welcomed guests and asked about journey and scenery, noted growth since inheritance. Emperor and Empress praised roads/countryside/capital; princesses warmly greeted him. Emperor appreciates informal reception and asks how small Dravenhold was at inheritance. Await player response."
+      },
+      {
+        "turn": 577,
+        "day": 1200,
+        "time": "10:35",
+        "action": "Azra disclosed original territory1250km2, military240, population18000; current population around100000 and residential expansion."
+      },
+      {
+        "turn": 578,
+        "day": 1200,
+        "time": "10:38",
+        "action": "Azra disclosed Royal Moonveil origin and financing, Panacea, trade and industry; production methods secret."
+      },
+      {
+        "turn": 579,
+        "day": 1200,
+        "time": "10:40",
+        "action": "Marcelle estimated annual gross revenue ~210M G, Panacea gross202473600 and operating profit188810160, expanded trade estimated6250000; other revenue unreconciled."
+      },
+      {
+        "turn": 580,
+        "day": 1200,
+        "time": "10:43",
+        "action": "Azra joked about small kingdom relative to empire and offered capital tour."
+      },
+      {
+        "turn": 581,
+        "day": 1200,
+        "time": "13:15",
+        "action": "Toured capital, industrial district, trade district and residential district; 40000 additional resident capacity; trade phase II construction complete as narrated, 1200 premises, 790 operating businesses, 5420 employment last report."
+      },
+      {
+        "turn": 582,
+        "day": 1200,
+        "time": "14:05",
+        "action": "Azra explained immigration screening and family growth policy; lunch with imperial family; mentioned secret biological research without specifics."
+      },
+      {
+        "turn": 583,
+        "day": 1200,
+        "time": "15:30",
+        "action": "Visited hospital, military academy and training grounds; Garran demonstrated professional soldiers; Victoria requested spar."
+      },
+      {
+        "turn": 584,
+        "day": 1200,
+        "time": "15:35",
+        "action": "Victoria defeated ordinary professional infantryman in controlled spar."
+      },
+      {
+        "turn": 585,
+        "day": 1200,
+        "time": "15:45",
+        "action": "Azra ordered Royal Guard spar with Victoria; guard won two controlled bouts, no injuries. Victoria requests Azra spar guard; await player."
       }
     ],
     "plantation": {
@@ -11845,7 +11899,70 @@
             "day": 1200,
             "action": "10:32 Azra remarked on paperwork, stood, welcomed guests and asked about journey and scenery, noted growth since inheritance. Emperor and Empress praised roads/countryside/capital; princesses warmly greeted him. Emperor appreciates informal reception and asks how small Dravenhold was at inheritance. Await player response."
           }
-        ]
+        ],
+        "tour": [
+          {
+            "turn": 577,
+            "day": 1200,
+            "time": "10:35",
+            "action": "Azra disclosed original territory1250km2, military240, population18000; current population around100000 and residential expansion."
+          },
+          {
+            "turn": 578,
+            "day": 1200,
+            "time": "10:38",
+            "action": "Azra disclosed Royal Moonveil origin and financing, Panacea, trade and industry; production methods secret."
+          },
+          {
+            "turn": 579,
+            "day": 1200,
+            "time": "10:40",
+            "action": "Marcelle estimated annual gross revenue ~210M G, Panacea gross202473600 and operating profit188810160, expanded trade estimated6250000; other revenue unreconciled."
+          },
+          {
+            "turn": 580,
+            "day": 1200,
+            "time": "10:43",
+            "action": "Azra joked about small kingdom relative to empire and offered capital tour."
+          },
+          {
+            "turn": 581,
+            "day": 1200,
+            "time": "13:15",
+            "action": "Toured capital, industrial district, trade district and residential district; 40000 additional resident capacity; trade phase II construction complete as narrated, 1200 premises, 790 operating businesses, 5420 employment last report."
+          },
+          {
+            "turn": 582,
+            "day": 1200,
+            "time": "14:05",
+            "action": "Azra explained immigration screening and family growth policy; lunch with imperial family; mentioned secret biological research without specifics."
+          },
+          {
+            "turn": 583,
+            "day": 1200,
+            "time": "15:30",
+            "action": "Visited hospital, military academy and training grounds; Garran demonstrated professional soldiers; Victoria requested spar."
+          },
+          {
+            "turn": 584,
+            "day": 1200,
+            "time": "15:35",
+            "action": "Victoria defeated ordinary professional infantryman in controlled spar."
+          },
+          {
+            "turn": 585,
+            "day": 1200,
+            "time": "15:45",
+            "action": "Azra ordered Royal Guard spar with Victoria; guard won two controlled bouts, no injuries. Victoria requests Azra spar guard; await player."
+          }
+        ],
+        "disclosed_finances": {
+          "estimated_annual_gross": 210000000,
+          "panacea_annual_gross": 202473600,
+          "panacea_annual_operating_profit": 188810160,
+          "trade_estimate": 6250000,
+          "other_revenue": "unreconciled"
+        }
       },
       "voss_training": {
         "recipients": [
