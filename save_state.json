@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "13:05",
+    "time": "13:55",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1698065,
+    "elapsed_minutes": 1698115,
     "date": "Day 1180 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 559,
-  "next_turn": 560,
+  "completed_turn": 560,
+  "next_turn": 561,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 560,
-  "last_verified_github_turn": 559,
-  "sync_status": "Early permanent research acquisition checkpoint through turn559; regular autosave due560; separate historical finance/census/calendar records unreconciled.",
+  "next_autosave_turn": 568,
+  "last_verified_github_turn": 560,
+  "sync_status": "Regular autosave verified through turn560; separate historical treasury/census/calendar and supporting records remain unreconciled.",
   "player_id": "azra_franks",
-  "location": "Varkenthall — Imperial Strategic Reagent Repository",
-  "current_scene": "Day1180 13:05 Imperial Strategic Reagent Repository. Purchased240g Sovereign Thunder Dragon Neural Tissue360000G, total1.84m royal research purchases. Curator revealed additional rare specimens11–20, no further purchases. Await player.",
+  "location": "Varkenthall — Imperial Hunters' Association, Ironward District",
+  "current_scene": "Day1180 13:55 Imperial Hunters Association headquarters, Ironward District, Varkenthall. Thanked curator and Emperor, visited Roderic; Roderic heard identity rumours following ball and recognised Azra, retains Edric A-rank registry pending formal change. Presented12 dragon blood and reproductive specimen offers. All unverified, no purchases. Await player.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -2985,6 +2985,11 @@
         "turn": 559,
         "day": 1180,
         "action": "12:50–13:05 Purchased240g preserved Sovereign Thunder Dragon Neural Tissue for360000G, sealed transport and ownership confirmed (no consumption); royal research total1.84m, known subtotal111320600 not reconciled balance. Asked other items; curator displayed ten additional specimens11–20 including Celestial Lion Heart540k, Titan King's Bone Marrow780k, Ancient Frost Dragon Mana Gland460k, Imperial Tempest Gryphon Muscle Tissue220k, Moon Sovereign Wolf Eyes310k, Primordial Life Essence1.1m, Ancient Hydra Regenerative Tissue390k, Abyssal Leviathan Mana Core1.8m, Everwinter Sovereign Blossom195k, restricted Celestial Dragon Embryonic Specimen. Claims unverified, no additional purchases or reservations."
+      },
+      {
+        "turn": 560,
+        "day": 1180,
+        "action": "13:05–13:55 thanked repository curator, returned Imperial Palace to thank Emperor (warm farewell, no new commitments); visited Imperial Hunters Association at13:35. Roderic recognised previous A-rank Edric adventurer and had heard identity rumours following ball; now knows Azra identity via personal recognition, no formal registry change. Requested dragon blood and rare monster reproductive specimens, Roderic listed5 blood offers (Greater Flame2L45k/100ml, Sovereign Thunder800ml110k/100ml, Greater Frost1.5L52k/100ml, Ancient Earth600ml135k/100ml, Abyssal Shadow300ml180k/100ml) and7 reproductive offers (Sovereign Thunder egg1.4m, Tempest Gryphon3 eggs180k each, Moon Sovereign Wolf6 cell samples95k each from3 individuals, Titan Giant4 samples240k each, Ancient Hydra2 eggs520k each, Imperial Phoenix egg2.4m, Primordial Frost Giant2 cell samples450k each). Offers/traits unverified; no purchases, no new outlays."
       }
     ],
     "plantation": {
@@ -3659,8 +3664,9 @@
       "day1180_updates": {
         "magnus": "Remembered Azra's celebration and warm manner, shared age and family with him during breakfast visit, proud of descendants' better childhood thanks to Crown; asked what Azra intends. No consent to enhancement or genetic test given. Azra promised future hereditary design; disclosed only existence of Garran's hereditary eyes, no formulas or capabilities, no procedures consented. Magnus values merit-based succession.",
         "northern_clans": "Shared massive celebration of unified territory and Magnus appointment until early morning; stronger rapport with Crown and Guardian.",
-        "emperor": "Azra visited informally, said absent months due to northern unification and western cavalry special horses/equipment. Asked rare research material suppliers; Emperor offered and arranged supervised imperial reserve viewing. No detailed warhorse or hereditary design disclosed.",
-        "imperial_repository_curator": "Azra accepted supervised viewing, acquired preserved dragon mana heart and Frost Giant blood for1.48m G, asked about Life Tree seed; curator supplied historical description and price, not sold. Azra additionally bought Thunder Dragon neural tissue and requested further inventory; curator offered additional specimens and suggested three possible relevant specimens; no disclosure of actual bloodline design."
+        "emperor": "Azra visited informally, said absent months due to northern unification and western cavalry special horses/equipment. Asked rare research material suppliers; Emperor offered and arranged supervised imperial reserve viewing. No detailed warhorse or hereditary design disclosed. Personally thanked for repository viewing, friendly farewell.",
+        "imperial_repository_curator": "Azra accepted supervised viewing, acquired preserved dragon mana heart and Frost Giant blood for1.48m G, asked about Life Tree seed; curator supplied historical description and price, not sold. Azra additionally bought Thunder Dragon neural tissue and requested further inventory; curator offered additional specimens and suggested three possible relevant specimens; no disclosure of actual bloodline design.",
+        "roderic": "Heard ball rumours of Edric being king; recognised returning Azra, amused and respects skill, offered private sales of dragon blood and rare beast reproductive samples, no purchase nor confidential design disclosed."
       }
     },
     "brackenford": {
@@ -8430,8 +8436,10 @@
           "trust": 97,
           "respect": 100,
           "curiosity": 100,
-          "identity_known": false,
-          "suspects_higher_rank": true
+          "identity_known": true,
+          "suspects_higher_rank": true,
+          "identity_discovery_day": 1180,
+          "identity_discovery": "Heard rumours after ball; personally recognised Azra as Edric Day1180, registry unaltered"
         },
         "future_interest": "Thunder Dragon S rank or higher; no contract accepted",
         "available_personal_funds": 79040,
@@ -10909,7 +10917,7 @@
       }
     },
     "day1180": {
-      "scene": "Day1180 13:05 Imperial Strategic Reagent Repository. Purchased240g Sovereign Thunder Dragon Neural Tissue360000G, total1.84m royal research purchases. Curator revealed additional rare specimens11–20, no further purchases. Await player.",
+      "scene": "Day1180 13:55 Imperial Hunters Association headquarters, Ironward District, Varkenthall. Thanked curator and Emperor, visited Roderic; Roderic heard identity rumours following ball and recognised Azra, retains Edric A-rank registry pending formal change. Presented12 dragon blood and reproductive specimen offers. All unverified, no purchases. Await player.",
       "celebration": {
         "started_day": 1179,
         "ended_day": 1180,
@@ -11161,7 +11169,98 @@
             "status": "restricted imperial approval",
             "independently_verified": false
           }
-        ]
+        ],
+        "hunters_association": {
+          "visit_day": 1180,
+          "guildmaster": "Roderic Blackfang",
+          "identity_known": true,
+          "identity_discovery": "Heard ball rumours and recognised returning adventurer personally",
+          "registered_alias": "Edric Turnwell",
+          "rank": "A",
+          "registry_change": false,
+          "offers": [
+            {
+              "name": "Greater Flame Dragon Blood",
+              "rank": "S",
+              "stock_ml": 2000,
+              "price_per_100ml": 45000,
+              "claimed": "Fire affinity, heat resistance, mana circulation"
+            },
+            {
+              "name": "Sovereign Thunder Dragon Blood",
+              "rank": "SS",
+              "stock_ml": 800,
+              "price_per_100ml": 110000,
+              "claimed": "Potential compatibility with purchased neural tissue, not verified"
+            },
+            {
+              "name": "Greater Frost Dragon Blood",
+              "rank": "S",
+              "stock_ml": 1500,
+              "price_per_100ml": 52000,
+              "claimed": "Cold tolerance, ice mana, environmental adaptation"
+            },
+            {
+              "name": "Ancient Earth Dragon Blood",
+              "rank": "SS",
+              "stock_ml": 600,
+              "price_per_100ml": 135000,
+              "claimed": "Earth affinity, skeletal and structural reinforcement"
+            },
+            {
+              "name": "Abyssal Shadow Dragon Blood",
+              "rank": "SS",
+              "stock_ml": 300,
+              "price_per_100ml": 180000,
+              "claimed": "Dark mana, concealment, magical resistance"
+            },
+            {
+              "name": "Sovereign Thunder Dragon Egg",
+              "quantity": 1,
+              "unit_price": 1400000,
+              "claimed": "Potentially viable, hereditary lightning"
+            },
+            {
+              "name": "Tempest Gryphon Eggs",
+              "quantity": 3,
+              "unit_price": 180000,
+              "claimed": "Muscle efficiency, atmospheric adaptation, wind"
+            },
+            {
+              "name": "Moon Sovereign Wolf Reproductive Cell Samples",
+              "quantity": 6,
+              "individual_sources": 3,
+              "unit_price": 95000,
+              "claimed": "Hereditary sensory and physiology research"
+            },
+            {
+              "name": "Titan Giant Reproductive Cell Samples",
+              "quantity": 4,
+              "unit_price": 240000,
+              "claimed": "Hereditary strength, structural reinforcement and resilience"
+            },
+            {
+              "name": "Ancient Hydra Eggs",
+              "quantity": 2,
+              "unit_price": 520000,
+              "claimed": "Inherited regeneration"
+            },
+            {
+              "name": "Imperial Phoenix Egg",
+              "quantity": 1,
+              "unit_price": 2400000,
+              "claimed": "Viability uncertain; regeneration and longevity"
+            },
+            {
+              "name": "Primordial Frost Giant Reproductive Cell Samples",
+              "quantity": 2,
+              "unit_price": 450000,
+              "claimed": "Hereditary information beyond blood"
+            }
+          ],
+          "independent_verification": false,
+          "purchases": []
+        }
       },
       "finance": {
         "prior_known_adjusted_subtotal": 113160600,
