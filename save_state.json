@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1157,
+    "day": 1178,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "11:40",
+    "time": "12:05",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1664860,
-    "date": "Day 1157 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1695125,
+    "date": "Day 1178 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 546,
-  "next_turn": 547,
+  "completed_turn": 548,
+  "next_turn": 549,
   "autosave_interval_turns": 8,
   "next_autosave_turn": 552,
-  "last_verified_github_turn": 546,
-  "sync_status": "Permanent development checkpoint updated early through turn546; regular autosave remains due552; separate historical finance/census/calendar and supporting records unreconciled.",
+  "last_verified_github_turn": 548,
+  "sync_status": "Permanent development checkpoint updated early through turn548; regular autosave due552; supporting historical finance/census/calendar files remain unreconciled.",
   "player_id": "azra_franks",
-  "location": "Blackstone Keep — Royal Council Chamber",
-  "current_scene": "Day1157 11:40 Blackstone Keep Royal Council Chamber. Month advanced; council reports Western Legion progress (510 accepted,480 conventional horses delivered awaiting Azra conversion, complex35%, equipment30%, training22%), Phase II complete Day1129, Day1157 Panacea shipment paid; imperial visit and academy finals forthcoming. Await player.",
+  "location": "Western Royal Military Complex — Training Grounds",
+  "current_scene": "Day1178 12:05, Western Royal Military Complex training grounds, Azra completed 600 engineered mounts across three weeks; Garran begins advanced cavalry training. Grand Residential District authorised for40k additional capacity, 15% construction. Imperial academy finals underway; no attendance assumed. Await player.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -43,7 +43,7 @@
     "international_influence": 42,
     "committed_gold": 3785000,
     "uncommitted_gold": 79466440,
-    "day": 1157,
+    "day": 1178,
     "debt_gold": 0,
     "military": 1900,
     "monthly_revenue": 52180,
@@ -73,7 +73,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day1157 standing1900, territory25310, population99842 last estimate only. Phase II complete, commercial details in day1157. Western Legion authorised,510 accepted not active,480 conventional horses await conversion, project detailed milestone progress in day1157. Prior treasury field remains dated Day1105 estimate, known adjusted subtotal114055600 is not full balance; ledger/census pending.",
+    "report_note": "Day1178 standing1900 unchanged, capital population15286 previous estimate, capacity16400 last established; authorised new40k capacity not yet habitable. Western Legion 550 accepted, 600 new mounts converted, 24 protected founders separate. Known treasury subtotal113160600 not reconciled full balance, trade last report Day1157.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -102,7 +102,8 @@
       "western_development": 100,
       "northern_administrative_preparation": 100,
       "western_legion": null,
-      "western_royal_military_complex": 35
+      "western_royal_military_complex": 60,
+      "grand_residential_district": 15
     },
     "keep": {
       "exterior": 100,
@@ -134,11 +135,12 @@
     "academy_public_identity_aftermath",
     "western_development_final_inspection_pending",
     "warhorse_founder_breeding_validation_pending",
-    "western_legion_recruitment_and_procurement",
     "western_royal_military_complex_development",
     "western_legion_equipment_production",
     "trade_district_phase_ii_commercial_occupation",
-    "western_warhorse_conversion_awaiting_azra"
+    "grand_residential_district_construction",
+    "western_legion_advanced_mounted_training",
+    "imperial_academy_final_exams"
   ],
   "records": {
     "rules": "game_rules.json",
@@ -2909,6 +2911,16 @@
         "turn": 546,
         "day": 1157,
         "action": "Advanced30 days Day1127 11:40–Day1157 11:40; routine council administration, no invented Azra voluntary research/actions. Western Legion 510 accepted (280 heavy,183 archers,47 support), foundational training22%, no active incorporation. 480 suitable conventional adult horses acquired (288 Ironstride candidates,192 Windstrider candidates) of600; 24 engineered founders healthy, no confirmed live offspring; zero new conversions/assigned, await Azra. Complex35%, equipment30%, site selected suitable grazing road/water access; foundations, barracks, stables, pasture, drainage/training fields/equine hospital progresses. Expenditure650000 (complex290k,horses144k,equipment120k,recruitment66k,supplies30k); remaining1350000. Trade Phase II completed Day1129, 1200 premises,790 businesses,5420 employment,65.8% occupancy provisional current commercial report. Panacea Day1157 payment operating profit15734180 cumulative125873440 next1187. Known adjusted subtotal114055600 not full reconciled balance. Kingdom territory unchanged, census pending, standing1900, northern government positions vacant. Imperial visit approx1200 awaiting exact arrangements; academy finals1175–1185. No additional player action assumed."
+      },
+      {
+        "turn": 547,
+        "day": 1157,
+        "action": "11:40–12:05 Asked capital population/capacity and expansion ideas. Last recorded population15286, established capacity16400 (Day891), estimated occupancy93.2% and headroom1114 subject fresh census. Council proposed Grand Residential District20k/1.2m/75–120d, multi-storey15k/850k/60–90d, workers6k/420k/40–60d, garden8k/650k/60–90d, noble/merchant3k/780k/70–100d, outer ring35k/2.4m/120–180d; combined87k capacity6.3m subject surveys. No authority granted on turn547."
+      },
+      {
+        "turn": 548,
+        "day": 1178,
+        "action": "Day1157 12:05 authorised Grand Residential District for40k additional capacity with expansion land reserved; provisional scaled budget2.4m G, target120–180days, future capital capacity56400, other housing proposals not authorised. Spent21 days personally engineering acquired horses; remaining120 delivered during period, all600 conventional stock successfully converted to360 Ironstride/240 Windstrider with individual assessments, 500 allocated combat training mounts and100 reserves,24 original protected founders separate ->624 engineered horses total. Active service assignments0, no confirmed live offspring. Western Legion550 accepted, training44%, complex60%, equipment55%, acquisition/engineering100%; standing1900 unchanged. Cumulative Western Legion spent1245000 remaining755000 (additional595000), residential spent300000 remaining2100000, progress15%, new habitable capacity0. Known treasury subtotal113160600, not final balance. Finals underway from1175; no attendance assumed. Imperial visit approx1200, exact dates pending. Await player."
       }
     ],
     "plantation": {
@@ -3571,6 +3583,10 @@
       "day1157_updates": {
         "garran": "Oversaw procurement, recruitment and initiation of Western complex and equipment; reports480 suitable conventional horses waiting for Azra,510 accepted and not active.",
         "marcelle": "Reported Western Legion spending650k remaining1.35m, confirmed Panacea 1157 payment, Phase II commercial report; exact treasury and other project costs pending."
+      },
+      "day1178_updates": {
+        "garran": "Azra converted600 horses in three weeks, initial assessments passed. Begins advanced mounted training; accepted550, active none yet.",
+        "marcelle": "Recorded authorised40k residential district plus provisional2.4m allocation; progress15%; combined programme costs and outstanding commitments reported. Treasury reconciliation pending."
       }
     },
     "brackenford": {
@@ -10432,6 +10448,218 @@
       "imperial_visit": {
         "approx_day": 1200,
         "exact_arrangements_pending": true
+      }
+    },
+    "day1178": {
+      "scene": "Day1178 12:05, Western Royal Military Complex training grounds, Azra completed 600 engineered mounts across three weeks; Garran begins advanced cavalry training. Grand Residential District authorised for40k additional capacity, 15% construction. Imperial academy finals underway; no attendance assumed. Await player.",
+      "elapsed_days": 21,
+      "capital_residential": {
+        "name": "Grand Residential District",
+        "authorised_day": 1157,
+        "additional_capacity": 40000,
+        "existing_recorded_capacity": 16400,
+        "existing_capacity_date": 891,
+        "projected_total_capacity": 56400,
+        "last_population_estimate": 15286,
+        "census_pending": true,
+        "future_expansion_land_reserved": true,
+        "provisional_budget": 2400000,
+        "spent": 300000,
+        "remaining": 2100000,
+        "estimated_duration_days": [
+          120,
+          180
+        ],
+        "target_days": [
+          1277,
+          1337
+        ],
+        "progress": 15,
+        "habitable_new_capacity": 0,
+        "components": [
+          "family homes",
+          "townhouses",
+          "schools",
+          "clinics",
+          "markets",
+          "public gardens",
+          "water and sanitation",
+          "illuminated avenues",
+          "municipal security"
+        ],
+        "milestones": [
+          "development land surveyed and allocated",
+          "future expansion corridors reserved",
+          "main roads and sanitation underway",
+          "initial foundations established",
+          "public amenities incorporated into master plan"
+        ],
+        "other_proposals_authorised": false
+      },
+      "western_legion": {
+        "authorised": true,
+        "budget": 2000000,
+        "spent": 1245000,
+        "remaining": 755000,
+        "spending_breakdown": {
+          "complex": 510000,
+          "horse_acquisition": 180000,
+          "engineering": 180000,
+          "equipment": 220000,
+          "recruitment_training": 105000,
+          "supplies": 50000,
+          "contingency": 0
+        },
+        "personnel": {
+          "heavy": {
+            "accepted": 300,
+            "target": 300
+          },
+          "archers": {
+            "accepted": 200,
+            "target": 200
+          },
+          "support": {
+            "accepted": 50,
+            "target": 50
+          },
+          "accepted": 550,
+          "target": 550,
+          "active_new": 0
+        },
+        "horse_procurement": {
+          "ironstride_candidates": 360,
+          "windstrider_candidates": 240,
+          "total": 600,
+          "target": 600,
+          "unconverted": 0,
+          "converted": 600,
+          "combat_training_allocated": 500,
+          "reserves": 100,
+          "assigned_active": 0,
+          "founders_separate": 24,
+          "total_engineered": 624,
+          "confirmed_live_offspring": 0
+        },
+        "progress": {
+          "recruitment": 100,
+          "procurement": 100,
+          "complex": 60,
+          "equipment": 55,
+          "training": 44,
+          "engineering": 100
+        },
+        "complex": {
+          "site": "Selected western site near grazing, roads and water; name not specified",
+          "completed": [
+            "main HQ foundations",
+            "pasture fencing/preparation"
+          ],
+          "underway": [
+            "barracks",
+            "first stable blocks",
+            "water and drainage",
+            "training fields established",
+            "equine hospital"
+          ],
+          "capacity_target": 800,
+          "progress": 60
+        },
+        "completion_target": [
+          1217,
+          1247
+        ],
+        "conditional": true
+      },
+      "warhorses": {
+        "record": "assets/western_legion_engineered_warhorse_programme.json",
+        "total": 624,
+        "ironstride": {
+          "combat": 300,
+          "reserve": 60,
+          "founders": 12,
+          "total": 372
+        },
+        "windstrider": {
+          "combat": 200,
+          "reserve": 40,
+          "founders": 12,
+          "total": 252
+        },
+        "health": "All600 batch conversions passed initial physiological/magical compatibility checks",
+        "live_offspring_confirmed": 0
+      },
+      "finance": {
+        "previous_known_adjusted_subtotal": 114055600,
+        "incremental_western_spending": 595000,
+        "residential_spending": 300000,
+        "known_adjusted_subtotal": 113160600,
+        "not_final_treasury_balance": true,
+        "remaining_western_commitment": 755000,
+        "remaining_residential_commitment": 2100000,
+        "combined_remaining": 2855000,
+        "unreconciled": [
+          "ordinary income/expenditure",
+          "Legion final costs",
+          "feast expenses",
+          "western and trade district actual spending",
+          "current reserves",
+          "Western Legion 2m appropriation and actual disbursements"
+        ]
+      },
+      "panacea": {
+        "monthly_production": 89600,
+        "export": 62720,
+        "gross": 16872800,
+        "net_receipts": 16450980,
+        "production_cost": 716800,
+        "operating_profit": 15734180,
+        "paid_shipments": [
+          947,
+          977,
+          1007,
+          1037,
+          1067,
+          1097,
+          1127,
+          1157
+        ],
+        "cumulative_profit": 125873440,
+        "next_shipment": 1187
+      },
+      "trade": {
+        "phase_ii_complete_day": 1129,
+        "phase_ii_progress": 100,
+        "premises": 1200,
+        "active_businesses": 790,
+        "employment": 5420,
+        "occupancy_pct": 65.8,
+        "report_day": 1157,
+        "final_cost_pending": true,
+        "report_note": "Last quantified trade report Day1157; no fresh account reconciled"
+      },
+      "academy": {
+        "finals": [
+          1175,
+          1185
+        ],
+        "status": "Examination period underway; Azra was engineering horses; no attendance or academic outcome assumed"
+      },
+      "imperial_visit": {
+        "approx_day": 1200,
+        "exact_arrangements_pending": true
+      },
+      "kingdom": {
+        "territory_km2": 25310,
+        "last_population_estimate": 99842,
+        "census_pending": true,
+        "standing_military": 1900,
+        "debt": 0,
+        "northern_unified": true,
+        "northern_governor": null,
+        "northern_capital": null,
+        "northern_house": null,
+        "western_development_complete": true
       }
     }
   }
