@@ -1,0 +1,26 @@
+{
+  "id": "royal_mana_fruit_tree_orchard",
+  "name": "Royal Mana Fruit Tree Orchard",
+  "location": "Secure royal agricultural estate",
+  "area_ha": 1,
+  "dimensions_m": [
+    100,
+    100
+  ],
+  "owner": "Crown of Dravenhold",
+  "security": "Crown Absolute — Top Secret",
+  "access": {
+    "guards": 12,
+    "on_duty": 4,
+    "continuous": true,
+    "active": true,
+    "access": "Azra and explicitly authorised Crown personnel only",
+    "compartmentalised": true,
+    "concealment": true,
+    "intrusion_detection": true,
+    "public_description": "Restricted royal agricultural facility",
+    "prohibited": "Unauthorised propagation, export, distribution, sale or disclosure"
+  },
+  "asset_record": "assets/royal_mana_fruit_tree_orchard.json",
+  "status": "Under construction, 58% Day1309"
+}
