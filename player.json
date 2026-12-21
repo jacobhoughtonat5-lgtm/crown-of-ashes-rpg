@@ -38,7 +38,8 @@
         "record": "magic/hereditary/voss_warseer_physiology.json",
         "completed_day": 1187,
         "classification": "Legendary",
-        "recipient_status": "Pending"
+        "recipient_status": "Successfully implemented in Garran Voss and Eleanor Ravenshield",
+        "implementation_day": 1187
       }
     ],
     "achievements": []
