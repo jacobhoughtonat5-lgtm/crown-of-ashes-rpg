@@ -10,20 +10,20 @@
     "month_name": "Rainmere",
     "day_of_month": 8,
     "season": "Spring",
-    "time": "09:00",
+    "time": "13:20",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1219740,
+    "elapsed_minutes": 1220000,
     "date": "8 Seedrise 849 CC"
   },
-  "completed_turn": 376,
-  "next_turn": 377,
+  "completed_turn": 384,
+  "next_turn": 385,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 384,
-  "last_verified_github_turn": 376,
-  "sync_status": "Consolidated checkpoint saved through turn376; supporting individual records and manifest reconciliation pending.",
+  "next_autosave_turn": 392,
+  "last_verified_github_turn": 384,
+  "sync_status": "Consolidated checkpoint saved through turn384; supporting individual records and manifest reconciliation pending.",
   "player_id": "azra_franks",
-  "location": "Imperial Hunters Association — private assessment arena",
-  "current_scene": "Day848 09:00 Stage1 A-rank assessment, awaiting weapon selection",
+  "location": "Imperial Hunters Association — headquarters",
+  "current_scene": "Day848 13:20 carcass sold and payment received, Roderic present; no new contract",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 29846,
@@ -2030,6 +2030,46 @@
         "turn": 376,
         "day": 848,
         "action": "Said Aetherion used privately only, retired Suite307, arrived guild08:50, presented recommendation, private assessment09:00. Roderic Blackfang S rank58 human GM sword Master reinforcement/barrier; Darius Ironwood A martial, Selene Ashwarden A magic. Stage1 controlled spar first10 clean strikes no offensive magic or reinforcement, weapon selection pending. No fee payment or exam result assumed."
+      },
+      {
+        "turn": 377,
+        "day": 848,
+        "action": "Selected training longsword; deliberately displayed A-rank ability with subtle restraint. Won spar Darius10–3, all four assessments100/100 total400/400, A admission approved, fee pending. Roderic suspects concealed strength, offered S qualification."
+      },
+      {
+        "turn": 378,
+        "day": 848,
+        "action": "Called himself simple farmboy from backwater village, knows limits. Roderic amused, respected A-rank preference, signed documents; no S assessment."
+      },
+      {
+        "turn": 379,
+        "day": 848,
+        "action": "Declared solo preference; asked hunting remuneration. Roderic explained rewards, 10% contract commission, material ownership and eight available A contracts."
+      },
+      {
+        "turn": 380,
+        "day": 848,
+        "action": "Accepted Thunder Wyvern contract, paid5G registration, received A badge. Spatial Translocation to Stormpeak Mountains186km northeast, located adult male wyvern1.8km away, no witnesses."
+      },
+      {
+        "turn": 381,
+        "day": 848,
+        "action": "Attacked with precision magic preserving body: gravity8x, spatial isolation, three Arcane Impact strikes, Sovereign Aegis and Mana Absorption. Wyvern restrained health84%, body99%."
+      },
+      {
+        "turn": 382,
+        "day": 848,
+        "action": "Continued controlled fight, exhausted wyvern, Mental Paralysis and Biological Magic terminated vital functions, death confirmed. No injuries, carcass99%, combat4m38s. Stormslayer achievement."
+      },
+      {
+        "turn": 383,
+        "day": 848,
+        "action": "Stored whole carcass spatially, teleported outside guild, delivered intact carcass, contract verified and net7650G paid personally. Guild offered31500G entire carcass, no additional commission; ownership pending."
+      },
+      {
+        "turn": 384,
+        "day": 848,
+        "action": "Accepted full carcass sale31500G, no samples retained; mentioned future interest in Thunder Dragon, Roderic offered restricted habitat records if pursued later. Net personal adventuring earnings39145G, no new contract or dinner purchased."
       }
     ],
     "plantation": {
@@ -2355,6 +2395,10 @@
         "villages": "All24 visited socially; favourable reception; community requests recorded",
         "aldric": "Recommended Edric for A rank without revealing sovereign identity",
         "guild": "Knows Edric academic credentials only"
+      },
+      "day848_guild": {
+        "roderic": "Edric perfect A qualification, deliberately restrained, solo Wyvern completed within hour, intact carcass sold, interested in Thunder Dragon later; sovereign identity unknown",
+        "examiners": "Observed A-level perfect examination only"
       }
     },
     "brackenford": {
@@ -2704,7 +2748,10 @@
       "The Marshal's Happily Ever After",
       "The King's Toast",
       "From Ruin to Prosperity",
-      "The People's King"
+      "The People's King",
+      "An Unassuming Master",
+      "The Stormslayer",
+      "Beginner's Fortune"
     ],
     "agriculture": {
       "villages": [
@@ -7002,11 +7049,87 @@
           "Combined",
           "Adventuring judgement"
         ],
-        "stage": 1,
+        "stage": 4,
         "rules": "First to ten clean strikes, no offensive magic or physical reinforcement; victory not required",
-        "weapon": "Pending player selection",
-        "rank_granted": false,
-        "fee_paid": false
+        "weapon": "Ordinary steel training longsword",
+        "rank_granted": true,
+        "fee_paid": true,
+        "completed": true,
+        "spar": {
+          "edric": 10,
+          "darius": 3
+        },
+        "scores": [
+          100,
+          100,
+          100,
+          100
+        ],
+        "total": 400,
+        "displayed_rank": "A",
+        "actual_strength_concealed": true
+      },
+      "adventuring": {
+        "alias": "Edric Turnwell",
+        "guild": "Imperial Hunters Association",
+        "rank": "A",
+        "badge_received": true,
+        "solo": true,
+        "completed": 1,
+        "failed": 0,
+        "fee_gold": 5,
+        "contract_gross": 8500,
+        "commission": 850,
+        "contract_net": 7650,
+        "materials_sale": 31500,
+        "net_personal_earnings": 39145,
+        "royal_treasury_effect": 0,
+        "contract": {
+          "name": "Thunder Wyvern Extermination",
+          "rank": "A",
+          "location": "Stormpeak Mountains",
+          "distance_km": 186,
+          "deadline_day": 862,
+          "status": "Completed and paid",
+          "specimen": {
+            "sex": "Male",
+            "length_m": 17.4,
+            "wingspan_m": 28.6,
+            "height_m": 5.2,
+            "weight_kg": 6800,
+            "integrity_percent": 99,
+            "affinities": [
+              "Lightning",
+              "Wind"
+            ],
+            "dead": true,
+            "materials_retained": false,
+            "ownership": "Guild"
+          },
+          "combat": {
+            "duration_seconds": 278,
+            "injuries": 0,
+            "witnesses": 0,
+            "spells": [
+              "Gravitational Amplification",
+              "Spatial Isolation Barrier",
+              "Arcane Impact",
+              "Sovereign Aegis",
+              "Mana Absorption",
+              "Mental Paralysis",
+              "Biological Magic"
+            ]
+          }
+        },
+        "roderic": {
+          "friendliness": 85,
+          "trust": 82,
+          "respect": 100,
+          "curiosity": 100,
+          "identity_known": false,
+          "suspects_higher_rank": true
+        },
+        "future_interest": "Thunder Dragon S rank or higher; no contract accepted"
       }
     }
   }
