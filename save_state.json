@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "10:40",
+    "time": "12:50",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1697920,
+    "elapsed_minutes": 1698050,
     "date": "Day 1180 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 552,
-  "next_turn": 553,
+  "completed_turn": 558,
+  "next_turn": 559,
   "autosave_interval_turns": 8,
   "next_autosave_turn": 560,
-  "last_verified_github_turn": 552,
-  "sync_status": "Regular autosave through turn552; related historical files and ledger/census/calendar remain pending reconciliation.",
+  "last_verified_github_turn": 558,
+  "sync_status": "Early permanent research-material purchase checkpoint through turn558; regular autosave due560; separate historical finances/census/calendar remain unreconciled.",
   "player_id": "azra_franks",
-  "location": "Frosthaven — Magnus Frostward's Residence",
-  "current_scene": "Day1180 10:40 Magnus Frostward residence, Frosthaven. Azra slept after feast and visited Magnus, requested age/family/hereditary bloodline; Magnus65, wife Sigrun63, son Alaric39, daughter Freydis36, five grandchildren. Good age-adjusted health, muscular decline/stiffness, mentally sharp, no known bloodline or engineered upgrades; latent genetics not tested. Magnus asks what Azra has in mind. Await player.",
+  "location": "Varkenthall — Imperial Strategic Reagent Repository",
+  "current_scene": "Day1180 12:50 Imperial Strategic Reagent Repository, Varkenthall. Azra purchased Ancient Dragon Mana Heart and Primordial Frost Giant Blood for1.48m G, curator explained Primordial Life Tree Seed, price900k, viability unconfirmed; no purchase of seed. Await player.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -73,7 +73,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day1178 standing1900 unchanged, capital population15286 previous estimate, capacity16400 last established; authorised new40k capacity not yet habitable. Western Legion 550 accepted, 600 new mounts converted, 24 protected founders separate. Known treasury subtotal113160600 not reconciled full balance, trade last report Day1157.",
+    "report_note": "Day1178 standing1900 unchanged, capital population15286 previous estimate, capacity16400 last established; authorised new40k capacity not yet habitable. Western Legion 550 accepted, 600 new mounts converted, 24 protected founders separate. Known treasury subtotal113160600 not reconciled full balance, trade last report Day1157. Day1180 royal research purchases 1480000G; known adjusted subtotal111680600, not reconciled treasury.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -147,7 +147,9 @@
     "grand_residential_district_construction",
     "western_legion_advanced_mounted_training",
     "imperial_academy_final_exams",
-    "northern_territory_capital_and_administrative_arrangements_pending"
+    "northern_territory_capital_and_administrative_arrangements_pending",
+    "house_frostward_bloodline_design_pending",
+    "obsidian_exchange_auction_day1183"
   ],
   "records": {
     "rules": "game_rules.json",
@@ -2948,6 +2950,36 @@
         "turn": 552,
         "day": 1180,
         "action": "Retired Frosthaven accommodation 02:30, slept until late morning, visited Magnus residence10:40 and examined observable physical condition, asked age/family/hereditary bloodline. Magnus confirmed65 (64 recorded Day662), wife Sigrun63, son Alaric39 involved settlement administration, daughter Freydis36 interested in healing and family welfare, five grandchildren unspecified ages/names. Broad sturdy, good health for age, age-related muscular decline and joint stiffness, sharp mind, no existing known engineered enhancements or recognised hereditary magic. Latent genetics not tested; no intervention authorised. Magnus asked what Azra has in mind."
+      },
+      {
+        "turn": 553,
+        "day": 1180,
+        "action": "10:40–10:45 Azra promised to design hereditary bloodline as thanks to House Frostward; hopes a grandchild may earn future Guardian role. Magnus deeply moved, trusts Azra, will discuss with family, wants succession based on merit. No design, consent to procedures or appointment established."
+      },
+      {
+        "turn": 554,
+        "day": 1180,
+        "action": "10:45–11:05 said will finish House Voss bloodline; disclosed to Magnus that Garran has hereditary magical eyes (not capabilities/formulas). Will notify when Frostward design developed. Teleported Imperial Varkenthall alchemy shop; familiar shopkeeper displayed ten rare offers. No purchase. Correct total based on quantities and prices796000G (displayed756000 was arithmetic error)."
+      },
+      {
+        "turn": 555,
+        "day": 1180,
+        "action": "11:05–11:35 informally visited imperial court; guards recognised after public debut, Emperor welcomed, joked about absence/academic duties and asked reason. No diplomatic commitments."
+      },
+      {
+        "turn": 556,
+        "day": 1180,
+        "action": "11:35–11:48 explained absent from classes months due kingdom development, northern unification and western cavalry special horses/equipment; asked rare alchemical/monster sources. Emperor offered supervised strategic repository viewing, listed Imperial Hunters Association, Alchemical Consortium, Obsidian Exchange (private auction Day1183), Beast Research Institute, Strategic Reagent Repository. No detailed horse/alloy/bloodline disclosure."
+      },
+      {
+        "turn": 557,
+        "day": 1180,
+        "action": "11:48–12:35 accepted supervised repository viewing, researching ideas and would buy suitable materials. Emperor arranged access, curator displayed ten specimens, nine available total5810000G, frost dragon egg restricted. No purchase yet."
+      },
+      {
+        "turn": 558,
+        "day": 1180,
+        "action": "12:35–12:50 purchased Ancient Dragon Mana Heart intact preserved organ1 (1200000G) and Primordial Frost Giant Blood500ml (280000G) with containers and research records, total1480000G from royal research expenditure (personal adventurer funds insufficient). Ownership transferred, no consumption or verified biological analysis. Asked Primordial Life Tree; curator reports ancient elven descriptions of150–300m primordial life/nature tree, millennia lifespan, vitality generation, environmental restoration, mana assimilation, regenerative sap, rare life essence fruits, longevity, seed preserved over century faint mana signature, viable/germination unverified. Seed900000G not purchased. Historical properties unverified."
       }
     ],
     "plantation": {
@@ -3620,8 +3652,10 @@
         "magnus": "Deeply moved by Azra's public appointment; accepted, knelt, swore complete dynastic oath for House Frostward and remembers original agricultural restoration, protection of traditions, support of children. Committed to impartial governance and Crown loyalty."
       },
       "day1180_updates": {
-        "magnus": "Remembered Azra's celebration and warm manner, shared age and family with him during breakfast visit, proud of descendants' better childhood thanks to Crown; asked what Azra intends. No consent to enhancement or genetic test given.",
-        "northern_clans": "Shared massive celebration of unified territory and Magnus appointment until early morning; stronger rapport with Crown and Guardian."
+        "magnus": "Remembered Azra's celebration and warm manner, shared age and family with him during breakfast visit, proud of descendants' better childhood thanks to Crown; asked what Azra intends. No consent to enhancement or genetic test given. Azra promised future hereditary design; disclosed only existence of Garran's hereditary eyes, no formulas or capabilities, no procedures consented. Magnus values merit-based succession.",
+        "northern_clans": "Shared massive celebration of unified territory and Magnus appointment until early morning; stronger rapport with Crown and Guardian.",
+        "emperor": "Azra visited informally, said absent months due to northern unification and western cavalry special horses/equipment. Asked rare research material suppliers; Emperor offered and arranged supervised imperial reserve viewing. No detailed warhorse or hereditary design disclosed.",
+        "imperial_repository_curator": "Azra accepted supervised viewing, acquired preserved dragon mana heart and Frost Giant blood for1.48m G, asked about Life Tree seed; curator supplied historical description and price, not sold."
       }
     },
     "brackenford": {
@@ -4534,7 +4568,31 @@
         "consumed_ml": 0
       },
       "refined_aetherium_kg": 10.1,
-      "raw_aetherium_kg": 2
+      "raw_aetherium_kg": 2,
+      "ancient_dragon_mana_heart": {
+        "name": "Ancient Dragon Mana Heart",
+        "quantity": 1,
+        "condition": "Intact, arcane-preserved",
+        "owned": true,
+        "purchase_day": 1180,
+        "cost_gold": 1200000,
+        "storage": "Preservation container, currently in Azra's possession",
+        "research_records": true,
+        "consumed": 0,
+        "claimed_properties": "Concentrated mana-generating organ; pending independent verification"
+      },
+      "primordial_frost_giant_blood": {
+        "name": "Primordial Frost Giant Blood",
+        "volume_ml": 500,
+        "condition": "Preserved",
+        "owned": true,
+        "purchase_day": 1180,
+        "cost_gold": 280000,
+        "storage": "Preservation container, currently in Azra's possession",
+        "research_records": true,
+        "consumed_ml": 0,
+        "claimed_properties": "Resilient cellular structure, cold mana affinity; pending verification"
+      }
     },
     "development_projects": [
       {
@@ -10824,10 +10882,18 @@
           "individual_details_pending": true
         },
         "source": "Magnus personal account Day1180; new family details established in play"
+      },
+      "promised_bloodline": {
+        "day": 1180,
+        "creator": "Azra Franks",
+        "status": "Promised, undesigned; no procedures or consent to genetic intervention",
+        "intention": "Strengthen family, hope future grandchildren may earn Guardian office",
+        "magnus_supportive": true,
+        "individual_consent_required": true
       }
     },
     "day1180": {
-      "scene": "Day1180 10:40 Magnus Frostward residence, Frosthaven. Azra slept after feast and visited Magnus, requested age/family/hereditary bloodline; Magnus65, wife Sigrun63, son Alaric39, daughter Freydis36, five grandchildren. Good age-adjusted health, muscular decline/stiffness, mentally sharp, no known bloodline or engineered upgrades; latent genetics not tested. Magnus asks what Azra has in mind. Await player.",
+      "scene": "Day1180 12:50 Imperial Strategic Reagent Repository, Varkenthall. Azra purchased Ancient Dragon Mana Heart and Primordial Frost Giant Blood for1.48m G, curator explained Primordial Life Tree Seed, price900k, viability unconfirmed; no purchase of seed. Await player.",
       "celebration": {
         "started_day": 1179,
         "ended_day": 1180,
@@ -10867,7 +10933,144 @@
         },
         "source": "Magnus personal account Day1180; new family details established in play"
       },
-      "hereditary_modifications_authorised": false
+      "hereditary_modifications_authorised": false,
+      "imperial_visit": {
+        "shop_offers": [
+          [
+            "Eternal Frost Lotus",
+            1,
+            24000
+          ],
+          [
+            "Phoenix Heartfeather",
+            2,
+            38000
+          ],
+          [
+            "Ancient Frost Dragon Blood",
+            1,
+            85000
+          ],
+          [
+            "Worldroot Seed",
+            1,
+            62000
+          ],
+          [
+            "Astral Heart Crystal",
+            1,
+            95000
+          ],
+          [
+            "Crimson Soul Orchid",
+            2,
+            18000
+          ],
+          [
+            "Celestial Mana Essence",
+            1,
+            72000
+          ],
+          [
+            "Storm Behemoth Mana Organ",
+            1,
+            46000
+          ],
+          [
+            "Void Serpent Egg",
+            1,
+            120000
+          ],
+          [
+            "Origin Mana Stone",
+            1,
+            180000
+          ]
+        ],
+        "shop_total_corrected": 796000,
+        "shop_purchases": 0,
+        "suppliers": [
+          "Imperial Hunters Association",
+          "Imperial Alchemical Consortium",
+          "Obsidian Exchange",
+          "Imperial Beast Research Institute",
+          "Imperial Strategic Reagent Repository"
+        ],
+        "auction_day": 1183,
+        "supervised_repository_access": true,
+        "repository_offers": [
+          [
+            "Ancient Dragon Mana Heart",
+            1200000,
+            "sold to Azra"
+          ],
+          [
+            "Primordial Frost Giant Blood",
+            280000,
+            "sold to Azra"
+          ],
+          [
+            "Phoenix Regenerative Core",
+            650000,
+            "available"
+          ],
+          [
+            "Astral Serpent Eyes",
+            420000,
+            "available"
+          ],
+          [
+            "Ancient Earth Dragon Bone",
+            180000,
+            "available"
+          ],
+          [
+            "Primordial Life Tree Seed",
+            900000,
+            "available"
+          ],
+          [
+            "Sovereign Thunder Dragon Neural Tissue",
+            360000,
+            "available"
+          ],
+          [
+            "Eternal Winter Elemental Core",
+            320000,
+            "available"
+          ],
+          [
+            "Primordial Mana Crystal",
+            1500000,
+            "available"
+          ],
+          [
+            "Ancient Frost Dragon Egg",
+            null,
+            "restricted; imperial approval required"
+          ]
+        ],
+        "purchases": [
+          "Ancient Dragon Mana Heart",
+          "Primordial Frost Giant Blood"
+        ],
+        "purchase_total": 1480000,
+        "life_tree": {
+          "classification": "Primordial magical botanical organism",
+          "historical_description": "Ancient elven accounts; life/nature/vitality, height150–300m, potential millennia lifespan, fertility/environmental restoration, mana assimilation, restorative sap and rare vitality fruits",
+          "seed": "One dormant seed in imperial preservation over a century; faint mana signature, viability/germination not confirmed",
+          "price": 900000,
+          "purchased": false,
+          "properties_verified": false
+        }
+      },
+      "finance": {
+        "prior_known_adjusted_subtotal": 113160600,
+        "royal_research_purchase": 1480000,
+        "known_adjusted_subtotal": 111680600,
+        "not_full_balance": true,
+        "other_expenses_pending": true
+      }
     }
   }
 }
