@@ -4,26 +4,26 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 958,
+    "day": 960,
     "year": 849,
     "month": "Goldleaf",
     "month_name": "Goldleaf",
-    "day_of_month": 28,
+    "day_of_month": 30,
     "season": "Summer",
-    "time": "15:10",
+    "time": "13:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1378510,
-    "date": "28 Goldleaf 849 CC"
+    "elapsed_minutes": 1381260,
+    "date": "30 Goldleaf 849 CC"
   },
-  "completed_turn": 440,
-  "next_turn": 441,
+  "completed_turn": 448,
+  "next_turn": 449,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 448,
-  "last_verified_github_turn": 440,
+  "next_autosave_turn": 456,
+  "last_verified_github_turn": 448,
   "sync_status": "Consolidated checkpoint updated; supporting files and manifest reconciliation pending",
   "player_id": "azra_franks",
-  "location": "Varkenthall — Golden Magnolia",
-  "current_scene": "Day95815:10 Golden Magnolia terrace with Aurelia, garden invitation pending",
+  "location": "Imperial Grand Arcane Academy — Headmaster's Office",
+  "current_scene": "Day96013:00 Headmaster office, Empress extends hand asking agreement to luncheon",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 46218,
@@ -42,7 +42,7 @@
     "international_influence": 42,
     "committed_gold": null,
     "uncommitted_gold": null,
-    "day": 958,
+    "day": 960,
     "debt_gold": 0,
     "military": 1500,
     "monthly_revenue": 52180,
@@ -2357,6 +2357,46 @@
         "turn": 440,
         "day": 958,
         "action": "Day958 jokingly asked whether guards would chase if he ran, courtly bow and hand kiss, invited Aurelia to lunch. Golden Magnolia private terrace13:50; she mentions Dravenhold Panacea and favourable reports, identity unknown. At15:10 lunch concluded, garden invitation pending. Friendship86 trust70 respect98 romantic interest strong increasing."
+      },
+      {
+        "turn": 441,
+        "day": 958,
+        "action": "Day95815:10–16:40 botanical gardens with Aurelia, jokes about Empress asking him on date and Emperor summoning commoner courting royal family. Aurelia amused, says Emperor knows Edric's name academic achievements and Victoria training, invites informal family luncheon. Friendship90 trust75 respect99."
+      },
+      {
+        "turn": 442,
+        "day": 958,
+        "action": "Day95816:40 jokes disappearing home months; Aurelia asks him not to, stroll and private dinner Silver Orchid, shares interests travel music riding literature cultures. Warm farewell embrace21:00, Suite30721:30 sleep to Day95906:30. Aurelia friendship94 trust80 respect100, strong interest, identity unknown. Meal expenses unreconciled."
+      },
+      {
+        "turn": 443,
+        "day": 960,
+        "action": "Day959 uneventful; Day96012:10 academy walk, summoned by assistant to Aldric office12:20, meets Empress informally. She heard daughters' favourable reports and Aurelia's joke. Guards outside, identity protected."
+      },
+      {
+        "turn": 444,
+        "day": 960,
+        "action": "Day96012:25 charmingly asks Empress to put good word in to keep neck intact, sits. Empress amused and grateful for positive influence on daughters, asks favourite. No identity disclosure."
+      },
+      {
+        "turn": 445,
+        "day": 960,
+        "action": "Day96012:40 says no favourite, all excellent women and friends. Empress asks most attractive; Edric compliments person they inherited looks from. Empress surprised amused and flattered, invites informal palace family luncheon. Friendship45 trust30 respect65."
+      },
+      {
+        "turn": 446,
+        "day": 960,
+        "action": "Day96012:50 asks whether Aurelia asked her to convince him, jokes fleeing empire. Empress denies, Victoria has requested invitation, Anastasia subtle, Aurelia mentioned reluctance. Offers Day961 noon private palace garden entrance, Emperor Empress three daughters, informal respectable attire. Friendship50 trust35 respect68. Not accepted."
+      },
+      {
+        "turn": 447,
+        "day": 960,
+        "action": "Day96012:55 attempts to invoke temporal lesson as excuse, Aldric jokes postponement, no actual obligation cancelled. Empress repeats invitation, offers seat beside Aurelia, identity confidential."
+      },
+      {
+        "turn": 448,
+        "day": 960,
+        "action": "Day96012:58 jokes he considered education grant and rare monster materials for favourite teacher but Aldric throwing him into den of beautiful wolves. Aldric interested, Empress amused, jokes four wolves and guarantees safe passage, protection from questioning and good behaviour except Victoria uncertain. Asks agreement. No grant, materials transfer or luncheon acceptance authorised."
       }
     ],
     "plantation": {
@@ -2755,17 +2795,59 @@
           "elarith": "Mutually desired, no date"
         },
         "aurelia": {
-          "friendship": 86,
-          "trust": 70,
-          "respect": 98,
-          "romantic_interest": "Strong increasing",
+          "friendship": 94,
+          "trust": 80,
+          "respect": 100,
+          "romantic_interest": "Strong",
           "identity_known": false,
           "memories": [
             "Day958 attended temporal independent field regulation, hereditary mana networks, self-sustaining composite enchantments. Unexpected Aurelia encounter gardens13:25; she invites afternoon and private dinner, guards discreet. No proficiency changes.",
-            "Day958 jokingly asked whether guards would chase if he ran, courtly bow and hand kiss, invited Aurelia to lunch. Golden Magnolia private terrace13:50; she mentions Dravenhold Panacea and favourable reports, identity unknown. At15:10 lunch concluded, garden invitation pending. Friendship86 trust70 respect98 romantic interest strong increasing."
+            "Day958 jokingly asked whether guards would chase if he ran, courtly bow and hand kiss, invited Aurelia to lunch. Golden Magnolia private terrace13:50; she mentions Dravenhold Panacea and favourable reports, identity unknown. At15:10 lunch concluded, garden invitation pending. Friendship86 trust70 respect98 romantic interest strong increasing.",
+            "Day95815:10–16:40 botanical gardens with Aurelia, jokes about Empress asking him on date and Emperor summoning commoner courting royal family. Aurelia amused, says Emperor knows Edric's name academic achievements and Victoria training, invites informal family luncheon. Friendship90 trust75 respect99.",
+            "Day95816:40 jokes disappearing home months; Aurelia asks him not to, stroll and private dinner Silver Orchid, shares interests travel music riding literature cultures. Warm farewell embrace21:00, Suite30721:30 sleep to Day95906:30. Aurelia friendship94 trust80 respect100, strong interest, identity unknown. Meal expenses unreconciled."
           ],
-          "garden_invitation_pending": true
+          "garden_invitation_pending": false,
+          "family_luncheon_invitation": "Unaccepted"
         }
+      },
+      "day960_updates": {
+        "empress": {
+          "friendship": 50,
+          "trust": 35,
+          "respect": 68,
+          "impression": "Exceptionally favourable, amused",
+          "identity_known": false,
+          "memories": [
+            "Day959 uneventful; Day96012:10 academy walk, summoned by assistant to Aldric office12:20, meets Empress informally. She heard daughters' favourable reports and Aurelia's joke. Guards outside, identity protected.",
+            "Day96012:25 charmingly asks Empress to put good word in to keep neck intact, sits. Empress amused and grateful for positive influence on daughters, asks favourite. No identity disclosure.",
+            "Day96012:40 says no favourite, all excellent women and friends. Empress asks most attractive; Edric compliments person they inherited looks from. Empress surprised amused and flattered, invites informal palace family luncheon. Friendship45 trust30 respect65.",
+            "Day96012:50 asks whether Aurelia asked her to convince him, jokes fleeing empire. Empress denies, Victoria has requested invitation, Anastasia subtle, Aurelia mentioned reluctance. Offers Day961 noon private palace garden entrance, Emperor Empress three daughters, informal respectable attire. Friendship50 trust35 respect68. Not accepted.",
+            "Day96012:55 attempts to invoke temporal lesson as excuse, Aldric jokes postponement, no actual obligation cancelled. Empress repeats invitation, offers seat beside Aurelia, identity confidential.",
+            "Day96012:58 jokes he considered education grant and rare monster materials for favourite teacher but Aldric throwing him into den of beautiful wolves. Aldric interested, Empress amused, jokes four wolves and guarantees safe passage, protection from questioning and good behaviour except Victoria uncertain. Asks agreement. No grant, materials transfer or luncheon acceptance authorised."
+          ]
+        },
+        "luncheon": {
+          "day": 961,
+          "time": "12:00",
+          "location": "Imperial palace private garden entrance",
+          "attendees": [
+            "Emperor",
+            "Empress",
+            "Aurelia",
+            "Anastasia",
+            "Victoria"
+          ],
+          "status": "Invited, not accepted",
+          "attire": "Informal respectable"
+        },
+        "aldric": {
+          "identity_protected": true,
+          "grant_authorised": false,
+          "materials_transfer_authorised": false,
+          "actual_lesson_cancelled": false
+        },
+        "scene": "Day96013:00 Headmaster office, Empress extends hand asking agreement to luncheon",
+        "personal_finance": "Lunch and dinner expenses pending reconciliation; no royal expense authorised"
       }
     },
     "brackenford": {
@@ -8572,16 +8654,19 @@
           "elarith": "Mutually desired, no date"
         },
         "aurelia": {
-          "friendship": 86,
-          "trust": 70,
-          "respect": 98,
-          "romantic_interest": "Strong increasing",
+          "friendship": 94,
+          "trust": 80,
+          "respect": 100,
+          "romantic_interest": "Strong",
           "identity_known": false,
           "memories": [
             "Day958 attended temporal independent field regulation, hereditary mana networks, self-sustaining composite enchantments. Unexpected Aurelia encounter gardens13:25; she invites afternoon and private dinner, guards discreet. No proficiency changes.",
-            "Day958 jokingly asked whether guards would chase if he ran, courtly bow and hand kiss, invited Aurelia to lunch. Golden Magnolia private terrace13:50; she mentions Dravenhold Panacea and favourable reports, identity unknown. At15:10 lunch concluded, garden invitation pending. Friendship86 trust70 respect98 romantic interest strong increasing."
+            "Day958 jokingly asked whether guards would chase if he ran, courtly bow and hand kiss, invited Aurelia to lunch. Golden Magnolia private terrace13:50; she mentions Dravenhold Panacea and favourable reports, identity unknown. At15:10 lunch concluded, garden invitation pending. Friendship86 trust70 respect98 romantic interest strong increasing.",
+            "Day95815:10–16:40 botanical gardens with Aurelia, jokes about Empress asking him on date and Emperor summoning commoner courting royal family. Aurelia amused, says Emperor knows Edric's name academic achievements and Victoria training, invites informal family luncheon. Friendship90 trust75 respect99.",
+            "Day95816:40 jokes disappearing home months; Aurelia asks him not to, stroll and private dinner Silver Orchid, shares interests travel music riding literature cultures. Warm farewell embrace21:00, Suite30721:30 sleep to Day95906:30. Aurelia friendship94 trust80 respect100, strong interest, identity unknown. Meal expenses unreconciled."
           ],
-          "garden_invitation_pending": true
+          "garden_invitation_pending": false,
+          "family_luncheon_invitation": "Unaccepted"
         }
       },
       "academic": {
@@ -8600,6 +8685,45 @@
         "other_meal_costs_pending": true
       },
       "scene": "Day95815:10 Golden Magnolia terrace with Aurelia, garden invitation pending"
+    },
+    "day960": {
+      "empress": {
+        "friendship": 50,
+        "trust": 35,
+        "respect": 68,
+        "impression": "Exceptionally favourable, amused",
+        "identity_known": false,
+        "memories": [
+          "Day959 uneventful; Day96012:10 academy walk, summoned by assistant to Aldric office12:20, meets Empress informally. She heard daughters' favourable reports and Aurelia's joke. Guards outside, identity protected.",
+          "Day96012:25 charmingly asks Empress to put good word in to keep neck intact, sits. Empress amused and grateful for positive influence on daughters, asks favourite. No identity disclosure.",
+          "Day96012:40 says no favourite, all excellent women and friends. Empress asks most attractive; Edric compliments person they inherited looks from. Empress surprised amused and flattered, invites informal palace family luncheon. Friendship45 trust30 respect65.",
+          "Day96012:50 asks whether Aurelia asked her to convince him, jokes fleeing empire. Empress denies, Victoria has requested invitation, Anastasia subtle, Aurelia mentioned reluctance. Offers Day961 noon private palace garden entrance, Emperor Empress three daughters, informal respectable attire. Friendship50 trust35 respect68. Not accepted.",
+          "Day96012:55 attempts to invoke temporal lesson as excuse, Aldric jokes postponement, no actual obligation cancelled. Empress repeats invitation, offers seat beside Aurelia, identity confidential.",
+          "Day96012:58 jokes he considered education grant and rare monster materials for favourite teacher but Aldric throwing him into den of beautiful wolves. Aldric interested, Empress amused, jokes four wolves and guarantees safe passage, protection from questioning and good behaviour except Victoria uncertain. Asks agreement. No grant, materials transfer or luncheon acceptance authorised."
+        ]
+      },
+      "luncheon": {
+        "day": 961,
+        "time": "12:00",
+        "location": "Imperial palace private garden entrance",
+        "attendees": [
+          "Emperor",
+          "Empress",
+          "Aurelia",
+          "Anastasia",
+          "Victoria"
+        ],
+        "status": "Invited, not accepted",
+        "attire": "Informal respectable"
+      },
+      "aldric": {
+        "identity_protected": true,
+        "grant_authorised": false,
+        "materials_transfer_authorised": false,
+        "actual_lesson_cancelled": false
+      },
+      "scene": "Day96013:00 Headmaster office, Empress extends hand asking agreement to luncheon",
+      "personal_finance": "Lunch and dinner expenses pending reconciliation; no royal expense authorised"
     }
   }
 }
