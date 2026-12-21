@@ -4,7 +4,7 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1180,
+    "day": 1187,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
@@ -12,19 +12,19 @@
     "season": "Winter",
     "time": "14:05",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1698125,
-    "date": "Day 1180 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1708205,
+    "date": "Day 1187 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 561,
-  "next_turn": 562,
+  "completed_turn": 562,
+  "next_turn": 563,
   "autosave_interval_turns": 8,
   "next_autosave_turn": 568,
-  "last_verified_github_turn": 561,
-  "sync_status": "Early permanent acquisition checkpoint through turn561; regular autosave due568. Older financial/census/calendar and separate records pending reconciliation.",
+  "last_verified_github_turn": 562,
+  "sync_status": "Early permanent research checkpoint through turn562; regular autosave due568. Older ledgers, census and calendar and separate records pending reconciliation.",
   "player_id": "azra_franks",
-  "location": "Varkenthall — Imperial Hunters' Association, Ironward District",
-  "current_scene": "Day1180 14:05 Imperial Hunters Association, Azra bought one standard100ml Sovereign Thunder Dragon Blood and one Primordial Frost Giant Reproductive Cell Sample for560000G. Specimens preserved and unused; remaining merchant stock700ml blood,1 cell sample. Await player.",
+  "location": "Blackstone Keep — Royal Research Laboratory",
+  "current_scene": "Day1187 14:05, Blackstone Keep, private royal research laboratory. Azra completed and validated Voss Warseer Physiology; no living recipient implanted. Await player.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -43,7 +43,7 @@
     "international_influence": 42,
     "committed_gold": 3785000,
     "uncommitted_gold": 79466440,
-    "day": 1180,
+    "day": 1187,
     "debt_gold": 0,
     "military": 1900,
     "monthly_revenue": 52180,
@@ -73,7 +73,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day1178 standing1900 unchanged, capital population15286 previous estimate, capacity16400 last established; authorised new40k capacity not yet habitable. Western Legion 550 accepted, 600 new mounts converted, 24 protected founders separate. Known treasury subtotal113160600 not reconciled full balance, trade last report Day1157. Day1180 royal research purchases 1480000G; known adjusted subtotal111680600, not reconciled treasury. Day1180 additional360000G purchase, combined research purchases1.84m and known adjusted subtotal111320600. Day1180 additional Hunters Association purchases560000G, total research purchases2.4m, known subtotal110760600.",
+    "report_note": "Day1178 standing1900 unchanged, capital population15286 previous estimate, capacity16400 last established; authorised new40k capacity not yet habitable. Western Legion 550 accepted, 600 new mounts converted, 24 protected founders separate. Known treasury subtotal113160600 not reconciled full balance, trade last report Day1157. Day1180 royal research purchases 1480000G; known adjusted subtotal111680600, not reconciled treasury. Day1180 additional360000G purchase, combined research purchases1.84m and known adjusted subtotal111320600. Day1180 additional Hunters Association purchases560000G, total research purchases2.4m, known subtotal110760600. Day1187 simulated programme progress and costs85k western/100k residential; scheduled Panacea shipment operating profit15734180G; known adjusted subtotal126309780, not reconciled full balance. No new census.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -102,8 +102,8 @@
       "western_development": 100,
       "northern_administrative_preparation": 100,
       "western_legion": null,
-      "western_royal_military_complex": 60,
-      "grand_residential_district": 15
+      "western_royal_military_complex": 70,
+      "grand_residential_district": 21
     },
     "keep": {
       "exterior": 100,
@@ -146,10 +146,9 @@
     "trade_district_phase_ii_commercial_occupation",
     "grand_residential_district_construction",
     "western_legion_advanced_mounted_training",
-    "imperial_academy_final_exams",
     "northern_territory_capital_and_administrative_arrangements_pending",
     "house_frostward_bloodline_design_pending",
-    "obsidian_exchange_auction_day1183"
+    "voss_warseer_physiology_voluntary_implementation_pending"
   ],
   "records": {
     "rules": "game_rules.json",
@@ -168,7 +167,9 @@
     "thirteenfold_aetherium": "materials/thirteenfold_aetherium.json",
     "house_franks_heraldry": "heraldry/house_franks.json",
     "obsidian_sovereign": "wardrobe/obsidian_sovereign.json",
-    "western_legion_engineered_warhorse_programme": "assets/western_legion_engineered_warhorse_programme.json"
+    "western_legion_engineered_warhorse_programme": "assets/western_legion_engineered_warhorse_programme.json",
+    "voss_warseer_physiology": "magic/hereditary/voss_warseer_physiology.json",
+    "warseer_eyes": "magic/hereditary/warseer_eyes.json"
   },
   "pending_turns": [],
   "session_checkpoint": {
@@ -2995,6 +2996,11 @@
         "turn": 561,
         "day": 1180,
         "action": "13:55–14:05 requested a Sovereign Thunder Dragon Blood and a Primordial Frost Giant Reproductive Cell Sample. Purchased one 100ml standard blood unit110000G and one cell sample450000G, total560000G from royal research funds; ownership transferred in sealed arcane preservation. Total Day1180 purchases2400000G, known treasury subtotal110760600 not reconciled balance. Merchant stock700ml blood,1 cell sample. No research or modification conducted."
+      },
+      {
+        "turn": 562,
+        "day": 1187,
+        "action": "Day1180 14:05 told Roderic 'I'm doing two special things'; teleported to Blackstone Keep and spent seven days creating Voss Warseer Physiology. Completed all requested arcane architecture and model testing; 60g neural tissue and25ml blood used; Lightning affinity permanent hereditary, Warseer Eyes separate. No living implantation or disclosure. Day1187 world progression recorded, panacea shipment paid, project progress simulated, no academy exams taken or auction attendance. Await player."
       }
     ],
     "plantation": {
@@ -3672,6 +3678,11 @@
         "emperor": "Azra visited informally, said absent months due to northern unification and western cavalry special horses/equipment. Asked rare research material suppliers; Emperor offered and arranged supervised imperial reserve viewing. No detailed warhorse or hereditary design disclosed. Personally thanked for repository viewing, friendly farewell.",
         "imperial_repository_curator": "Azra accepted supervised viewing, acquired preserved dragon mana heart and Frost Giant blood for1.48m G, asked about Life Tree seed; curator supplied historical description and price, not sold. Azra additionally bought Thunder Dragon neural tissue and requested further inventory; curator offered additional specimens and suggested three possible relevant specimens; no disclosure of actual bloodline design.",
         "roderic": "Heard ball rumours of Edric being king; recognised returning Azra, amused and respects skill, offered private sales of dragon blood and rare beast reproductive samples, no purchase nor confidential design disclosed. Sold Azra100ml Sovereign Thunder Dragon Blood and one Primordial Frost Giant Reproductive Cell Sample; no disclosure of intended project."
+      },
+      "day1187_updates": {
+        "roderic": "Azra said he was doing two special things before departing; no specific project disclosed.",
+        "garran": "Continued Western Legion mounted training during king's private research week; no knowledge of physiology or consent assumed.",
+        "magnus": "Continues northern administrative consultations; no new message concerning promised enhancement."
       }
     },
     "brackenford": {
@@ -4592,7 +4603,7 @@
         "owned": true,
         "purchase_day": 1180,
         "cost_gold": 1200000,
-        "storage": "Preservation container, currently in Azra's possession",
+        "storage": "Royal research laboratory, preserved and unused",
         "research_records": true,
         "consumed": 0,
         "claimed_properties": "Concentrated mana-generating organ; pending independent verification"
@@ -4604,7 +4615,7 @@
         "owned": true,
         "purchase_day": 1180,
         "cost_gold": 280000,
-        "storage": "Preservation container, currently in Azra's possession",
+        "storage": "Royal research laboratory, preserved and unused",
         "research_records": true,
         "consumed_ml": 0,
         "claimed_properties": "Resilient cellular structure, cold mana affinity; pending verification"
@@ -4616,8 +4627,8 @@
         "owned": true,
         "purchase_day": 1180,
         "cost_gold": 360000,
-        "storage": "Sealed preservation vessel, currently in Azra's possession",
-        "consumed_g": 0,
+        "storage": "Royal research laboratory, arcane-preserved",
+        "consumed_g": 60,
         "claimed_properties": "Powerful lightning-aligned bioelectrical characteristics, potential neural transmission, reflex and hereditary engineering applications; unverified"
       },
       "sovereign_thunder_dragon_blood": {
@@ -4627,8 +4638,8 @@
         "owned": true,
         "purchase_day": 1180,
         "condition": "Arcane-preserved",
-        "consumed_ml": 0,
-        "storage": "Sealed container in Azra's possession",
+        "consumed_ml": 25,
+        "storage": "Royal research laboratory, arcane-preserved",
         "claimed_properties": "Potential compatibility with Sovereign Thunder Dragon Neural Tissue; not independently tested"
       },
       "primordial_frost_giant_reproductive_cell_sample": {
@@ -4639,7 +4650,7 @@
         "purchase_day": 1180,
         "condition": "Arcane-preserved",
         "consumed": 0,
-        "storage": "Sealed specimen container in Azra's possession",
+        "storage": "Royal research laboratory, preserved and unused",
         "claimed_properties": "Hereditary genetic information; not independently tested"
       }
     },
@@ -6702,8 +6713,8 @@
       "friendship": 100,
       "respect": 100,
       "gratitude": "Profound",
-      "marital_status": "Unmarried",
-      "courtship": "Engaged to Lady Eleanor Ravenshield Day742, not married",
+      "marital_status": "Married to Lady Eleanor Ravenshield Day838",
+      "courtship": "Marriage concluded Day838; independent houses",
       "magical_aptitude": "Not assessed",
       "ocular_proficiencies": {
         "Warseer Eyes Control": "Advanced",
@@ -6736,7 +6747,15 @@
         "injuries": 0
       },
       "council_disclosure": "All six councillors know transformation and eyes, no formulas or public disclosure",
-      "cost_gold": 220
+      "cost_gold": 220,
+      "warseer_physiology": {
+        "record": "magic/hereditary/voss_warseer_physiology.json",
+        "completed_day": 1187,
+        "founder_eligible": "Garran Voss",
+        "implanted": false,
+        "lightning_affinity": "Guaranteed for inheritors, not yet conferred on Garran",
+        "inheritance": "Exclusive House Voss; lab-model validated; actual generations unobserved"
+      }
     },
     "day676_academy": {
       "identity": "Edric Turnwell",
@@ -11307,6 +11326,206 @@
         "known_adjusted_subtotal": 110760600,
         "not_full_balance": true,
         "other_expenses_pending": true
+      }
+    },
+    "day1187": {
+      "scene": "Day1187 14:05, Blackstone Keep, private royal research laboratory. Azra completed and validated Voss Warseer Physiology; no living recipient implanted. Await player.",
+      "elapsed_days": 7,
+      "research": {
+        "record": "magic/hereditary/voss_warseer_physiology.json",
+        "completed": true,
+        "validation": {
+          "neural": "Passed",
+          "cardiovascular": "Passed",
+          "physical": "Passed in arcane tissue models",
+          "regeneration": "Passed",
+          "mana_circulation": "Passed",
+          "lightning_affinity": "Passed",
+          "hereditary_stability": "Passed simulated descendant-cell models; actual multigenerational transmission not yet observed",
+          "warseer_compatibility": "Passed non-invasive architecture models; actual recipient adaptation pending",
+          "fertility": "Compatible in models; real offspring not yet observed"
+        },
+        "recipient_status": "Pending voluntary implementation",
+        "material_use": [
+          {
+            "name": "Sovereign Thunder Dragon Neural Tissue",
+            "used_g": 60,
+            "remaining_g": 180
+          },
+          {
+            "name": "Sovereign Thunder Dragon Blood",
+            "used_ml": 25,
+            "remaining_ml": 75
+          }
+        ]
+      },
+      "western_legion": {
+        "authorised": true,
+        "budget": 2000000,
+        "spent": 1330000,
+        "remaining": 670000,
+        "spending_breakdown": {
+          "complex": 555000,
+          "horse_acquisition": 180000,
+          "engineering": 180000,
+          "equipment": 245000,
+          "recruitment_training": 115000,
+          "supplies": 55000,
+          "contingency": 0
+        },
+        "personnel": {
+          "heavy": {
+            "accepted": 300,
+            "target": 300
+          },
+          "archers": {
+            "accepted": 200,
+            "target": 200
+          },
+          "support": {
+            "accepted": 50,
+            "target": 50
+          },
+          "accepted": 550,
+          "target": 550,
+          "active_new": 0
+        },
+        "horse_procurement": {
+          "ironstride_candidates": 360,
+          "windstrider_candidates": 240,
+          "total": 600,
+          "target": 600,
+          "unconverted": 0,
+          "converted": 600,
+          "combat_training_allocated": 500,
+          "reserves": 100,
+          "assigned_active": 0,
+          "founders_separate": 24,
+          "total_engineered": 624,
+          "confirmed_live_offspring": 0
+        },
+        "progress": {
+          "recruitment": 100,
+          "procurement": 100,
+          "complex": 70,
+          "equipment": 65,
+          "training": 53,
+          "engineering": 100
+        },
+        "complex": {
+          "site": "Selected western site near grazing, roads and water; name not specified",
+          "completed": [
+            "main HQ foundations",
+            "pasture fencing/preparation"
+          ],
+          "underway": [
+            "barracks",
+            "first stable blocks",
+            "water and drainage",
+            "training fields established",
+            "equine hospital",
+            "stable and barracks fit-out, cavalry drills"
+          ],
+          "capacity_target": 800,
+          "progress": 70
+        },
+        "completion_target": [
+          1217,
+          1247
+        ],
+        "conditional": true
+      },
+      "capital_residential": {
+        "name": "Grand Residential District",
+        "authorised_day": 1157,
+        "additional_capacity": 40000,
+        "existing_recorded_capacity": 16400,
+        "existing_capacity_date": 891,
+        "projected_total_capacity": 56400,
+        "last_population_estimate": 15286,
+        "census_pending": true,
+        "future_expansion_land_reserved": true,
+        "provisional_budget": 2400000,
+        "spent": 400000,
+        "remaining": 2000000,
+        "estimated_duration_days": [
+          120,
+          180
+        ],
+        "target_days": [
+          1277,
+          1337
+        ],
+        "progress": 21,
+        "habitable_new_capacity": 0,
+        "components": [
+          "family homes",
+          "townhouses",
+          "schools",
+          "clinics",
+          "markets",
+          "public gardens",
+          "water and sanitation",
+          "illuminated avenues",
+          "municipal security"
+        ],
+        "milestones": [
+          "development land surveyed and allocated",
+          "future expansion corridors reserved",
+          "main roads and sanitation underway",
+          "initial foundations established",
+          "public amenities incorporated into master plan",
+          "additional foundations and trunk utilities advanced; no new housing certified habitable"
+        ],
+        "other_proposals_authorised": false
+      },
+      "panacea": {
+        "monthly_production": 89600,
+        "export": 62720,
+        "gross": 16872800,
+        "net_receipts": 16450980,
+        "production_cost": 716800,
+        "operating_profit": 15734180,
+        "paid_shipments": [
+          947,
+          977,
+          1007,
+          1037,
+          1067,
+          1097,
+          1127,
+          1157,
+          1187
+        ],
+        "cumulative_profit": 141607620,
+        "next_shipment": 1217
+      },
+      "finance": {
+        "previous_known_adjusted_subtotal": 110760600,
+        "scheduled_panacea_operating_profit": 15734180,
+        "western_spending": 85000,
+        "residential_spending": 100000,
+        "known_adjusted_subtotal": 126309780,
+        "not_full_balance": true,
+        "note": "New project progress/disbursements simulated from Day1178 through1187; ordinary income/outlays and historical ledger remain unreconciled."
+      },
+      "academy": {
+        "finals_end": 1185,
+        "status": "Exam period concluded; no attendance or marks attributed to Azra"
+      },
+      "imperial_visit": {
+        "approx_day": 1200,
+        "exact_arrangements_pending": true
+      },
+      "trade": {
+        "status": "Phase II operates; occupancy and accounts pending current report"
+      },
+      "northern": {
+        "status": "Magnus continues organising administration and consulting clan leaders; no additional appointments, capital or bloodline established"
+      },
+      "auction": {
+        "day": 1183,
+        "status": "Occurred during research week; Azra did not attend or bid; outcomes not known"
       }
     }
   }
