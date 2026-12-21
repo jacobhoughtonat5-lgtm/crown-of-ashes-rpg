@@ -4,34 +4,34 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1110,
+    "day": 1112,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "21:42",
+    "time": "11:24",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1597782,
-    "date": "30 Snowwane 849 CC",
-    "calendar_note": "Retains displayed session date; month/year inconsistent with original 360-day chronology, reconciliation pending. Day counter authoritative."
+    "elapsed_minutes": 1600044,
+    "date": "Day 1112 (calendar date pending reconciliation)",
+    "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 528,
-  "next_turn": 529,
+  "completed_turn": 536,
+  "next_turn": 537,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 536,
-  "last_verified_github_turn": 528,
-  "sync_status": "Consolidated checkpoint updated through turn 528; supporting historical files, separate turn logs, treasury/census, calendar and manifest remain unreconciled.",
+  "next_autosave_turn": 544,
+  "last_verified_github_turn": 536,
+  "sync_status": "Consolidated checkpoint updated through turn 536; supporting historical files, separate turn logs, treasury/census, calendar and manifest remain unreconciled.",
   "player_id": "azra_franks",
-  "location": "Imperial Palace — Grand Sovereign Ballroom",
-  "current_scene": "Day1110 21:42, Imperial Palace Grand Sovereign Ballroom, Azra at imperial table after seventh dance (with Empress). Emperor joked about duel, Victoria volunteered, no duel arranged. Empress suggested drink/rest, attendant approached with refreshments. Await player action.",
+  "location": "Northern Region — Frostwood Legion Headquarters",
+  "current_scene": "Day1112 11:24, Northern Region Frostwood Legion headquarters training grounds with Garran. Legion complete and active; Northern Region unification condition fulfilled, no governor/capital/house designated. Garran provided preliminary comparative estimates versus Iron Clan warriors, untested. Await player action.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
     "territory_km2": 25310,
     "treasury_gold": 83251440,
     "national_debt_gold": 0,
-    "standing_military": 1500,
+    "standing_military": 1900,
     "settlements": null,
     "food_reserve_days": null,
     "economic_strength": 96,
@@ -43,9 +43,9 @@
     "international_influence": 42,
     "committed_gold": 3785000,
     "uncommitted_gold": 79466440,
-    "day": 1110,
+    "day": 1112,
     "debt_gold": 0,
-    "military": 1500,
+    "military": 1900,
     "monthly_revenue": 52180,
     "monthly_expenditure": 21940,
     "monthly_surplus": 30240,
@@ -73,7 +73,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Latest treasury estimate dated Day 1105; 1800G attire cost incurred subsequently, other expenditure and exact census/ledger pending. Settlement total and food stocks not recounted after western acquisition; earlier snapshot values not current.",
+    "report_note": "Latest treasury estimate dated Day 1105; 1800G attire cost incurred subsequently, other expenditure and exact census/ledger pending. Settlement total and food stocks not recounted after western acquisition; earlier snapshot values not current. Day1112 military verified at1900; development costs, current financial balances and fresh population data pending.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -98,7 +98,7 @@
       "trade_district": 100,
       "trade_district_phase_ii": 60,
       "northern_civilian_development": 100,
-      "frostwood_legion": 99,
+      "frostwood_legion": 100,
       "western_development": 85,
       "northern_administrative_preparation": 100
     },
@@ -127,11 +127,11 @@
     "direwolves",
     "eastern_ruins",
     "criminal_judicial_proceedings",
-    "imperial_winter_ball_identity_revelation",
     "western_development",
     "trade_district_phase_ii",
-    "frostwood_legion_completion_pending",
-    "northern_region_unification_conditional"
+    "northern_region_governance_appointments_pending",
+    "imperial_visit_planning",
+    "academy_public_identity_aftermath"
   ],
   "records": {
     "rules": "game_rules.json",
@@ -2811,6 +2811,46 @@
         "turn": 528,
         "day": 1110,
         "action": "21:32–21:42 Azra sighed and joked 'Four beautiful wolves'; Emperor/Cassian laughed, princesses amused, Empress playfully called it a courageous diplomatic strategy, Emperor agreed then declined elaboration. Azra gracefully invited Empress and danced a waltz with her. She expressed preference for his genuine mischievous self and said daughters' happiness spending time with Edric matters more than wealth or title. Returned imperial table; Emperor joked about arranging duel, Victoria volunteered, Aurelia reproved gently, Cassian joked about treaty to avoid dancing. Empress suggested drink and rest; attendant approached with wines and refreshments. Seven dances total, no duel or formal commitment. Await player action."
+      },
+      {
+        "turn": 529,
+        "day": 1110,
+        "action": "21:42–22:45 Took wine, joked requesting dance embargo for King of Dravenhold; Emperor, imperial family, Cassian amused. Continued socialising then mingled with nobles from22:05; numerous informal courtship interests/invitations gracefully deflected, no offended families or commitments. Cassian teased about academy complications."
+      },
+      {
+        "turn": 530,
+        "day": 1110,
+        "action": "22:45–22:49 Proposed hiding academy room number with illusion and letter-blocking ward, returned imperial table. Aldric permits local harmless illusion/ward on own door but not corridor enchantment alteration; princesses suggested alternative delivery. Neither installed. Aurelia asked whether retaining accommodation."
+      },
+      {
+        "turn": 531,
+        "day": 1110,
+        "action": "22:49–22:53 Explained preference for cosy private academy room following leaky rundown castle, occasional mansion would be empty, enjoys northern celebrations and tents. Aldric confirmed room and same academic obligations; imperial family appreciated modesty. Victoria asked about northern celebrations."
+      },
+      {
+        "turn": 532,
+        "day": 1110,
+        "action": "22:53–23:08 Recounted Day690–692 ancestral gathering, six events, Trial of Iron champion without magic (stones260kg third, march52.4s first, throw10.9m fourth, wrestling and Warrior Trial first), Frostback hunt 1280kg and gift of resources except pelt. Princesses interested in northern visit: Victoria Trial of Iron, Anastasia grove, Aurelia celebrations; Emperor considers longer trip. No fixed additional arrangements."
+      },
+      {
+        "turn": 533,
+        "day": 1111,
+        "action": "Day1110 23:08–Day1111 00:33 Described scenic developed northern lands; imperial family enthusiastic about visit in approximately three months, no new dates. Remained with group until ball concluded00:30; Emperor welcomed Azra regardless identity, Empress/Aldric/Cassian warm farewells. Princesses asked where he would return. Successful public debut, no formal courtship or incidents."
+      },
+      {
+        "turn": 534,
+        "day": 1111,
+        "action": "00:33–08:38 Joked sleepwear at castle, busy this week, gracefully bowed and thanked everyone, farewells. Teleported Blackstone Keep00:38, removed Obsidian Sovereign, slept and woke fully rested08:38. News of identity begins spreading via attendees, no assumed universal knowledge."
+      },
+      {
+        "turn": 535,
+        "day": 1112,
+        "action": "Next day 09:00–11:20 visited Frostwood Legion Headquarters with Garran. Final training/equipment inspections passed and formation operational, Day1112 completion confirmed. 500 personnel: 300 Vanguard, 100 existing Rangers, 40 battlemages, 60 support. 400 new standing troops -> national standing1900; Nivalsteel issued to Vanguard exclusively. Formation and training demonstrations. Northern civilian and military completion satisfies prior conditional unification order; Northern Region unified from Frostwood and incorporated northern clan lands, ancestral rights preserved; no governor/capital/hereditary house selected. Exact final costs and fresh census pending."
+      },
+      {
+        "turn": 536,
+        "day": 1112,
+        "action": "11:20–11:24 Said regional governance decision soon, asked Garran whether fought Iron Clans and how many warriors one Vanguard could kill. Garran has studied military traditions and reports, no full-scale war against clans. Preliminary individual combat equivalence estimates ordinary4–6, experienced3–4, veteran heavy2–3, elite champion approximately1, conditional and unverified not guaranteed kills. Cited enchanted Nivalsteel, conditioning and discipline, stressed formation quality and need for evidence; no actual hostile action or military commitment."
       }
     ],
     "plantation": {
@@ -3456,6 +3496,13 @@
         "lucien": "Jokingly volunteered for duel.",
         "seraphina": "Noted stamina, discouraged duel joking.",
         "aldric": "Amused at imperial family banter."
+      },
+      "day1112_updates": {
+        "garran": "Inspected completed Legion alongside Azra, proud of capabilities. Azra will decide governance soon. Asked about Iron Clans; Garran has studied reports but never fought full-scale war with them, shared provisional comparative combat estimates not guaranteed outcomes.",
+        "imperial_family": "Remembers Azra's dance embargo joke, intended privacy ward and preference for academy room, Frostwood gathering and scenic north; Emperor considers extended visit, princesses interested in traditions, Empress appreciates modesty. Farewell warm, no formal courtship.",
+        "aldric": "Permitted local harmless room illusion/letter ward, not hallway alteration; confirmed room and academic obligations unchanged. Heard Frostwood gathering account.",
+        "cassian": "Amused by courtship evasion and academy privacy plans, warm farewell.",
+        "ball_nobility": "Informal courtship approaches politely declined without commitments; only attendees who heard or recognised identity know directly; news begins spreading organically."
       }
     },
     "brackenford": {
@@ -9521,13 +9568,15 @@
       },
       "north": {
         "civilian_complete": true,
-        "legion_progress": 99,
+        "legion_progress": 100,
         "legion_target_day": 1112,
         "legion_target": 500,
-        "current_standing": 1500,
+        "current_standing": 1900,
         "projected_standing": 1900,
-        "unification": "Northern Region on confirmed Legion completion; no ruler, capital or hereditary appointment yet",
-        "minerals": "Torvald securely stores unidentified samples for future research"
+        "unification": "Condition fulfilled Day1112; Northern Region established under Crown, administrative appointment pending.",
+        "minerals": "Torvald securely stores unidentified samples for future research",
+        "last_update_day": 1112,
+        "legion_completion_day": 1112
       },
       "trade": {
         "phase_i_complete_day": 1064,
@@ -9649,6 +9698,17 @@
           ],
           "formal_commitments": false,
           "duel_arranged": false
+        },
+        "concluded": {
+          "day": 1111,
+          "time": "00:30",
+          "courtship_commitments": false,
+          "incidents": false
+        },
+        "departure": {
+          "day": 1111,
+          "time": "00:38",
+          "destination": "Blackstone Keep"
         }
       },
       "appearance": {
@@ -9682,6 +9742,57 @@
       },
       "academy_continuation": true,
       "family_ambition": "Future spouse genuinely loves Azra and tolerates antics; family dream; no courtship or engagement."
+    },
+    "day1112": {
+      "scene": "Day1112 11:24, Northern Region Frostwood Legion headquarters training grounds with Garran. Legion complete and active; Northern Region unification condition fulfilled, no governor/capital/house designated. Garran provided preliminary comparative estimates versus Iron Clan warriors, untested. Await player action.",
+      "legion": {
+        "complete": true,
+        "completion_day": 1112,
+        "personnel": 500,
+        "vanguard": 300,
+        "rangers_existing": 100,
+        "battlemages": 40,
+        "support": 60,
+        "new_standing": 400,
+        "national_standing": 1900,
+        "training_inspected": true,
+        "equipment_inspected": true,
+        "nivalsteel_exclusivity": true,
+        "final_cost_reconciliation_pending": true
+      },
+      "northern_region": {
+        "unified": true,
+        "effective_day": 1112,
+        "territories": "Northern Frostwood and incorporated northern clans (Upper Frostwood, Whitefang Highlands, Winterveil Valley, Deepwinter Forest)",
+        "ancestral_rights_preserved": true,
+        "governor": null,
+        "capital": null,
+        "hereditary_house": null
+      },
+      "iron_clan_assessment": {
+        "source": "Garran Voss",
+        "preliminary": true,
+        "battle_tested": false,
+        "full_scale_war_experience": false,
+        "ordinary": [
+          4,
+          6
+        ],
+        "experienced": [
+          3,
+          4
+        ],
+        "veteran_heavy": [
+          2,
+          3
+        ],
+        "elite_champion": "approximately 1",
+        "meaning": "relative combat effectiveness, not guaranteed kills",
+        "hostilities": false
+      },
+      "finance": "No new expenditure quantified; retain prior balances as estimates; reconcile actual project costs.",
+      "other_projects": "No new verified Western or Trade II progress report; prior figures remain dated estimates.",
+      "imperial_visit": "Agreed in principle approximately Day1200; exact dates and duration not fixed; northern visit of interest."
     }
   }
 }
