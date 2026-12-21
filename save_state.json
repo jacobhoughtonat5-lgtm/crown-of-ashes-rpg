@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "14:27",
+    "time": "14:55",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1708227,
+    "elapsed_minutes": 1708255,
     "date": "Day 1187 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 566,
-  "next_turn": 567,
+  "completed_turn": 567,
+  "next_turn": 568,
   "autosave_interval_turns": 8,
   "next_autosave_turn": 568,
-  "last_verified_github_turn": 566,
-  "sync_status": "Continuity checkpoint through turn566; next scheduled autosave568. Older separate records pending reconciliation.",
+  "last_verified_github_turn": 567,
+  "sync_status": "Continuity checkpoint through turn567; scheduled autosave568 next. Older separate records pending reconciliation.",
   "player_id": "azra_franks",
-  "location": "Blackstone Keep — Marshal's office",
-  "current_scene": "Day1187 14:27, Blackstone Keep Marshal's Office. Azra offered Eleanor the option of Voss Warseer Physiology and a few years of rejuvenation as Garran's wife. Garran pleased, points out she retains House Ravenshield's independent legal standing, will let her decide; no consent or treatment from either. Await player.",
+  "location": "Royal Military Academy — Commandant's office",
+  "current_scene": "Day1187 14:55 Royal Military Academy, Commandant's office. Azra jokingly affirmed Voss lineage, accompanied Garran to Eleanor, explained physiology and source, model validation, hereditary lightning and Warseer synergy, offered optional modest rejuvenation and same physiology. Eleanor interested and voluntarily accepts in principle both provided individual compatibility check, natural appearance and independent house preserved; asks whether to aim at biological age 26 or 27 and whether procedure affects fertility; Garran confirms willing today after consultation. No treatment performed yet.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -3021,6 +3021,11 @@
         "turn": 566,
         "day": 1187,
         "action": "Day1187 14:27, Blackstone Keep Marshal's Office. Azra offered Eleanor the option of Voss Warseer Physiology and a few years of rejuvenation as Garran's wife. Garran pleased, points out she retains House Ravenshield's independent legal standing, will let her decide; no consent or treatment from either. Await player."
+      },
+      {
+        "turn": 567,
+        "day": 1187,
+        "action": "Day1187 14:55 Royal Military Academy, Commandant's office. Azra jokingly affirmed Voss lineage, accompanied Garran to Eleanor, explained physiology and source, model validation, hereditary lightning and Warseer synergy, offered optional modest rejuvenation and same physiology. Eleanor interested and voluntarily accepts in principle both provided individual compatibility check, natural appearance and independent house preserved; asks whether to aim at biological age 26 or 27 and whether procedure affects fertility; Garran confirms willing today after consultation. No treatment performed yet."
       }
     ],
     "plantation": {
@@ -3701,8 +3706,9 @@
       },
       "day1187_updates": {
         "roderic": "Azra said he was doing two special things before departing; no specific project disclosed.",
-        "garran": "Continued Western Legion mounted training during king's private research week; no knowledge of physiology or consent assumed. Later Azra privately teased him about Eleanor and future bloodline work. Garran knows only Azra may have another enhancement idea, laughed at the joke, reported no known pregnancy, and asked what it is. No consent or detailed disclosure. Azra explained completed Voss Warseer Physiology privately, source Sovereign Thunder Dragon Neural Tissue and Blood, neural/blood/physical improvements, lightning affinity, Warseer synchronisation, hereditary human architecture, and laboratory validation. Garran impressed, grateful for family's future, asks safety and procedure questions; no implantation and final consent pending. Azra reassured him of safety and offered timing choice. Garran wants treatment today but will speak to Eleanor first out of respect for their shared future; thanked Azra for offering choice. No consultation yet. Azra offered Eleanor the physiology and optional modest rejuvenation as his wife; Garran appreciates gesture, wants Eleanor to decide freely and notes her independent house. Eleanor has not yet been informed.",
-        "magnus": "Continues northern administrative consultations; no new message concerning promised enhancement."
+        "garran": "Continued Western Legion mounted training during king's private research week; no knowledge of physiology or consent assumed. Later Azra privately teased him about Eleanor and future bloodline work. Garran knows only Azra may have another enhancement idea, laughed at the joke, reported no known pregnancy, and asked what it is. No consent or detailed disclosure. Azra explained completed Voss Warseer Physiology privately, source Sovereign Thunder Dragon Neural Tissue and Blood, neural/blood/physical improvements, lightning affinity, Warseer synchronisation, hereditary human architecture, and laboratory validation. Garran impressed, grateful for family's future, asks safety and procedure questions; no implantation and final consent pending. Azra reassured him of safety and offered timing choice. Garran wants treatment today but will speak to Eleanor first out of respect for their shared future; thanked Azra for offering choice. No consultation yet. Azra offered Eleanor the physiology and optional modest rejuvenation as his wife; Garran appreciates gesture, wants Eleanor to decide freely and notes her independent house. Eleanor has not yet been informed. Accompanied Azra to Eleanor; jointly discussed offer, Garran confirmed willing to proceed after consultation, joked about powerful children.",
+        "magnus": "Continues northern administrative consultations; no new message concerning promised enhancement.",
+        "eleanor": "Azra and Garran privately explained Voss Warseer Physiology including source, enhancement, permanent innate lightning, hereditary implications and complementary Warseer Eyes, model validation and optional rejuvenation. Eleanor appreciates inclusion, willing in principle to receive both after compatibility check; asks about age26–27, preserved fertility and natural appearance. Independent House Ravenshield status unchanged; no implantation or rejuvenation yet."
       }
     },
     "brackenford": {
@@ -6776,12 +6782,13 @@
         "lightning_affinity": "Guaranteed for inheritors, not yet conferred on Garran",
         "inheritance": "Exclusive House Voss; lab-model validated; actual generations unobserved",
         "disclosed_to": [
-          "Garran Voss"
+          "Garran Voss",
+          "Eleanor Ravenshield"
         ],
-        "consent_status": "Willing in principle; wishes to consult Eleanor before proceeding",
+        "consent_status": "Garran voluntarily agrees to implementation after consultation; Eleanor willing in principle pending her personal compatibility checks and answers",
         "potential_additional_recipient": {
           "name": "Eleanor Ravenshield",
-          "status": "Offered prospect via Garran; Crown can extend to spouse by express authorisation; consent, compatibility check and implementation pending; independent House Ravenshield legal standing preserved"
+          "status": "Informed; willingly interested in both physiology and optional rejuvenation; pending compatibility check, details and implementation"
         }
       },
       "family_status_day1187": {
@@ -7429,6 +7436,13 @@
         ],
         "royal_guardian_doctrine": "Proposed, not approved",
         "monthly_salary_gold": 220
+      },
+      "pending_enhancement": {
+        "record": "magic/hereditary/voss_warseer_physiology.json",
+        "physiology": "Interested, pending compatibility",
+        "rejuvenation": "Interested, age26–27 discussed, no procedure",
+        "warseer_eyes": "Not offered; separate",
+        "individual_consent": "Pending final details"
       }
     },
     "civic_magic_research": {
@@ -11362,7 +11376,7 @@
       }
     },
     "day1187": {
-      "scene": "Day1187 14:27, Blackstone Keep Marshal's Office. Azra offered Eleanor the option of Voss Warseer Physiology and a few years of rejuvenation as Garran's wife. Garran pleased, points out she retains House Ravenshield's independent legal standing, will let her decide; no consent or treatment from either. Await player.",
+      "scene": "Day1187 14:55 Royal Military Academy, Commandant's office. Azra jokingly affirmed Voss lineage, accompanied Garran to Eleanor, explained physiology and source, model validation, hereditary lightning and Warseer synergy, offered optional modest rejuvenation and same physiology. Eleanor interested and voluntarily accepts in principle both provided individual compatibility check, natural appearance and independent house preserved; asks whether to aim at biological age 26 or 27 and whether procedure affects fertility; Garran confirms willing today after consultation. No treatment performed yet.",
       "elapsed_days": 7,
       "research": {
         "record": "magic/hereditary/voss_warseer_physiology.json",
