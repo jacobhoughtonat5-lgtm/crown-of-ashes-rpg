@@ -1,0 +1,63 @@
+{
+  "id": "royal_mana_fruit_tree_orchard",
+  "name": "Royal Mana Fruit Tree Orchard",
+  "owner": "Crown of Dravenhold",
+  "security": "Crown Absolute — Top Secret",
+  "location": "Secure royal agricultural estate",
+  "area_ha": 1,
+  "dimensions_m": [
+    100,
+    100
+  ],
+  "commissioned_day": 1302,
+  "expected_completion_day": 1323,
+  "progress_percent": 58,
+  "budget_G": 220000,
+  "spent_G": 127600,
+  "remaining_G": 92400,
+  "security_extra_spent_G": 12000,
+  "trees_planted": 0,
+  "tree_record": "assets/royal_mana_fruit_tree.json",
+  "fruit_record": "items/royal_mana_fruit.json",
+  "nominal_max_trees": 400,
+  "spacing_m": [
+    5,
+    5
+  ],
+  "capacity_note": "Theoretical maximum before service paths and facilities; final capacity pending",
+  "projected_max_monthly_fruit": 32000,
+  "projected_max_annual_fruit": 384000,
+  "projected_max_annual_tonnes": 134.4,
+  "infrastructure": [
+    "Mana-enriched soil",
+    "Enchanted irrigation and nutrient distribution",
+    "Environmental mana collection and distribution",
+    "Temperature and humidity regulation",
+    "Protective perimeter barriers",
+    "Underground mana network",
+    "Propagation facility",
+    "Secure harvest and preservation building"
+  ],
+  "component_progress": {
+    "land": 100,
+    "soil": 100,
+    "irrigation": 65,
+    "mana_network": 40,
+    "environment": 25,
+    "security": 60,
+    "propagation": 30
+  },
+  "security_directive": {
+    "guards": 12,
+    "on_duty": 4,
+    "continuous": true,
+    "active": true,
+    "access": "Azra and explicitly authorised Crown personnel only",
+    "compartmentalised": true,
+    "concealment": true,
+    "intrusion_detection": true,
+    "public_description": "Restricted royal agricultural facility",
+    "prohibited": "Unauthorised propagation, export, distribution, sale or disclosure"
+  },
+  "location_record": "locations/royal_mana_fruit_tree_orchard.json"
+}
