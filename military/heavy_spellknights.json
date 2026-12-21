@@ -136,10 +136,16 @@
     "academy": "Royal Military Academy dedicated division",
     "production": "Royal military production facilities",
     "personnel": {
-      "target": null,
+      "target": 200,
       "active": 0,
       "recruits": 0,
-      "roster": []
+      "roster": [],
+      "command_structure": {
+        "commander": 1,
+        "captains": 4,
+        "lieutenants": 10,
+        "spellknights": 185
+      }
     },
     "equipment_inventory": {
       "armour_sets": 0,
@@ -147,6 +153,14 @@
       "daggers": 0
     },
     "budget": null,
-    "development_status": "Commissioned; target, budget and schedule pending royal decision"
+    "development_status": "Personnel target authorised; recruitment assessments begin; budget pending explicit approval; estimated 4–6 months",
+    "equipment_targets": {
+      "armour_sets": 200,
+      "primary_weapons": 200,
+      "daggers": 200,
+      "underlayers": 200,
+      "cloaks": 200
+    },
+    "proposed_budget": 1700000
   }
 }
