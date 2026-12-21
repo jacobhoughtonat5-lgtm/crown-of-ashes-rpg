@@ -119,7 +119,15 @@
           }
         ]
       },
-      "assigned": 0
+      "assigned": 0,
+      "operational_inventory": {
+        "combat": 300,
+        "reserve": 60,
+        "total": 360,
+        "training_allocated": 300,
+        "active_service": 0,
+        "id_range": "IS-013–IS-372 (first300 combat, last60 reserve)"
+      }
     },
     "windstrider": {
       "name": "Windstrider — Horse Archer Warhorse",
@@ -218,7 +226,15 @@
           }
         ]
       },
-      "assigned": 0
+      "assigned": 0,
+      "operational_inventory": {
+        "combat": 200,
+        "reserve": 40,
+        "total": 240,
+        "training_allocated": 200,
+        "active_service": 0,
+        "id_range": "WS-013–WS-252 (first200 combat, last40 reserve)"
+      }
     }
   },
   "shared_hereditary_enhancements": {
@@ -289,11 +305,12 @@
     "health": "All24 founders healthy at initial examination",
     "temperament": "Initial assessments passed",
     "fertility": "Reproductive viability passed; no offspring yet",
-    "long_term": "Ongoing"
+    "long_term": "Ongoing",
+    "batch_600": "Individual physiological and magical compatibility assessments passed; breed architecture preserved, individual long-term hereditary observation continues"
   },
   "facilities": {
     "current": "Existing royal stables adapted for supervised founder research at Blackstone Keep; royal biological research facilities and controlled exercise grounds",
-    "permanent_large_scale": "Authorised Day1127, construction underway as part of Western Royal Military Complex; 35% total complex progress Day1157",
+    "permanent_large_scale": "Western Royal Military Complex authorised Day1127, construction60% Day1178",
     "equipment_production": "Authorised Day1127, initial production underway; not issued to active Western Legion"
   },
   "military": {
@@ -302,10 +319,10 @@
     "support_target": 50,
     "battlemages": 0,
     "total_target": 550,
-    "current_recruits": 510,
+    "current_recruits": 550,
     "combat_mounts_assigned": 0,
     "nivalsteel_policy": "Authorised Northern Vanguard and Western Legion equipment only; Crown-controlled manufacturing and no unrestricted/foreign distribution. Initial Western equipment manufacturing underway.",
-    "recruit_status": "Accepted and undergoing foundation training, not active standing troops"
+    "recruit_status": "Accepted; training continuing; not active standing troops"
   },
   "cross_references": {
     "campaign": "save_state.json",
@@ -313,19 +330,28 @@
     "military": "military.json"
   },
   "latest_development": {
-    "day": 1157,
+    "day": 1178,
     "founders_healthy": 24,
     "live_offspring_confirmed": 0,
     "conventional_adults_acquired": {
-      "intended_ironstride": 288,
-      "intended_windstrider": 192,
-      "total": 480
+      "intended_ironstride": 360,
+      "intended_windstrider": 240,
+      "total": 600
     },
     "procurement_target": 600,
-    "unconverted": 480,
-    "assigned_engineered_combat_mounts": 0,
-    "engineering_status": "Await Azra; all newly acquired mounts conventional",
-    "complex_status": "Under construction, temporary suitable accommodation for acquired stock; 35% progress provisional",
-    "breeding_estate_status": "Under construction and preparation; no full-scale output yet"
+    "unconverted": 0,
+    "engineered_operational_stock": {
+      "ironstride": 360,
+      "windstrider": 240,
+      "total": 600
+    },
+    "combat_mount_inventory": 500,
+    "reserve_mount_inventory": 100,
+    "active_combat_assignments": 0,
+    "training_allocated_mounts": 500,
+    "total_engineered_population": 624,
+    "engineering_status": "Day1157–1178 Azra personally completed all600 conversions in controlled batches; individual physiological and magical compatibility assessments passed; no confirmed live offspring yet",
+    "complex_status": "60% construction progress provisional",
+    "breeding_estate_status": "Under construction; original24 founders separately protected"
   }
 }
