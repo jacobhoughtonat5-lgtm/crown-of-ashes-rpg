@@ -1,0 +1,50 @@
+{
+  "house": "House Franks",
+  "head": "King Azra Franks",
+  "nation": "Kingdom of Dravenhold",
+  "classification": "Royal Dynastic Heraldry",
+  "motto": "Above All, Sovereign",
+  "colours": {
+    "Obsidian Black": "Authority, strength and sovereignty",
+    "Pure White": "Excellence, wisdom and ambition",
+    "Silver": "Nobility, prosperity and refinement"
+  },
+  "crest": {
+    "eagle": "Magnificent pure white crowned eagle, facing forward, head turned right, fully outstretched symmetrical wings, intricate silver feather detailing, extended talons",
+    "crown": "Silver royal crown above head",
+    "shield": "Obsidian-black with fine silver border",
+    "ceremonial_motto": "Silver beneath shield",
+    "symbolism": "Sovereignty, intelligence, vigilance and enduring authority"
+  },
+  "banner": {
+    "background": "Solid obsidian black",
+    "emblem": "Large white crowned eagle with outstretched wings",
+    "crown": "Polished silver",
+    "border": "Fine silver embroidered edging",
+    "material": "Premium black silk with white and silver embroidery",
+    "design": "Symmetrical, elegant, no additional colours, lettering or ornamentation"
+  },
+  "seal": {
+    "shape": "Circular",
+    "emblem": "Crowned eagle",
+    "inscription": "HOUSE FRANKS — SOVEREIGN OF DRAVENHOLD",
+    "usage": "Royal decrees, diplomatic treaties, official correspondence and royal documents"
+  },
+  "usage": [
+    "Royal residences, castles and estates",
+    "Government buildings and diplomatic embassies",
+    "Royal military standards and ceremonial uniforms",
+    "Royal carriages and personal belongings",
+    "Official documents, currency and royal seals",
+    "Formal royal attire, signet rings and ceremonial accessories"
+  ],
+  "variants": "Monochromatic embroidery, engraving and formal clothing permitted without changing crowned eagle design",
+  "canon": {
+    "permanent": true,
+    "hereditary": true,
+    "retroactive": true,
+    "rule": "Supersedes all earlier House Franks banners, seals, insignia and heraldic assets; preserve appearance and symbolism in all future events, descriptions and generated assets.",
+    "registered_day": 1106,
+    "registered_turn": 498
+  }
+}
