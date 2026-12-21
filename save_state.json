@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "10:34",
+    "time": "19:52",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1731034,
+    "elapsed_minutes": 1731592,
     "date": "Day 1203 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 608,
-  "next_turn": 609,
+  "completed_turn": 616,
+  "next_turn": 617,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 616,
-  "last_verified_github_turn": 608,
-  "sync_status": "Consolidated autosave turn608; standalone records and financial/census reconciliation pending.",
+  "next_autosave_turn": 624,
+  "last_verified_github_turn": 616,
+  "sync_status": "Consolidated autosave turn616; standalone records and treasury reconciliation pending.",
   "player_id": "azra_franks",
-  "location": "Western Royal Military Complex — Riding Grounds",
-  "current_scene": "Azra teased Victoria about faster horse then sprinted towards complex; Victoria chased and won, Azra second, Garran third. Remaining family followed comfortably. Victoria requested a horse; no gift or transfer authorised. Emperor's heredity question unanswered.",
+  "location": "Blackstone Keep — Royal Dining Hall",
+  "current_scene": "Azra diplomatically deflected by invoking mother's missing daughters; Empress countered spatial visits and daughters' happiness, renewed teasing question; no commitment or formal proposal.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -3266,6 +3266,54 @@
         "day": 1203,
         "time": "10:34",
         "action": "Azra teased Victoria about faster horse then sprinted towards complex; Victoria chased and won, Azra second, Garran third. Remaining family followed comfortably. Victoria requested a horse; no gift or transfer authorised. Emperor's heredity question unanswered."
+      },
+      {
+        "turn": 609,
+        "day": 1203,
+        "time": "12:35",
+        "action": "Azra declined Victoria's horse request due to restricted enhancements, suggested possible sterile variant later; toured complex and watched cavalry training; no transfer or research authorised."
+      },
+      {
+        "turn": 610,
+        "day": 1203,
+        "time": "13:40",
+        "action": "Lunch and Garran assessment: complex86%, equipment84%, training72% (heavy70%, archers73%, support80%), engineering100%; 624 healthy horses, 550 recruits, no confirmed offspring; budget2M, spent1.7M remaining300k; projected activation Day1230–1238, standing1900 until then."
+      },
+      {
+        "turn": 611,
+        "day": 1203,
+        "time": "13:55",
+        "action": "Discussed possible heavy/light spellknights and infantry/archer expansion, no authorisation. Emperor briefed suspected commercial espionage targeting Panacea, neighbouring concern, foreign information gathering, military observation and noble interest; no credible imminent invasion or confirmed restricted facility infiltration. Offered expanded intelligence accord."
+      },
+      {
+        "turn": 612,
+        "day": 1203,
+        "time": "14:12",
+        "action": "Accepted expanded accord: monthly reports, immediate credible threats, shared espionage/criminal intelligence, direct contacts, quarterly meetings, no unauthorised imperial operations or compulsory research disclosure. Emperor promises dossier within seven days of return; Garran to coordinate Rowan; no mobilisation."
+      },
+      {
+        "turn": 613,
+        "day": 1203,
+        "time": "15:45",
+        "action": "Teleported party to Blackstone Keep; Garran to Rowan; Azra showed Anastasia unrestricted joint spatial-gravity research, civic concepts and general agricultural restoration, no proprietary methods. Anastasia proposed rotating fields research."
+      },
+      {
+        "turn": 614,
+        "day": 1203,
+        "time": "19:45",
+        "action": "Joint research 15:45–18:45 produced Expert functional rotational spatial-gravitational prototype: six fields,5x gravity,1.2% interference,35min stability, independent rotation; no proficiency changes. Dinner19:00; Emperor proposed departure next morning."
+      },
+      {
+        "turn": 615,
+        "day": 1203,
+        "time": "19:48",
+        "action": "Azra joked imperial family could leave daughters; Empress teasingly asked whether he wants all three; sisters embarrassed/amused, no commitment."
+      },
+      {
+        "turn": 616,
+        "day": 1203,
+        "time": "19:52",
+        "action": "Azra diplomatically deflected by invoking mother's missing daughters; Empress countered spatial visits and daughters' happiness, renewed teasing question; no commitment or formal proposal."
       }
     ],
     "plantation": {
@@ -12295,6 +12343,54 @@
           "day": 1203,
           "time": "10:34",
           "action": "Azra teased Victoria about faster horse then sprinted towards complex; Victoria chased and won, Azra second, Garran third. Remaining family followed comfortably. Victoria requested a horse; no gift or transfer authorised. Emperor's heredity question unanswered."
+        },
+        {
+          "turn": 609,
+          "day": 1203,
+          "time": "12:35",
+          "action": "Azra declined Victoria's horse request due to restricted enhancements, suggested possible sterile variant later; toured complex and watched cavalry training; no transfer or research authorised."
+        },
+        {
+          "turn": 610,
+          "day": 1203,
+          "time": "13:40",
+          "action": "Lunch and Garran assessment: complex86%, equipment84%, training72% (heavy70%, archers73%, support80%), engineering100%; 624 healthy horses, 550 recruits, no confirmed offspring; budget2M, spent1.7M remaining300k; projected activation Day1230–1238, standing1900 until then."
+        },
+        {
+          "turn": 611,
+          "day": 1203,
+          "time": "13:55",
+          "action": "Discussed possible heavy/light spellknights and infantry/archer expansion, no authorisation. Emperor briefed suspected commercial espionage targeting Panacea, neighbouring concern, foreign information gathering, military observation and noble interest; no credible imminent invasion or confirmed restricted facility infiltration. Offered expanded intelligence accord."
+        },
+        {
+          "turn": 612,
+          "day": 1203,
+          "time": "14:12",
+          "action": "Accepted expanded accord: monthly reports, immediate credible threats, shared espionage/criminal intelligence, direct contacts, quarterly meetings, no unauthorised imperial operations or compulsory research disclosure. Emperor promises dossier within seven days of return; Garran to coordinate Rowan; no mobilisation."
+        },
+        {
+          "turn": 613,
+          "day": 1203,
+          "time": "15:45",
+          "action": "Teleported party to Blackstone Keep; Garran to Rowan; Azra showed Anastasia unrestricted joint spatial-gravity research, civic concepts and general agricultural restoration, no proprietary methods. Anastasia proposed rotating fields research."
+        },
+        {
+          "turn": 614,
+          "day": 1203,
+          "time": "19:45",
+          "action": "Joint research 15:45–18:45 produced Expert functional rotational spatial-gravitational prototype: six fields,5x gravity,1.2% interference,35min stability, independent rotation; no proficiency changes. Dinner19:00; Emperor proposed departure next morning."
+        },
+        {
+          "turn": 615,
+          "day": 1203,
+          "time": "19:48",
+          "action": "Azra joked imperial family could leave daughters; Empress teasingly asked whether he wants all three; sisters embarrassed/amused, no commitment."
+        },
+        {
+          "turn": 616,
+          "day": 1203,
+          "time": "19:52",
+          "action": "Azra diplomatically deflected by invoking mother's missing daughters; Empress countered spatial visits and daughters' happiness, renewed teasing question; no commitment or formal proposal."
         }
       ],
       "western_cavalry": {
@@ -12307,9 +12403,42 @@
           "Azra",
           "Garran"
         ],
-        "horse_request": "Victoria requested one; no transfer authorised",
-        "heredity_question": "Emperor asked; unanswered"
-      }
+        "horse_request": "Declined; possible sterile variant later, not authorised",
+        "heredity_question": "Emperor asked; unanswered",
+        "assessment": {
+          "day": 1203,
+          "construction": 86,
+          "equipment": 84,
+          "training": 72,
+          "engineering": 100,
+          "budget": 2000000,
+          "spent": 1700000,
+          "remaining": 300000,
+          "activation_window": [
+            1230,
+            1238
+          ]
+        }
+      },
+      "intelligence_accord": {
+        "accepted": true,
+        "implementation": "pending",
+        "terms": "Accepted expanded accord: monthly reports, immediate credible threats, shared espionage/criminal intelligence, direct contacts, quarterly meetings, no unauthorised imperial operations or compulsory research disclosure. Emperor promises dossier within seven days of return; Garran to coordinate Rowan; no mobilisation.",
+        "briefing": "Discussed possible heavy/light spellknights and infantry/archer expansion, no authorisation. Emperor briefed suspected commercial espionage targeting Panacea, neighbouring concern, foreign information gathering, military observation and noble interest; no credible imminent invasion or confirmed restricted facility infiltration. Offered expanded intelligence accord."
+      },
+      "joint_research": {
+        "name": "Rotational Spatial–Gravitational Field Architecture",
+        "researchers": [
+          "Azra Franks",
+          "Princess Anastasia"
+        ],
+        "classification": "Expert functional prototype",
+        "fields": 6,
+        "gravity_multiplier": 5,
+        "interference_percent": 1.2,
+        "stability_minutes": 35
+      },
+      "departure": "Proposed Day1204 morning"
     }
   }
 }
