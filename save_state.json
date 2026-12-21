@@ -13,7 +13,7 @@
     "time": "19:09",
     "calendar": "Continental Calendar",
     "elapsed_minutes": 1734429,
-    "date": "Day 1204 (calendar date pending reconciliation)",
+    "date": "Day 1205 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
   "completed_turn": 632,
@@ -137,7 +137,6 @@
     "direwolves",
     "eastern_ruins",
     "criminal_judicial_proceedings",
-    "imperial_state_visit_active",
     "academy_public_identity_aftermath",
     "western_development_final_inspection_pending",
     "warhorse_founder_breeding_validation_pending",
@@ -148,7 +147,8 @@
     "western_legion_advanced_mounted_training",
     "northern_territory_capital_and_administrative_arrangements_pending",
     "house_frostward_bloodline_design_pending",
-    "house_voss_first_generation_inheritance_pending"
+    "house_voss_first_generation_inheritance_pending",
+    "commercial_espionage_investigation_active"
   ],
   "records": {
     "rules": "game_rules.json",
@@ -12690,7 +12690,8 @@
         "formal_arrests": false,
         "injuries": 0,
         "government_involvement": "unverified",
-        "next_planned_meeting_day": 1208
+        "next_planned_meeting_day": 1208,
+        "cooperation": "All three offer cooperation; Cedric empties pockets onto table, Marwick offers names of contacts; documents not yet seized."
       }
     }
   }
