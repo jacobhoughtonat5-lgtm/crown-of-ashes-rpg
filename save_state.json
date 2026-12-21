@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1204,
+    "day": 1205,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "08:15",
+    "time": "19:09",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1732335,
+    "elapsed_minutes": 1734429,
     "date": "Day 1204 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 624,
-  "next_turn": 625,
+  "completed_turn": 632,
+  "next_turn": 633,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 632,
-  "last_verified_github_turn": 624,
-  "sync_status": "Consolidated autosave turn624; standalone records and treasury reconciliation pending.",
+  "next_autosave_turn": 640,
+  "last_verified_github_turn": 632,
+  "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Blackstone Keep — Royal Dining Hall",
-  "current_scene": "Azra casually replied 'perhaps' and continued eating. Empress pleased possibility acknowledged, sisters amused and affectionate; no commitment. Breakfast concluded; imperial delegation expects departure09:00, sisters request future visits/research/race.",
+  "location": "Dravenhold International Trade District — Private Commercial Office",
+  "current_scene": "Azra confronts three contained commercial espionage suspects; barrier active, oppressive mana released, documents unsecured, awaiting player action.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -3362,6 +3362,54 @@
         "day": 1204,
         "time": "08:15",
         "action": "Azra casually replied 'perhaps' and continued eating. Empress pleased possibility acknowledged, sisters amused and affectionate; no commitment. Breakfast concluded; imperial delegation expects departure09:00, sisters request future visits/research/race."
+      },
+      {
+        "turn": 625,
+        "day": 1204,
+        "time": "08:27",
+        "action": "Breakfast: Azra says Empress would be an extremely funny/amazing mother-in-law but isn't; warm family response, no commitment. Rowan announces carriages ready."
+      },
+      {
+        "turn": 626,
+        "day": 1204,
+        "time": "09:10",
+        "action": "Gifts imperial family local wine, whisky, mead, cheeses, meats, preserves, pastries, honey and chocolates; cost pending. Farewells, delegation departs 09:00; visit concluded, no horse transfer."
+      },
+      {
+        "turn": 627,
+        "day": 1204,
+        "time": "10:05",
+        "action": "Council security review cross-checks Emperor verbal briefing. Espionage elevated, no imminent invasion; historical direwolves and Eastern Ruins unresolved. New unverified leads: commercial enquiries, Crown land surveying, livestock disappearances, undeclared shipments. No operations authorised."
+      },
+      {
+        "turn": 628,
+        "day": 1204,
+        "time": "11:45",
+        "action": "Hooded market investigation identifies pharmaceutical merchant, two agricultural representatives and three travellers. Overhears representatives seeking samples and broker meeting."
+      },
+      {
+        "turn": 629,
+        "day": 1204,
+        "time": "12:42",
+        "action": "Follows representatives to Copper Lantern Tavern, overhears broker Marwick and offers 5000 G information, 50000 viable specimen, 200000+ process; alleged transport insider; next meeting tomorrow."
+      },
+      {
+        "turn": 630,
+        "day": 1205,
+        "time": "19:05",
+        "action": "Observes office meeting. Derren Holt Crown transport worker refuses cooperation and payment. Representatives claim Valmere Meridian Consortium, three golden circles insignia, 18000 G spent, two other possible contacts, next meeting Day1208. Government involvement unconfirmed."
+      },
+      {
+        "turn": 631,
+        "day": 1205,
+        "time": "19:08",
+        "action": "Seals office with barrier, enters and confronts three suspects; recognised as King. Documents present unsecured, no injuries or formal arrests."
+      },
+      {
+        "turn": 632,
+        "day": 1205,
+        "time": "19:09",
+        "action": "Releases oppressive mana and verbally threatens suspects for targeting kingdom lifeblood. Marwick offers cooperation; representatives identify themselves as Albrecht Veyne and Cedric Morrow, allege pharmaceutical investment division contracted by Director Halvern Sorell to end dependence on Dravenhold exports; claim no viable specimen obtained. Statements unverified; no physical injury or seizure."
       }
     ],
     "plantation": {
@@ -4947,6 +4995,23 @@
           "unidentified figures",
           "three missing treasure hunters"
         ]
+      },
+      "commercial_espionage": {
+        "status": "active investigation",
+        "suspects": [
+          "Marwick",
+          "Albrecht Veyne",
+          "Cedric Morrow"
+        ],
+        "claimed_sponsor": "Valmere Meridian Consortium",
+        "claimed_director": "Halvern Sorell",
+        "worker": "Derren Holt refused cooperation",
+        "barrier_active": true,
+        "documents_seized": false,
+        "formal_arrests": false,
+        "injuries": 0,
+        "government_involvement": "unverified",
+        "next_planned_meeting_day": 1208
       }
     },
     "research_materials": {
@@ -12553,9 +12618,80 @@
           "action": "Azra casually replied 'perhaps' and continued eating. Empress pleased possibility acknowledged, sisters amused and affectionate; no commitment. Breakfast concluded; imperial delegation expects departure09:00, sisters request future visits/research/race."
         }
       ],
-      "departure": "Expected 09:00; not yet departed",
+      "departure": "Imperial delegation departed 09:00, visit concluded",
       "marriage_preferences": "Never political marriage; genuine affection for person not title; accepts everyday and mischievous qualities",
-      "courtship_response": "perhaps; no commitment or formal courtship"
+      "courtship_response": "perhaps; no commitment or formal courtship",
+      "subsequent_turns": [
+        {
+          "turn": 625,
+          "day": 1204,
+          "time": "08:27",
+          "action": "Breakfast: Azra says Empress would be an extremely funny/amazing mother-in-law but isn't; warm family response, no commitment. Rowan announces carriages ready."
+        },
+        {
+          "turn": 626,
+          "day": 1204,
+          "time": "09:10",
+          "action": "Gifts imperial family local wine, whisky, mead, cheeses, meats, preserves, pastries, honey and chocolates; cost pending. Farewells, delegation departs 09:00; visit concluded, no horse transfer."
+        },
+        {
+          "turn": 627,
+          "day": 1204,
+          "time": "10:05",
+          "action": "Council security review cross-checks Emperor verbal briefing. Espionage elevated, no imminent invasion; historical direwolves and Eastern Ruins unresolved. New unverified leads: commercial enquiries, Crown land surveying, livestock disappearances, undeclared shipments. No operations authorised."
+        },
+        {
+          "turn": 628,
+          "day": 1204,
+          "time": "11:45",
+          "action": "Hooded market investigation identifies pharmaceutical merchant, two agricultural representatives and three travellers. Overhears representatives seeking samples and broker meeting."
+        },
+        {
+          "turn": 629,
+          "day": 1204,
+          "time": "12:42",
+          "action": "Follows representatives to Copper Lantern Tavern, overhears broker Marwick and offers 5000 G information, 50000 viable specimen, 200000+ process; alleged transport insider; next meeting tomorrow."
+        }
+      ]
+    },
+    "day1205": {
+      "turns": [
+        {
+          "turn": 630,
+          "day": 1205,
+          "time": "19:05",
+          "action": "Observes office meeting. Derren Holt Crown transport worker refuses cooperation and payment. Representatives claim Valmere Meridian Consortium, three golden circles insignia, 18000 G spent, two other possible contacts, next meeting Day1208. Government involvement unconfirmed."
+        },
+        {
+          "turn": 631,
+          "day": 1205,
+          "time": "19:08",
+          "action": "Seals office with barrier, enters and confronts three suspects; recognised as King. Documents present unsecured, no injuries or formal arrests."
+        },
+        {
+          "turn": 632,
+          "day": 1205,
+          "time": "19:09",
+          "action": "Releases oppressive mana and verbally threatens suspects for targeting kingdom lifeblood. Marwick offers cooperation; representatives identify themselves as Albrecht Veyne and Cedric Morrow, allege pharmaceutical investment division contracted by Director Halvern Sorell to end dependence on Dravenhold exports; claim no viable specimen obtained. Statements unverified; no physical injury or seizure."
+        }
+      ],
+      "espionage": {
+        "status": "active investigation",
+        "suspects": [
+          "Marwick",
+          "Albrecht Veyne",
+          "Cedric Morrow"
+        ],
+        "claimed_sponsor": "Valmere Meridian Consortium",
+        "claimed_director": "Halvern Sorell",
+        "worker": "Derren Holt refused cooperation",
+        "barrier_active": true,
+        "documents_seized": false,
+        "formal_arrests": false,
+        "injuries": 0,
+        "government_involvement": "unverified",
+        "next_planned_meeting_day": 1208
+      }
     }
   }
 }
