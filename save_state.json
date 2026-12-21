@@ -10,20 +10,20 @@
     "month_name": "Rainmere",
     "day_of_month": 8,
     "season": "Spring",
-    "time": "13:20",
+    "time": "15:27",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1220000,
+    "elapsed_minutes": 1220127,
     "date": "8 Seedrise 849 CC"
   },
-  "completed_turn": 384,
-  "next_turn": 385,
+  "completed_turn": 392,
+  "next_turn": 393,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 392,
-  "last_verified_github_turn": 384,
-  "sync_status": "Consolidated checkpoint saved through turn384; supporting individual records and manifest reconciliation pending.",
+  "next_autosave_turn": 400,
+  "last_verified_github_turn": 392,
+  "sync_status": "Consolidated checkpoint saved through turn392; supporting individual records and manifest reconciliation pending.",
   "player_id": "azra_franks",
-  "location": "Imperial Hunters Association — headquarters",
-  "current_scene": "Day848 13:20 carcass sold and payment received, Roderic present; no new contract",
+  "location": "Grimroot Underground Colony — royal chamber",
+  "current_scene": "Day848 15:27 Emperor dead, all hostiles eliminated,46 living captives protected awaiting evacuation; loot unclaimed",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 29846,
@@ -2070,6 +2070,46 @@
         "turn": 384,
         "day": 848,
         "action": "Accepted full carcass sale31500G, no samples retained; mentioned future interest in Thunder Dragon, Roderic offered restricted habitat records if pursued later. Net personal adventuring earnings39145G, no new contract or dinner purchased."
+      },
+      {
+        "turn": 385,
+        "day": 848,
+        "action": "Joked about bread with stew to Roderic; visited Aldric, reported A exam and Thunder Wyvern hunt and sale. Discussed Thunder Dragons S–SS, potentially sapient; no research initiated."
+      },
+      {
+        "turn": 386,
+        "day": 848,
+        "action": "Discussed goblin atrocities and hostile orc hunts with Aldric, who recommended neglected rescue contracts; peaceful orc societies distinguished from raiders."
+      },
+      {
+        "turn": 387,
+        "day": 848,
+        "action": "Returned guild, requested goblin contracts; seven offered Willowmere65 E, Redbrook220 D, Hollowfang680 C, Blackpine750 C, Silver Mine2400 B, Fallen Watchtower2500 B, Grimroot12500 A; none accepted yet."
+      },
+      {
+        "turn": 388,
+        "day": 848,
+        "action": "Accepted Grimroot A contract gross12500 net11250 plus100 per rescued civilian, deadline855; successive safe teleports178km northwest. Recon detected1464 hostiles and46 living captives (34 women7 men5 children), nine critical17 serious20 stable, human remains uncounted, four levels86m deep."
+      },
+      {
+        "turn": 389,
+        "day": 848,
+        "action": "Contained all major rooms, three entrances and five escape tunnels using Absolute Barrier Architecture and Spatial Magic. Incapacitated48 guards via Mental Paralysis, secured46 captives, stabilised nine critical with Arcane Regeneration; no deaths yet."
+      },
+      {
+        "turn": 390,
+        "day": 848,
+        "action": "Told captives safe, systematically eliminated1463 hostile goblins with Infernal Flame except Emperor royal chamber, barriers protected all46 and structure. Emperor3.8m720kg A rank Earth/Fire, reinforcement regeneration resistance dominion combat instinct."
+      },
+      {
+        "turn": 391,
+        "day": 848,
+        "action": "Approached barrier and mocked Emperor, who spoke and demanded duel; no attack, barrier intact, Emperor health100 mana94."
+      },
+      {
+        "turn": 392,
+        "day": 848,
+        "action": "Retrieved Aetherion via established Spatial Recall (not built-in dormant enchantment), channelled Lightning Magic, released royal chamber barrier, killed Emperor in single strike3 seconds, no injury or weapon damage, core intact. All1464 hostiles dead,46 captives protected awaiting evacuation. Loot unclaimed, deceased recovery and guild verification/payment pending."
       }
     ],
     "plantation": {
@@ -2399,6 +2439,11 @@
       "day848_guild": {
         "roderic": "Edric perfect A qualification, deliberately restrained, solo Wyvern completed within hour, intact carcass sold, interested in Thunder Dragon later; sovereign identity unknown",
         "examiners": "Observed A-level perfect examination only"
+      },
+      "day848_grimroot": {
+        "aldric": "Knows A rank exam, wyvern hunt and sale, interest in Thunder Dragons and goblin rescue; identity known",
+        "roderic": "Edric accepted urgent Grimroot contract solo; arranged medical assistance on return; identity unknown",
+        "captives": "White-haired rescuer secured chambers, stabilised critical patients, promised safety and extermination; awaiting evacuation"
       }
     },
     "brackenford": {
@@ -2751,7 +2796,9 @@
       "The People's King",
       "An Unassuming Master",
       "The Stormslayer",
-      "Beginner's Fortune"
+      "Beginner's Fortune",
+      "Emperor Slayer",
+      "The Purger of Grimroot"
     ],
     "agriculture": {
       "villages": [
@@ -7130,6 +7177,82 @@
           "suspects_higher_rank": true
         },
         "future_interest": "Thunder Dragon S rank or higher; no contract accepted"
+      },
+      "grimroot": {
+        "contract": {
+          "rank": "A",
+          "gross": 12500,
+          "net": 11250,
+          "rescue_bounty_each": 100,
+          "deadline_day": 855,
+          "status": "Extermination complete; evacuation and verification pending",
+          "paid": false
+        },
+        "location": "Grimroot Forest,178km northwest of Varkenthall",
+        "complex": {
+          "levels": 4,
+          "depth_m": 86,
+          "entrances": 3,
+          "escape_tunnels": 5,
+          "structure_stable": true
+        },
+        "enemies": {
+          "goblins": 1284,
+          "hobgoblins": 146,
+          "shamans": 18,
+          "champions": 12,
+          "kings": 3,
+          "emperor": 1,
+          "total": 1464,
+          "remaining": 0
+        },
+        "captives": {
+          "total": 46,
+          "women": 34,
+          "men": 7,
+          "children": 5,
+          "critical_stabilised": 9,
+          "serious": 17,
+          "stable": 20,
+          "alive": 46,
+          "evacuated": 0,
+          "protected": true
+        },
+        "deceased_civilians": {
+          "count_unknown": true,
+          "recovered": false
+        },
+        "emperor": {
+          "rank": "A",
+          "height_m": 3.8,
+          "weight_kg": 720,
+          "affinities": [
+            "Earth",
+            "Fire"
+          ],
+          "dead": true,
+          "core_intact": true,
+          "combat_seconds": 3,
+          "strikes": 1
+        },
+        "loot": {
+          "claimed": false,
+          "core": 1,
+          "damaged_armour": 1,
+          "greatsword": 1,
+          "merchant_chests": 7,
+          "unidentified_artefacts": 4,
+          "assorted_weapons_armour": 38,
+          "biological_specimen": 1
+        },
+        "player": {
+          "health": "Excellent",
+          "injuries": 0,
+          "mana": "High",
+          "weapon": "Aetherion",
+          "weapon_damage": false
+        },
+        "potential_net_payment": 15850
       }
     }
   }
