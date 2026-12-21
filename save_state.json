@@ -4,34 +4,34 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1205,
+    "day": 1213,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "19:09",
+    "time": "08:45",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1734429,
-    "date": "Day 1205 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1745325,
+    "date": "Day 1213 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 632,
-  "next_turn": 633,
+  "completed_turn": 640,
+  "next_turn": 641,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 640,
-  "last_verified_github_turn": 632,
+  "next_autosave_turn": 648,
+  "last_verified_github_turn": 640,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Dravenhold International Trade District — Private Commercial Office",
-  "current_scene": "Azra confronts three contained commercial espionage suspects; barrier active, oppressive mana released, documents unsecured, awaiting player action.",
+  "location": "Varkessian Imperial Palace — Private Council Chamber",
+  "current_scene": "Emperor briefs Azra on Valmere response; Sorell contests allegations; extradition not granted; awaiting player response.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
     "territory_km2": 25310,
     "treasury_gold": 83251440,
     "national_debt_gold": 0,
-    "standing_military": 1900,
+    "standing_military": 2450,
     "settlements": null,
     "food_reserve_days": null,
     "economic_strength": 96,
@@ -45,7 +45,7 @@
     "uncommitted_gold": 79466440,
     "day": 1187,
     "debt_gold": 0,
-    "military": 1900,
+    "military": 2450,
     "monthly_revenue": 52180,
     "monthly_expenditure": 21940,
     "monthly_surplus": 30240,
@@ -101,7 +101,7 @@
       "frostwood_legion": 100,
       "western_development": 100,
       "northern_administrative_preparation": 100,
-      "western_legion": null,
+      "western_legion": 100,
       "western_royal_military_complex": 70,
       "grand_residential_district": 21
     },
@@ -141,14 +141,14 @@
     "western_development_final_inspection_pending",
     "warhorse_founder_breeding_validation_pending",
     "western_royal_military_complex_development",
-    "western_legion_equipment_production",
     "trade_district_phase_ii_commercial_occupation",
     "grand_residential_district_construction",
-    "western_legion_advanced_mounted_training",
     "northern_territory_capital_and_administrative_arrangements_pending",
     "house_frostward_bloodline_design_pending",
     "house_voss_first_generation_inheritance_pending",
-    "commercial_espionage_investigation_active"
+    "commercial_espionage_investigation_active",
+    "valmere_crown_export_embargo",
+    "mercenary_contingency_preparation"
   ],
   "records": {
     "rules": "game_rules.json",
@@ -3410,6 +3410,54 @@
         "day": 1205,
         "time": "19:09",
         "action": "Releases oppressive mana and verbally threatens suspects for targeting kingdom lifeblood. Marwick offers cooperation; representatives identify themselves as Albrecht Veyne and Cedric Morrow, allege pharmaceutical investment division contracted by Director Halvern Sorell to end dependence on Dravenhold exports; claim no viable specimen obtained. Statements unverified; no physical injury or seizure."
+      },
+      {
+        "turn": 633,
+        "day": 1205,
+        "time": "19:13",
+        "action": "Questions Sorell role; suspects allege executive pharmaceutical director,18% share, seven shareholders, consortium revenue75.4M, budget500k; unverified."
+      },
+      {
+        "turn": 634,
+        "day": 1205,
+        "time": "20:05",
+        "action": "Withdraws mana, seizes documents, orders arrests; three imprisoned pending proceedings; emergency council, documents corroborate allegations pending authentication."
+      },
+      {
+        "turn": 635,
+        "day": 1206,
+        "time": "09:20",
+        "action": "Orders Western Legion accelerated by week end, Crown export embargo Valmere effective Day1205 evening; sleeps, visits Emperor with evidence. Imperial intelligence corroborates Sorell identity and commercial difficulties."
+      },
+      {
+        "turn": 636,
+        "day": 1206,
+        "time": "09:48",
+        "action": "Requests state protection assessment; imperial intelligence no special immunity or state ownership, political connections, no confirmed government complicity; Valmere standing18500 reserves32000 estimated."
+      },
+      {
+        "turn": 637,
+        "day": 1206,
+        "time": "10:10",
+        "action": "Authorises Emperor contact Valmere, follow-up Day1213; teleports home, council reconvenes."
+      },
+      {
+        "turn": 638,
+        "day": 1206,
+        "time": "10:25",
+        "action": "Requests military register: Royal Guard80 infantry750 archers300 scouts200 cavalry40 engineers30; Northern500; Western550 pending; active1900."
+      },
+      {
+        "turn": 639,
+        "day": 1206,
+        "time": "10:42",
+        "action": "Requests potential mercenary contingency 15–20k, preliminary estimates only."
+      },
+      {
+        "turn": 640,
+        "day": 1213,
+        "time": "08:45",
+        "action": "Authorises confidential contingency up to30000 total, 27550 potential mercenaries, estimated8.6M initial1.9M monthly45–60d, no binding contracts or mobilisation. Personally assists Western training six days, operational Day1211 all550 pass, essential infrastructure and combat equipment complete, minor works remain, 624 horses unchanged, readiness94 discipline97 morale100 loyalty100. Standing2450. Visits Emperor Day1213; Valmere denies prior knowledge, opens investigation, six shareholders suspend Sorell authority, relevant accounts frozen, requests evidence and Panacea negotiations; Sorell refuses voluntary surrender and contests allegations; extradition pending domestic proceedings."
       }
     ],
     "plantation": {
@@ -5006,12 +5054,13 @@
         "claimed_sponsor": "Valmere Meridian Consortium",
         "claimed_director": "Halvern Sorell",
         "worker": "Derren Holt refused cooperation",
-        "barrier_active": true,
-        "documents_seized": false,
-        "formal_arrests": false,
+        "barrier_active": false,
+        "documents_seized": true,
+        "formal_arrests": true,
         "injuries": 0,
         "government_involvement": "unverified",
-        "next_planned_meeting_day": 1208
+        "next_planned_meeting_day": 1208,
+        "cooperation": "All three offer cooperation; Cedric empties pockets onto table, Marwick offers names of contacts; documents not yet seized."
       }
     },
     "research_materials": {
@@ -12685,13 +12734,92 @@
         "claimed_sponsor": "Valmere Meridian Consortium",
         "claimed_director": "Halvern Sorell",
         "worker": "Derren Holt refused cooperation",
-        "barrier_active": true,
-        "documents_seized": false,
-        "formal_arrests": false,
+        "barrier_active": false,
+        "documents_seized": true,
+        "formal_arrests": true,
         "injuries": 0,
         "government_involvement": "unverified",
         "next_planned_meeting_day": 1208,
         "cooperation": "All three offer cooperation; Cedric empties pockets onto table, Marwick offers names of contacts; documents not yet seized."
+      }
+    },
+    "day1213": {
+      "turns": [
+        {
+          "turn": 633,
+          "day": 1205,
+          "time": "19:13",
+          "action": "Questions Sorell role; suspects allege executive pharmaceutical director,18% share, seven shareholders, consortium revenue75.4M, budget500k; unverified."
+        },
+        {
+          "turn": 634,
+          "day": 1205,
+          "time": "20:05",
+          "action": "Withdraws mana, seizes documents, orders arrests; three imprisoned pending proceedings; emergency council, documents corroborate allegations pending authentication."
+        },
+        {
+          "turn": 635,
+          "day": 1206,
+          "time": "09:20",
+          "action": "Orders Western Legion accelerated by week end, Crown export embargo Valmere effective Day1205 evening; sleeps, visits Emperor with evidence. Imperial intelligence corroborates Sorell identity and commercial difficulties."
+        },
+        {
+          "turn": 636,
+          "day": 1206,
+          "time": "09:48",
+          "action": "Requests state protection assessment; imperial intelligence no special immunity or state ownership, political connections, no confirmed government complicity; Valmere standing18500 reserves32000 estimated."
+        },
+        {
+          "turn": 637,
+          "day": 1206,
+          "time": "10:10",
+          "action": "Authorises Emperor contact Valmere, follow-up Day1213; teleports home, council reconvenes."
+        },
+        {
+          "turn": 638,
+          "day": 1206,
+          "time": "10:25",
+          "action": "Requests military register: Royal Guard80 infantry750 archers300 scouts200 cavalry40 engineers30; Northern500; Western550 pending; active1900."
+        },
+        {
+          "turn": 639,
+          "day": 1206,
+          "time": "10:42",
+          "action": "Requests potential mercenary contingency 15–20k, preliminary estimates only."
+        },
+        {
+          "turn": 640,
+          "day": 1213,
+          "time": "08:45",
+          "action": "Authorises confidential contingency up to30000 total, 27550 potential mercenaries, estimated8.6M initial1.9M monthly45–60d, no binding contracts or mobilisation. Personally assists Western training six days, operational Day1211 all550 pass, essential infrastructure and combat equipment complete, minor works remain, 624 horses unchanged, readiness94 discipline97 morale100 loyalty100. Standing2450. Visits Emperor Day1213; Valmere denies prior knowledge, opens investigation, six shareholders suspend Sorell authority, relevant accounts frozen, requests evidence and Panacea negotiations; Sorell refuses voluntary surrender and contests allegations; extradition pending domestic proceedings."
+        }
+      ],
+      "western_legion": {
+        "operational_day": 1211,
+        "personnel": 550,
+        "heavy": 300,
+        "horse_archers": 200,
+        "support": 50,
+        "horses": 624,
+        "essential_infrastructure": 100,
+        "equipment": 100,
+        "training": 100,
+        "readiness": 94,
+        "minor_construction_pending": true,
+        "final_cost_pending": true
+      },
+      "mercenary_contingency": {
+        "target_total": 30000,
+        "potential_additional": 27550,
+        "initial_estimate": 8600000,
+        "monthly_estimate": 1900000,
+        "binding_contracts": false,
+        "mobilised": 0
+      },
+      "valmere": {
+        "embargo": "Crown-owned exports suspended Day1205",
+        "response": "Denies prior knowledge, investigation opened, Sorell suspended, accounts frozen, extradition not granted",
+        "war_declared": false
       }
     }
   }
