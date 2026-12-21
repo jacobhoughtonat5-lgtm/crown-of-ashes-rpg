@@ -1,0 +1,152 @@
+{
+  "id": "heavy_spellknights",
+  "name": "Heavy Spellknights",
+  "founder": "King Azra Franks",
+  "established_day": 1238,
+  "allegiance": [
+    "Kingdom of Dravenhold",
+    "House Franks"
+  ],
+  "classification": "Elite Heavy Armoured Magical Infantry",
+  "branch": "Royal Army",
+  "status": "Established; recruitment, training and equipment programme commissioned",
+  "overview": "Integrate exceptional martial prowess, advanced magic and enchanted heavy armour; effective against martial and magical opponents; selected from exceptional warriors and combat mages.",
+  "recruitment": {
+    "martial_minimum": "Expert",
+    "magic_minimum": "Adept",
+    "requirements": [
+      "Exceptional physical strength, endurance and combat discipline",
+      "Superior mana control and magical aptitude",
+      "Cast while engaged in close quarters",
+      "Exceptional loyalty",
+      "Rigorous physical, magical and psychological assessments"
+    ],
+    "merit_based": true,
+    "commoners_and_nobles": true
+  },
+  "training": [
+    "Advanced armoured swordsmanship",
+    "Heavy weapon mastery",
+    "Simultaneous martial combat and spellcasting",
+    "Physical and magical reinforcement",
+    "Defensive barrier magic",
+    "Offensive elemental magic",
+    "Countermagic and magical resistance",
+    "Close quarters against hostile mages",
+    "Combat against large magical creatures",
+    "Elite formation combat and coordinated spellcasting",
+    "Advanced mana management and sustained combat"
+  ],
+  "specialisation": "Individual natural elemental affinities",
+  "armour": {
+    "material": "Nivalsteel",
+    "design": [
+      "Full articulated obsidian-black plate",
+      "Refined silver detailing",
+      "Fully enclosed helmet",
+      "Reinforced breastplate and backplate",
+      "Articulated shoulder arm and leg protection",
+      "Heavy gauntlets and boots",
+      "Flexible enchanted protective underlayer",
+      "White crowned eagle of House Franks across breastplate",
+      "Black military cloak bearing royal crest"
+    ],
+    "enchantments": [
+      "Structural reinforcement",
+      "Physical impact dispersion",
+      "Weight reduction",
+      "Magical resistance",
+      "Integrated defensive barriers",
+      "Mana circulation assistance",
+      "Temperature regulation",
+      "Enhanced durability",
+      "Corrosion and environmental deterioration resistance"
+    ],
+    "mobility": "Preserve advanced swordsmanship and spellcasting mobility"
+  },
+  "weapons": {
+    "material": "Nivalsteel",
+    "individually_fitted": true,
+    "primary_options": [
+      "Longsword",
+      "Greatsword",
+      "Warhammer",
+      "Poleaxe",
+      "Sword and heavy shield"
+    ],
+    "secondary": "Nivalsteel dagger",
+    "enchantments": [
+      "Structural reinforcement",
+      "Enhanced durability",
+      "Mana conductivity",
+      "Elemental magic channeling",
+      "Compatibility with wielder's natural elemental affinities"
+    ]
+  },
+  "magic": {
+    "physical_reinforcement": [
+      "Strength speed endurance",
+      "Muscles bones connective tissues",
+      "Performance in heavy armour"
+    ],
+    "defensive": [
+      "Personal barriers",
+      "Armour and weapon reinforcement",
+      "Hostile elemental resistance",
+      "Coordinated allied formation barriers"
+    ],
+    "offensive": [
+      "Affinity elemental attacks",
+      "Magically reinforced melee",
+      "Weapon-channelled elemental magic",
+      "Close quarters casting"
+    ],
+    "countermagic": [
+      "Recognise hostile techniques",
+      "Disrupt enemy casting",
+      "Defensive responses",
+      "Resist magical interference"
+    ]
+  },
+  "responsibilities": [
+    "Elite frontline assault",
+    "Exceptionally powerful enemy combatants",
+    "Protect important commanders",
+    "Counter hostile battlemages and magical infantry",
+    "Powerful magical beasts",
+    "Reinforce conventional formations",
+    "Defend strategic locations",
+    "High-threat royal operations"
+  ],
+  "standards": [
+    "Exceptional discipline",
+    "Absolute professionalism",
+    "Superior individual combat proficiency",
+    "Strong cohesion and coordination",
+    "Continuous martial and magical development",
+    "Royal regulations",
+    "Regular assessments and advanced training",
+    "Capability not noble status wealth or influence"
+  ],
+  "implementation": {
+    "supervision": [
+      "Garran",
+      "Eleanor"
+    ],
+    "academy": "Royal Military Academy dedicated division",
+    "production": "Royal military production facilities",
+    "personnel": {
+      "target": null,
+      "active": 0,
+      "recruits": 0,
+      "roster": []
+    },
+    "equipment_inventory": {
+      "armour_sets": 0,
+      "primary_weapons": 0,
+      "daggers": 0
+    },
+    "budget": null,
+    "development_status": "Commissioned; target, budget and schedule pending royal decision"
+  }
+}
