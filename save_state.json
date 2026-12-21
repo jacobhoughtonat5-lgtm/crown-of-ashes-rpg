@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1201,
+    "day": 1202,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "12:45",
+    "time": "09:40",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1728285,
-    "date": "Day 1201 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1729540,
+    "date": "Day 1202 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 592,
-  "next_turn": 593,
+  "completed_turn": 600,
+  "next_turn": 601,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 600,
-  "last_verified_github_turn": 592,
-  "sync_status": "Consolidated autosave turn592; standalone records and financial/census reconciliation pending.",
+  "next_autosave_turn": 608,
+  "last_verified_github_turn": 600,
+  "sync_status": "Consolidated autosave turn600; standalone records and financial/census reconciliation pending.",
   "player_id": "azra_franks",
-  "location": "Brackenford — Village Square",
-  "current_scene": "Introduced imperial family to Edmund and Margaret, toured agricultural fields, school, residential area. Historical Brackenford area1880ha, extra700ha, projected6365t, last population1330; current figures unreconciled. Margaret and Edmund invite group to Golden Sheaf Tavern lunch; await player.",
+  "location": "Northern Legion Headquarters — Training Courtyard",
+  "current_scene": "Ordered military show, declined personal spar, suggested Victoria may fight; Vanguard, Rangers and battlemages demonstrated capabilities. Victoria and veteran Vanguard volunteered for controlled blunted sword spar supervised by Garran; bout not yet begun.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -3170,6 +3170,54 @@
         "day": 1201,
         "time": "12:45",
         "action": "Introduced imperial family to Edmund and Margaret, toured agricultural fields, school, residential area. Historical Brackenford area1880ha, extra700ha, projected6365t, last population1330; current figures unreconciled. Margaret and Edmund invite group to Golden Sheaf Tavern lunch; await player."
+      },
+      {
+        "turn": 593,
+        "day": 1201,
+        "time": "14:05",
+        "action": "Communal lunch at Golden Sheaf Tavern with imperial family, Edmund, Margaret and elders; expense pending."
+      },
+      {
+        "turn": 594,
+        "day": 1201,
+        "time": "14:20",
+        "action": "Thomas reunited with Azra, age approximately9 (7 on Day549, exact birthday unknown), requested sword demonstration."
+      },
+      {
+        "turn": 595,
+        "day": 1201,
+        "time": "14:55",
+        "action": "Azra personally taught Thomas thirty minutes of beginner swordsmanship, balance, control, awareness, composure, discipline and responsibility; no magic or rank advancement."
+      },
+      {
+        "turn": 596,
+        "day": 1201,
+        "time": "17:25",
+        "action": "Encouraged Thomas to pursue academy on merit, study, train and help family/village, patted head; farewell Brackenford, carriage departed15:10 returned Blackstone Keep17:25."
+      },
+      {
+        "turn": 597,
+        "day": 1202,
+        "time": "07:00",
+        "action": "Proposed northern clan and Legion visit; dinner and conversation with imperial family, slept22:45, rested07:00."
+      },
+      {
+        "turn": 598,
+        "day": 1202,
+        "time": "08:35",
+        "action": "Breakfast then spatial travel with imperial family and Garran to Northern Legion Headquarters; warm warrior welcome."
+      },
+      {
+        "turn": 599,
+        "day": 1202,
+        "time": "08:40",
+        "action": "Introduced imperial guests, teased Vanguard about scary reputation; warriors assembled disciplined formations."
+      },
+      {
+        "turn": 600,
+        "day": 1202,
+        "time": "09:40",
+        "action": "Ordered military show, declined personal spar, suggested Victoria may fight; Vanguard, Rangers and battlemages demonstrated capabilities. Victoria and veteran Vanguard volunteered for controlled blunted sword spar supervised by Garran; bout not yet begun."
       }
     ],
     "plantation": {
@@ -12079,13 +12127,74 @@
           "day": 1201,
           "time": "12:45",
           "action": "Introduced imperial family to Edmund and Margaret, toured agricultural fields, school, residential area. Historical Brackenford area1880ha, extra700ha, projected6365t, last population1330; current figures unreconciled. Margaret and Edmund invite group to Golden Sheaf Tavern lunch; await player."
+        },
+        {
+          "turn": 593,
+          "day": 1201,
+          "time": "14:05",
+          "action": "Communal lunch at Golden Sheaf Tavern with imperial family, Edmund, Margaret and elders; expense pending."
+        },
+        {
+          "turn": 594,
+          "day": 1201,
+          "time": "14:20",
+          "action": "Thomas reunited with Azra, age approximately9 (7 on Day549, exact birthday unknown), requested sword demonstration."
+        },
+        {
+          "turn": 595,
+          "day": 1201,
+          "time": "14:55",
+          "action": "Azra personally taught Thomas thirty minutes of beginner swordsmanship, balance, control, awareness, composure, discipline and responsibility; no magic or rank advancement."
+        },
+        {
+          "turn": 596,
+          "day": 1201,
+          "time": "17:25",
+          "action": "Encouraged Thomas to pursue academy on merit, study, train and help family/village, patted head; farewell Brackenford, carriage departed15:10 returned Blackstone Keep17:25."
         }
       ],
       "brackenford_reunion": {
         "edmund": "Warmly greeted Azra, recalled restoration and invited lunch",
         "margaret": "Warmly welcomed Azra and imperial family, invited lunch",
-        "thomas": "Still practising swordsmanship per Margaret",
+        "thomas": "Approximately9, personally instructed by Azra in beginner swordsmanship for30min; encouraged to study, practise, help family and village and pursue military academy on merit; aspires Royal Guard, no guaranteed rank or admission.",
         "prior_encounter_day": 549
+      }
+    },
+    "day1202": {
+      "imperial_visit": [
+        {
+          "turn": 597,
+          "day": 1202,
+          "time": "07:00",
+          "action": "Proposed northern clan and Legion visit; dinner and conversation with imperial family, slept22:45, rested07:00."
+        },
+        {
+          "turn": 598,
+          "day": 1202,
+          "time": "08:35",
+          "action": "Breakfast then spatial travel with imperial family and Garran to Northern Legion Headquarters; warm warrior welcome."
+        },
+        {
+          "turn": 599,
+          "day": 1202,
+          "time": "08:40",
+          "action": "Introduced imperial guests, teased Vanguard about scary reputation; warriors assembled disciplined formations."
+        },
+        {
+          "turn": 600,
+          "day": 1202,
+          "time": "09:40",
+          "action": "Ordered military show, declined personal spar, suggested Victoria may fight; Vanguard, Rangers and battlemages demonstrated capabilities. Victoria and veteran Vanguard volunteered for controlled blunted sword spar supervised by Garran; bout not yet begun."
+        }
+      ],
+      "northern_legion": {
+        "strength": 500,
+        "vanguard": 300,
+        "rangers": 100,
+        "battlemages": 40,
+        "support": 60,
+        "demonstration_complete": true,
+        "proposed_spar": "Victoria vs unnamed veteran Vanguard, controlled blunted weapons, no offensive magic, Garran supervising, not started"
       }
     }
   }
