@@ -4,31 +4,31 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 861,
+    "day": 891,
     "year": 849,
-    "month": "Seedrise",
-    "month_name": "Seedrise",
+    "month": "Bloomtide",
+    "month_name": "Bloomtide",
     "day_of_month": 21,
     "season": "Spring",
-    "time": "09:00",
+    "time": "14:30",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1238460,
-    "date": "21 Seedrise 849 CC"
+    "elapsed_minutes": 1281990,
+    "date": "21 Bloomtide 849 CC"
   },
-  "completed_turn": 400,
-  "next_turn": 401,
+  "completed_turn": 408,
+  "next_turn": 409,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 408,
-  "last_verified_github_turn": 400,
-  "sync_status": "Consolidated checkpoint through turn400; supporting individual records and manifest reconciliation pending.",
+  "next_autosave_turn": 416,
+  "last_verified_github_turn": 408,
+  "sync_status": "Consolidated checkpoint through turn408; supporting individual records and manifest reconciliation pending.",
   "player_id": "azra_franks",
-  "location": "Imperial Grand Arcane Academy — Suite 307",
-  "current_scene": "Day861 09:00 after five days social outings; Aurelia private dinner invitation pending",
+  "location": "Frosthaven — Community Hall",
+  "current_scene": "Day891 14:30 with Garran and northern leaders; ore sample acquired, summit invitations authorised, feast invitation pending",
   "awaiting_player_action": true,
   "kingdom_summary": {
-    "population": 29846,
+    "population": 32684,
     "territory_km2": 2710,
-    "treasury_gold": 2091482.18,
+    "treasury_gold": 2063901.18,
     "national_debt_gold": 0,
     "standing_military": 1500,
     "settlements": 26,
@@ -40,27 +40,27 @@
     "political_stability": 99,
     "food_security": 99,
     "international_influence": 42,
-    "committed_gold": 73500,
-    "uncommitted_gold": 2017982.18,
-    "day": 840,
+    "committed_gold": 1116800,
+    "uncommitted_gold": 947101.18,
+    "day": 891,
     "debt_gold": 0,
     "military": 1500,
-    "monthly_revenue": 45520,
-    "monthly_expenditure": 20550,
-    "monthly_surplus": 24970,
+    "monthly_revenue": 52180,
+    "monthly_expenditure": 21940,
+    "monthly_surplus": 30240,
     "food_days": 172,
-    "moonveil_kg": 30486.4,
+    "moonveil_kg": 34586.4,
     "moonveil_monthly_kg": 1800,
     "moonveil_capacity_kg": 100000,
     "academy_students": 289,
     "stats": {
       "economy": 99,
-      "military": 91,
-      "infrastructure": 98,
+      "military": 94,
+      "infrastructure": 100,
       "loyalty": 100,
       "stability": 100,
       "food": 100,
-      "influence": 76
+      "influence": 81
     },
     "readiness": {
       "combat": 97,
@@ -71,9 +71,9 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day840 report and subsequent allocations; Day847 actual balances pending reconciliation",
-    "construction_remaining": 386000,
-    "military_remaining": 36050,
+    "report_note": "Day891 official report; new production costs and trade district reserved, sales pending. Ordinary monthly budget excludes new panacea production.",
+    "construction_remaining": 400000,
+    "military_remaining": 0,
     "immigration": {
       "applications": 1964,
       "settled": 632,
@@ -81,13 +81,19 @@
       "rejected_or_withdrawn": 320
     },
     "projects": {
-      "capital": 32,
-      "water": 46,
-      "hospital": 64,
-      "military_academy": 53,
-      "fortifications": 28,
-      "industry": 38,
-      "keep": 43
+      "capital": 100,
+      "water": 100,
+      "hospital": 100,
+      "military_academy": 100,
+      "fortifications": 100,
+      "industry": 100,
+      "keep": 100,
+      "residential": 100,
+      "agricultural_export": 100,
+      "northern_mining": 100,
+      "lifebloom": 100,
+      "alchemical_facility": 100,
+      "trade_district": 0
     },
     "keep": {
       "exterior": 43,
@@ -2150,6 +2156,46 @@
         "turn": 400,
         "day": 861,
         "action": "Spent days856–857 individually with Victoria,858–859 individually with Anastasia,860 with Victoria and Aurelia; outings, meals, gardens, museum; Aurelia invited private dinner, no acceptance; no formal courtship or identity disclosure."
+      },
+      {
+        "turn": 401,
+        "day": 891,
+        "action": "Returned castle and ruled30 days through Day891; official council report, all prior projects complete, Iron Peace concluded Day862."
+      },
+      {
+        "turn": 402,
+        "day": 891,
+        "action": "Authorised continuous full-scale panacea production89600 vials/month,716800G/month; trade district400000G; sale20000kg Moonveil and1000 panacea vials, negotiations pending."
+      },
+      {
+        "turn": 403,
+        "day": 891,
+        "action": "Visited Garran, caught up on marriage and Warseer training; no pregnancy confirmed."
+      },
+      {
+        "turn": 404,
+        "day": 891,
+        "action": "Discussed northern heavy mobile berserker-inspired Vanguard and regional Legion; Garran proposed400 total,300 new,155000G setup,3800 monthly; not authorised."
+      },
+      {
+        "turn": 405,
+        "day": 891,
+        "action": "Discussed intimidating Vanguard appearance and voluntary northern expansion; four prospective regions6400km²11500 people; future1000 Legion proposed."
+      },
+      {
+        "turn": 406,
+        "day": 891,
+        "action": "Discussed local metallurgy and possible northern noble house and hereditary bloodline; no appointments or enhancements."
+      },
+      {
+        "turn": 407,
+        "day": 891,
+        "action": "Teleported with Garran to Frosthaven; consulted Magnus,Hrogar,Helga,Erik,Astrid; preliminary support; Helga presented ore samples and mineral prospects."
+      },
+      {
+        "turn": 408,
+        "day": 891,
+        "action": "Accepted420g unidentified Blackfang ore free for research; requested regional leaders invited to Frosthaven next week for voluntary incorporation on existing northern terms; proposed Day89810:00, attendance pending."
       }
     ],
     "plantation": {
@@ -7358,6 +7404,243 @@
         "auction_day851": "Not attended"
       },
       "npc_memory": "Valerius family knows A rank, kills, rescue and earnings; only Cassian and Seraphina know identity within family. Princesses unaware."
+    },
+    "day891": {
+      "report": {
+        "population": 32684,
+        "capital_population": 10236,
+        "capital_capacity": 16400,
+        "territory_km2": 2710,
+        "treasury": 2063901.18,
+        "debt": 0,
+        "monthly_revenue": 52180,
+        "monthly_expenses": 21940,
+        "monthly_surplus": 30240,
+        "all_previous_projects_complete": true,
+        "moonveil_kg": 34586.4,
+        "lifebloom_kg": 6023,
+        "panacea_sealed": 1099,
+        "panacea_partial_ml": 40,
+        "military": 1500,
+        "iron_peace": {
+          "completed_day": 862,
+          "camps": 8,
+          "bandit_suspects": 71,
+          "smuggling_suspects": 43,
+          "warehouses": 11,
+          "military_deaths": 0,
+          "injuries": 7,
+          "civilian_deaths": 0
+        },
+        "stats": {
+          "economy": 99,
+          "military": 94,
+          "infrastructure": 100,
+          "loyalty": 100,
+          "stability": 100,
+          "food": 100,
+          "influence": 81
+        }
+      },
+      "orders": {
+        "panacea": {
+          "monthly_vials": 89600,
+          "monthly_cost": 716800,
+          "lifebloom_kg_month": 2240,
+          "continuous_authorised": true
+        },
+        "trade_district": {
+          "budget": 400000,
+          "land_ha": 160,
+          "developed_ha": 95,
+          "reserved_ha": 65,
+          "months": "8–12",
+          "merchant_capacity": 450,
+          "future_capacity": 900,
+          "projected_net_monthly": "42000–72000"
+        },
+        "moonveil_sale": {
+          "kg": 20000,
+          "gross": 3535000,
+          "net_projected": 3446625,
+          "status": "Reserved; negotiations pending",
+          "buyers": [
+            [
+              "Valmere",
+              6000,
+              175
+            ],
+            [
+              "Varkessia",
+              5000,
+              185
+            ],
+            [
+              "Elarith",
+              4000,
+              180
+            ],
+            [
+              "Solthar",
+              3000,
+              170
+            ],
+            [
+              "Northern Iron Clans",
+              2000,
+              165
+            ]
+          ]
+        },
+        "panacea_sale": {
+          "vials": 1000,
+          "gross": 272250,
+          "net_projected": 265443.75,
+          "status": "Reserved; negotiations pending",
+          "buyers": [
+            [
+              "Varkessia",
+              300,
+              250
+            ],
+            [
+              "Valmere",
+              250,
+              280
+            ],
+            [
+              "Adventurer organisations",
+              200,
+              300
+            ],
+            [
+              "Elarith",
+              150,
+              275
+            ],
+            [
+              "Solthar",
+              100,
+              260
+            ]
+          ]
+        },
+        "committed": 1116800,
+        "uncommitted": 947101.18
+      },
+      "garran": {
+        "marriage": "Happy; family planned; no confirmed pregnancy",
+        "warseer": {
+          "control": "Master",
+          "clarity": "Master",
+          "accelerated": "Expert Refined",
+          "arcane": "Advanced",
+          "structural": "Intermediate",
+          "predictive": "Expert Refined",
+          "integration": "Expert",
+          "cognitive": "Advanced"
+        }
+      },
+      "northern": {
+        "legion_proposal": {
+          "initial": {
+            "vanguard": 200,
+            "rangers": 100,
+            "battlemages": 40,
+            "support": 60
+          },
+          "future": {
+            "vanguard": 500,
+            "rangers": 300,
+            "battlemages": 80,
+            "support": 120
+          },
+          "setup": 155000,
+          "monthly": 3800,
+          "authorised": false,
+          "appearance": "Matte black articulated heavy plate, angular enclosed helmet, white or silver-grey fur, silver snarling wolf insignia; weight reduction, reinforcement, impact dispersion, environmental protection"
+        },
+        "regions": [
+          [
+            "Upper Frostwood",
+            "Eirik Snowmantle",
+            1200,
+            2400
+          ],
+          [
+            "Whitefang Highlands",
+            "Torvald Ironwolf",
+            1850,
+            3100
+          ],
+          [
+            "Winterveil Valley",
+            "Ingrid Wintermere",
+            950,
+            4200
+          ],
+          [
+            "Deepwinter Forest",
+            "Ragnhild Frostbane",
+            2400,
+            1800
+          ]
+        ],
+        "summit": {
+          "day": 898,
+          "time": "10:00",
+          "venue": "Frosthaven Community Hall",
+          "host": "Magnus Frostward",
+          "invitations_authorised": true,
+          "attendance": "Unconfirmed",
+          "terms": "Existing Northern Frostwood agreements; voluntary incorporation, citizenship, development, ancestral rights, cultural preservation and voluntary recruitment"
+        },
+        "consulted": [
+          "Magnus Frostward",
+          "Hrogar Stonefist",
+          "Helga Ironhand",
+          "Erik Winterborn",
+          "Astrid Wolfheart"
+        ],
+        "mineral_prospects": [
+          [
+            "Ironridge Deep Vein",
+            "Ironridge",
+            "Iron and magnetite"
+          ],
+          [
+            "Silverpine",
+            14,
+            "Silver-bearing ore and crystals"
+          ],
+          [
+            "Froststone Ridge",
+            22,
+            "Froststone"
+          ],
+          [
+            "Glacial Hollow",
+            31,
+            "Mana crystals"
+          ],
+          [
+            "Blackfang Mountain",
+            46,
+            "Unknown dark metallic ore"
+          ]
+        ],
+        "sample": {
+          "name": "Blackfang Mountain unidentified metallic ore",
+          "grams": 420,
+          "cost": 0,
+          "appearance": "Graphite-black with pale-blue crystalline veins",
+          "properties": "Unverified; high apparent density, magical signature, resistant to conventional smelting",
+          "owner": "Azra",
+          "research": "Pending"
+        },
+        "nobility": "Possible future northern house and hereditary bloodline; no appointment or modification",
+        "feast_invitation": "Pending"
+      }
     }
   }
 }
