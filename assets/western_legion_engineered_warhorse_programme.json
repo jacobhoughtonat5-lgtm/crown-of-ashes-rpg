@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "name": "Western Legion — Engineered Warhorse Programme",
+  "creator": "King Azra Franks",
+  "classification": "Advanced Arcane Biological Engineering",
+  "ownership": "Kingdom of Dravenhold",
+  "military_branch": "Western Legion",
+  "purpose": "Two genetically engineered warhorse breeds for Western Heavy Cavalry and Western Horse Archers",
+  "research": {
+    "started_day": 1113,
+    "completed_day": 1127,
+    "duration_days": 14,
+    "phases": [
+      "1113–1115 equine biological and genetic compatibility analysis",
+      "1116–1118 Ironstride engineering",
+      "1119–1121 Windstrider engineering",
+      "1122–1124 shared enhancement and hereditary stabilisation",
+      "1125–1127 physical, behavioural and reproductive assessments"
+    ],
+    "status": "Founding breeds successfully engineered; initial validation passed; long-term and live-generation observation ongoing",
+    "cost_gold": 12400,
+    "cost_basis": "New simulated project expense; other treasury entries pending reconciliation",
+    "methods": "Established Grandmaster Biological Engineering, Magical Genetics, Hereditary Engineering, Biological Mana Architecture; fictional arcane methods."
+  },
+  "breeds": {
+    "ironstride": {
+      "name": "Ironstride — Heavy Cavalry Warhorse",
+      "role": "Heavy cavalry mount carrying armoured cavalrymen and Nivalsteel equipment; strength, acceleration, endurance and manoeuvrability",
+      "physical": {
+        "height_withers_cm": 183,
+        "hands": 18,
+        "weight_kg": 950,
+        "coat": "Pure obsidian black",
+        "mane_tail": "Black",
+        "eyes": "Silver-grey",
+        "physique": "Broad-chested, heavily muscled, proportionately athletic and elegant",
+        "max_sprint_kmh": 75,
+        "max_carry_kg": 350,
+        "expected_lifespan_years": 60
+      },
+      "specialised_architecture": {
+        "muscular": "Superior strength, explosive acceleration and charging power",
+        "skeletal": "Exceptionally strong bones resisting extreme physical stress",
+        "connective": "Reinforced tendons, ligaments, cartilage and joints",
+        "impact": "Natural skeletal and muscular shock absorption",
+        "stability": "Exceptional balance, traction and resistance to destabilisation",
+        "load": "Efficient rider and equipment weight distribution"
+      },
+      "equipment": {
+        "saddle": "Reinforced heavy cavalry saddle",
+        "barding": "Nivalsteel protective chest, neck and head armour",
+        "saddlecloth": "Black, white crowned eagle of House Franks",
+        "attachments": "Cavalry spear, sword, short bow"
+      },
+      "founders": {
+        "stallions": 4,
+        "mares": 8,
+        "total": 12,
+        "individual_ids": [
+          {
+            "id": "IS-001",
+            "sex": "stallion",
+            "status": "Healthy research founder; unassigned"
+          },
+          {
+            "id": "IS-002",
+            "sex": "stallion",
+            "status": "Healthy research founder; unassigned"
+          },
+          {
+            "id": "IS-003",
+            "sex": "stallion",
+            "status": "Healthy research founder; unassigned"
+          },
+          {
+            "id": "IS-004",
+            "sex": "stallion",
+            "status": "Healthy research founder; unassigned"
+          },
+          {
+            "id": "IS-005",
+            "sex": "mare",
+            "status": "Healthy research founder; unassigned"
+          },
+          {
+            "id": "IS-006",
+            "sex": "mare",
+            "status": "Healthy research founder; unassigned"
+          },
+          {
+            "id": "IS-007",
+            "sex": "mare",
+            "status": "Healthy research founder; unassigned"
+          },
+          {
+            "id": "IS-008",
+            "sex": "mare",
+            "status": "Healthy research founder; unassigned"
+          },
+          {
+            "id": "IS-009",
+            "sex": "mare",
+            "status": "Healthy research founder; unassigned"
+          },
+          {
+            "id": "IS-010",
+            "sex": "mare",
+            "status": "Healthy research founder; unassigned"
+          },
+          {
+            "id": "IS-011",
+            "sex": "mare",
+            "status": "Healthy research founder; unassigned"
+          },
+          {
+            "id": "IS-012",
+            "sex": "mare",
+            "status": "Healthy research founder; unassigned"
+          }
+        ]
+      },
+      "assigned": 0
+    },
+    "windstrider": {
+      "name": "Windstrider — Horse Archer Warhorse",
+      "role": "Mounted archery, reconnaissance, rapid manoeuvres and sustained mobility",
+      "physical": {
+        "height_withers_cm": 163,
+        "hands": 16,
+        "weight_kg": 520,
+        "coat": "Pure snow-white",
+        "mane_tail": "White",
+        "eyes": "Silver-grey",
+        "physique": "Lean, muscular, streamlined Arabian-style",
+        "max_sprint_kmh": 100,
+        "max_carry_kg": 180,
+        "expected_lifespan_years": 60
+      },
+      "specialised_architecture": {
+        "muscular": "High-efficiency power-to-weight ratio, acceleration and sustained running",
+        "cardiopulmonary": "Oxygen absorption, circulation, exhaustion resistance",
+        "neural": "Accelerated transmission for rider commands and environmental reactions",
+        "agility": "Rapid directional changes, controlled deceleration, exceptional balance",
+        "gallop": "Smooth stabilised gallop improves mounted archery",
+        "hooves": "Reduced hoof noise during controlled movement"
+      },
+      "equipment": {
+        "saddle": "Lightweight mounted archery saddle",
+        "barding": "Minimal lightweight Nivalsteel protection",
+        "attachments": "Integrated bow and quiver",
+        "saddlecloth": "Black, white crowned eagle of House Franks",
+        "design": "Preserve maximum mobility and endurance"
+      },
+      "founders": {
+        "stallions": 4,
+        "mares": 8,
+        "total": 12,
+        "individual_ids": [
+          {
+            "id": "WS-001",
+            "sex": "stallion",
+            "status": "Healthy research founder; unassigned"
+          },
+          {
+            "id": "WS-002",
+            "sex": "stallion",
+            "status": "Healthy research founder; unassigned"
+          },
+          {
+            "id": "WS-003",
+            "sex": "stallion",
+            "status": "Healthy research founder; unassigned"
+          },
+          {
+            "id": "WS-004",
+            "sex": "stallion",
+            "status": "Healthy research founder; unassigned"
+          },
+          {
+            "id": "WS-005",
+            "sex": "mare",
+            "status": "Healthy research founder; unassigned"
+          },
+          {
+            "id": "WS-006",
+            "sex": "mare",
+            "status": "Healthy research founder; unassigned"
+          },
+          {
+            "id": "WS-007",
+            "sex": "mare",
+            "status": "Healthy research founder; unassigned"
+          },
+          {
+            "id": "WS-008",
+            "sex": "mare",
+            "status": "Healthy research founder; unassigned"
+          },
+          {
+            "id": "WS-009",
+            "sex": "mare",
+            "status": "Healthy research founder; unassigned"
+          },
+          {
+            "id": "WS-010",
+            "sex": "mare",
+            "status": "Healthy research founder; unassigned"
+          },
+          {
+            "id": "WS-011",
+            "sex": "mare",
+            "status": "Healthy research founder; unassigned"
+          },
+          {
+            "id": "WS-012",
+            "sex": "mare",
+            "status": "Healthy research founder; unassigned"
+          }
+        ]
+      },
+      "assigned": 0
+    }
+  },
+  "shared_hereditary_enhancements": {
+    "cardiopulmonary": [
+      "Increased heart strength and respiratory efficiency",
+      "Superior oxygen utilisation",
+      "Exceptional stamina and recovery",
+      "Increased fatigue resistance"
+    ],
+    "regeneration": [
+      "Accelerated wound and tissue healing",
+      "Rapid muscular recovery",
+      "Infection and disease resistance",
+      "Reduced scar tissue"
+    ],
+    "neural_sensory": [
+      "Enhanced intelligence, memory and learning",
+      "Exceptional hearing, eyesight, environmental awareness",
+      "Improved low-light vision",
+      "Rapid rider command interpretation",
+      "Superior spatial awareness and navigation"
+    ],
+    "metabolic": [
+      "Increased nutrient absorption and energy use",
+      "Reduced food and water relative to physical output",
+      "Efficient thermoregulation",
+      "Resistance to dehydration and environmental extremes"
+    ],
+    "hooves": [
+      "Naturally reinforced hardened hooves",
+      "Crack and wear resistance",
+      "Traction across mud, snow, grassland and rock",
+      "Accelerated natural hoof regeneration"
+    ],
+    "longevity": [
+      "Approximately 60 years expected healthy lifespan",
+      "Prolonged prime",
+      "Reduced age-related deterioration",
+      "Resistance to hereditary disorders"
+    ],
+    "arcane": [
+      "Tolerance to mana and beneficial enchantments",
+      "Compatible with healing, stamina, reinforcement magic",
+      "Resistance to harmful magical interference",
+      "No external mana dependency"
+    ]
+  },
+  "temperament": [
+    "Exceptional loyalty and strong rider bonds",
+    "High intelligence and rapid training adaptation",
+    "Calm under battlefield conditions",
+    "Reduced panic from noise, fire, magic, unfamiliar creatures",
+    "Courage without uncontrolled aggression",
+    "Herd coordination and formation discipline",
+    "Independent recognition of dangers",
+    "Natural personalities, emotions and instincts retained"
+  ],
+  "heredity": {
+    "permanent": true,
+    "design": "Natural inheritance, stable reproduction without magic, breed-specific traits preserved, resistance to harmful mutations and genetic deterioration, controlled breeding preserves diversity, no continued engineering dependence",
+    "initial_models": "Stable transmission confirmed in arcane hereditary models",
+    "fertility": "Initial reproductive viability assessments passed for all founders",
+    "long_term_validation": "Live offspring and multigenerational stability not yet observed; 60-year lifespan projected not observed",
+    "breeding": "No full-scale production commissioned"
+  },
+  "validation": {
+    "physical": "Specified target capabilities attained in controlled tests; sprint ceilings and carrying capacities not sustained performance claims",
+    "health": "All24 founders healthy at initial examination",
+    "temperament": "Initial assessments passed",
+    "fertility": "Reproductive viability passed; no offspring yet",
+    "long_term": "Ongoing"
+  },
+  "facilities": {
+    "current": "Existing royal stables adapted for supervised founder research at Blackstone Keep; royal biological research facilities and controlled exercise grounds",
+    "permanent_large_scale": "Not commissioned",
+    "equipment_production": "Not begun"
+  },
+  "military": {
+    "heavy_cavalry_target": 300,
+    "horse_archer_target": 200,
+    "support_target": 50,
+    "battlemages": 0,
+    "total_target": 550,
+    "current_recruits": 0,
+    "combat_mounts_assigned": 0,
+    "nivalsteel_policy": "Authorised Northern Vanguard and Western Legion equipment only; Crown-controlled manufacturing and no unrestricted/foreign distribution. No mass production yet."
+  },
+  "cross_references": {
+    "campaign": "save_state.json",
+    "heraldry": "heraldry/house_franks.json",
+    "military": "military.json"
+  }
+}
