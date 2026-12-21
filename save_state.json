@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1178,
+    "day": 1179,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "12:05",
+    "time": "11:15",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1695125,
-    "date": "Day 1178 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1696515,
+    "date": "Day 1179 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 548,
-  "next_turn": 549,
+  "completed_turn": 549,
+  "next_turn": 550,
   "autosave_interval_turns": 8,
   "next_autosave_turn": 552,
-  "last_verified_github_turn": 548,
-  "sync_status": "Permanent development checkpoint updated early through turn548; regular autosave due552; supporting historical finance/census/calendar files remain unreconciled.",
+  "last_verified_github_turn": 549,
+  "sync_status": "Early permanent governance naming checkpoint saved through turn549; regular autosave remains due552. Historical separate records still pending reconciliation.",
   "player_id": "azra_franks",
-  "location": "Western Royal Military Complex — Training Grounds",
-  "current_scene": "Day1178 12:05, Western Royal Military Complex training grounds, Azra completed 600 engineered mounts across three weeks; Garran begins advanced cavalry training. Grand Residential District authorised for40k additional capacity, 15% construction. Imperial academy finals underway; no attendance assumed. Await player.",
+  "location": "Frosthaven — Community Hall",
+  "current_scene": "Day1179 11:15, Frosthaven Community Hall, joint assembly of old Frostwood and incorporated northern clans. Azra formally names already unified region Northern Territory of Dravenhold and requests Northern Guardian nominees. Six nominees presented, appointment and capital/hereditary house unresolved. Await Azra.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -43,7 +43,7 @@
     "international_influence": 42,
     "committed_gold": 3785000,
     "uncommitted_gold": 79466440,
-    "day": 1178,
+    "day": 1179,
     "debt_gold": 0,
     "military": 1900,
     "monthly_revenue": 52180,
@@ -122,7 +122,13 @@
     "restored_agricultural_land_ha": 112460,
     "annual_projected_agriculture_tonnes": null,
     "treasury_estimated": true,
-    "capital_population": 15286
+    "capital_population": 15286,
+    "northern_territory": {
+      "official_name": "Northern Territory of Dravenhold",
+      "guardian": null,
+      "capital": null,
+      "hereditary_house": null
+    }
   },
   "active_events": [
     "elite_academy_admission_confirmed",
@@ -130,7 +136,6 @@
     "direwolves",
     "eastern_ruins",
     "criminal_judicial_proceedings",
-    "northern_region_governance_appointments_pending",
     "imperial_visit_planning",
     "academy_public_identity_aftermath",
     "western_development_final_inspection_pending",
@@ -140,7 +145,8 @@
     "trade_district_phase_ii_commercial_occupation",
     "grand_residential_district_construction",
     "western_legion_advanced_mounted_training",
-    "imperial_academy_final_exams"
+    "imperial_academy_final_exams",
+    "northern_territory_guardian_selection_pending"
   ],
   "records": {
     "rules": "game_rules.json",
@@ -2921,6 +2927,11 @@
         "turn": 548,
         "day": 1178,
         "action": "Day1157 12:05 authorised Grand Residential District for40k additional capacity with expansion land reserved; provisional scaled budget2.4m G, target120–180days, future capital capacity56400, other housing proposals not authorised. Spent21 days personally engineering acquired horses; remaining120 delivered during period, all600 conventional stock successfully converted to360 Ironstride/240 Windstrider with individual assessments, 500 allocated combat training mounts and100 reserves,24 original protected founders separate ->624 engineered horses total. Active service assignments0, no confirmed live offspring. Western Legion550 accepted, training44%, complex60%, equipment55%, acquisition/engineering100%; standing1900 unchanged. Cumulative Western Legion spent1245000 remaining755000 (additional595000), residential spent300000 remaining2100000, progress15%, new habitable capacity0. Known treasury subtotal113160600, not final balance. Finals underway from1175; no attendance assumed. Imperial visit approx1200, exact dates pending. Await player."
+      },
+      {
+        "turn": 549,
+        "day": 1179,
+        "action": "Day1179 10:00–11:15 convened joint northern clan assembly at Frosthaven Community Hall (Magnus Frostward,Hrogar Stonefist,Helga Ironhand,Erik Winterborn,Astrid Wolfheart,Eirik Snowmantle,Torvald Ironwolf,Ingrid Wintermere,Ragnhild Frostbane). Azra announced Northern Territory of Dravenhold as formal designation of Day1112 unified region, all ancestral rights protected; requested nominations for Northern Guardian overseeing territory under Crown. Joint assembly presented Magnus Frostward, Torvald Ironwolf, Ingrid Wintermere, Eirik Snowmantle, Ragnhild Frostbane, Hrogar Stonefist. Magnus stresses impartiality; Torvald Crown authority and public responsibility; Hrogar willing if needed but younger candidates could serve longer. No Guardian appointed, no new hereditary house/capital or territorial acquisition."
       }
     ],
     "plantation": {
@@ -3587,6 +3598,9 @@
       "day1178_updates": {
         "garran": "Azra converted600 horses in three weeks, initial assessments passed. Begins advanced mounted training; accepted550, active none yet.",
         "marcelle": "Recorded authorised40k residential district plus provisional2.4m allocation; progress15%; combined programme costs and outstanding commitments reported. Treasury reconciliation pending."
+      },
+      "day1179_updates": {
+        "northern_assembly": "Heard Azra formally designate combined lands Northern Territory, requested nominees for Guardian; no selection yet. Magnus endorsed unity and impartiality; Ragnhild insists ancestral protections; Hrogar supports Magnus and willing if needed but notes younger candidates; Helga endorses Torvald industrial/military insight; Magnus endorses Ingrid welfare; Astrid endorses Eirik knowledge; Ingrid endorses Ragnhild stewardship; Torvald states Crown authority and responsibility to people."
       }
     },
     "brackenford": {
@@ -10660,6 +10674,65 @@
         "northern_capital": null,
         "northern_house": null,
         "western_development_complete": true
+      }
+    },
+    "day1179": {
+      "scene": "Day1179 11:15, Frosthaven Community Hall, joint assembly of old Frostwood and incorporated northern clans. Azra formally names already unified region Northern Territory of Dravenhold and requests Northern Guardian nominees. Six nominees presented, appointment and capital/hereditary house unresolved. Await Azra.",
+      "northern_territory": {
+        "official_name": "Northern Territory of Dravenhold",
+        "previous_designation": "Northern Region",
+        "original_unification_day": 1112,
+        "formal_designation_day": 1179,
+        "territories": "Northern Frostwood and incorporated northern clans (Upper Frostwood, Whitefang Highlands, Winterveil Valley, Deepwinter Forest)",
+        "ancestral_rights_preserved": true,
+        "guardian_title": "Northern Guardian",
+        "guardian": null,
+        "nominees": [
+          {
+            "name": "Magnus Frostward",
+            "region": "Original Northern Frostwood communities",
+            "strength": "Diplomacy and unified administration"
+          },
+          {
+            "name": "Torvald Ironwolf",
+            "region": "Whitefang Highlands",
+            "strength": "Warrior leadership and industry"
+          },
+          {
+            "name": "Ingrid Wintermere",
+            "region": "Winterveil Valley",
+            "strength": "Civil administration and prosperity"
+          },
+          {
+            "name": "Eirik Snowmantle",
+            "region": "Upper Frostwood",
+            "strength": "Regional knowledge and adaptability"
+          },
+          {
+            "name": "Ragnhild Frostbane",
+            "region": "Deepwinter Forest",
+            "strength": "Cultural and environmental stewardship"
+          },
+          {
+            "name": "Hrogar Stonefist",
+            "region": "Original Frostwood clans",
+            "strength": "Traditional leadership and warrior respect"
+          }
+        ],
+        "capital": null,
+        "hereditary_house": null,
+        "assembly_attendees": [
+          "Magnus Frostward",
+          "Hrogar Stonefist",
+          "Helga Ironhand",
+          "Erik Winterborn",
+          "Astrid Wolfheart",
+          "Eirik Snowmantle",
+          "Torvald Ironwolf",
+          "Ingrid Wintermere",
+          "Ragnhild Frostbane"
+        ],
+        "principles": "Entire territory represented impartially, Crown authority, community welfare and ancestral protection"
       }
     }
   }
