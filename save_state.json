@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1200,
+    "day": 1201,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "15:45",
+    "time": "12:45",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1727025,
-    "date": "Day 1200 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1728285,
+    "date": "Day 1201 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 585,
-  "next_turn": 586,
+  "completed_turn": 592,
+  "next_turn": 593,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 592,
-  "last_verified_github_turn": 585,
-  "sync_status": "Catch-up autosave through turn585; standalone records and finances pending reconciliation.",
+  "next_autosave_turn": 600,
+  "last_verified_github_turn": 592,
+  "sync_status": "Consolidated autosave turn592; standalone records and financial/census reconciliation pending.",
   "player_id": "azra_franks",
-  "location": "Royal Military Training Grounds",
-  "current_scene": "Azra ordered Royal Guard spar with Victoria; guard won two controlled bouts, no injuries. Victoria requests Azra spar guard; await player.",
+  "location": "Brackenford — Village Square",
+  "current_scene": "Introduced imperial family to Edmund and Margaret, toured agricultural fields, school, residential area. Historical Brackenford area1880ha, extra700ha, projected6365t, last population1330; current figures unreconciled. Margaret and Edmund invite group to Golden Sheaf Tavern lunch; await player.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -3128,6 +3128,48 @@
         "day": 1200,
         "time": "15:45",
         "action": "Azra ordered Royal Guard spar with Victoria; guard won two controlled bouts, no injuries. Victoria requests Azra spar guard; await player."
+      },
+      {
+        "turn": 586,
+        "day": 1200,
+        "time": "16:00",
+        "action": "Azra defeated four Royal Guards in three dual training sword bouts, 18/24/13 seconds, no magic or injury."
+      },
+      {
+        "turn": 587,
+        "day": 1200,
+        "time": "19:10",
+        "action": "Thanked guards, encouraged improvement, dismissed them, teased Victoria, arranged informal castle feast with imperial family, Garran, Eleanor, Marcelle, Rowan; cost pending."
+      },
+      {
+        "turn": 588,
+        "day": 1201,
+        "time": "07:00",
+        "action": "Enjoyed dinner, escorted imperial guests to rooms with attendants and security, slept."
+      },
+      {
+        "turn": 589,
+        "day": 1201,
+        "time": "08:25",
+        "action": "Breakfast; Emperor wants agriculture, Empress education and welfare, Aurelia countryside, Anastasia magic engineering, Victoria sparring/cavalry/Garran; no departure fixed."
+      },
+      {
+        "turn": 590,
+        "day": 1201,
+        "time": "11:15",
+        "action": "Carriage journey to Brackenford with imperial family, arrived and welcomed by elders."
+      },
+      {
+        "turn": 591,
+        "day": 1201,
+        "time": "11:18",
+        "action": "Warm reunion with Edmund and Margaret Barleywick; recalled Day549 and Thomas's swordsmanship aspirations."
+      },
+      {
+        "turn": 592,
+        "day": 1201,
+        "time": "12:45",
+        "action": "Introduced imperial family to Edmund and Margaret, toured agricultural fields, school, residential area. Historical Brackenford area1880ha, extra700ha, projected6365t, last population1330; current figures unreconciled. Margaret and Edmund invite group to Golden Sheaf Tavern lunch; await player."
       }
     ],
     "plantation": {
@@ -12004,6 +12046,46 @@
             "action": "Ordered casual reception without grand ceremony, discreet security. Three days further training both; Master lightning sword imbuement, Expert lightning physical reinforcement, other ranks unchanged."
           }
         ]
+      }
+    },
+    "day1201": {
+      "imperial_visit": [
+        {
+          "turn": 588,
+          "day": 1201,
+          "time": "07:00",
+          "action": "Enjoyed dinner, escorted imperial guests to rooms with attendants and security, slept."
+        },
+        {
+          "turn": 589,
+          "day": 1201,
+          "time": "08:25",
+          "action": "Breakfast; Emperor wants agriculture, Empress education and welfare, Aurelia countryside, Anastasia magic engineering, Victoria sparring/cavalry/Garran; no departure fixed."
+        },
+        {
+          "turn": 590,
+          "day": 1201,
+          "time": "11:15",
+          "action": "Carriage journey to Brackenford with imperial family, arrived and welcomed by elders."
+        },
+        {
+          "turn": 591,
+          "day": 1201,
+          "time": "11:18",
+          "action": "Warm reunion with Edmund and Margaret Barleywick; recalled Day549 and Thomas's swordsmanship aspirations."
+        },
+        {
+          "turn": 592,
+          "day": 1201,
+          "time": "12:45",
+          "action": "Introduced imperial family to Edmund and Margaret, toured agricultural fields, school, residential area. Historical Brackenford area1880ha, extra700ha, projected6365t, last population1330; current figures unreconciled. Margaret and Edmund invite group to Golden Sheaf Tavern lunch; await player."
+        }
+      ],
+      "brackenford_reunion": {
+        "edmund": "Warmly greeted Azra, recalled restoration and invited lunch",
+        "margaret": "Warmly welcomed Azra and imperial family, invited lunch",
+        "thomas": "Still practising swordsmanship per Margaret",
+        "prior_encounter_day": 549
       }
     }
   }
