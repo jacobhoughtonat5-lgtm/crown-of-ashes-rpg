@@ -4,32 +4,32 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1289,
+    "day": 1302,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "21:30",
+    "time": "16:20",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1855530,
-    "date": "Day 1289 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1873940,
+    "date": "Day 1302 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 704,
-  "next_turn": 705,
+  "completed_turn": 712,
+  "next_turn": 713,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 712,
-  "last_verified_github_turn": 704,
+  "next_autosave_turn": 720,
+  "last_verified_github_turn": 712,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Eralith Royal Palace — Royal Dining Room",
-  "current_scene": "Evening with royal family following two days with princesses",
+  "location": "Dravenhold — The Sovereign's Exchange",
+  "current_scene": "Won genetic tablet; Cedric offers to enquire about additional Sovereign Mana Fruit Tree specimens",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
     "territory_km2": 25310,
-    "treasury_gold": 83251440,
+    "treasury_gold": 200735320,
     "national_debt_gold": 0,
     "standing_military": 2450,
     "settlements": null,
@@ -41,9 +41,9 @@
     "political_stability": 99,
     "food_security": 99,
     "international_influence": 42,
-    "committed_gold": 3785000,
-    "uncommitted_gold": 79466440,
-    "day": 1187,
+    "committed_gold": 528000,
+    "uncommitted_gold": 200207320,
+    "day": 1302,
     "debt_gold": 0,
     "military": 2450,
     "monthly_revenue": 52180,
@@ -73,7 +73,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day1178 standing1900 unchanged, capital population15286 previous estimate, capacity16400 last established; authorised new40k capacity not yet habitable. Western Legion 550 accepted, 600 new mounts converted, 24 protected founders separate. Known treasury subtotal113160600 not reconciled full balance, trade last report Day1157. Day1180 royal research purchases 1480000G; known adjusted subtotal111680600, not reconciled treasury. Day1180 additional360000G purchase, combined research purchases1.84m and known adjusted subtotal111320600. Day1180 additional Hunters Association purchases560000G, total research purchases2.4m, known subtotal110760600. Day1187 simulated programme progress and costs85k western/100k residential; scheduled Panacea shipment operating profit15734180G; known adjusted subtotal126309780, not reconciled full balance. No new census.",
+    "report_note": "Day1302 reconstructed working estimate, not audited; tablet purchase deducted; pending military budgets8.2M not approved; population and agriculture last confirmed.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -102,8 +102,8 @@
       "western_development": 100,
       "northern_administrative_preparation": 100,
       "western_legion": 100,
-      "western_royal_military_complex": 70,
-      "grand_residential_district": 21
+      "western_royal_military_complex": 100,
+      "grand_residential_district": 78
     },
     "keep": {
       "exterior": 100,
@@ -3844,6 +3844,54 @@
         "day": 1289,
         "time": "21:30",
         "action": "Spends two days with princesses riding, research discussion, gardens, Silverleaf Lake picnic and capital exploration; mutual friendship and personal trust deepen without player awareness; no romantic commitments."
+      },
+      {
+        "turn": 705,
+        "day": 1289,
+        "time": "21:42",
+        "action": "Requests four extra days and Eltharin lessons/books; royal family agrees."
+      },
+      {
+        "turn": 706,
+        "day": 1293,
+        "time": "20:45",
+        "action": "Four days Eltharin lessons with three princesses; Intermediate overall, 2400 words, Advanced pronunciation, 24h structured 12h immersion; books reserved."
+      },
+      {
+        "turn": 707,
+        "day": 1294,
+        "time": "12:25",
+        "action": "Morning practice 2650 words High Eltharin Apprentice; buys eight books 760G personal; charming Eltharin farewell thanking princesses and comparing beauty to moon and stars; no courtship; departs."
+      },
+      {
+        "turn": 708,
+        "day": 1297,
+        "time": "16:15",
+        "action": "Returns by Windstrider and recounts Eralith visit to council; travel costs pending."
+      },
+      {
+        "turn": 709,
+        "day": 1297,
+        "time": "20:45",
+        "action": "Council reports active2450 training4326 vacancies124 target6900; 76 Spellknight recruits; residential78%, western complex complete; pending budgets8.2M; dinner."
+      },
+      {
+        "turn": 710,
+        "day": 1298,
+        "time": "11:35",
+        "action": "Requests treasury reconciliation; working estimate203935320G, residential commitment528000, pending military8.2M; visits trade district, discovers Sovereign's Exchange auction Day1302."
+      },
+      {
+        "turn": 711,
+        "day": 1302,
+        "time": "10:00",
+        "action": "Practises with Eralith merchants including Saelwen Moonthread and studies three days; Advanced Eltharin, Expert pronunciation, High Intermediate Ancient Apprentice, 4200 words. Attends auction 36 lots."
+      },
+      {
+        "turn": 712,
+        "day": 1302,
+        "time": "16:20",
+        "action": "Only bids on lot34 Primordial Civilisation Genetic Research Tablet, wins3200000G; asks about Sovereign Mana Fruit Tree lot29 sold to another bidder940000G; supplier enquiry offered not authorised."
       }
     ],
     "plantation": {
@@ -13760,11 +13808,11 @@
       }
     },
     "eralith_visit": {
-      "status": "in progress",
+      "status": "completed",
       "arrival_day": 1283,
       "solo": true,
       "mount": "white Windstrider stallion",
-      "mount_location": "royal stables",
+      "mount_location": "Dravenhold royal stables",
       "accommodation": "royal guest suite",
       "royal_family": [
         {
@@ -13920,7 +13968,7 @@
           }
         ]
       },
-      "relationships": "Deepening personal friendship and trust with Aeliriel, Lythienne and Vaelora; warm royal parents; no romantic commitments.",
+      "relationships": "Deep personal affection with all three princesses, close friendship with royal parents; no formal courtship or commitment.",
       "direwolf": {
         "rank": "Upper A",
         "weight_kg": 820,
@@ -13992,7 +14040,133 @@
         },
         "proprietary_disclosure": false
       },
-      "personal_expenses_G": 185
+      "personal_expenses_G": 945,
+      "departure_day": 1294,
+      "return_day": 1297,
+      "personal_net_recorded_G": 4055,
+      "books": [
+        "Foundations of Eltharin",
+        "Eltharin–Common Comprehensive Dictionary",
+        "Principles of Eltharin Grammar",
+        "Everyday Elven Conversations",
+        "High Eltharin and Royal Etiquette",
+        "Introduction to Ancient Eltharin",
+        "Eltharin Arcane and Enchanting Terminology",
+        "Collected Elven Poetry and Literature"
+      ]
+    },
+    "eltharin": {
+      "overall": "Advanced",
+      "conversation": "Advanced",
+      "reading": "Advanced",
+      "writing": "Advanced",
+      "pronunciation": "Expert",
+      "grammar": "Advanced",
+      "arcane": "Advanced",
+      "high": "Intermediate",
+      "ancient": "Apprentice",
+      "vocabulary_estimate": 4200
+    },
+    "day1297": {
+      "military": {
+        "active": 2450,
+        "training": 4326,
+        "vacancies": 124,
+        "target": 6900,
+        "spellknights": 76,
+        "training_by_unit": [
+          20,
+          1750,
+          950,
+          400,
+          260,
+          70,
+          76,
+          200,
+          100,
+          200,
+          300
+        ],
+        "progress_percent": [
+          85,
+          70,
+          73,
+          65,
+          70,
+          53,
+          39,
+          59,
+          62,
+          56,
+          60
+        ],
+        "pending_budget": 8200000
+      },
+      "residential_percent": 78,
+      "western_complex_percent": 100
+    },
+    "day1298": {
+      "treasury_working_estimate": 203935320,
+      "opening": 126309780,
+      "panacea_surpluses": [
+        11639180,
+        15734180,
+        15734180
+      ],
+      "compensation": 35000000,
+      "other_net_adjustment": -482000,
+      "residential_commitment": 528000,
+      "pending_military_budget": 8200000,
+      "audit_complete": false
+    },
+    "day1302": {
+      "auction_house": "The Sovereign's Exchange",
+      "director": "Lord Cedric Ashbourne",
+      "purchase": {
+        "name": "Primordial Civilisation Genetic Research Tablet",
+        "lot": 34,
+        "rank": "Legendary",
+        "dimensions_cm": [
+          64,
+          42,
+          6
+        ],
+        "weight_kg": 28.6,
+        "condition": "intact",
+        "price_G": 3200000,
+        "contents": "partially deciphered seller claims hereditary magic, artificial biological development, genetic stabilisation, mana-producing organs, interspecies compatibility; independent research pending"
+      },
+      "mana_fruit_tree": {
+        "lot": 29,
+        "rank": "S",
+        "sold_to_other": 940000,
+        "height_m": [
+          18,
+          25
+        ],
+        "canopy_m": [
+          12,
+          18
+        ],
+        "lifespan_years": 1500,
+        "maturation_years": [
+          35,
+          50
+        ],
+        "fruit_per_year": [
+          60,
+          120
+        ],
+        "fruit_weight_g": [
+          250,
+          400
+        ],
+        "affinity": "Neutral",
+        "propagation": "seeds and vegetative",
+        "properties": "mana restoration, possible gradual capacity cultivation, circulation and recovery, alchemical ingredient; seller appraisal unverified",
+        "supplier_enquiry_authorised": false
+      },
+      "treasury_working_estimate": 200735320
     }
   }
 }
