@@ -65,5 +65,18 @@
   "location": "blackstone_keep",
   "activity": "Request immediate attention to arrears.",
   "status": "Alive",
-  "physical_condition": "Functional"
+  "physical_condition": "Functional",
+  "hereditary_research": {
+    "voss_warseer_physiology": {
+      "record": "magic/hereditary/voss_warseer_physiology.json",
+      "eligible": true,
+      "implanted": false,
+      "known_to_character": false,
+      "consent_pending": true
+    },
+    "warseer_eyes": {
+      "record": "magic/hereditary/warseer_eyes.json",
+      "implanted": true
+    }
+  }
 }
