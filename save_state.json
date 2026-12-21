@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1312,
+    "day": 1313,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "12:25",
+    "time": "08:35",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1888105,
-    "date": "Day 1312 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1889315,
+    "date": "Day 1313 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 728,
-  "next_turn": 729,
+  "completed_turn": 736,
+  "next_turn": 737,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 736,
-  "last_verified_github_turn": 728,
+  "next_autosave_turn": 744,
+  "last_verified_github_turn": 736,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Varkessian Imperial Palace — Imperial Royal Gardens — Private Dining Pavilion",
-  "current_scene": "Private royal family luncheon, dessert served, Emperor invites afternoon social visit",
+  "location": "Varkessian Imperial Palace — Eastern Royal Guest Suite",
+  "current_scene": "Awake after uninterrupted sleep; private royal breakfast scheduled 09:00",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -3994,6 +3994,54 @@
         "day": 1312,
         "time": "12:25",
         "action": "Says all are his favourite. Empress delighted, Aurelia affectionate, Anastasia hopes sincere, Victoria jokes favourite sparring partner. Emperor invites remainder of afternoon. No courtship or marriage commitment."
+      },
+      {
+        "turn": 729,
+        "day": 1312,
+        "time": "16:35",
+        "action": "Jokes about defending kingdom from inquisitive Empress; spends afternoon with Empress and princesses in gardens and drawing room. Emperor returns to duties. Empress invites dinner."
+      },
+      {
+        "turn": 730,
+        "day": 1312,
+        "time": "19:35",
+        "action": "Accepts dinner, enjoys family company and good meal. Strategic board games with princesses, private dinner at19:00. Emperor asks future children's education."
+      },
+      {
+        "turn": 731,
+        "day": 1312,
+        "time": "19:40",
+        "action": "Prefers mixed personal upbringing and academy education, personally teaches basics and individual interests, training, magic and combat; academy promotes independence and social life."
+      },
+      {
+        "turn": 732,
+        "day": 1312,
+        "time": "19:45",
+        "action": "Spouse qualities: can put up with him, love him, care for family; status irrelevant, character and love matter. Empress openly wishes him as son-in-law, asks whether seriously considered courting daughters."
+      },
+      {
+        "turn": 733,
+        "day": 1312,
+        "time": "19:49",
+        "action": "Casually admits maybe considered courting, compliments princesses' attractiveness and says any man would kill to receive even a kiss, especially from them (figurative). Empress jokes simply ask. No commitment."
+      },
+      {
+        "turn": 734,
+        "day": 1312,
+        "time": "20:50",
+        "action": "Privately whispers to Victoria that she kissed him first; Victoria says she does not regret it. Others did not hear. Finishes dinner and tea; Emperor offers overnight accommodation."
+      },
+      {
+        "turn": 735,
+        "day": 1313,
+        "time": "00:25",
+        "action": "Empress arranges eastern royal guest suite, effectively invites overnight stay. Talks late with Empress and princesses in drawing room, Emperor retires earlier. Empress embraces him goodnight. Complimentary suite, breakfast09:00."
+      },
+      {
+        "turn": 736,
+        "day": 1313,
+        "time": "08:35",
+        "action": "Empress jokes daughters may visit suite during night, Azra chuckles. Sleeps00:35–08:35 uninterrupted, no princess visits. Awakens rested in eastern royal guest suite, breakfast09:00."
       }
     ],
     "plantation": {
@@ -14543,8 +14591,25 @@
         "knowledge": "Eralith visit, princesses' interests, hunt, archery record, Eltharin study; no classified research disclosed",
         "player_preference": "No favourite elven princess; all imperial princesses are favourite",
         "commitments": "None; playful marriage discussion only",
-        "invitation": "Spend remainder of afternoon with imperial family"
+        "invitation": "Spend remainder of afternoon with imperial family",
+        "afternoon": "Garden walk, drawing room conversation, strategic board games, private dinner and late family conversation.",
+        "parenting_philosophy": "Personal upbringing and basics, individual interests, training magic and combat; academy for independence and social life.",
+        "marriage_values": "Love, character, ability to put up with him and care for family; status irrelevant.",
+        "courtship": "Has considered possibility, compliments all three; no formal commitment. Empress wishes him as son-in-law.",
+        "victoria_private_memory": "Azra privately recalled Victoria kissed him first; she said she did not regret it. Other family members did not hear.",
+        "overnight": "Empress arranged complimentary eastern royal guest suite and joked daughters could visit; no visits occurred."
       }
+    },
+    "day1313": {
+      "location": "Eastern Royal Guest Suite, Imperial Palace",
+      "sleep": {
+        "start": "00:35",
+        "end": "08:35",
+        "hours": 8,
+        "uninterrupted": true
+      },
+      "breakfast": "09:00 private imperial family breakfast",
+      "overnight_visitors": 0
     }
   }
 }
