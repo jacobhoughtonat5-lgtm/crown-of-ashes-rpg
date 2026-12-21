@@ -4,32 +4,32 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1302,
+    "day": 1309,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "16:20",
+    "time": "20:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1873940,
-    "date": "Day 1302 (calendar date pending reconciliation)",
+    "elapsed_minutes": 1884240,
+    "date": "Day 1309 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 712,
-  "next_turn": 713,
+  "completed_turn": 715,
+  "next_turn": 716,
   "autosave_interval_turns": 8,
   "next_autosave_turn": 720,
-  "last_verified_github_turn": 712,
+  "last_verified_github_turn": 715,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Dravenhold — The Sovereign's Exchange",
-  "current_scene": "Won genetic tablet; Cedric offers to enquire about additional Sovereign Mana Fruit Tree specimens",
+  "location": "Dravenhold — Royal Research Laboratory",
+  "current_scene": "Royal Mana Fruit Tree prototype developed; original and tablet stored; orchard under construction",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
     "territory_km2": 25310,
-    "treasury_gold": 200735320,
+    "treasury_gold": 215361500,
     "national_debt_gold": 0,
     "standing_military": 2450,
     "settlements": null,
@@ -41,9 +41,9 @@
     "political_stability": 99,
     "food_security": 99,
     "international_influence": 42,
-    "committed_gold": 528000,
-    "uncommitted_gold": 200207320,
-    "day": 1302,
+    "committed_gold": 620400,
+    "uncommitted_gold": 214741100,
+    "day": 1309,
     "debt_gold": 0,
     "military": 2450,
     "monthly_revenue": 52180,
@@ -73,7 +73,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day1302 reconstructed working estimate, not audited; tablet purchase deducted; pending military budgets8.2M not approved; population and agriculture last confirmed.",
+    "report_note": "Working estimate Day1309; orchard remaining92400 plus prior residential528000; pending military8.2M not approved; other ledger reconciliation pending.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -103,7 +103,8 @@
       "northern_administrative_preparation": 100,
       "western_legion": 100,
       "western_royal_military_complex": 100,
-      "grand_residential_district": 78
+      "grand_residential_district": 78,
+      "royal_mana_fruit_tree_orchard": 58
     },
     "keep": {
       "exterior": 100,
@@ -174,7 +175,11 @@
     "warseer_eyes": "magic/hereditary/warseer_eyes.json",
     "house_voss": "dynasties/house_voss.json",
     "garran_voss": "characters/garran_voss.json",
-    "eleanor_ravenshield": "characters/eleanor_ravenshield.json"
+    "eleanor_ravenshield": "characters/eleanor_ravenshield.json",
+    "royal_mana_fruit": "items/royal_mana_fruit.json",
+    "royal_mana_fruit_tree": "assets/royal_mana_fruit_tree.json",
+    "royal_mana_fruit_tree_orchard": "assets/royal_mana_fruit_tree_orchard.json",
+    "royal_mana_fruit_tree_orchard_location": "locations/royal_mana_fruit_tree_orchard.json"
   },
   "pending_turns": [],
   "session_checkpoint": {
@@ -3892,6 +3897,24 @@
         "day": 1302,
         "time": "16:20",
         "action": "Only bids on lot34 Primordial Civilisation Genetic Research Tablet, wins3200000G; asks about Sovereign Mana Fruit Tree lot29 sold to another bidder940000G; supplier enquiry offered not authorised."
+      },
+      {
+        "turn": 713,
+        "day": 1302,
+        "time": "16:45",
+        "action": "Buys second natural Sovereign Mana Fruit Tree sapling from Elaris Dawnroot for950000G; age4 height125cm excellent, neutral, fertility intact, cultivation documentation included."
+      },
+      {
+        "turn": 714,
+        "day": 1302,
+        "time": "20:30",
+        "action": "Stores tablet in secure artefact vault and sapling in controlled botanical research chamber; commissions one-hectare Crown orchard220000G completion Day1323; initial non-destructive study."
+      },
+      {
+        "turn": 715,
+        "day": 1309,
+        "time": "20:00",
+        "action": "Orders Crown Absolute top secret orchard, 12 Royal Guards rotating four on duty; seven days research creates one Royal Mana Fruit Tree prototype, original preserved; orchard58% spent127600 remaining92400; research18400 security12000; Day1307 Panacea surplus15734180; working treasury215361500G."
       }
     ],
     "plantation": {
@@ -14134,7 +14157,8 @@
         "weight_kg": 28.6,
         "condition": "intact",
         "price_G": 3200000,
-        "contents": "partially deciphered seller claims hereditary magic, artificial biological development, genetic stabilisation, mana-producing organs, interspecies compatibility; independent research pending"
+        "contents": "partially deciphered seller claims hereditary magic, artificial biological development, genetic stabilisation, mana-producing organs, interspecies compatibility; independent research pending",
+        "storage": "Secure artefact vault, Royal Research Laboratory"
       },
       "mana_fruit_tree": {
         "lot": 29,
@@ -14166,7 +14190,175 @@
         "properties": "mana restoration, possible gradual capacity cultivation, circulation and recovery, alchemical ingredient; seller appraisal unverified",
         "supplier_enquiry_authorised": false
       },
-      "treasury_working_estimate": 200735320
+      "treasury_working_estimate": 200735320,
+      "natural_sapling": {
+        "price_G": 950000,
+        "supplier": "Elaris Dawnroot",
+        "age_years": 4,
+        "height_cm": 125,
+        "condition": "Excellent",
+        "storage": "Controlled botanical research chamber",
+        "documentation": true
+      }
+    },
+    "day1309": {
+      "royal_mana_fruit": {
+        "id": "royal_mana_fruit",
+        "name": "Royal Mana Fruit",
+        "creator": "King Azra Franks",
+        "rank": "Legendary",
+        "security": "Crown Absolute — Top Secret",
+        "owner": "Crown of Dravenhold",
+        "source": "Royal Mana Fruit Tree",
+        "weight_g": 350,
+        "appearance": "Pearlescent gold",
+        "affinity": "Universal neutral",
+        "properties": {
+          "restoration": "Projected 20% of typical Expert mage maximum mana per fruit",
+          "cultivation": "Potential gradual permanent mana capacity improvement, individual dependent, diminishing returns",
+          "circulation": "Improved circulation, recovery efficiency and tolerance to prolonged magical exertion",
+          "recovery": "Reduced mana exhaustion",
+          "alchemy": "Potential restoration potions, cultivation elixirs, recovery supplements and ingredients; not developed"
+        },
+        "inventory": 0,
+        "distribution_authorised": false,
+        "validation": "Projected properties; no harvested fruit or live consumption tests yet",
+        "created_day": 1309
+      },
+      "royal_mana_fruit_tree": {
+        "id": "royal_mana_fruit_tree",
+        "name": "Royal Mana Fruit Tree",
+        "creator": "King Azra Franks",
+        "rank": "Legendary",
+        "owner": "Crown of Dravenhold",
+        "security": "Crown Absolute — Top Secret",
+        "original_species": "Sovereign Mana Fruit Tree",
+        "height_m": [
+          5,
+          6
+        ],
+        "canopy_m": [
+          3.5,
+          4
+        ],
+        "bark": "Silver-white",
+        "leaves": "Deep emerald with golden veins",
+        "affinity": "Neutral",
+        "projected_lifespan_years": 5000,
+        "projected_maturation_days": 30,
+        "harvest_interval_days": 15,
+        "fruit_per_harvest": 40,
+        "fruit_per_360_day_year": 960,
+        "fruit_item": "items/royal_mana_fruit.json",
+        "enhancements": {
+          "mana_absorption": "Atmospheric and soil absorption, efficient refinement, passive collection, fluctuation resistance, local depletion regulation",
+          "growth": "Accelerated cellular division, compact structure, regeneration, disease parasite and stress resistance",
+          "reservoir": "Crystalline storage in trunk branches roots, refinement and distribution, stable fruit concentration",
+          "production": "Continuous nonseasonal fruiting, consistent size and concentration, reduced expenditure, rapid recovery",
+          "heredity": "Integrated stable inheritance design, fertility, mutation resistance, seed propagation and cloning, no repeated modification"
+        },
+        "prototype_saplings": 1,
+        "original_saplings": 1,
+        "storage": "Royal Research Laboratory controlled botanical chamber",
+        "research_days": [
+          1303,
+          1309
+        ],
+        "research_cost_G": 18400,
+        "validation": "Cellular and circulation tests successful, accelerated growth models validated; actual maturation, harvest, potency, lifespan and multigenerational inheritance unverified"
+      },
+      "royal_mana_fruit_tree_orchard": {
+        "id": "royal_mana_fruit_tree_orchard",
+        "name": "Royal Mana Fruit Tree Orchard",
+        "owner": "Crown of Dravenhold",
+        "security": "Crown Absolute — Top Secret",
+        "location": "Secure royal agricultural estate",
+        "area_ha": 1,
+        "dimensions_m": [
+          100,
+          100
+        ],
+        "commissioned_day": 1302,
+        "expected_completion_day": 1323,
+        "progress_percent": 58,
+        "budget_G": 220000,
+        "spent_G": 127600,
+        "remaining_G": 92400,
+        "security_extra_spent_G": 12000,
+        "trees_planted": 0,
+        "tree_record": "assets/royal_mana_fruit_tree.json",
+        "fruit_record": "items/royal_mana_fruit.json",
+        "nominal_max_trees": 400,
+        "spacing_m": [
+          5,
+          5
+        ],
+        "capacity_note": "Theoretical maximum before service paths and facilities; final capacity pending",
+        "projected_max_monthly_fruit": 32000,
+        "projected_max_annual_fruit": 384000,
+        "projected_max_annual_tonnes": 134.4,
+        "infrastructure": [
+          "Mana-enriched soil",
+          "Enchanted irrigation and nutrient distribution",
+          "Environmental mana collection and distribution",
+          "Temperature and humidity regulation",
+          "Protective perimeter barriers",
+          "Underground mana network",
+          "Propagation facility",
+          "Secure harvest and preservation building"
+        ],
+        "component_progress": {
+          "land": 100,
+          "soil": 100,
+          "irrigation": 65,
+          "mana_network": 40,
+          "environment": 25,
+          "security": 60,
+          "propagation": 30
+        },
+        "security_directive": {
+          "guards": 12,
+          "on_duty": 4,
+          "continuous": true,
+          "active": true,
+          "access": "Azra and explicitly authorised Crown personnel only",
+          "compartmentalised": true,
+          "concealment": true,
+          "intrusion_detection": true,
+          "public_description": "Restricted royal agricultural facility",
+          "prohibited": "Unauthorised propagation, export, distribution, sale or disclosure"
+        },
+        "location_record": "locations/royal_mana_fruit_tree_orchard.json"
+      },
+      "royal_mana_fruit_tree_orchard_location": {
+        "id": "royal_mana_fruit_tree_orchard",
+        "name": "Royal Mana Fruit Tree Orchard",
+        "location": "Secure royal agricultural estate",
+        "area_ha": 1,
+        "dimensions_m": [
+          100,
+          100
+        ],
+        "owner": "Crown of Dravenhold",
+        "security": "Crown Absolute — Top Secret",
+        "access": {
+          "guards": 12,
+          "on_duty": 4,
+          "continuous": true,
+          "active": true,
+          "access": "Azra and explicitly authorised Crown personnel only",
+          "compartmentalised": true,
+          "concealment": true,
+          "intrusion_detection": true,
+          "public_description": "Restricted royal agricultural facility",
+          "prohibited": "Unauthorised propagation, export, distribution, sale or disclosure"
+        },
+        "asset_record": "assets/royal_mana_fruit_tree_orchard.json",
+        "status": "Under construction, 58% Day1309"
+      },
+      "treasury_working_estimate": 215361500,
+      "orchard_commitment": 92400,
+      "panacea_day1307_surplus": 15734180
     }
   }
 }
