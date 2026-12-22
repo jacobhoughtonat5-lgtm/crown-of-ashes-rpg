@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "08:40",
+    "time": "20:25",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2472640,
+    "elapsed_minutes": 2473345,
     "date": "Day 1718 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 848,
-  "next_turn": 849,
+  "completed_turn": 856,
+  "next_turn": 857,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 856,
-  "last_verified_github_turn": 848,
+  "next_autosave_turn": 864,
+  "last_verified_github_turn": 856,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Varkessian Imperial Palace — Private Morning Reception Room",
-  "current_scene": "Imperial family accepts railway demonstration invitation; awaiting Azra to transport them to Grand Central.",
+  "location": "Dawnward Ducal Estate — Private Reception Lounge",
+  "current_scene": "Preliminary international railway discussion concluded; Amelia asks if Azra is staying tonight.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 474842,
@@ -4720,6 +4720,54 @@
         "day": 1718,
         "time": "08:40",
         "action": "Arranges royal railway demonstration for Imperial family, council prepares royal train and discreet security, returns castle dinner sleep. Morning teleports Imperial Palace, warmly greeted by Emperor Empress Aurelia Anastasia Victoria, explains 3200km journey could be reduced to hours, invites all to Southreach. Emperor agrees to clear schedule. No foreign railway built; demonstration domestic capital–Southreach 780km, teleport transfer pending."
+      },
+      {
+        "turn": 849,
+        "day": 1718,
+        "time": "09:25",
+        "action": "Teleports Imperial family to castle, carriage to Grand Central, royal demonstration train seven carriages 179m."
+      },
+      {
+        "turn": 850,
+        "day": 1718,
+        "time": "10:08",
+        "action": "Declines proprietary technology disclosure, tours carriage types, departs10:00 for Southreach, reaches300km/h."
+      },
+      {
+        "turn": 851,
+        "day": 1718,
+        "time": "12:30",
+        "action": "400km/h demonstration10:12–11:12, returns300km/h, arrives Southreach after780km in150min, no incidents."
+      },
+      {
+        "turn": 852,
+        "day": 1718,
+        "time": "12:40",
+        "action": "Greets Dawnward family, carries Amelia, pats Edmund head, introduces Imperial family."
+      },
+      {
+        "turn": 853,
+        "day": 1718,
+        "time": "14:00",
+        "action": "Honorary Uncle Azra title adopted by children, brief garden and sword demonstrations, lunch at estate."
+      },
+      {
+        "turn": 854,
+        "day": 1718,
+        "time": "17:35",
+        "action": "Tours residential commercial port education medical agricultural areas. Regional population58640 urban19940 capacity20000 farmland68400ha settlements32 schools12 medical facilities18 initial22M programme complete."
+      },
+      {
+        "turn": 855,
+        "day": 1718,
+        "time": "20:20",
+        "action": "States equal opportunities throughout kingdom, dinner and family relaxation, Emperor asks requirements for international railway."
+      },
+      {
+        "turn": 856,
+        "day": 1718,
+        "time": "20:25",
+        "action": "Azra requests all ticket and service fee revenue, dedicated track corridor and Imperial capital terminal funded staffed maintained by Dravenhold, written economic proposal in few days after council discussion. Emperor accepts in principle, route land customs jurisdiction security details pending; no binding agreement or spending."
       }
     ],
     "plantation": {
@@ -16543,7 +16591,49 @@
         "domestic_demonstration_km": 780
       },
       "health": 100,
-      "mana": 99.9
+      "mana": 100,
+      "railway_demonstration": {
+        "distance_km": 780,
+        "duration_minutes": 150,
+        "max_speed_kmh": 400,
+        "max_speed_minutes": 60,
+        "incidents": 0,
+        "technology_disclosed": false
+      },
+      "southreach": {
+        "regional_population": 58640,
+        "urban_population": 19940,
+        "urban_capacity": 20000,
+        "cultivated_hectares": 68400,
+        "settlements": 32,
+        "schools": 12,
+        "medical_facilities": 18,
+        "initial_programme_complete": true,
+        "expansion_authorised": false
+      },
+      "international_railway": {
+        "status": "accepted in principle only",
+        "ticket_and_service_revenue": "Dravenhold exclusively",
+        "dedicated_corridor": true,
+        "imperial_capital_terminal": true,
+        "construction_staffing_maintenance_operating_costs": "Dravenhold",
+        "technology": "Crown exclusive",
+        "written_proposal": "pending council discussion, in a few days",
+        "unresolved": [
+          "route",
+          "land terms",
+          "customs",
+          "jurisdiction",
+          "security",
+          "final economics"
+        ],
+        "binding_agreement": false,
+        "new_funding": 0
+      },
+      "npc_memories": {
+        "Dawnward_children": "Both regard Azra as honorary uncle; demonstrated garden and sword progress to Imperial family",
+        "Imperial_family": "Experienced railway and toured Southreach, enjoyed family dinner; respect technology confidentiality; Emperor receptive to connection"
+      }
     }
   }
 }
