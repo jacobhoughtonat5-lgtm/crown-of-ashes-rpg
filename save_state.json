@@ -4,7 +4,7 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1847,
+    "day": 1856,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
@@ -12,19 +12,19 @@
     "season": "Winter",
     "time": "19:30",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2664810,
-    "date": "Day 1847 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2677770,
+    "date": "Day 1856 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1048,
-  "next_turn": 1049,
+  "completed_turn": 1056,
+  "next_turn": 1057,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1056,
-  "last_verified_github_turn": 1048,
+  "next_autosave_turn": 1064,
+  "last_verified_github_turn": 1056,
   "sync_status": "saved",
   "player_id": "azra_franks",
   "location": "Royal Keep — Dravenhold",
-  "current_scene": "Dinner with princesses after seven days assisting Southreach. Await player action.",
+  "current_scene": "Dinner with three imperial princesses, imperial couple arriving tomorrow Day1857.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -5921,6 +5921,54 @@
         "day": 1847,
         "time": "19:30",
         "action": "Tell Marcelle considering one more organ but deferring. Deactivate eye, depart, spend week helping Southreach construction with spatial/gravity magic and arcane analysis while spending time with princesses. Day1847 19:30 Royal Keep, healthy, eye dormant, guests day36. Progress estimates Southreach94%, capital residential33%, noble23%, Westhaven15%. No additional extraordinary funding; routine accounts unverified. Imperial couple visit unscheduled."
+      },
+      {
+        "turn": 1049,
+        "day": 1854,
+        "time": "18:45",
+        "action": "Tell princesses welcome indefinitely with parents' blessing; seven days Southreach construction and time with princesses. Southreach completed and commissioned day1854, capacity100000, budget38M, actual spending unverified. Capital residential42%, noble30%, Westhaven19% estimates. Imperial letter proposes informal visit day1857."
+      },
+      {
+        "turn": 1050,
+        "day": 1854,
+        "time": "18:46",
+        "action": "Approve imperial couple visit day1857; sisters miss parents, tease about mother. Aurelia sends acceptance, household prepares guest suites."
+      },
+      {
+        "turn": 1051,
+        "day": 1855,
+        "time": "08:35",
+        "action": "Mention temporal research lab idea, relax evening with sisters, sleep, visit Brackenford next morning. Reunion Edmund and Margaret Barleywick and Thomas approximately11. No lab research or construction started."
+      },
+      {
+        "turn": 1052,
+        "day": 1855,
+        "time": "12:01",
+        "action": "Morning walk and resident consultation. Brackenford population2846, households724, cultivated2480ha, capacity3100. Children826, working age1708, elderly312. Mills4, warehouses8, schools2, clinic1, taverns4, smithies3, stores9, bakeries5, markets2, wells12, equipment workshops3. Loyalty100 satisfaction96 food100 agriculture97 safety98 education89 healthcare81 housing76. Complaints housing healthcare school farmland railway storage recreation. Proposal3.1M G including1500ha. Golden Sheaf lunch invitation."
+      },
+      {
+        "turn": 1053,
+        "day": 1855,
+        "time": "16:51",
+        "action": "Approve entire proposal and increase farmland grant to5000ha. Revised budget3846667 G, target capacity5000 and farmland7480ha, conventional180 days. Allocations housing850000 medical280000 school180000 farmland1066667 railway950000 warehouses160000 recreation120000 roads240000. 500 homes, four warehouses. Lunch Golden Sheaf with Barleywicks and villagers; three hours age-appropriate sword training Thomas, beginner, fundamentals49 footwork54 defense43 awareness40 discipline84 respect100 loyalty100. Satisfaction99. No actual expenditure verified."
+      },
+      {
+        "turn": 1054,
+        "day": 1855,
+        "time": "16:54",
+        "action": "Encourage Thomas to pursue magic and swordsmanship, merit-based academy access regardless of status, Heavy Spellknight ambition, no guaranteed appointment. Local schools limited practical instruction."
+      },
+      {
+        "turn": 1055,
+        "day": 1856,
+        "time": "17:55",
+        "action": "Promise classes, return next morning with Heavy Spellknight Commander Cedric Ironvale. Full day teaching286 children foundations, affinity, mana circulation/control, safe manifestations and defense. Primary affinities earth68 water54 wind49 fire47 lightning24 light12 nature10 ice8 darkness5 other4 undetermined5;39 multiple. Thomas lightning primary earth secondary, above-average mana, high aptitude, beginner foundations, tiny lightning manifestation. Cedric temporary28-day instruction assignment, no permanent posting. Satisfaction100 loyalty100."
+      },
+      {
+        "turn": 1056,
+        "day": 1856,
+        "time": "19:30",
+        "action": "Tell Cedric rural talent needs opportunity, joke Thomas may replace him someday. Cedric promises instruction, Thomas to attend 08:00 tomorrow. Return Royal Keep dinner with three princesses, discuss Brackenford, imperial arrival tomorrow informal. Eye dormant, guests day45."
       }
     ],
     "plantation": {
@@ -19015,6 +19063,107 @@
       "treasury_reconciliation_pending": true,
       "elixir_subsequent_doses": "Unconfirmed",
       "dragon_heart": "Deferred concept only"
+    },
+    "day1854": {
+      "southreach": "Completed",
+      "capacity": 100000,
+      "project_progress_estimates": {
+        "southreach": 100,
+        "capital_residential_expansion": 42,
+        "noble_district": 30,
+        "westhaven": 19
+      },
+      "imperial_visit_approved": true,
+      "arrival_day": 1857
+    },
+    "day1855": {
+      "brackenford": [
+        {
+          "turn": 1051,
+          "day": 1855,
+          "time": "08:35",
+          "action": "Mention temporal research lab idea, relax evening with sisters, sleep, visit Brackenford next morning. Reunion Edmund and Margaret Barleywick and Thomas approximately11. No lab research or construction started."
+        },
+        {
+          "turn": 1052,
+          "day": 1855,
+          "time": "12:01",
+          "action": "Morning walk and resident consultation. Brackenford population2846, households724, cultivated2480ha, capacity3100. Children826, working age1708, elderly312. Mills4, warehouses8, schools2, clinic1, taverns4, smithies3, stores9, bakeries5, markets2, wells12, equipment workshops3. Loyalty100 satisfaction96 food100 agriculture97 safety98 education89 healthcare81 housing76. Complaints housing healthcare school farmland railway storage recreation. Proposal3.1M G including1500ha. Golden Sheaf lunch invitation."
+        },
+        {
+          "turn": 1053,
+          "day": 1855,
+          "time": "16:51",
+          "action": "Approve entire proposal and increase farmland grant to5000ha. Revised budget3846667 G, target capacity5000 and farmland7480ha, conventional180 days. Allocations housing850000 medical280000 school180000 farmland1066667 railway950000 warehouses160000 recreation120000 roads240000. 500 homes, four warehouses. Lunch Golden Sheaf with Barleywicks and villagers; three hours age-appropriate sword training Thomas, beginner, fundamentals49 footwork54 defense43 awareness40 discipline84 respect100 loyalty100. Satisfaction99. No actual expenditure verified."
+        },
+        {
+          "turn": 1054,
+          "day": 1855,
+          "time": "16:54",
+          "action": "Encourage Thomas to pursue magic and swordsmanship, merit-based academy access regardless of status, Heavy Spellknight ambition, no guaranteed appointment. Local schools limited practical instruction."
+        }
+      ],
+      "expansion": {
+        "budget_gold": 3846667,
+        "land_grant_ha": 5000,
+        "target_farmland_ha": 7480,
+        "target_capacity": 5000,
+        "status": "Authorised",
+        "actual_expenditure": "Unverified"
+      }
+    },
+    "day1856": {
+      "education": {
+        "turn": 1055,
+        "day": 1856,
+        "time": "17:55",
+        "action": "Promise classes, return next morning with Heavy Spellknight Commander Cedric Ironvale. Full day teaching286 children foundations, affinity, mana circulation/control, safe manifestations and defense. Primary affinities earth68 water54 wind49 fire47 lightning24 light12 nature10 ice8 darkness5 other4 undetermined5;39 multiple. Thomas lightning primary earth secondary, above-average mana, high aptitude, beginner foundations, tiny lightning manifestation. Cedric temporary28-day instruction assignment, no permanent posting. Satisfaction100 loyalty100."
+      },
+      "dinner": {
+        "turn": 1056,
+        "day": 1856,
+        "time": "19:30",
+        "action": "Tell Cedric rural talent needs opportunity, joke Thomas may replace him someday. Cedric promises instruction, Thomas to attend 08:00 tomorrow. Return Royal Keep dinner with three princesses, discuss Brackenford, imperial arrival tomorrow informal. Eye dormant, guests day45."
+      },
+      "imperial_arrival_day": 1857,
+      "genesis_eye": "Dormant",
+      "guest_day": 45
+    },
+    "brackenford_latest": {
+      "day": 1856,
+      "population": 2846,
+      "households": 724,
+      "farmland_ha": 2480,
+      "capacity": 3100,
+      "loyalty": 100,
+      "satisfaction": 100,
+      "expansion": {
+        "budget_gold": 3846667,
+        "land_grant_ha": 5000,
+        "target_farmland_ha": 7480,
+        "target_capacity": 5000,
+        "status": "Authorised",
+        "actual_expenditure": "Unverified"
+      },
+      "thomas": {
+        "age_approx": 11,
+        "affinities": [
+          "Lightning",
+          "Earth"
+        ],
+        "swordsmanship": "Beginner",
+        "magic": "Beginner — Foundations",
+        "ambition": "Heavy Spellknight",
+        "respect": 100,
+        "loyalty": 100
+      },
+      "instructor": {
+        "name": "Cedric Ironvale",
+        "rank": "Heavy Spellknight Commander",
+        "duration_days": 28,
+        "start_day": 1856,
+        "temporary": true
+      }
     }
   }
 }
