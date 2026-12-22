@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1791,
+    "day": 1792,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "11:00",
+    "time": "13:35",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2577900,
-    "date": "Day 1791 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2579495,
+    "date": "Day 1792 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 952,
-  "next_turn": 953,
+  "completed_turn": 960,
+  "next_turn": 961,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 960,
-  "last_verified_github_turn": 952,
+  "next_autosave_turn": 968,
+  "last_verified_github_turn": 960,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Blackpine Highlands",
-  "current_scene": "Karthain camp abandoned, beast resting, Rangers observing unharmed; awaiting player action.",
+  "location": "Blackpine Forest",
+  "current_scene": "Composite fictional magic active; Rangers observing; awaiting player action.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 992840,
@@ -5344,6 +5344,54 @@
         "day": 1791,
         "time": "11:00",
         "action": "Continues observation; Karthain withdraws from damaged camp, beast rests and regenerates; Rangers unharmed; Blackthorne unknown."
+      },
+      {
+        "turn": 953,
+        "day": 1791,
+        "time": "14:35",
+        "action": "Regroups200 Rangers, scouts remaining army; estimated11700 combat capable; Garran arrives Southern Front."
+      },
+      {
+        "turn": 954,
+        "day": 1791,
+        "time": "19:05",
+        "action": "Forest engagements,186 prisoners,7 lightly wounded Rangers, zero fatalities."
+      },
+      {
+        "turn": 955,
+        "day": 1792,
+        "time": "06:00",
+        "action": "Teleports Rangers and prisoners to mountain camp, eats and rests overnight."
+      },
+      {
+        "turn": 956,
+        "day": 1792,
+        "time": "08:05",
+        "action": "Heals7 Rangers, teleports all to Ravenscroft, transfers186 prisoners; estimated northern enemy combat capable10600–11500; cumulative Dravenhold injuries healed190."
+      },
+      {
+        "turn": 957,
+        "day": 1792,
+        "time": "10:00",
+        "action": "Returns Blackpine Forest with200 Rangers, discusses fictional magical operations."
+      },
+      {
+        "turn": 958,
+        "day": 1792,
+        "time": "10:30",
+        "action": "Creates Forest of Endless Whispers composite illusion, Ranger exemption, sovereign control, no physical alteration; provisional Grandmaster, initial mana cost6.8%; permanent spell registration pending."
+      },
+      {
+        "turn": 959,
+        "day": 1792,
+        "time": "13:00",
+        "action": "Observes illusion effects, eats lunch, possible Blackthorne mana signature unconfirmed."
+      },
+      {
+        "turn": 960,
+        "day": 1792,
+        "time": "13:35",
+        "action": "Adds fictional earth-softening enchantment and subterranean phantom voices; observes disruption, no direct engagement."
       }
     ],
     "plantation": {
@@ -17560,6 +17608,34 @@
           ]
         }
       }
+    },
+    "day1792": {
+      "health": 100,
+      "mana": 85.8,
+      "location": "Blackpine Forest",
+      "rangers": {
+        "count": 200,
+        "wounded": 0,
+        "fatalities": 0
+      },
+      "prisoners_transferred": 186,
+      "cumulative_dravenhold_injuries_healed": 190,
+      "enemy_strength_estimate": [
+        10600,
+        11500
+      ],
+      "blackthorne_status": "unconfirmed",
+      "illusion": {
+        "name": "Forest of Endless Whispers",
+        "rank_provisional": "Grandmaster",
+        "active": true,
+        "ranger_exemption": true,
+        "permanent_registration_pending": true,
+        "earth_softening_active": true,
+        "subterranean_whispers_active": true
+      },
+      "garran": "Southern Front",
+      "contract_day": 9
     }
   }
 }
