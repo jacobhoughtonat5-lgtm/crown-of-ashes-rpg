@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1795,
+    "day": 1799,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "07:30",
+    "time": "12:45",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2583450,
-    "date": "Day 1795 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2589525,
+    "date": "Day 1799 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 968,
-  "next_turn": 969,
+  "completed_turn": 976,
+  "next_turn": 977,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 976,
-  "last_verified_github_turn": 968,
+  "next_autosave_turn": 984,
+  "last_verified_github_turn": 976,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Southern Army Headquarters",
-  "current_scene": "Southern front liberated; breakfast with Garran and Adrian; Aldric requests return to capital.",
+  "location": "Astorian capital — Grand Royal Square",
+  "current_scene": "Honours awarded; Aldric invites Azra to address assembled soldiers and citizens before banquet.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 992840,
@@ -5440,6 +5440,54 @@
         "day": 1795,
         "time": "07:30",
         "action": "Heals54, fights two days with Garran and Adrian; Redwyne defeated and deceased; southern front liberated;61 further injuries healed;750 Dravenhold survive; Aldric requests return."
+      },
+      {
+        "turn": 969,
+        "day": 1795,
+        "time": "09:25",
+        "action": "Returns with Garran Adrian and750 soldiers; Aldric proposes peace."
+      },
+      {
+        "turn": 970,
+        "day": 1795,
+        "time": "09:45",
+        "action": "Agrees to attend negotiations as contracted commander."
+      },
+      {
+        "turn": 971,
+        "day": 1798,
+        "time": "09:20",
+        "action": "Attends peace conference with King Alaric III, Crown Prince Roland, Duke Sebastian Hawkridge, Lord Marshal Conrad Ironwood and Lady Helena Westmarch."
+      },
+      {
+        "turn": 972,
+        "day": 1798,
+        "time": "09:40",
+        "action": "Threatens hypothetical invasion if negotiations fail; no invasion authorised; Karthain accepts nonfinancial terms and counters35M."
+      },
+      {
+        "turn": 973,
+        "day": 1798,
+        "time": "10:45",
+        "action": "Treaty of Astorian Restoration signed;45M reparations to Astoria,20M immediate15M six months10M twelve months; withdrawal14 days, prisoner exchange30 days, nonaggression10 years."
+      },
+      {
+        "turn": 974,
+        "day": 1798,
+        "time": "11:30",
+        "action": "Contract settled by mutual agreement:3.75M prior plus1.25M final received,5M total,6.25M waived for Astorian reconstruction, outstanding0."
+      },
+      {
+        "turn": 975,
+        "day": 1798,
+        "time": "11:45",
+        "action": "Accepts Grand Cross of Astorian Liberation, highest Astorian military decoration, established287 years ago, four prior recipients; ceremony tomorrow."
+      },
+      {
+        "turn": 976,
+        "day": 1799,
+        "time": "12:45",
+        "action": "Wears Obsidian Sovereign formalwear and styles white hair; public honours ceremony; Azra receives Grand Cross and veteran certificate, Garran Order of Golden Lion,750 soldiers Distinguished Military Service medals; Aldric invites speech."
       }
     ],
     "plantation": {
@@ -17722,6 +17770,68 @@
       "strategic_reserves_unresolved": true,
       "return_requested": true,
       "return_completed": false
+    },
+    "day1799": {
+      "health": 100,
+      "mana": 100,
+      "war": {
+        "status": "peace treaty signed",
+        "treaty": "Treaty of Astorian Restoration",
+        "signed_day": 1798,
+        "reparations_to_astoria": 45000000,
+        "installments": [
+          20000000,
+          15000000,
+          10000000
+        ],
+        "withdrawal_days": 14,
+        "prisoner_exchange_days": 30,
+        "nonaggression_years": 10,
+        "implementation_pending": true
+      },
+      "contract": {
+        "status": "concluded",
+        "original_value": 11250000,
+        "prior_received": 3750000,
+        "final_received": 1250000,
+        "total_received": 5000000,
+        "waived": 6250000,
+        "outstanding": 0,
+        "treasury_reconciliation_pending": true
+      },
+      "expedition": {
+        "royal_rangers": 200,
+        "northern_vanguard": 450,
+        "heavy_spellknights": 100,
+        "fatalities": 0
+      },
+      "honours": {
+        "azra": {
+          "name": "Grand Cross of Astorian Liberation",
+          "awarded": true,
+          "day": 1799,
+          "rank": "Supreme Royal Military Decoration",
+          "established_years_ago": 287,
+          "recipient_number": 5,
+          "first_foreign_sovereign": true,
+          "veteran_certificate": true,
+          "privileges": [
+            "Royal Hall of Heroes recognition",
+            "Lifetime honorary citizenship",
+            "Permanent royal ceremony invitation",
+            "Formal wear entitlement",
+            "Liberator of Astoria recognition",
+            "Royal Archives service record"
+          ],
+          "allegiance_obligation": false
+        },
+        "garran": "Order of the Golden Lion",
+        "soldiers": {
+          "name": "Medal of Distinguished Military Service",
+          "awarded": 750
+        }
+      },
+      "attire": "Obsidian Sovereign"
     }
   }
 }
