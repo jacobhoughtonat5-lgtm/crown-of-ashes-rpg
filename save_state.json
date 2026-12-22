@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "07:30",
+    "time": "16:30",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2283810,
+    "elapsed_minutes": 2284350,
     "date": "Day 1587 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 824,
-  "next_turn": 825,
+  "completed_turn": 827,
+  "next_turn": 828,
   "autosave_interval_turns": 8,
   "next_autosave_turn": 832,
-  "last_verified_github_turn": 824,
+  "last_verified_github_turn": 827,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Royal Castle — Private Royal Chambers",
-  "current_scene": "Awake after week in Eralith, morning schedule unrestricted.",
+  "location": "House Frostward Estate — Grand Reception Hall",
+  "current_scene": "Hereditary blessing completed; Magnus expresses gratitude.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 474842,
@@ -4576,6 +4576,24 @@
         "day": 1587,
         "time": "07:30",
         "action": "Azra invites Eralith royal family to visit whenever ready with advance letter, promises clear schedule. Family accepts in principle no date. Farewell Day1586 21:15, teleport castle21:20 sleep wake Day1587 07:30 health/mana100."
+      },
+      {
+        "turn": 825,
+        "day": 1587,
+        "time": "08:45",
+        "action": "Visits House Frostward, offers hereditary physiology; Magnus consents."
+      },
+      {
+        "turn": 826,
+        "day": 1587,
+        "time": "08:55",
+        "action": "Offers entire family blessing subject to descendants retaining Frostward identity, spouses marrying in, allegiance Dravenhold; Magnus accepts and assembles family."
+      },
+      {
+        "turn": 827,
+        "day": 1587,
+        "time": "16:30",
+        "action": "Family accepts; Azra researches, stabilises and implements Frostward Primordial Physiology in all existing consenting members; frost affinity permanent, hereditary adult heights male200–220 female185–205, no Glacial Dominion, existing traits preserved. GitHub records registered; material quantities pending."
       }
     ],
     "plantation": {
@@ -5259,6 +5277,9 @@
         "garran": "Continued Western Legion mounted training during king's private research week; no knowledge of physiology or consent assumed. Later Azra privately teased him about Eleanor and future bloodline work. Garran knows only Azra may have another enhancement idea, laughed at the joke, reported no known pregnancy, and asked what it is. No consent or detailed disclosure. Azra explained completed Voss Warseer Physiology privately, source Sovereign Thunder Dragon Neural Tissue and Blood, neural/blood/physical improvements, lightning affinity, Warseer synchronisation, hereditary human architecture, and laboratory validation. Garran impressed, grateful for family's future, asks safety and procedure questions; no implantation and final consent pending. Azra reassured him of safety and offered timing choice. Garran wants treatment today but will speak to Eleanor first out of respect for their shared future; thanked Azra for offering choice. No consultation yet. Azra offered Eleanor the physiology and optional modest rejuvenation as his wife; Garran appreciates gesture, wants Eleanor to decide freely and notes her independent house. Eleanor has not yet been informed. Accompanied Azra to Eleanor; jointly discussed offer, Garran confirmed willing to proceed after consultation, joked about powerful children. Accompanied Eleanor to lab, witnessed her voluntary successful age regression to25 and stable condition; delighted, thanked Azra. Both await physiology. Voluntarily received Voss Warseer Physiology from17:40–19:10, passed living compatibility tests; eyes now synchronised with body, natural lightning affinity confirmed. Grateful and excited to learn lightning magic and train; no mastered spells assumed.",
         "magnus": "Continues northern administrative consultations; no new message concerning promised enhancement.",
         "eleanor": "Azra and Garran privately explained Voss Warseer Physiology including source, enhancement, permanent innate lightning, hereditary implications and complementary Warseer Eyes, model validation and optional rejuvenation. Eleanor appreciates inclusion, willing in principle to receive both after compatibility check; asks about age26–27, preserved fertility and natural appearance. Independent House Ravenshield status unchanged; no implantation or rejuvenation yet. Azra said he mastered lightning magic early and their future children are in good hands. Followed both to private laboratory, agreed to target age25 after clarification; successful rejuvenation, feels refreshed and grateful. No Warseer Physiology received yet. Voluntarily received Voss Warseer Physiology from19:10–20:40 after rejuvenation; tests passed, human appearance and existing skills/affinities preserved, innate lightning affinity confirmed. Delighted at improvements and eager to learn; no Warseer Eyes or new spell mastery granted."
+      },
+      "day1587_updates": {
+        "magnus": "Azra fulfilled promise to entire family; accepted permanent covenant, grateful, frost affinity demonstrated."
       }
     },
     "brackenford": {
@@ -12638,8 +12659,25 @@
       "heraldry": null,
       "estate": null,
       "motto": null,
-      "hereditary_magical_bloodline": null,
-      "automatic_hereditary_office_succession": null,
+      "hereditary_magical_bloodline": {
+        "name": "Frostward Primordial Physiology",
+        "record": "magic/hereditary/frostward_primordial_physiology.json",
+        "day": 1587,
+        "status": "implemented",
+        "frost_affinity": true,
+        "adult_height_cm": {
+          "male": [
+            200,
+            220
+          ],
+          "female": [
+            185,
+            205
+          ]
+        },
+        "inheritance": "All inheritors remain Frostward; spouses marry in; no external distribution; allegiance Dravenhold and House Franks"
+      },
+      "automatic_hereditary_office_succession": false,
       "capital": null,
       "witnesses": [
         "Magnus Frostward",
@@ -12658,36 +12696,61 @@
           "age": 65,
           "age_confirmed_day": 1180,
           "physical": "Broad sturdy, good general health for age, age-related muscular decline and joint stiffness, sharp alert mental faculties",
-          "engineered_enhancements": [],
+          "engineered_enhancements": [
+            "magic/hereditary/frostward_primordial_physiology.json"
+          ],
           "known_hereditary_magic": null,
-          "latent_genetic_assessment": "Not tested"
+          "latent_genetic_assessment": "Not tested",
+          "frost_affinity": true,
+          "implementation_day": 1587
         },
         "spouse": {
           "name": "Sigrun Frostward",
-          "age": 63
+          "age": 63,
+          "engineered_enhancements": [
+            "magic/hereditary/frostward_primordial_physiology.json"
+          ],
+          "frost_affinity": true,
+          "implementation_day": 1587
         },
         "children": [
           {
             "name": "Alaric Frostward",
             "age": 39,
-            "occupation": "Assists settlement administration"
+            "occupation": "Assists settlement administration",
+            "engineered_enhancements": [
+              "magic/hereditary/frostward_primordial_physiology.json"
+            ],
+            "frost_affinity": true,
+            "implementation_day": 1587
           },
           {
             "name": "Freydis Frostward",
             "age": 36,
-            "interests": "Healing and family welfare"
+            "interests": "Healing and family welfare",
+            "engineered_enhancements": [
+              "magic/hereditary/frostward_primordial_physiology.json"
+            ],
+            "frost_affinity": true,
+            "implementation_day": 1587
           }
         ],
         "grandchildren": {
           "count": 5,
-          "individual_details_pending": true
+          "individual_details_pending": true,
+          "engineered_enhancements": [
+            "magic/hereditary/frostward_primordial_physiology.json"
+          ],
+          "frost_affinity": true,
+          "implementation_day": 1587
         },
-        "source": "Magnus personal account Day1180; new family details established in play"
+        "source": "Magnus personal account Day1180; new family details established in play",
+        "recipient_scope": "All existing consenting members; nine previously recorded members, current roster not independently enumerated"
       },
       "promised_bloodline": {
         "day": 1180,
         "creator": "Azra Franks",
-        "status": "Promised, undesigned; no procedures or consent to genetic intervention",
+        "status": "fulfilled Day1587",
         "intention": "Strengthen family, hope future grandchildren may earn Guardian office",
         "magnus_supportive": true,
         "individual_consent_required": true
@@ -15976,6 +16039,17 @@
           "advance_letter_required": true,
           "date": null
         }
+      },
+      "frostward_blessing": {
+        "record": "magic/hereditary/frostward_primordial_physiology.json",
+        "status": "implemented",
+        "materials_used": [
+          "Primordial Frost Giant Blood",
+          "Primordial Frost Giant Reproductive Cell Sample"
+        ],
+        "quantity_reconciliation_pending": true,
+        "consent": "family accepted",
+        "hereditary_validation": "modelled; future births unobserved"
       }
     }
   }
