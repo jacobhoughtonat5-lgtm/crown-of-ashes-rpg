@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1858,
+    "day": 1859,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "11:10",
+    "time": "12:05",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2680150,
-    "date": "Day 1858 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2681645,
+    "date": "Day 1859 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1064,
-  "next_turn": 1065,
+  "completed_turn": 1072,
+  "next_turn": 1073,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1072,
-  "last_verified_github_turn": 1064,
+  "next_autosave_turn": 1080,
+  "last_verified_github_turn": 1072,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Westhaven — Commercial Harbour construction site",
-  "current_scene": "Imperial family touring Westhaven, Emperor offers maritime archive access, awaiting Azra response.",
+  "location": "Royal Keep — Private Training Grounds",
+  "current_scene": "Victoria recovering after first morning of swordsmanship instruction; Anastasia requests Gravity Magic instruction this afternoon.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -6017,6 +6017,54 @@
         "day": 1858,
         "time": "11:10",
         "action": "Confirm intention to establish merchant fleet and navy, explore world, intercontinental trade and untouched lands. Emperor offers access to imperial maritime archives, historical charts/journals/foreign ports/unexplored regions; not yet accepted. Princesses express interest in accompanying expeditions. Fleet concepts merchant/exploration/navy/research/expeditionary only, no authorisation or expenditure."
+      },
+      {
+        "turn": 1065,
+        "day": 1858,
+        "time": "12:41",
+        "action": "Teleport imperial family to Southreach, tour completed city. Simulated estimates city population46820 regional101460 capacity100000 farmland139680ha settlements48 schools31 medical30; infrastructure98 satisfaction97 food100 safety98 healthcare95 education96 commerce86 industry83. Final expenditure unreconciled."
+      },
+      {
+        "turn": 1066,
+        "day": 1858,
+        "time": "14:26",
+        "action": "Lunch Southreach with imperial family, teleport all to Royal Keep14:05, return alone to Dawnward estate14:15. Reunion Alexander Catherine Edmund Amelia, last recorded visit1719. All healthy, Dawnward Physiology stable."
+      },
+      {
+        "turn": 1067,
+        "day": 1858,
+        "time": "19:45",
+        "action": "Promise next week visit with princesses. Three hours 14:30–17:30 play and train children: Edmund sword/elemental combat, Amelia agriculture/mana/convergence, final hour recreation. Incremental improvements no rank promotion. Farewell17:35, teleport keep, dinner imperial family trade district18:30. Imperial couple request 2–3 more days."
+      },
+      {
+        "turn": 1068,
+        "day": 1859,
+        "time": "07:16",
+        "action": "Grant imperial family open-ended hospitality and visits without prior request, Emperor reciprocates. Sleep22:15, wake day1859 05:00, shirtless heavy self-contained gravity run05:10–07:10, mild sweat, no injury, incremental conditioning, no multiplier specified. Return07:15 imperial family sees him."
+      },
+      {
+        "turn": 1069,
+        "day": 1859,
+        "time": "08:05",
+        "action": "Explain two-hour gravity run and Astorian war conditioning lesson, wash/change, breakfast07:40. Victoria requests spar, Emperor wants to watch."
+      },
+      {
+        "turn": 1070,
+        "day": 1859,
+        "time": "08:36",
+        "action": "Offer Victoria seven days training toward Master swordsmanship, she accepts; Anastasia asks gravity instruction, not yet accepted. Private training grounds08:35, spectators Emperor Lysandra Aurelia Anastasia."
+      },
+      {
+        "turn": 1071,
+        "day": 1859,
+        "time": "11:56",
+        "action": "Spar and coach Victoria 08:40–11:50, 170min active,20min breaks. Correct stance/footwork/defense then hints and independent adaptation. Expert retained, fatigue high no injury. Genesis Eye dormant. Scores precision86 footwork85 defense86 awareness87 adaptation83 efficiency84 creativity86."
+      },
+      {
+        "turn": 1072,
+        "day": 1859,
+        "time": "12:05",
+        "action": "Final controlled exchange, nearly allow Victoria counter then redirect and poke forehead, praise progress toward Master. Victoria pleased, legs briefly buckle then steadies on post. No injury, very high fatigue, High Expert retained. Scores precision87 footwork87 defense88 awareness88 adaptation86 efficiency85 creativity87; illustrative progression88%. Anastasia requests gravity instruction this afternoon, awaiting response."
       }
     ],
     "plantation": {
@@ -19252,6 +19300,59 @@
       "target_day": 2114,
       "maritime_archives": "Offered, not accepted",
       "fleet_authorisation": false,
+      "genesis_eye": "Dormant",
+      "southreach": {
+        "city_population_estimate": 46820,
+        "regional_population_estimate": 101460,
+        "capacity": 100000,
+        "farmland_hectares_estimate": 139680,
+        "settlements": 48,
+        "schools": 31,
+        "medical_facilities": 30,
+        "performance": {
+          "infrastructure": 98,
+          "satisfaction": 97,
+          "food": 100,
+          "safety": 98,
+          "healthcare": 95,
+          "education": 96,
+          "commerce": 86,
+          "industry": 83
+        }
+      },
+      "family_visit": [
+        "Lunch Southreach with imperial family, teleport all to Royal Keep14:05, return alone to Dawnward estate14:15. Reunion Alexander Catherine Edmund Amelia, last recorded visit1719. All healthy, Dawnward Physiology stable.",
+        "Promise next week visit with princesses. Three hours 14:30–17:30 play and train children: Edmund sword/elemental combat, Amelia agriculture/mana/convergence, final hour recreation. Incremental improvements no rank promotion. Farewell17:35, teleport keep, dinner imperial family trade district18:30. Imperial couple request 2–3 more days."
+      ],
+      "hospitality": "Grant imperial family open-ended hospitality and visits without prior request, Emperor reciprocates. Sleep22:15, wake day1859 05:00, shirtless heavy self-contained gravity run05:10–07:10, mild sweat, no injury, incremental conditioning, no multiplier specified. Return07:15 imperial family sees him."
+    },
+    "day1859": {
+      "events": [
+        "Grant imperial family open-ended hospitality and visits without prior request, Emperor reciprocates. Sleep22:15, wake day1859 05:00, shirtless heavy self-contained gravity run05:10–07:10, mild sweat, no injury, incremental conditioning, no multiplier specified. Return07:15 imperial family sees him.",
+        "Explain two-hour gravity run and Astorian war conditioning lesson, wash/change, breakfast07:40. Victoria requests spar, Emperor wants to watch.",
+        "Offer Victoria seven days training toward Master swordsmanship, she accepts; Anastasia asks gravity instruction, not yet accepted. Private training grounds08:35, spectators Emperor Lysandra Aurelia Anastasia.",
+        "Spar and coach Victoria 08:40–11:50, 170min active,20min breaks. Correct stance/footwork/defense then hints and independent adaptation. Expert retained, fatigue high no injury. Genesis Eye dormant. Scores precision86 footwork85 defense86 awareness87 adaptation83 efficiency84 creativity86.",
+        "Final controlled exchange, nearly allow Victoria counter then redirect and poke forehead, praise progress toward Master. Victoria pleased, legs briefly buckle then steadies on post. No injury, very high fatigue, High Expert retained. Scores precision87 footwork87 defense88 awareness88 adaptation86 efficiency85 creativity87; illustrative progression88%. Anastasia requests gravity instruction this afternoon, awaiting response."
+      ],
+      "victoria_training": {
+        "day": 1,
+        "duration_days": 7,
+        "rank": "Expert (high)",
+        "target": "Master",
+        "scores": {
+          "precision": 87,
+          "footwork": 87,
+          "defense": 88,
+          "awareness": 88,
+          "adaptation": 86,
+          "efficiency": 85,
+          "creativity": 87
+        },
+        "fatigue": "Very high",
+        "injuries": "None",
+        "master_promotion": false
+      },
+      "anastasia_gravity_instruction": "Requested, awaiting acceptance",
       "genesis_eye": "Dormant"
     }
   }
