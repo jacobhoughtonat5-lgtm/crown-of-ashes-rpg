@@ -1,0 +1,151 @@
+{
+  "id": "dawnward_physiology",
+  "name": "Dawnward Physiology",
+  "creator": "King Azra Franks",
+  "bloodline": "House Dawnward",
+  "classification": "Legendary Hereditary Biological Enhancement",
+  "type": "Permanent Engineered Human Physiology",
+  "research_days": 5,
+  "completed_day": 1653,
+  "status": "completed and stabilised; recipient implementation pending individual consent",
+  "materials": [
+    {
+      "name": "Sovereign Tidal Dragon Blood",
+      "consumed_ml": 50
+    },
+    {
+      "name": "Ancient Highland Behemoth Blood",
+      "consumed_ml": 100
+    },
+    {
+      "name": "Ancient Highland Behemoth Reproductive Cell Sample",
+      "consumed_samples": 1
+    },
+    {
+      "name": "Greater Mountain Wyvern Blood",
+      "consumed_ml": 100
+    },
+    {
+      "name": "Greater Mountain Wyvern Reproductive Cell Sample",
+      "consumed_samples": 1
+    }
+  ],
+  "architecture": {
+    "physical": [
+      "strength explosive power",
+      "muscle density contraction efficiency",
+      "reinforced skeleton connective tissues",
+      "impact absorption load distribution",
+      "durability injury resistance",
+      "agility acceleration flexibility",
+      "balance coordination",
+      "endurance stamina",
+      "muscular skeletal recovery"
+    ],
+    "blood": [
+      "cellular vitality regeneration wound healing",
+      "oxygen nutrient transport cardiovascular performance",
+      "disease toxin infection resistance",
+      "metabolic efficiency",
+      "physical magical exhaustion recovery",
+      "extended lifespan prolonged prime reduced ageing"
+    ],
+    "cardiopulmonary": [
+      "cardiovascular respiratory efficiency",
+      "oxygen absorption utilisation",
+      "sustained endurance fatigue resistance",
+      "respiratory capacity circulation during exertion",
+      "recovery temperature regulation"
+    ],
+    "neural": [
+      "accelerated processing reflexes reaction speed",
+      "hand-eye coordination spatial awareness proprioception",
+      "concentration mental endurance",
+      "parallel magical sensory processing",
+      "movement spellcasting coordination",
+      "complex multi-element spell management"
+    ],
+    "mana": [
+      "capacity regeneration circulation distribution control",
+      "high-output tolerance reduced expenditure precision efficiency",
+      "exhaustion backlash resistance",
+      "physical reinforcement compatibility sustained simultaneous casting"
+    ],
+    "affinities": {
+      "Earth": {
+        "source": "Ancient Highland Behemoth",
+        "benefits": "earth and mineral manipulation, potency efficiency, reinforcement defence, damage resistance"
+      },
+      "Wind": {
+        "source": "Greater Mountain Wyvern",
+        "benefits": "wind atmospheric manipulation, potency efficiency, movement magic, damage resistance"
+      },
+      "Water": {
+        "source": "Sovereign Tidal Dragon",
+        "benefits": "water fluid manipulation, potency efficiency, offensive defensive magic, damage resistance"
+      }
+    },
+    "convergence": [
+      "seamless transitions simultaneous manipulation",
+      "reduced interference and expenditure",
+      "compound magic precision stability",
+      "multiple sustained spells",
+      "accelerated combined magic learning",
+      "backlash resistance"
+    ],
+    "combinations": {
+      "Earth+Water": [
+        "mud clay",
+        "soil sediment",
+        "agriculture irrigation",
+        "fluid terrain"
+      ],
+      "Earth+Wind": [
+        "sand dust",
+        "erosion",
+        "airborne minerals",
+        "sandstorms"
+      ],
+      "Wind+Water": [
+        "mist fog",
+        "pressurised water",
+        "storms atmospheric moisture",
+        "fluid atmospheric magic"
+      ],
+      "Earth+Wind+Water": [
+        "environmental manipulation",
+        "complex constructs",
+        "large-scale terrain",
+        "integrated offence defence"
+      ]
+    },
+    "environment": [
+      "temperature fluctuation resistance regulation",
+      "atmospheric underwater pressure tolerance",
+      "high altitude respiration",
+      "prolonged underwater breath retention",
+      "dehydration resistance",
+      "varied terrain performance",
+      "metabolic efficiency",
+      "earth wind water magical interference resistance"
+    ],
+    "heredity": [
+      "all enhancements and triple affinities and convergence inherited",
+      "stable successive transmission",
+      "existing characteristics preserved",
+      "natural development",
+      "human fertility compatibility",
+      "prevention of degradation harmful mutations",
+      "no further source materials or upkeep"
+    ]
+  },
+  "appearance": "Natural human anatomy, athletic proportional physique, defined musculature without bulk, balanced skeleton, natural face skin hair eyes preserved; no scales horns wings tails mineral growths mutations or elemental emissions.",
+  "permanent": true,
+  "activation_required": false,
+  "upkeep_mana": 0,
+  "wyvern_lightning_excluded": true,
+  "existing_affinities_preserved": true,
+  "automatic_spell_mastery": false,
+  "validation": "All specified functional assessments passed in arcane research models; recipient and multigenerational outcomes pending.",
+  "recipient_records_pending": true
+}
