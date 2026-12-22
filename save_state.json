@@ -4,7 +4,7 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1648,
+    "day": 1653,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
@@ -12,19 +12,19 @@
     "season": "Winter",
     "time": "19:05",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2372345,
-    "date": "Day 1648 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2379545,
+    "date": "Day 1653 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 832,
-  "next_turn": 833,
+  "completed_turn": 833,
+  "next_turn": 834,
   "autosave_interval_turns": 8,
   "next_autosave_turn": 840,
-  "last_verified_github_turn": 832,
+  "last_verified_github_turn": 833,
   "sync_status": "saved",
   "player_id": "azra_franks",
   "location": "Royal Castle — Private Biological Research Laboratory",
-  "current_scene": "Sovereign Tidal Dragon Blood purchased and stored, awaiting research instructions.",
+  "current_scene": "Dawnward Physiology research complete, awaiting decision on bestowal.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 474842,
@@ -4624,6 +4624,12 @@
         "day": 1648,
         "time": "19:05",
         "action": "Buys entire 500ml Sovereign Tidal Dragon Blood S+ for240000G, pristine enchanted crystalline container, teleports private royal biological research lab, stores in secure specimen storage (not spatial treasury). No research consumption."
+      },
+      {
+        "turn": 833,
+        "day": 1653,
+        "time": "19:05",
+        "action": "Five days research Dawnward Physiology complete, all modelled tests passed, triple Earth Wind Water affinities and convergence, lightning excluded, natural human appearance, no automatic spell mastery. Selective harvest blood100ml and reproductive sample1 each Behemoth and Wyvern, other parts preserved; Tidal blood50ml consumed450ml remains. No recipient implementation yet."
       }
     ],
     "plantation": {
@@ -15926,19 +15932,31 @@
             "name": "Alexander Dawnward",
             "former_name": "Alexander Stoneward",
             "age": 36,
-            "title": "Duke and Southern Guardian"
+            "title": "Duke and Southern Guardian",
+            "proposed_hereditary_enhancement": {
+              "record": "magic/hereditary/dawnward_physiology.json",
+              "status": "pending consent and implementation"
+            }
           },
           {
             "name": "Catherine Dawnward",
             "age": 34,
             "title": "Duchess",
-            "occupation": "physician and community administrator"
+            "occupation": "physician and community administrator",
+            "proposed_hereditary_enhancement": {
+              "record": "magic/hereditary/dawnward_physiology.json",
+              "status": "pending consent and implementation"
+            }
           },
           {
             "name": "Edmund Dawnward",
             "age": 12,
             "title": "Lord",
-            "succession": "presumptive heir subject to Crown confirmation"
+            "succession": "presumptive heir subject to Crown confirmation",
+            "proposed_hereditary_enhancement": {
+              "record": "magic/hereditary/dawnward_physiology.json",
+              "status": "pending consent and implementation"
+            }
           },
           {
             "name": "Amelia Dawnward",
@@ -15946,11 +15964,25 @@
             "title": "Lady",
             "mana_perception": "Novice",
             "mana_control": "Beginner",
-            "agricultural_magic": "introductory instruction"
+            "agricultural_magic": "introductory instruction",
+            "proposed_hereditary_enhancement": {
+              "record": "magic/hereditary/dawnward_physiology.json",
+              "status": "pending consent and implementation"
+            }
           }
         ],
         "charter": "ratified",
-        "sovereignty": "Crown retained"
+        "sovereignty": "Crown retained",
+        "hereditary_physiology": {
+          "record": "magic/hereditary/dawnward_physiology.json",
+          "status": "research complete; not yet bestowed",
+          "affinities": [
+            "Earth",
+            "Wind",
+            "Water"
+          ],
+          "elemental_convergence": true
+        }
       },
       "southreach": {
         "name": "Southreach",
@@ -16137,7 +16169,7 @@
         "name": "Sovereign Tidal Dragon Blood",
         "rank": "S+",
         "quantity_ml": 500,
-        "remaining_ml": 500,
+        "remaining_ml": 450,
         "affinity": "Water",
         "price_gold": 240000,
         "owner": "Azra Franks",
@@ -16174,6 +16206,23 @@
           "botany": "Advanced"
         }
       }
+    },
+    "day1653": {
+      "research": {
+        "record": "magic/hereditary/dawnward_physiology.json",
+        "status": "completed",
+        "recipient_implementation": false,
+        "consumed": {
+          "tidal_dragon_blood_ml": 50,
+          "behemoth_blood_ml": 100,
+          "behemoth_reproductive_samples": 1,
+          "wyvern_blood_ml": 100,
+          "wyvern_reproductive_samples": 1
+        },
+        "tidal_dragon_blood_remaining_ml": 450
+      },
+      "health": 100,
+      "mana": 96.8
     }
   }
 }
