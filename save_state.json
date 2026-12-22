@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1362,
+    "day": 1399,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "17:35",
+    "time": "21:35",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 1960415,
-    "date": "Day 1362 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2013935,
+    "date": "Day 1399 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 744,
-  "next_turn": 745,
+  "completed_turn": 752,
+  "next_turn": 753,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 752,
-  "last_verified_github_turn": 744,
+  "next_autosave_turn": 760,
+  "last_verified_github_turn": 752,
   "sync_status": "synced",
   "player_id": "azra_franks",
   "location": "Dravenhold — Royal Research Laboratory",
-  "current_scene": "Second elixir dose results completed; all three subjects stable",
+  "current_scene": "Moonveil plantation priority modernisation authorised; awaiting player action",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -4090,6 +4090,54 @@
         "day": 1362,
         "time": "17:35",
         "action": "Manufactures sixth elixir using5 fruit,5g Moonveil extract,25ml water,10ml essence. Azra second dose1360 16:45, Garran/Eleanor1361 17:30. Second dose capacity/regen/circulation Azra2.2/0.7/0.8%, Garran2.6/0.8/0.9%, Eleanor2.7/0.9/0.8%. Cumulative compound percentages Azra4.6528/1.5056/1.7072, Garran5.4728/1.7072/1.909, Eleanor5.6783/1.909/1.7072. No observed adverse effects. Fruit15970 elixirs0, next doses1367/1368/1368. Maximum threshold unknown."
+      },
+      {
+        "turn": 745,
+        "day": 1362,
+        "time": "17:45",
+        "action": "Cultivation elixir exclusive sovereign distribution, House Voss and Frostward authorised, exceptional military gifts proposed, no commercial sales."
+      },
+      {
+        "turn": 746,
+        "day": 1362,
+        "time": "17:50",
+        "action": "Military honour maximum two elixirs per recipient per year, exceptional distinction only, personal approval, no quota. Proposed name Royal Sovereign Distinction."
+      },
+      {
+        "turn": 747,
+        "day": 1392,
+        "time": "18:00",
+        "action": "30 days military instruction and Eltharin study 180h each. Vocabulary19650 overall Master, conversation pronunciation writing grammar High Ancient Master, reading arcane Grandmaster. Military6900 recruited,2470 active4430 training,100 Royal Guards graduated, Heavy Spellknights none. Progress Royal Guard100 infantry94 archers96 scouts89 heavy cavalry94 engineers76 spellknights67 northern vanguard84 frostwood87 western heavy82 horse archers86. Harvests1368 and1383 each16000 fruit; inventory47970. No doses."
+      },
+      {
+        "turn": 748,
+        "day": 1399,
+        "time": "18:00",
+        "action": "Seven-day commercial restoration potion research, original formula3 fruit3g Moonveil25ml water5ml neutral essence, 50ml sapphire blue golden particles, target typical Expert full capacity fixed mana amount,60s absorption, no permanent enhancement. 50 prototypes10 used40 stored. Manufactures1000 cultivation elixirs estimated65000 G. Harvest1398 16000, fruit inventory58820."
+      },
+      {
+        "turn": 749,
+        "day": 1399,
+        "time": "21:00",
+        "action": "Redesign restoration potion to1 fruit15g refined Moonveil25ml water5ml neutral essence,50ml, estimated52G cost, equivalent potency target pending validation."
+      },
+      {
+        "turn": 750,
+        "day": 1399,
+        "time": "21:15",
+        "action": "Approves monthly320 cultivation elixirs and30400 restoration potions at600G international wholesale subject to ingredients, estimated monthly budget1601600 G, fruit32000, extract457.6kg, water768L essence155.2L vials30720. No production or sales yet."
+      },
+      {
+        "turn": 751,
+        "day": 1399,
+        "time": "21:30",
+        "action": "Authorises international outreach and trials, proposed100 samples each six Panacea partners, proposed bulk discounts 5%1000,10%2500,15%5000,20%10000 monthly. Moonveil raw1800kg/mo vs theoretical100000, extract yield and Panacea requirements unverified."
+      },
+      {
+        "turn": 752,
+        "day": 1399,
+        "time": "21:35",
+        "action": "Approves urgent Moonveil expansion and refurbishment. Simulated budget280000 G including40000 acceleration, target5000kg raw/month, mobilisation1400 refurbishment1404 greenhouses1410 refinement1414 commissioning1419 full harvest1429. No interruption Panacea, proposed three-month refined reserve. Treasury unreconciled; no projected revenue credited."
       }
     ],
     "plantation": {
@@ -14749,6 +14797,109 @@
         "ancient": "Expert"
       },
       "treasury": "unreconciled since time skip; no new audited balance"
+    },
+    "day1399": {
+      "eltharin": {
+        "vocabulary": 19650,
+        "overall": "Master",
+        "reading": "Grandmaster",
+        "arcane": "Grandmaster",
+        "conversation": "Master",
+        "pronunciation": "Master",
+        "writing": "Master",
+        "grammar": "Master",
+        "high": "Master",
+        "ancient": "Master"
+      },
+      "military": {
+        "total": 6900,
+        "active": 2470,
+        "training": 4430,
+        "vacancies": 0,
+        "royal_guard": 100,
+        "progress": [
+          100,
+          94,
+          96,
+          89,
+          94,
+          76,
+          67,
+          84,
+          87,
+          82,
+          86
+        ]
+      },
+      "orchard": {
+        "trees": 400,
+        "fruit_inventory": 58820,
+        "next_harvest": 1413,
+        "monthly_fruit": 32000
+      },
+      "cultivation_elixir": {
+        "inventory": 1000,
+        "monthly_target": 320,
+        "exclusive_houses": [
+          "Franks",
+          "Voss",
+          "Frostward"
+        ],
+        "military_limit_per_recipient_annual": 2,
+        "exceptional_distinction_only": true,
+        "personal_approval": true,
+        "commercial_sales": false,
+        "additional_doses_since1362": 0
+      },
+      "restoration_potion": {
+        "original_prototypes": 40,
+        "revised_inventory": 0,
+        "formula": {
+          "fruit": 1,
+          "refined_moonveil_g": 15,
+          "water_ml": 25,
+          "neutral_essence_ml": 5,
+          "finished_ml": 50
+        },
+        "potency_target": "fixed mana equivalent to typical Expert capacity,60s absorption,no permanent enhancement",
+        "validation": "pending",
+        "monthly_target": 30400,
+        "wholesale": 600,
+        "estimated_unit_cost": 52,
+        "trial_samples_proposed": 600,
+        "bulk_discount_proposed": [
+          [
+            1000,
+            5
+          ],
+          [
+            2500,
+            10
+          ],
+          [
+            5000,
+            15
+          ],
+          [
+            10000,
+            20
+          ]
+        ],
+        "sales": 0
+      },
+      "moonveil_expansion": {
+        "authorised": true,
+        "budget": 280000,
+        "current_raw_kg_month": 1800,
+        "target_raw_kg_month": 5000,
+        "site_capacity_kg_month": 100000,
+        "commissioning_day": 1419,
+        "full_harvest_target": 1429,
+        "extract_yield": "unverified",
+        "panacea_requirements": "unverified",
+        "reserve_target_months": 3
+      },
+      "treasury": "unreconciled; approved commitments and estimated costs recorded, no projected revenue credited"
     }
   }
 }
