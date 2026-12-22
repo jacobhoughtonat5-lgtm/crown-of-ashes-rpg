@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "21:44",
+    "time": "23:26",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2683664,
+    "elapsed_minutes": 2683766,
     "date": "Day 1860 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1088,
-  "next_turn": 1089,
+  "completed_turn": 1096,
+  "next_turn": 1097,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1096,
-  "last_verified_github_turn": 1088,
+  "next_autosave_turn": 1104,
+  "last_verified_github_turn": 1096,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Royal Keep — Rooftop",
-  "current_scene": "Azra seated securely on rooftop with Aurelia sideways on lap, private affectionate conversation, sisters and mother unaware of exact location and mutual love confession.",
+  "location": "Royal Keep — Imperial Lounge",
+  "current_scene": "Azra with Aurelia, Anastasia, Victoria and Lysandra after returning from private rooftop evening. Aurelia preparing to retire; Lysandra sincerely thanked Azra. Sisters request private evenings, no schedule agreed.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -6161,6 +6161,54 @@
         "day": 1860,
         "time": "21:44",
         "action": "Azra jokes Elin will schedule, rubs Aurelia's back, kisses top of head, says she still blushes and grins. Aurelia affectionate, admits joy at mutual confession, suspects sisters noticing, cheek kiss. No actual schedule directive."
+      },
+      {
+        "turn": 1089,
+        "day": 1860,
+        "time": "21:48",
+        "action": "Azra jokes claimed Aurelia with first kiss; she willingly reciprocates affection, jokes she claimed him first and asks about being first sister."
+      },
+      {
+        "turn": 1090,
+        "day": 1860,
+        "time": "21:52",
+        "action": "Azra jokes eldest privilege and fondness for older women. Aurelia amused, asks when feelings began."
+      },
+      {
+        "turn": 1091,
+        "day": 1860,
+        "time": "21:57",
+        "action": "Azra says favourite claim would upset sisters, explicitly reveals feelings began during academy days, attracted to appearance and personality. Aurelia touched, recalls being treated naturally, expresses future marriage hopes and reluctance to leave Dravenhold."
+      },
+      {
+        "turn": 1092,
+        "day": 1860,
+        "time": "22:02",
+        "action": "Azra contrasts serious diplomatic princess with blushing rooftop affection, kisses and calls her beautiful. Aurelia says she feels free to be herself with him, jokes permanent residency."
+      },
+      {
+        "turn": 1093,
+        "day": 1860,
+        "time": "22:06",
+        "action": "Azra jokingly threatens to kidnap her forever while tickling sides. Aurelia laughs, says willingly wants to stay and would prefer entering as wife, not prisoner. No actual detention."
+      },
+      {
+        "turn": 1094,
+        "day": 1860,
+        "time": "23:09",
+        "action": "Azra kisses Aurelia and says perhaps soon marriage may happen. They relax and talk on secure rooftop for one hour10:08–11:08 PM. Aurelia expresses interest in contributing to diplomacy, international commerce and future overseas exploration, no appointment. No formal proposal/date."
+      },
+      {
+        "turn": 1095,
+        "day": 1860,
+        "time": "23:21",
+        "action": "Azra showers Aurelia with affectionate face and head kisses, carries her down from rooftop with controlled gravity descent, no injury, puts her down, both tidy and enter keep. Encounter sisters and Lysandra in lounge. Sisters request their own evenings, Lysandra independently jokes Elin schedule, no directive."
+      },
+      {
+        "turn": 1096,
+        "day": 1860,
+        "time": "23:26",
+        "action": "Azra says eldest daughter great company, addresses Lysandra by name, returned before midnight for beauty sleep, perfectly respectable outing. Lysandra amused and sincerely thanks him for caring for Aurelia. Victoria requests transportation service tomorrow, Anastasia wants evening, no commitment made. Aurelia prepares to retire; mutual love remains confidential."
       }
     ],
     "plantation": {
@@ -19496,7 +19544,15 @@
         "Azra acknowledges balcony spectators, says travel service befitting princess, princess-carries Aurelia and runs through gardens. She laughs, voluntarily embraces him, cheek kiss. Victoria and Anastasia pursue, Lysandra amused.",
         "Azra evades sisters for13 minutes then reaches keep rooftop21:32 still carrying Aurelia, sits with her sideways on lap in secure section. Sisters lose pursuit. Aurelia asks to stay, cheek kiss.",
         "Azra kisses Aurelia, asks if lap comfortable or alternative. She reciprocates, chooses current arrangement, expresses happiness that mutual love has not changed their easy companionship, jokes rooftop timetable.",
-        "Azra jokes Elin will schedule, rubs Aurelia's back, kisses top of head, says she still blushes and grins. Aurelia affectionate, admits joy at mutual confession, suspects sisters noticing, cheek kiss. No actual schedule directive."
+        "Azra jokes Elin will schedule, rubs Aurelia's back, kisses top of head, says she still blushes and grins. Aurelia affectionate, admits joy at mutual confession, suspects sisters noticing, cheek kiss. No actual schedule directive.",
+        "Azra jokes claimed Aurelia with first kiss; she willingly reciprocates affection, jokes she claimed him first and asks about being first sister.",
+        "Azra jokes eldest privilege and fondness for older women. Aurelia amused, asks when feelings began.",
+        "Azra says favourite claim would upset sisters, explicitly reveals feelings began during academy days, attracted to appearance and personality. Aurelia touched, recalls being treated naturally, expresses future marriage hopes and reluctance to leave Dravenhold.",
+        "Azra contrasts serious diplomatic princess with blushing rooftop affection, kisses and calls her beautiful. Aurelia says she feels free to be herself with him, jokes permanent residency.",
+        "Azra jokingly threatens to kidnap her forever while tickling sides. Aurelia laughs, says willingly wants to stay and would prefer entering as wife, not prisoner. No actual detention.",
+        "Azra kisses Aurelia and says perhaps soon marriage may happen. They relax and talk on secure rooftop for one hour10:08–11:08 PM. Aurelia expresses interest in contributing to diplomacy, international commerce and future overseas exploration, no appointment. No formal proposal/date.",
+        "Azra showers Aurelia with affectionate face and head kisses, carries her down from rooftop with controlled gravity descent, no injury, puts her down, both tidy and enter keep. Encounter sisters and Lysandra in lounge. Sisters request their own evenings, Lysandra independently jokes Elin schedule, no directive.",
+        "Azra says eldest daughter great company, addresses Lysandra by name, returned before midnight for beauty sleep, perfectly respectable outing. Lysandra amused and sincerely thanks him for caring for Aurelia. Victoria requests transportation service tomorrow, Anastasia wants evening, no commitment made. Aurelia prepares to retire; mutual love remains confidential."
       ],
       "victoria_training": {
         "day": 2,
@@ -19512,14 +19568,33 @@
       },
       "aurelia_relationship": {
         "mutual_love": true,
-        "confidentiality": "Maintained; sisters and mother suspect romance but no confirmed knowledge of declarations or private kisses",
+        "confidentiality": "Maintained; family suspects romance, no confirmed knowledge of mutual declarations or private kisses",
         "formal_courtship": false,
         "engagement": false,
-        "rooftop_evening": true
+        "rooftop_evening": true,
+        "azra_feelings_origin": "Academy days; explicitly disclosed to Aurelia",
+        "future_marriage": "Mutual intentions, Azra said perhaps soon; no formal proposal or date",
+        "interests": [
+          "Diplomacy",
+          "International commerce",
+          "Overseas exploration"
+        ],
+        "appointment": false,
+        "memory": [
+          "Azra jokes claimed Aurelia with first kiss; she willingly reciprocates affection, jokes she claimed him first and asks about being first sister.",
+          "Azra jokes eldest privilege and fondness for older women. Aurelia amused, asks when feelings began.",
+          "Azra says favourite claim would upset sisters, explicitly reveals feelings began during academy days, attracted to appearance and personality. Aurelia touched, recalls being treated naturally, expresses future marriage hopes and reluctance to leave Dravenhold.",
+          "Azra contrasts serious diplomatic princess with blushing rooftop affection, kisses and calls her beautiful. Aurelia says she feels free to be herself with him, jokes permanent residency.",
+          "Azra jokingly threatens to kidnap her forever while tickling sides. Aurelia laughs, says willingly wants to stay and would prefer entering as wife, not prisoner. No actual detention.",
+          "Azra kisses Aurelia and says perhaps soon marriage may happen. They relax and talk on secure rooftop for one hour10:08–11:08 PM. Aurelia expresses interest in contributing to diplomacy, international commerce and future overseas exploration, no appointment. No formal proposal/date.",
+          "Azra showers Aurelia with affectionate face and head kisses, carries her down from rooftop with controlled gravity descent, no injury, puts her down, both tidy and enter keep. Encounter sisters and Lysandra in lounge. Sisters request their own evenings, Lysandra independently jokes Elin schedule, no directive.",
+          "Azra says eldest daughter great company, addresses Lysandra by name, returned before midnight for beauty sleep, perfectly respectable outing. Lysandra amused and sincerely thanks him for caring for Aurelia. Victoria requests transportation service tomorrow, Anastasia wants evening, no commitment made. Aurelia prepares to retire; mutual love remains confidential."
+        ]
       },
       "princesses_residence_day": 49,
       "genesis_eye": "Dormant",
-      "elin_schedule": "Joke only"
+      "elin_schedule": "Joke only",
+      "rooftop_descent": "Controlled Gravity Magic, no injuries"
     }
   }
 }
