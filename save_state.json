@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1654,
+    "day": 1655,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "17:30",
+    "time": "19:30",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2380890,
-    "date": "Day 1654 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2382450,
+    "date": "Day 1655 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 838,
-  "next_turn": 839,
+  "completed_turn": 840,
+  "next_turn": 841,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 840,
-  "last_verified_github_turn": 838,
+  "next_autosave_turn": 848,
+  "last_verified_github_turn": 840,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Dawnward Ducal Estate — Private Drawing Room",
-  "current_scene": "Dawnward hereditary blessing completed; family expresses gratitude.",
+  "location": "Dawnward Ducal Estate — Private Dining Hall",
+  "current_scene": "Family training and recreation day completed, relaxing after dinner.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 474842,
@@ -4660,6 +4660,18 @@
         "day": 1654,
         "time": "17:30",
         "action": "Bestows complete Dawnward Physiology on all four, successful immediate compatibility and elemental function, no extra materials, existing affinities skills appearance preserved; children develop naturally. Family gratitude."
+      },
+      {
+        "turn": 839,
+        "day": 1655,
+        "time": "07:30",
+        "action": "Day1654 dinner with Dawnward family, plays with children in gardens 19:45–21:20, sweets and magical demonstrations, relaxed conversation with parents, sleeps guest chamber22:45, wakes fully rested. All recipients stable overnight."
+      },
+      {
+        "turn": 840,
+        "day": 1655,
+        "time": "19:30",
+        "action": "Breakfast with family, teaches all four individual Earth Wind Water magic 09:00–12:00, garden picnic, elemental convergence training13:15–16:00, all demonstrate basic dual-element manipulation, no stable triple-element casting yet. Wind Water and Convergence Beginner all four, Catherine and Amelia Earth Beginner, Edmund Earth Intermediate unchanged, Alexander existing Earth proficiency retained. Amelia agricultural Intermediate unchanged. Family recreation and dinner18:30. No new expenditure or commitments."
       }
     ],
     "plantation": {
@@ -5352,6 +5364,12 @@
         "catherine": "Consented and received physiology, grateful for children's opportunities.",
         "edmund": "Received triple affinities; briefly maintained earth and wind spells; eager to learn.",
         "amelia": "Received triple affinities; sensed water and earth around potted flower; delighted."
+      },
+      "day1655_updates": {
+        "alexander": "Azra stayed for dinner and overnight, spent entire next day training family and enjoying games; values rare family time, sees construction potential in convergence.",
+        "catherine": "Azra taught family and played with children; wants regular family days when he visits.",
+        "edmund": "Azra taught new elements, castle competition and dual earth/wind sand sphere; wants mastery of all three.",
+        "amelia": "Azra taught water and soil irrigation, received flower she grew for him, played games and toured flowerbeds; wants largest garden in Southreach."
       }
     },
     "brackenford": {
@@ -15978,7 +15996,16 @@
               "Water"
             ],
             "elemental_convergence": true,
-            "implementation_day": 1654
+            "implementation_day": 1654,
+            "latest_elemental_training": {
+              "day": 1655,
+              "wind": "Beginner",
+              "water": "Beginner",
+              "elemental_convergence": "Beginner",
+              "dual_element_manipulation": true,
+              "stable_triple_element_casting": false,
+              "earth": "Existing proficiency retained"
+            }
           },
           {
             "name": "Catherine Dawnward",
@@ -15994,7 +16021,16 @@
               "Water"
             ],
             "elemental_convergence": true,
-            "implementation_day": 1654
+            "implementation_day": 1654,
+            "latest_elemental_training": {
+              "day": 1655,
+              "wind": "Beginner",
+              "water": "Beginner",
+              "elemental_convergence": "Beginner",
+              "dual_element_manipulation": true,
+              "stable_triple_element_casting": false,
+              "earth": "Beginner"
+            }
           },
           {
             "name": "Edmund Dawnward",
@@ -16010,7 +16046,16 @@
               "Water"
             ],
             "elemental_convergence": true,
-            "implementation_day": 1654
+            "implementation_day": 1654,
+            "latest_elemental_training": {
+              "day": 1655,
+              "wind": "Beginner",
+              "water": "Beginner",
+              "elemental_convergence": "Beginner",
+              "dual_element_manipulation": true,
+              "stable_triple_element_casting": false,
+              "earth": "Intermediate"
+            }
           },
           {
             "name": "Amelia Dawnward",
@@ -16028,7 +16073,16 @@
               "Water"
             ],
             "elemental_convergence": true,
-            "implementation_day": 1654
+            "implementation_day": 1654,
+            "latest_elemental_training": {
+              "day": 1655,
+              "wind": "Beginner",
+              "water": "Beginner",
+              "elemental_convergence": "Beginner",
+              "dual_element_manipulation": true,
+              "stable_triple_element_casting": false,
+              "earth": "Beginner"
+            }
           }
         ],
         "charter": "ratified",
@@ -16325,6 +16379,40 @@
       },
       "health": 100,
       "mana": 96.5
+    },
+    "day1655": {
+      "location": "Dawnward Ducal Estate",
+      "health": 100,
+      "mana": 98.9,
+      "physiology_stability": "No apparent adverse effects",
+      "family_training": {
+        "all_four": {
+          "wind": "Beginner",
+          "water": "Beginner",
+          "elemental_convergence": "Beginner",
+          "dual_element_manipulation": true,
+          "stable_triple_element_casting": false
+        },
+        "alexander": {
+          "earth": "Existing proficiency retained; exact rank unconfirmed"
+        },
+        "catherine": {
+          "earth": "Beginner"
+        },
+        "edmund": {
+          "earth": "Intermediate"
+        },
+        "amelia": {
+          "earth": "Beginner",
+          "agricultural_magic": "Intermediate"
+        }
+      },
+      "relationships": {
+        "alexander": "Deep personal friendship and unwavering loyalty",
+        "catherine": "Close familial friendship and profound gratitude",
+        "edmund": "Strong personal attachment and admiration",
+        "amelia": "Strong familial affection and trust"
+      }
     }
   }
 }
