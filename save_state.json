@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1468,
+    "day": 1496,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "11:40",
+    "time": "19:40",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2112700,
-    "date": "Day 1468 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2153500,
+    "date": "Day 1496 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 776,
-  "next_turn": 777,
+  "completed_turn": 784,
+  "next_turn": 785,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 784,
-  "last_verified_github_turn": 776,
+  "next_autosave_turn": 792,
+  "last_verified_github_turn": 784,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Dravenhold — Royal Castle — Grand Council Chamber",
-  "current_scene": "Revised military targets and elite Spellknight doctrine; Marcelle awaits additional funding approval",
+  "location": "Royal Castle — Grand Council Chamber",
+  "current_scene": "Southern acquisition authorised; Garran asks whether to depart tomorrow for Ashen Highlands hunting expedition.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 474842,
@@ -43,7 +43,7 @@
     "international_influence": 42,
     "committed_gold": 620400,
     "uncommitted_gold": 214741100,
-    "day": 1468,
+    "day": 1496,
     "debt_gold": 0,
     "military": 6900,
     "monthly_revenue": 52180,
@@ -73,7 +73,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Treasury value is stale Day1309 working estimate; unreconciled. Southern acquisition107M paid, development50M committed incl9.65M spent, military construction26M committed; additional29.9M pending.",
+    "report_note": "Treasury stale Day1309 working estimate, unreconciled. 107M acquisition paid, 50M southern development committed, 57.7M military investment authorised. New 620000km² acquisition pending survey, not yet annexed.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -130,7 +130,9 @@
       "capital": null,
       "hereditary_house": "House Frostward",
       "automatic_hereditary_guardian_succession": null
-    }
+    },
+    "military_training": 10226,
+    "military_enrolled": 17126
   },
   "active_events": [
     "elite_academy_admission_confirmed",
@@ -4282,6 +4284,54 @@
         "day": 1468,
         "time": "11:40",
         "action": "Sets Royal Guard200 Heavy Cavalry1000 Heavy Spellknights300, elite Spellknight doctrine upgrade all existing200 reassessed plus100 new, Master melee heavy armour reinforcement imbuement barriers mana control conditioning discipline simultaneous combat formation, Expert offensive magic; existing Nivalsteel equipment preserved. Southern Battlemages500 support300. Correct arithmetic Royal11000 Western5000 Southern8500 Northern800 Rangers300 total25600 additional18700. Revised proposed budget29.9M plus authorised26M, monthly2.215M estimated; funding pending."
+      },
+      {
+        "turn": 777,
+        "day": 1468,
+        "time": "11:55",
+        "action": "Northern Legion 800: Vanguard500 Frostwood Rangers200 Battlemages40 support60; proposed quality programme120d 1.8M (training650k equipment850k infrastructure300k)."
+      },
+      {
+        "turn": 778,
+        "day": 1468,
+        "time": "11:56",
+        "action": "Northern population provisional12400, working age7440, children3720 elderly1240. Local recruitment assumption 800/7440=10.75%. No expansion."
+      },
+      {
+        "turn": 779,
+        "day": 1468,
+        "time": "12:10",
+        "action": "Approves Northern quality programme1.8M, no genetic engineering, merit/training only, cap800. Personal two-week camp and nonlethal Sovereign's Hunt."
+      },
+      {
+        "turn": 780,
+        "day": 1482,
+        "time": "18:00",
+        "action": "Days1469–1482 camp, 740 combat personnel, 37 groups20, pursuit1479–1481 without teleportation/overwhelming area magic/unrestricted detection; 706 captured34 evaded (8 Vanguard24 Rangers2 mages), no fatalities/permanent injuries. Rank advancements sword186 archery97 reinforcement248 mana213 survival124 hunting158 defence76. Upper A Greater Frost Troll defeated by soldiers without direct assistance. Northern programme12%, academy9%, citadel7%. Fruit reported75770 elixirs1600, inventory discrepancy1600 carried forward."
+      },
+      {
+        "turn": 781,
+        "day": 1483,
+        "time": "01:20",
+        "action": "Approves additional29.9M military expansion; total authorised military investment57.7M incl26M construction and1.8M north. Celebration with all800 until late, Hakon Ironwood42 veteran and Astrid Winterfang27 ranger met, mild intoxication tired."
+      },
+      {
+        "turn": 782,
+        "day": 1496,
+        "time": "18:35",
+        "action": "Two weeks recruitment/training with Eleanor140h, active6900 recruits10226 total17126 vacancies8474. Royal3120 new (guard42 infantry1380 archers680 scouts220 cavalry350 engineers410 spellknights38), Western1780 (heavy690 archers920 support170), Southern5240 (infantry1920 archers1260 scouts780 cavalry540 mages240 engineers310 support190), Rangers86 of1420 applicants. North800 unchanged quality23%; academy19 citadel16. Southern admin100 agriculture66 roads34 rural39 health29 education32 mining37 commerce35 security42. Fruit reported59770 elixirs1920 after1488 harvest1490 production; restoration revenue15498000 costs1601600 surplus13896400 before distribution. Tax holiday26d remaining. Garran expedition pending."
+      },
+      {
+        "turn": 783,
+        "day": 1496,
+        "time": "19:35",
+        "action": "Council preliminary southern map: Verdant Frontier185000km², Great Southern Riverlands240000, Blackroot310000, Ashen Highlands195000, Stormcrest280000, Great Southern Wilds650000, unknown south undetermined. Potential1860000 not verified unclaimed."
+      },
+      {
+        "turn": 784,
+        "day": 1496,
+        "time": "19:40",
+        "action": "Authorises acquisition of Verdant Frontier, Great Southern Riverlands and Ashen Highlands total620000km², integrate existing Southern Territories, future voluntary settlement land grants. Survey sovereignty and independent communities first; no annexation yet or development expenditure approved. Projected kingdom869310km² southern844000. Hunting expedition Azra and Garran to Ashen Highlands, departure pending; historical creature reports B Ashfang Direwolf, A Ironhide Highland Bear, Upper A Obsidian Basilisk, S Greater Mountain Wyvern, S–S+ Ancient Highland Behemoth, unknown subterranean creatures unverified."
       }
     ],
     "plantation": {
@@ -15373,6 +15423,52 @@
       },
       "treasury_unreconciled": true,
       "expedition_pending": true
+    },
+    "day1496": {
+      "military": {
+        "active": 6900,
+        "training": 10226,
+        "enrolled": 17126,
+        "target": 25600,
+        "vacancies": 8474,
+        "approved_total_gold": 57700000,
+        "northern_cap": 800,
+        "northern_genetic_engineering": false,
+        "northern_quality_progress": 23,
+        "academy_progress": 19,
+        "citadel_progress": 16
+      },
+      "southern_acquisition": {
+        "status": "authorised_pending_survey_and_claim_confirmation",
+        "regions": {
+          "verdant_frontier": 185000,
+          "great_southern_riverlands": 240000,
+          "ashen_highlands": 195000
+        },
+        "area_km2": 620000,
+        "projected_kingdom_km2": 869310,
+        "projected_southern_km2": 844000,
+        "administration": "existing Southern Territories",
+        "future_voluntary_land_grants": true,
+        "development_funding_authorised": false
+      },
+      "expedition": {
+        "participants": [
+          "Azra Franks",
+          "Garran Voss"
+        ],
+        "destination": "Ashen Highlands",
+        "status": "awaiting departure",
+        "objective": "magical beast hunting and exploration"
+      },
+      "resources": {
+        "fruit_reported": 59770,
+        "fruit_reconciled_estimate": 58170,
+        "elixirs": 1920,
+        "next_harvest": 1503,
+        "next_production": 1520
+      },
+      "tax_holiday_end": 1522
     }
   }
 }
