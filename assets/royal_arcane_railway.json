@@ -1,0 +1,295 @@
+{
+  "id": "royal_arcane_railway",
+  "name": "Royal Arcane Railway",
+  "creator": "King Azra Franks",
+  "owner": "Crown of Dravenhold",
+  "classification": "Advanced Magical Transportation Infrastructure",
+  "completed_day": 1717,
+  "research_start_day": 1657,
+  "status": "domestic infrastructure complete; commercial launch pending tariff approval",
+  "disciplines": [
+    "Gravity",
+    "Wind",
+    "Enchantment",
+    "Barrier Magic",
+    "Arcane Engineering"
+  ],
+  "locomotive": {
+    "length_m": 25,
+    "width_m": 3.5,
+    "height_m": 4.5,
+    "carriage_length_m": 22,
+    "gauge_m": 2,
+    "levitation_cm": [
+      10,
+      20
+    ],
+    "passenger_cruise_kmh": 300,
+    "passenger_max_kmh": 400,
+    "freight_cruise_kmh": 150,
+    "freight_max_kmh": 200,
+    "max_carriages": 30,
+    "max_length_m": 685,
+    "appearance": "streamlined obsidian black metallic exterior, silver detailing, elongated nose, white crowned eagle, violet illumination, reinforced panoramic windows, enclosed connections, silver lettering, no exposed propulsion or smoke"
+  },
+  "reactor": [
+    "ambient mana absorption",
+    "storage",
+    "refinement and circulation",
+    "regulated adjustable distribution",
+    "overload protection",
+    "independent emergency reserves",
+    "replaceable components"
+  ],
+  "propulsion": [
+    "gravity levitation and lateral stability",
+    "weight distribution",
+    "directional acceleration and braking",
+    "load and gradient compensation",
+    "reverse movement",
+    "wind drag and noise reduction",
+    "weather stability"
+  ],
+  "stabilisation": [
+    "inertial compensation",
+    "vibration reduction",
+    "cargo stability",
+    "internal gravity",
+    "curve and elevation compensation"
+  ],
+  "track": [
+    "dual reinforced steel guide rails",
+    "enchanted stone or concrete foundations",
+    "guidance inscriptions",
+    "alignment",
+    "structural reinforcement",
+    "vibration dispersion",
+    "corrosion resistance",
+    "temperature regulation",
+    "optional mana conduits",
+    "high speed restricted to authorised corridor"
+  ],
+  "carriages": {
+    "standard": {
+      "count": 480,
+      "seats": 100,
+      "features": "upholstered seats, climate control, ventilation, lighting, luggage, washrooms, panoramic windows"
+    },
+    "first_class": {
+      "count": 80,
+      "seats": 40,
+      "features": "reclining seats, private compartments, dining, sound insulation, attendants"
+    },
+    "royal": {
+      "count": 4,
+      "features": "bedroom washroom dining reception office meeting privacy defence independent reserve"
+    },
+    "freight": {
+      "count": 400,
+      "payload_tonnes": 100,
+      "features": "reinforced loading, adjustable compartments, stabilisation, secure loading"
+    },
+    "refrigerated": {
+      "count": 120,
+      "features": "temperature control and preservation for food and medicine"
+    },
+    "military_transport": {
+      "count": 120,
+      "seats": 100,
+      "features": "reinforced exterior, equipment storage, barriers, rapid boarding"
+    },
+    "military_equipment": {
+      "count": 80,
+      "features": "warhorses equipment supplies machinery reinforced floors restraints environmental regulation"
+    }
+  },
+  "safety": [
+    "obstacle detection",
+    "emergency braking",
+    "independent reserves",
+    "collision avoidance",
+    "speed regulation",
+    "track damage detection",
+    "structural monitoring",
+    "protective barriers",
+    "fire suppression",
+    "hostile interference resistance",
+    "carriage isolation",
+    "retractable support wheels",
+    "automatic slowdown or stop"
+  ],
+  "control": [
+    "real-time location",
+    "signalling",
+    "scheduling",
+    "switching",
+    "separation",
+    "maintenance monitoring",
+    "secure communications",
+    "royal international access authorisation"
+  ],
+  "network": {
+    "corridor_km": 3840,
+    "track_km": 7680,
+    "major_regional_stations": 8,
+    "secondary_passenger_stations": 24,
+    "agricultural_freight_stations": 32,
+    "mining_industrial_freight_stations": 16,
+    "bridges": 86,
+    "tunnels": 28,
+    "maintenance_depots": 12,
+    "emergency_installations": 48,
+    "routes": [
+      [
+        "Capital",
+        "Northern Territory",
+        320,
+        75
+      ],
+      [
+        "Capital",
+        "Western Territories",
+        240,
+        60
+      ],
+      [
+        "Capital",
+        "Western Royal Military Complex",
+        310,
+        75
+      ],
+      [
+        "Capital",
+        "Southreach",
+        780,
+        170
+      ],
+      [
+        "Capital",
+        "Southern Grand Military Citadel",
+        960,
+        210
+      ],
+      [
+        "Capital",
+        "Southeastern regional centre",
+        540,
+        120
+      ]
+    ],
+    "other_destinations": [
+      "International Trade District",
+      "Royal Industrial District",
+      "major agricultural settlements",
+      "mining regions",
+      "major population centres"
+    ],
+    "international": "not constructed; agreements and controlled borders required"
+  },
+  "stations": {
+    "grand_central": {
+      "name": "Dravenhold Grand Central Railway Terminal",
+      "location": "Adjacent to International Trade District",
+      "standard_platforms": 16,
+      "first_class_platforms": 4,
+      "freight_platforms": 12,
+      "royal_diplomatic_platforms": 2,
+      "military_platforms": 4,
+      "warehouses": 40,
+      "refrigerated_warehouses": 12,
+      "shops_restaurants": 120,
+      "maintenance_bays": 24,
+      "customs_halls": 4,
+      "daily_passenger_capacity": 150000,
+      "features": "administration, reactor maintenance, waiting areas, connections to residential commercial industrial districts"
+    },
+    "southreach": {
+      "name": "Southreach Railway Station",
+      "location": "Southreach",
+      "passenger_platforms": 8,
+      "freight_platforms": 6,
+      "military_platforms": 2,
+      "warehouses": 16,
+      "refrigerated_warehouses": 6,
+      "maintenance_bays": 6,
+      "daily_passenger_capacity": 40000,
+      "features": "ticket offices, waiting areas, administration, security, road connections, expansion reserve"
+    }
+  },
+  "manufacturing": {
+    "location": "Royal Industrial District",
+    "monthly_capacity": {
+      "locomotives": 20,
+      "carriages": 300,
+      "reactors": 30,
+      "track_km": 300
+    },
+    "replacement_components": true,
+    "inscription_calibration": true,
+    "research": true
+  },
+  "fleet": {
+    "locomotives": 64,
+    "carriages": 1284,
+    "passenger_seats": 51200,
+    "standard_freight_tonnes": 40000
+  },
+  "authority": {
+    "name": "Dravenhold Royal Railway Authority",
+    "workforce": {
+      "operators": 640,
+      "engineers_maintenance": 1280,
+      "reactor_enchantment": 480,
+      "station": 1600,
+      "freight_logistics": 1200,
+      "administration_control": 320,
+      "security": 800,
+      "manufacturing": 2400
+    },
+    "total": 8720,
+    "security_separate_from_military": true
+  },
+  "economics": {
+    "capital_cost": 71500000,
+    "cost_breakdown": [
+      1800000,
+      28800000,
+      6400000,
+      4500000,
+      1800000,
+      7200000,
+      4800000,
+      12600000,
+      2400000,
+      1200000
+    ],
+    "proposed_tariffs": {
+      "standard_passenger_g_km": 0.04,
+      "first_class_g_km": 0.12,
+      "freight_g_tonne_km": 0.025,
+      "refrigerated_g_tonne_km": 0.04
+    },
+    "tariffs_approved": false,
+    "monthly_ledger": {
+      "passengers": 0,
+      "freight_tonnes": 0,
+      "ticket_revenue": 0,
+      "freight_revenue": 0,
+      "commercial_leases": 0,
+      "operating_cost": null,
+      "maintenance_cost": null,
+      "net_income": null
+    },
+    "revenue_sources": [
+      "tickets",
+      "freight",
+      "international services pending",
+      "industrial contracts",
+      "station leases",
+      "private reservations"
+    ],
+    "treasury_reconciliation_pending": true
+  },
+  "validation": "Prototype tests passed in campaign; sustained low-mana operation and long-term reliability require operational monitoring",
+  "ownership_restrictions": "Crown exclusive infrastructure, fleet, reactors and proprietary enchantments"
+}
