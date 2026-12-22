@@ -57,6 +57,14 @@
         "record": "assets/sovereign_spatial_treasury.json",
         "completed_day": 1497,
         "permanent": true
+      },
+      {
+        "id": "frostward_primordial_physiology",
+        "name": "Frostward Primordial Physiology",
+        "record": "magic/hereditary/frostward_primordial_physiology.json",
+        "completed_day": 1587,
+        "classification": "Legendary Hereditary Biological Enhancement",
+        "recipient_status": "Magnus and all existing consenting House Frostward members; individual roster not established"
       }
     ],
     "achievements": []
