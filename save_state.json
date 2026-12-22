@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1840,
+    "day": 1847,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "08:00",
+    "time": "19:30",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2654040,
-    "date": "Day 1840 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2664810,
+    "date": "Day 1847 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1040,
-  "next_turn": 1041,
+  "completed_turn": 1048,
+  "next_turn": 1049,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1048,
-  "last_verified_github_turn": 1040,
+  "next_autosave_turn": 1056,
+  "last_verified_github_turn": 1048,
   "sync_status": "saved",
   "player_id": "azra_franks",
   "location": "Royal Keep — Dravenhold",
-  "current_scene": "Awake fully rested at 08:00 after evening with three princesses; guests in separate suites. Await player action.",
+  "current_scene": "Dinner with princesses after seven days assisting Southreach. Await player action.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -5873,6 +5873,54 @@
         "day": 1840,
         "time": "08:00",
         "action": "Dinner and evening with Aurelia, Anastasia and Victoria, games, wine, conversation and affection; retire separately, wake rested Day1840 08:00. No formal courtship or marriage."
+      },
+      {
+        "turn": 1041,
+        "day": 1840,
+        "time": "09:40",
+        "action": "After breakfast summon Garran and Eleanor to private training grounds; activate Genesis Eye and explain its abilities and Grandmaster Temporal Magic. Both agree to nonlethal two-on-one spar."
+      },
+      {
+        "turn": 1042,
+        "day": 1840,
+        "time": "10:40",
+        "action": "One-hour spar 09:40–10:40, decisive victory, no significant injuries. Genesis Eye Mastery Grandmaster—Combat; perception, spatial vision/authority, temporal vision/foresight/authority, arcane analysis and unified perception Grandmaster; Dreamweaving and Dreamscape Master. Ocular Combat Integration, Temporal Combat Integration, Spatial-Temporal Combat Integration, Predictive Combat Processing and Simultaneous Magical Control Grandmaster. No biological changes."
+      },
+      {
+        "turn": 1043,
+        "day": 1840,
+        "time": "10:41",
+        "action": "Tell Garran and Eleanor about approximate 73M G eye cost and possible future personal dragon heart; no research or purchase authorised."
+      },
+      {
+        "turn": 1044,
+        "day": 1840,
+        "time": "10:52",
+        "action": "Joke about Garran becoming part-time marshal and house husband, being uncle to future Voss children and already uncle to Dawnward children. Ten minutes conversation; no pregnancy or job change. Attendant summons Azra to Marcelle regarding expenditure."
+      },
+      {
+        "turn": 1045,
+        "day": 1840,
+        "time": "11:00",
+        "action": "Joke no eye needed to predict summons; meet Marcelle at 11:00. She identifies 42.7M vault and 30.5M guild purchases, total 73.2M G, sees eye. No duplicate deduction."
+      },
+      {
+        "turn": 1046,
+        "day": 1840,
+        "time": "11:01",
+        "action": "Joke about coolest eye and use foresight to anticipate Marcelle's speech; she witnesses adaptive future perception, asks other capabilities."
+      },
+      {
+        "turn": 1047,
+        "day": 1840,
+        "time": "11:30",
+        "action": "Explain Genesis Eye to Marcelle, demonstrate perception, foresight, 10x clock acceleration, coin suspension, arcane analysis and consensual miniature dragon illusion. She acknowledges potential economic applications and requests advance notice of future major expenses. No commercial project authorised."
+      },
+      {
+        "turn": 1048,
+        "day": 1847,
+        "time": "19:30",
+        "action": "Tell Marcelle considering one more organ but deferring. Deactivate eye, depart, spend week helping Southreach construction with spatial/gravity magic and arcane analysis while spending time with princesses. Day1847 19:30 Royal Keep, healthy, eye dormant, guests day36. Progress estimates Southreach94%, capital residential33%, noble23%, Westhaven15%. No additional extraordinary funding; routine accounts unverified. Imperial couple visit unscheduled."
       }
     ],
     "plantation": {
@@ -6081,7 +6129,13 @@
       "Artificial Ocular Magic": "Grandmaster",
       "Ocular Mana Architecture": "Grandmaster",
       "Ocular Neurological Engineering": "Master",
-      "Hereditary Bloodline Engineering": "Master"
+      "Hereditary Bloodline Engineering": "Master",
+      "Genesis Eye Mastery": "Grandmaster — Combat",
+      "Ocular Combat Integration": "Grandmaster",
+      "Temporal Combat Integration": "Grandmaster",
+      "Spatial-Temporal Combat Integration": "Grandmaster",
+      "Predictive Combat Processing": "Grandmaster",
+      "Simultaneous Magical Control": "Grandmaster"
     },
     "grain_offers": [
       {
@@ -18924,7 +18978,43 @@
       "guest_day": 29,
       "treasury_reconciliation_pending": true,
       "ordinary_systems": "Ongoing; quantitative updates unverified",
-      "cultivation": "Subsequent doses unconfirmed"
+      "cultivation": "Subsequent doses unconfirmed",
+      "spar": "One-hour spar 09:40–10:40, decisive victory, no significant injuries. Genesis Eye Mastery Grandmaster—Combat; perception, spatial vision/authority, temporal vision/foresight/authority, arcane analysis and unified perception Grandmaster; Dreamweaving and Dreamscape Master. Ocular Combat Integration, Temporal Combat Integration, Spatial-Temporal Combat Integration, Predictive Combat Processing and Simultaneous Magical Control Grandmaster. No biological changes.",
+      "garran_eleanor_knowledge": [
+        "After breakfast summon Garran and Eleanor to private training grounds; activate Genesis Eye and explain its abilities and Grandmaster Temporal Magic. Both agree to nonlethal two-on-one spar.",
+        "One-hour spar 09:40–10:40, decisive victory, no significant injuries. Genesis Eye Mastery Grandmaster—Combat; perception, spatial vision/authority, temporal vision/foresight/authority, arcane analysis and unified perception Grandmaster; Dreamweaving and Dreamscape Master. Ocular Combat Integration, Temporal Combat Integration, Spatial-Temporal Combat Integration, Predictive Combat Processing and Simultaneous Magical Control Grandmaster. No biological changes.",
+        "Tell Garran and Eleanor about approximate 73M G eye cost and possible future personal dragon heart; no research or purchase authorised.",
+        "Joke about Garran becoming part-time marshal and house husband, being uncle to future Voss children and already uncle to Dawnward children. Ten minutes conversation; no pregnancy or job change. Attendant summons Azra to Marcelle regarding expenditure."
+      ],
+      "marcelle_knowledge": [
+        "Joke no eye needed to predict summons; meet Marcelle at 11:00. She identifies 42.7M vault and 30.5M guild purchases, total 73.2M G, sees eye. No duplicate deduction.",
+        "Joke about coolest eye and use foresight to anticipate Marcelle's speech; she witnesses adaptive future perception, asks other capabilities.",
+        "Explain Genesis Eye to Marcelle, demonstrate perception, foresight, 10x clock acceleration, coin suspension, arcane analysis and consensual miniature dragon illusion. She acknowledges potential economic applications and requests advance notice of future major expenses. No commercial project authorised."
+      ]
+    },
+    "day1847": {
+      "action": "Tell Marcelle considering one more organ but deferring. Deactivate eye, depart, spend week helping Southreach construction with spatial/gravity magic and arcane analysis while spending time with princesses. Day1847 19:30 Royal Keep, healthy, eye dormant, guests day36. Progress estimates Southreach94%, capital residential33%, noble23%, Westhaven15%. No additional extraordinary funding; routine accounts unverified. Imperial couple visit unscheduled.",
+      "genesis_eye": {
+        "state": "Dormant",
+        "combat_mastery": "Grandmaster",
+        "dreamweaving": "Master",
+        "dreamscape": "Master"
+      },
+      "project_progress_estimates": {
+        "southreach": 94,
+        "capital_residential_expansion": 33,
+        "noble_district": 23,
+        "westhaven": 15
+      },
+      "imperial_guests": [
+        "Aurelia",
+        "Anastasia",
+        "Victoria"
+      ],
+      "guest_day": 36,
+      "treasury_reconciliation_pending": true,
+      "elixir_subsequent_doses": "Unconfirmed",
+      "dragon_heart": "Deferred concept only"
     }
   }
 }
