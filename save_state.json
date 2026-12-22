@@ -4,34 +4,34 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1512,
+    "day": 1579,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "10:50",
+    "time": "20:45",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2176010,
-    "date": "Day 1512 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2273085,
+    "date": "Day 1579 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 808,
-  "next_turn": 809,
+  "completed_turn": 816,
+  "next_turn": 817,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 816,
-  "last_verified_github_turn": 808,
+  "next_autosave_turn": 824,
+  "last_verified_github_turn": 816,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Southreach — Southern Frontier",
-  "current_scene": "King, Dawnward family and council visiting Southreach founding site.",
+  "location": "Imperial Palace — Private Dining Room",
+  "current_scene": "Emperor asks whether proposed transport network uses spatial gateways or accelerated physical travel; Anastasia offers research.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 474842,
     "territory_km2": 869310,
-    "treasury_gold": 215361500,
+    "treasury_gold": 172591540,
     "national_debt_gold": 0,
-    "standing_military": 6900,
+    "standing_military": 18620,
     "settlements": null,
     "food_reserve_days": null,
     "economic_strength": 96,
@@ -43,9 +43,9 @@
     "international_influence": 42,
     "committed_gold": 620400,
     "uncommitted_gold": 214741100,
-    "day": 1496,
+    "day": 1579,
     "debt_gold": 0,
-    "military": 6900,
+    "military": 18620,
     "monthly_revenue": 52180,
     "monthly_expenditure": 21940,
     "monthly_surplus": 30240,
@@ -73,7 +73,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Treasury stale Day1309 working estimate, unreconciled. 107M acquisition paid, 50M southern development committed, 57.7M military investment authorised. New 620000km² acquisition pending survey, not yet annexed.",
+    "report_note": "Day1572 estimated uncommitted funds after full major commitments, not audited cash; unresolved historical upkeep, ordinary income/expenses, distribution and new frontier acquisition costs.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -132,10 +132,10 @@
       "automatic_hereditary_guardian_succession": null
     },
     "military_training": 10226,
-    "military_enrolled": 23584,
+    "military_enrolled": 25600,
     "population_note": "Previous census; newly acquired population pending",
-    "military_active": 6900,
-    "military_in_training": 16684
+    "military_active": 18620,
+    "military_in_training": 6980
   },
   "active_events": [
     "elite_academy_admission_confirmed",
@@ -4480,6 +4480,54 @@
         "day": 1512,
         "time": "10:50",
         "action": "Names city Southreach and House Dawnward heraldry golden dawning sun on midnight blue shield gold edging, motto pending. Teleports family and council to surveyed city site elevated plateau river confluence, survey camps marking boundaries. Initial12km² reserved150 capacity20000 long-term500000+, budget22M authorised target1691."
+      },
+      {
+        "turn": 809,
+        "day": 1512,
+        "time": "11:45",
+        "action": "Southreach tour 40min, returns family and council, gifts House Dawnward 500000G unrestricted personal funds separate from 22M development budget."
+      },
+      {
+        "turn": 810,
+        "day": 1512,
+        "time": "11:50",
+        "action": "Pats children, promises family always welcome, teaching and sweets whenever they meet; farewell."
+      },
+      {
+        "turn": 811,
+        "day": 1542,
+        "time": "18:30",
+        "action": "30d development120h training150h recruitment30h administration45h. Southreach29%, spent5.84M, permanent4860 temporary6240, 12400ha, 8 villages. Recruitment complete25600 active11300 training14300. Tax holiday ended1522. Children each8h teaching."
+      },
+      {
+        "turn": 812,
+        "day": 1572,
+        "time": "18:30",
+        "action": "30d elite training180h Southreach120h administration40h children16h. Southreach57% spent11.92M remaining10.08M permanent13680 urban7240 rural6440 temporary8420 approved12640 pending23480; 31800ha 16 villages 1840 homes 148km roads 96km irrigation 62 wells 14 outposts 4 schools 5 clinics 186 shops 8 gardens. Military active17400 training8200, 42 existing spellknights recertified, no new elite graduates. Northern87 academy81 citadel66 spellknights67 rangers43%. Original southern development89%. Edmund novice sword beginner earth/control, intermediate geography. Amelia beginner mana perception/control/agricultural magic, novice botany, first seedling growth."
+      },
+      {
+        "turn": 813,
+        "day": 1572,
+        "time": "18:45",
+        "action": "Treasury working uncommitted estimate172591540G from215361500 +8 Panacea surpluses125873440 +5 restoration surpluses69482000 -237200000 major commitments -925400 minor allocations. Historical wages, distribution, ordinary income/expenses and newest620000km² acquisition costs unresolved. Monthly commercial surplus29630580, military upkeep estimate2215000. No audited balance."
+      },
+      {
+        "turn": 814,
+        "day": 1579,
+        "time": "20:15",
+        "action": "Week Imperial Palace catching up with Aurelia gardens, Anastasia spatial/gravity discussion, Victoria sparring, capital outing, countryside picnic, family dinners. Deepened affection no formal courtship. Passive progress Southreach61 original south92 academy85 citadel70 northern92 spellknights71 rangers46; military18620 active6980 training."
+      },
+      {
+        "turn": 815,
+        "day": 1579,
+        "time": "20:35",
+        "action": "Discusses possible western coast and northern expansion, overseas trade. Emperor offers geographic and maritime records, no acquisition authorised."
+      },
+      {
+        "turn": 816,
+        "day": 1579,
+        "time": "20:45",
+        "action": "Discusses fast transportation network central hub capital adjacent international trade hub, domestic major areas and trade destinations, first foreign connection Imperial capital. Emperor supportive in principle subject customs/security. Anastasia offers research collaboration, asks permanent spatial gateways vs accelerated physical transport. No design selected or construction authorised."
       }
     ],
     "plantation": {
@@ -15776,6 +15824,55 @@
         "status": "initial mobilisation"
       },
       "additional_budget_authorised": 0
+    },
+    "day1579": {
+      "southreach": {
+        "progress": 61,
+        "last_spent": 11920000,
+        "last_spent_day": 1572,
+        "budget": 22000000,
+        "last_population": 13680
+      },
+      "house_dawnward": {
+        "personal_gift": 500000,
+        "royal_welcome": true,
+        "teaching_and_sweets_promise": true
+      },
+      "military": {
+        "enrolled": 25600,
+        "active": 18620,
+        "training": 6980,
+        "academy": 85,
+        "citadel": 70,
+        "northern_quality": 92,
+        "spellknight_programme": 71,
+        "ranger_programme": 46,
+        "existing_spellknights_recertified": 42
+      },
+      "southern_development": 92,
+      "treasury": {
+        "estimate_uncommitted": 172591540,
+        "estimate_day": 1572,
+        "monthly_commercial_surplus": 29630580,
+        "unresolved": true
+      },
+      "imperial_visit": {
+        "days": [
+          1573,
+          1579
+        ],
+        "formal_courtship": false
+      },
+      "transport_network": {
+        "status": "concept discussion only",
+        "central_hub": "Dravenhold capital adjacent International Trade District",
+        "first_foreign_connection": "Varkessian Imperial Capital",
+        "imperial_support": "in principle",
+        "anastasia_collaboration": "offered",
+        "design": null,
+        "budget": null
+      },
+      "western_northern_expansion": "consideration only"
     }
   }
 }
