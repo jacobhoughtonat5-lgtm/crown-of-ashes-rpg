@@ -85,7 +85,8 @@
   "compartments": {
     "magical_beast_corpses": {
       "contents": [
-        "ancient_highland_behemoth_day1497"
+        "ancient_highland_behemoth_day1497",
+        "greater_mountain_wyvern_day1497"
       ],
       "stasis": true,
       "isolated": true
@@ -184,6 +185,44 @@
         "seismic mana organ"
       ],
       "research_materials_separately_counted": false
+    },
+    {
+      "id": "greater_mountain_wyvern_day1497",
+      "name": "Greater Mountain Wyvern",
+      "rank": "S",
+      "quantity": 1,
+      "mass_kg_estimated": 14600,
+      "age_years_estimated_min": 280,
+      "length_m": 19.4,
+      "wingspan_m": 36.8,
+      "affinities": [
+        "Wind",
+        "Lightning"
+      ],
+      "mana_core": {
+        "quantity": 1,
+        "type": "Natural integrated dual-affinity core",
+        "condition": "Intact",
+        "separately_harvested": false
+      },
+      "condition": "Complete slain corpse, wings and specialised organs intact, unharvested",
+      "compartment": "magical_beast_corpses",
+      "temporal_stasis": true,
+      "owner": "Azra Franks",
+      "deposited_day": 1497,
+      "deposited_time": "13:46",
+      "research_materials": [
+        "dual-affinity mana core",
+        "atmospheric mana absorption organ",
+        "storm breath organ",
+        "flight musculature",
+        "reinforced lightweight skeleton",
+        "metallic scales",
+        "electrically resistant neural tissue",
+        "reproductive cells",
+        "blood"
+      ],
+      "research_materials_separately_counted": false
     }
   ],
   "transactions": [
@@ -196,6 +235,16 @@
       "destination": "magical_beast_corpses",
       "day": 1497,
       "time": "11:57"
+    },
+    {
+      "id": "deposit_day1497_1346_wyvern",
+      "type": "deposit",
+      "item_id": "greater_mountain_wyvern_day1497",
+      "quantity": 1,
+      "source": "Ashen Highlands — Mountain Range plateau",
+      "destination": "magical_beast_corpses",
+      "day": 1497,
+      "time": "13:46"
     }
   ],
   "integration_rules": [
