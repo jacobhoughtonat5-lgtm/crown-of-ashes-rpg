@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1799,
+    "day": 1811,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "12:45",
+    "time": "10:40",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2589525,
-    "date": "Day 1799 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2612440,
+    "date": "Day 1811 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 976,
-  "next_turn": 977,
+  "completed_turn": 984,
+  "next_turn": 985,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 984,
-  "last_verified_github_turn": 976,
+  "next_autosave_turn": 992,
+  "last_verified_github_turn": 984,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Astorian capital — Grand Royal Square",
-  "current_scene": "Honours awarded; Aldric invites Azra to address assembled soldiers and citizens before banquet.",
+  "location": "Royal Grand Military Academy",
+  "current_scene": "Discussing family plans and proposed noble district with Garran and Eleanor",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 992840,
@@ -5488,6 +5488,48 @@
         "day": 1799,
         "time": "12:45",
         "action": "Wears Obsidian Sovereign formalwear and styles white hair; public honours ceremony; Azra receives Grand Cross and veteran certificate, Garran Order of Golden Lion,750 soldiers Distinguished Military Service medals; Aldric invites speech."
+      },
+      {
+        "turn": 977,
+        "day": 1800,
+        "action": "Returns all750 troops; council meeting"
+      },
+      {
+        "turn": 978,
+        "day": 1800,
+        "action": "Council reports estimated population1008460; capital181240/191600; treasury audit pending"
+      },
+      {
+        "turn": 979,
+        "day": 1802,
+        "action": "Railway commercial launch; residential expansion70000 authorised, proposed7.5M budget pending; two days leisure"
+      },
+      {
+        "turn": 980,
+        "day": 1802,
+        "action": "Visits hunters guild"
+      },
+      {
+        "turn": 981,
+        "day": 1802,
+        "action": "Purchases Inferno Dragon reproductive sample950000G; returns lab"
+      },
+      {
+        "turn": 982,
+        "day": 1804,
+        "action": "Completes Voss upgrade and consenting recipient implementation"
+      },
+      {
+        "turn": 983,
+        "day": 1811,
+        "time": "10:35",
+        "action": "56h fire training Garran and Eleanor Expert fire and fire sword imbuement; gifted20 cultivation elixirs each, one consumed each Day1804,19 each remain; next eligible1811."
+      },
+      {
+        "turn": 984,
+        "day": 1811,
+        "time": "10:40",
+        "action": "Discusses children and offers House Voss family estate in proposed noble district; both enthusiastic, no pregnancy or construction authorised."
       }
     ],
     "plantation": {
@@ -17863,37 +17905,26 @@
       },
       "treasury_reconciliation_pending": true
     },
-    "pending_day1800_1804": [
-      {
-        "turn": 977,
-        "day": 1800,
-        "action": "Returns all750 troops; council meeting"
+    "day1811": {
+      "training_hours": 56,
+      "fire_magic": "Expert",
+      "elixirs": {
+        "gifted": 40,
+        "consumed": 2,
+        "remaining": 38,
+        "next_eligible_day": 1811,
+        "royal_inventory_reconciliation_pending": true
       },
-      {
-        "turn": 978,
-        "day": 1800,
-        "action": "Council reports estimated population1008460; capital181240/191600; treasury audit pending"
+      "family_planning": "Garran and Eleanor have discussed children and welcome future family; no pregnancy established",
+      "noble_district": {
+        "status": "concept only",
+        "house_voss_estate": "offered, design and budget pending"
       },
-      {
-        "turn": 979,
-        "day": 1802,
-        "action": "Railway commercial launch; residential expansion70000 authorised, proposed7.5M budget pending; two days leisure"
-      },
-      {
-        "turn": 980,
-        "day": 1802,
-        "action": "Visits hunters guild"
-      },
-      {
-        "turn": 981,
-        "day": 1802,
-        "action": "Purchases Inferno Dragon reproductive sample950000G; returns lab"
-      },
-      {
-        "turn": 982,
-        "day": 1804,
-        "action": "Completes Voss upgrade and consenting recipient implementation"
-      }
-    ]
+      "population_estimate": 1008460,
+      "railway": "commercially operational",
+      "residential_expansion": 70000,
+      "residential_budget_pending": 7500000,
+      "treasury_reconciliation_pending": true
+    }
   }
 }
