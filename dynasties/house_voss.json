@@ -50,7 +50,7 @@
         "eleanor_ravenshield"
       ],
       "lightning_affinity": "Permanent in inheritors",
-      "inheritance": "Both living recipients successfully integrated with hereditary architecture; complete physiology and lightning affinity passed to inheritors through normal reproduction, actual descendants not yet observed. Eleanor's legal dynasty remains independent. Warseer Eyes remain separate hereditary trait from Garran.",
+      "inheritance": "Complete upgraded physiology, Lightning and Fire affinities and elemental synchronisation hereditary; actual descendants not observed; eyes separate",
       "consent": true,
       "validation": {
         "neural": "Passed in both living recipients",
@@ -64,7 +64,25 @@
         "hereditary_stability": "Completed lineage architecture validated in descendant-cell models; actual multigenerational inheritance not yet observed",
         "appearance": "Normal human proportions and natural hereditary appearance preserved",
         "activation": "Permanent, passive, no upkeep"
-      }
+      },
+      "upgrade": {
+        "day": 1804,
+        "turn": 982,
+        "version": 2,
+        "affinities": [
+          "Lightning",
+          "Fire"
+        ],
+        "permanent": true,
+        "consent": true,
+        "validation": "Successful fictional arcane models and living recipient assessments; actual multigenerational inheritance not observed",
+        "source": "Sovereign Inferno Dragon Reproductive Cell Sample",
+        "sample_consumed": 1,
+        "additional_neural_g": 0,
+        "additional_blood_ml": 0,
+        "skill_ranks_unchanged": true
+      },
+      "fire_affinity": "Permanent in inheritors"
     }
   }
 }
