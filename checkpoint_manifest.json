@@ -1,5 +1,5 @@
 {
-  "turn": 1028,
+  "turn": 1029,
   "files_sha256": {
     "README.md": "4a86a2a53d946afe8da5d6df09e2a2117bb54148460f0db75701f7fb4009fa4e",
     "RESUME_PROMPT.md": "73e6b0ee42714d524d8c5e4b1791227991d77efa560ad221c78526cba9ab78e2",
@@ -13,7 +13,7 @@
     "characters/ordric_thorne.json": "98b24e291d771551512d4ca8963940c518fcd2e4c190f457e4670574320b0300",
     "characters/rowan_veyne.json": "51fe2a3b6f166e0b5720ffe2b7346d71c73cd8c21d5ba9a0bc2ec4c0e6d5f54d",
     "characters/soren_ash.json": "85c1a15905d3e21b54148ad172671576d30c3bf2fd22e14a4581b270541d0a2f",
-    "chronology.json": "0c8a9cbab6f2a3b2c611250d47221d2241fed941288e75d775fe721c3c088691",
+    "chronology.json": "a77da83a1a5ca6ff201a5e3413cd779a34b881bf0312b8384b30cc0eff18c299",
     "dynasties/house_ashford.json": "825b1ffeefb359079d51465a41b0188687793e967f8eab75b8b687e7aa69cef0",
     "dynasties/house_franks.json": "b10c45bacaabb2f9b116b4a0c1f061effff278a1d295e2ac39df2af9999b2f13",
     "dynasties/house_thorne.json": "fd900791eda294cbdde0eb460ad2e4ad1570185c2fd073c5dcf5a519fe95ae44",
@@ -40,9 +40,9 @@
     "organisations/royal_archive.json": "040951bf1b10216fda1ff14612d427b547d96e958b2a93d708ccd6f16c856f6d",
     "organisations/royal_council.json": "e6edd9d3a17a6f832087a116c7fadbcf29d29ab1c8eae9803647ec1274a084f5",
     "organisations/royal_guard.json": "4ffb52c4368ee66cbcc42ffcd63d8e78f0ef2fb0bf826dac375ca791b185c0b3",
-    "player.json": "0250e23459115166e4f9af2d40e15f65d8b615fc453646cdad4819819e0ea6aa",
-    "research/index.json": "fe9fef4b7ad3081c7f1b549dea60b5c84b80f6a05ccf7b359fd45eaae6039d9b",
-    "save_state.json": "2f33446e05da3e9c0e1141e677bebd216d27693e1c8b56aa73b399ebc50cf6b6",
+    "player.json": "211a37d62d0280c31839c424cf83aab3f48adfd2571ea83a4a61831c4891ac12",
+    "research/index.json": "c0305a1c858c42217654f8878d85e61572bd01533d575320b89a7fdf04fbcc83",
+    "save_state.json": "645729e1ca1acac50791f7e1a22b930a20aa4b5a5d2cd0dc94c1de9e7953aa09",
     "settlements/blackstone_keep.json": "7a569306f1ad4af9230965ac56fa6f93384aa9771159262706ba8915eccfc055",
     "settlements/dravenmoor.json": "2eb13f52838d3d2c6ff0dbf2d6c078c159da00378e9e1d050615afdcac2635c0",
     "settlements/village_01.json": "499316c05bba2601eced9cb6f809174a61533a1d7ba81e811c765f727f4396c1",
@@ -64,7 +64,7 @@
     "territories/northern_highlands.json": "ab41b4548793ac1ca4b63619221cfcc82f317f4ae5f60892f0b449470574b3dd",
     "turn_logs/turn_000000.json": "6c4ad2a1bffaac03cefbb7171d53ab0f3a966c48c5e7f7b5b40c2129055cb181",
     "world.json": "fb1ff05effb4dc72887f56f01381d55a186c7abd341b219d2e84f1e59020bb9a",
-    "items/genesis_eye.json": "a55fb7b125968b384bf2cac9d36e0275a6a414964668c513d8d60e6843372da3",
+    "items/genesis_eye.json": "14127a95fc02a681c8d73c759461eb2439065e3dc18df7cae85da580e4742f95",
     "turn_logs/turn_000993.json": "d35e5844b4d9e88ddee576dfffe7e82afdb9b6f8fa91c0767f53a7a3b2c433e6",
     "turn_logs/turn_000994.json": "9b17c2cd56318f200a0a917fe25742a7b0795de8fca6585653b58cfe067b6cbf",
     "turn_logs/turn_000995.json": "bc7c25b61c57d5d3db95f49017739aa7f194f7ddf2ebe3ef6b432bdf5c0dba8e",
@@ -100,9 +100,10 @@
     "turn_logs/turn_001025.json": "bb9ff9adef8a5fd4b821e317a0a02022ee46c019b3da991d94e813eccb0fd2ae",
     "turn_logs/turn_001026.json": "735026274a9068e91978591c8b7d95c4b89809a49be8a53ac932c0405739b7a0",
     "turn_logs/turn_001027.json": "96bb96887248ef5430b960301934f02eceba8ac99aa71874f26abf4965ea3f61",
-    "turn_logs/turn_001028.json": "687360093139dbe09dc1989efaf648376595f13bd4ac57ea01dc14b3c8c44ffd"
+    "turn_logs/turn_001028.json": "687360093139dbe09dc1989efaf648376595f13bd4ac57ea01dc14b3c8c44ffd",
+    "turn_logs/turn_001029.json": "63efd834f228574183dafc14053cae8ccc57b7506907a4a39c1bdd599273c040"
   },
-  "previous_verified_turn": 992,
+  "previous_verified_turn": 1028,
   "checkpoint": "save_state.json",
   "note": "Hashes updated for files changed in this checkpoint; unchanged entries retain prior recorded hashes and may represent historical initialization values. Authoritative campaign state is save_state.json."
 }

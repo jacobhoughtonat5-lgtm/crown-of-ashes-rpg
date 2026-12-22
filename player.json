@@ -10,7 +10,7 @@
   "gender": "Male",
   "race": "Human",
   "height_cm": 190.5,
-  "appearance": "Extremely handsome; tall, athletic, naturally powerful and well-proportioned. Hair and eye colour not yet specified.",
+  "appearance": "Extremely handsome; tall, athletic, naturally powerful and well-proportioned. Pure-white hair and natural right iris; left Genesis Eye appears naturally white while Dormant and Divine Empyrean while Activated.",
   "title": "Sovereign Lord of Dravenhold",
   "dynasty_id": "house_franks",
   "location": "blackstone_keep",
@@ -98,10 +98,23 @@
         "record": "items/genesis_eye.json",
         "completed_day": 1837,
         "classification": "Primordial — Artificial Magical Eye",
-        "recipient_status": "No implantation; one organ stored"
+        "recipient_status": "Permanently implanted in Azra Franks, left eye",
+        "implementation_day": 1837,
+        "implementation_turn": 1029,
+        "permanent": true
       }
     ],
-    "achievements": []
+    "achievements": [],
+    "biological_enhancements": [
+      {
+        "id": "genesis_eye",
+        "record": "items/genesis_eye.json",
+        "permanent": true,
+        "side": "left",
+        "implementation_day": 1837,
+        "implementation_turn": 1029
+      }
+    ]
   },
   "health": "Healthy",
   "mana_capacity": "Unmeasured; extraordinary innate potential",
@@ -110,7 +123,8 @@
     "Royal signet",
     "Inherited court attire",
     "Grand Cross of Astorian Liberation",
-    "Genesis Eye (one; preserved in Royal Research Laboratory, not implanted)"
+    "Genesis Eye (one; permanently implanted in left eye)",
+    "Original natural left eye (removed intact; privately arcane-preserved in laboratory)"
   ],
   "relationships": {},
   "personality": "Player controlled",

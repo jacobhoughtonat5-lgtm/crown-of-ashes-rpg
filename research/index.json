@@ -8,7 +8,9 @@
       "completed_day": 1837,
       "completed_turn": 1028,
       "classification": "Primordial — Artificial Magical Eye",
-      "status": "Created; stable; privately stored; not implanted"
+      "status": "Permanently implanted in Azra Franks — left eye; healthy and fully functional",
+      "implementation_day": 1837,
+      "implementation_turn": 1029
     }
   ],
   "failed": []

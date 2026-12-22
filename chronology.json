@@ -6,9 +6,9 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "11:45",
+    "time": "15:40",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2649945,
+    "elapsed_minutes": 2650180,
     "date": "Day 1837 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
@@ -274,6 +274,12 @@
       "day": 1837,
       "time": "11:45",
       "event": "Returns to private royal laboratory, spends seven days successfully engineering a single Genesis Eye with all eleven source materials, validating full two-state design, supernatural ocular abilities and model compatibility. Organ stable in arcane preservation; not implanted. Both natural eyes intact. Materials consumption registered. Ongoing construction advances independently."
+    },
+    {
+      "turn": 1029,
+      "day": 1837,
+      "time": "15:40",
+      "event": "Azra permanently replaces left eye with Genesis Eye, using established fictional regenerative and biological magic, and conducts controlled living-host trials of all abilities. Successful integration; right eye remains natural white, original left eye preserved privately. All eleven abilities tested, including genuine branching foresight, unified perception and two-state appearance; Temporal Authority basic contained tests only (Temporal Magic Adept), no automatic mastery or numerical ranges. Illusion and Dreamscape tests use isolated feedback models; no external living subject. Left returned Dormant. No additional rare materials consumed. Azra only knows implantation. Await next action."
     }
   ],
   "scheduled": [],
