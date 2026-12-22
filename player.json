@@ -47,8 +47,25 @@
         "record": "magic/hereditary/voss_warseer_physiology.json",
         "completed_day": 1187,
         "classification": "Legendary",
-        "recipient_status": "Successfully implemented in Garran Voss and Eleanor Ravenshield",
-        "implementation_day": 1187
+        "recipient_status": "Upgraded in Garran and Eleanor Day1804",
+        "implementation_day": 1187,
+        "upgrade": {
+          "day": 1804,
+          "turn": 982,
+          "version": 2,
+          "affinities": [
+            "Lightning",
+            "Fire"
+          ],
+          "permanent": true,
+          "consent": true,
+          "validation": "Successful fictional arcane models and living recipient assessments; actual multigenerational inheritance not observed",
+          "source": "Sovereign Inferno Dragon Reproductive Cell Sample",
+          "sample_consumed": 1,
+          "additional_neural_g": 0,
+          "additional_blood_ml": 0,
+          "skill_ranks_unchanged": true
+        }
       },
       {
         "id": "sovereign_spatial_treasury",
