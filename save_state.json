@@ -17832,6 +17832,68 @@
         }
       },
       "attire": "Obsidian Sovereign"
-    }
+    },
+    "day1804": {
+      "upgrade": {
+        "day": 1804,
+        "turn": 982,
+        "version": 2,
+        "affinities": [
+          "Lightning",
+          "Fire"
+        ],
+        "permanent": true,
+        "consent": true,
+        "validation": "Successful fictional arcane models and living recipient assessments; actual multigenerational inheritance not observed",
+        "source": "Sovereign Inferno Dragon Reproductive Cell Sample",
+        "sample_consumed": 1,
+        "additional_neural_g": 0,
+        "additional_blood_ml": 0,
+        "skill_ranks_unchanged": true
+      },
+      "recipients": [
+        "garran_voss",
+        "eleanor_ravenshield"
+      ],
+      "purchase_gold": 950000,
+      "inventory": {
+        "inferno_dragon_reproductive_sample": 0,
+        "thunder_neural_g": 160,
+        "thunder_blood_ml": 65
+      },
+      "treasury_reconciliation_pending": true
+    },
+    "pending_day1800_1804": [
+      {
+        "turn": 977,
+        "day": 1800,
+        "action": "Returns all750 troops; council meeting"
+      },
+      {
+        "turn": 978,
+        "day": 1800,
+        "action": "Council reports estimated population1008460; capital181240/191600; treasury audit pending"
+      },
+      {
+        "turn": 979,
+        "day": 1802,
+        "action": "Railway commercial launch; residential expansion70000 authorised, proposed7.5M budget pending; two days leisure"
+      },
+      {
+        "turn": 980,
+        "day": 1802,
+        "action": "Visits hunters guild"
+      },
+      {
+        "turn": 981,
+        "day": 1802,
+        "action": "Purchases Inferno Dragon reproductive sample950000G; returns lab"
+      },
+      {
+        "turn": 982,
+        "day": 1804,
+        "action": "Completes Voss upgrade and consenting recipient implementation"
+      }
+    ]
   }
 }
