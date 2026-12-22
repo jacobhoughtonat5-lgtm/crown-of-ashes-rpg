@@ -185,10 +185,32 @@
       "appearance": "Normal human proportions and natural hereditary appearance preserved",
       "activation": "Permanent, passive, no upkeep"
     },
-    "house_status": "Independent House Ravenshield member and spouse of House Voss founder; eligible by explicit royal grant"
+    "house_status": "Independent House Ravenshield member and spouse of House Voss founder; eligible by explicit royal grant",
+    "upgrade": {
+      "day": 1804,
+      "turn": 982,
+      "version": 2,
+      "affinities": [
+        "Lightning",
+        "Fire"
+      ],
+      "permanent": true,
+      "consent": true,
+      "validation": "Successful fictional arcane models and living recipient assessments; actual multigenerational inheritance not observed",
+      "source": "Sovereign Inferno Dragon Reproductive Cell Sample",
+      "sample_consumed": 1,
+      "additional_neural_g": 0,
+      "additional_blood_ml": 0,
+      "skill_ranks_unchanged": true
+    },
+    "fire_affinity": "Innate and hereditary"
   },
-  "innate_elemental_affinity": "Lightning",
-  "latest_private_memory": "Azra and Garran privately explained Voss Warseer Physiology including source, enhancement, permanent innate lightning, hereditary implications and complementary Warseer Eyes, model validation and optional rejuvenation. Eleanor appreciates inclusion, willing in principle to receive both after compatibility check; asks about age26–27, preserved fertility and natural appearance. Independent House Ravenshield status unchanged; no implantation or rejuvenation yet. Azra said he mastered lightning magic early and their future children are in good hands. Followed both to private laboratory, agreed to target age25 after clarification; successful rejuvenation, feels refreshed and grateful. No Warseer Physiology received yet. Voluntarily received Voss Warseer Physiology from19:10–20:40 after rejuvenation; tests passed, human appearance and existing skills/affinities preserved, innate lightning affinity confirmed. Delighted at improvements and eager to learn; no Warseer Eyes or new spell mastery granted.",
+  "innate_elemental_affinity": "Lightning and Fire",
+  "latest_private_memory": "Day1804: voluntarily accepted Azra's upgraded Voss Warseer Physiology; stable dual affinities; existing skills and appearance preserved.",
   "canonical_record_source": "save_state.json session_checkpoint.eleanor_ravenshield",
-  "last_updated_day": 1187
+  "last_updated_day": 1187,
+  "innate_elemental_affinities": [
+    "Lightning",
+    "Fire"
+  ]
 }
