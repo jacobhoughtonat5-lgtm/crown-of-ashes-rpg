@@ -30,7 +30,16 @@
   },
   "acquired": {
     "skills": {},
-    "spells": [],
+    "spells": [
+      {
+        "id": "sovereign_spatial_treasury",
+        "name": "Sovereign Spatial Treasury — Infinite Dimensional Vault",
+        "classification": "Legendary",
+        "record": "assets/sovereign_spatial_treasury.json",
+        "completed_day": 1497,
+        "permanent": true
+      }
+    ],
     "disciplines": {},
     "research": [
       {
@@ -40,6 +49,14 @@
         "classification": "Legendary",
         "recipient_status": "Successfully implemented in Garran Voss and Eleanor Ravenshield",
         "implementation_day": 1187
+      },
+      {
+        "id": "sovereign_spatial_treasury",
+        "name": "Sovereign Spatial Treasury — Infinite Dimensional Vault",
+        "classification": "Legendary",
+        "record": "assets/sovereign_spatial_treasury.json",
+        "completed_day": 1497,
+        "permanent": true
       }
     ],
     "achievements": []
