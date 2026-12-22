@@ -9,8 +9,8 @@
   "completed_turn": 562,
   "compatibility": "Warseer Eyes",
   "complementary_record": "magic/hereditary/warseer_eyes.json",
-  "innate_elemental_affinity": "Lightning",
-  "status": "Completed and successfully implemented in Garran Voss and Eleanor Ravenshield, Day1187; active and hereditary",
+  "innate_elemental_affinity": "Lightning and Fire",
+  "status": "Upgraded and implemented in consenting Garran and Eleanor Day1804",
   "source_materials": [
     {
       "name": "Sovereign Thunder Dragon Neural Tissue",
@@ -25,6 +25,12 @@
       "remaining_ml": 65,
       "research_used_ml": 25,
       "implementation_used_ml": 10
+    },
+    {
+      "name": "Sovereign Inferno Dragon Reproductive Cell Sample",
+      "used_samples": 1,
+      "remaining_samples": 0,
+      "purchase_gold": 950000
     }
   ],
   "architecture": {
@@ -37,7 +43,8 @@
       "Accelerated muscle-memory acquisition and retention",
       "Enhanced balance, proprioception and spatial awareness",
       "Resistance to neurological damage, paralysis and electrical overload",
-      "Seamless synchronisation of intent and execution"
+      "Seamless synchronisation of intent and execution",
+      "Enhanced thermal resistance, neurological endurance and simultaneous physical-magical coordination"
     ],
     "Sovereign Draconic Blood Architecture": [
       "Exceptionally enhanced cellular vitality",
@@ -49,7 +56,8 @@
       "Increased lightning and electrical damage resistance",
       "Accelerated recovery from physical and magical exhaustion",
       "Extended natural lifespan and physical prime",
-      "Supports enhanced metabolic, neurological and magical demands"
+      "Supports enhanced metabolic, neurological and magical demands",
+      "Further enhanced regeneration, longevity, cellular stability, metabolic efficiency and thermal resistance"
     ],
     "Draconic Physical Architecture": [
       "Significantly increased muscular strength and explosive power",
@@ -61,7 +69,8 @@
       "Enhanced resistance to physical trauma",
       "Accelerated muscular and skeletal recovery",
       "Superior metabolic and energy efficiency",
-      "Preserves natural human proportions and flexibility"
+      "Preserves natural human proportions and flexibility",
+      "Further reinforced strength, skeleton, connective tissues, recovery and heat tolerance; dual-element reinforcement compatibility"
     ],
     "Sovereign Lightning Affinity": [
       "Guaranteed innate lightning affinity from birth for every inheritor",
@@ -81,7 +90,22 @@
       "Exceptional precision exploiting perceived weaknesses and openings",
       "Simultaneous processing of combat movements and magical phenomena",
       "Seamless sensory, analytical and physical coordination",
-      "All existing Warseer Eyes abilities preserved separately"
+      "All existing Warseer Eyes abilities preserved separately",
+      "Enhanced ocular coordination with dual-element spellcasting; existing eyes unchanged"
+    ],
+    "Sovereign Draconic Mana Architecture": [
+      "Increased capacity, regeneration, circulation and control",
+      "Reduced elemental expenditure and backlash; sustained simultaneous casting and high-output tolerance"
+    ],
+    "Sovereign Fire Affinity": [
+      "Guaranteed innate hereditary Fire affinity",
+      "Enhanced fire control, potency, efficiency, learning and reinforcement compatibility",
+      "Resistance to fire and extreme heat; enhanced flame temperature, intensity and concentration control"
+    ],
+    "Sovereign Elemental Synchronisation": [
+      "Seamless Lightning–Fire transitions and simultaneous manipulation",
+      "Reduced interference, expenditure and backlash",
+      "Stable compound spells and combined reinforcement; potential plasma research, no automatic spell mastery"
     ]
   },
   "inheritance": [
@@ -91,13 +115,15 @@
     "Compatible with existing hereditary characteristics and normal human development",
     "Preserved fertility and human reproductive compatibility",
     "Designed to prevent genetic degradation and harmful mutations",
-    "No additional dragon material or continuous mana or intervention required for descendants"
+    "No additional dragon material or continuous mana or intervention required for descendants",
+    "Both Lightning and Fire and elemental synchronisation guaranteed in inheritors; other affinities preserved"
   ],
   "appearance": [
     "Completely human anatomy and natural inherited appearance",
     "No scales, horns, claws, tails, colour alteration or excessive muscular development",
     "Natural proportions, facial features and development",
-    "Permanently active without transformation"
+    "Permanently active without transformation",
+    "No wings or permanent electrical or thermal emissions"
   ],
   "validation": {
     "neural": "Passed",
@@ -108,7 +134,8 @@
     "lightning_affinity": "Passed",
     "hereditary_stability": "Passed simulated descendant-cell models; actual multigenerational transmission not yet observed",
     "warseer_compatibility": "Passed non-invasive architecture models; actual recipient adaptation pending",
-    "fertility": "Compatible in models; real offspring not yet observed"
+    "fertility": "Compatible in models; real offspring not yet observed",
+    "upgrade": "Successful fictional arcane models and living recipient assessments; actual multigenerational inheritance not observed"
   },
   "implementation": {
     "eligible": [
@@ -135,7 +162,25 @@
         "source_use": {
           "neural_g": 10,
           "blood_ml": 5
-        }
+        },
+        "upgrade": {
+          "day": 1804,
+          "turn": 982,
+          "version": 2,
+          "affinities": [
+            "Lightning",
+            "Fire"
+          ],
+          "permanent": true,
+          "consent": true,
+          "validation": "Successful fictional arcane models and living recipient assessments; actual multigenerational inheritance not observed",
+          "source": "Sovereign Inferno Dragon Reproductive Cell Sample",
+          "sample_consumed": 1,
+          "additional_neural_g": 0,
+          "additional_blood_ml": 0,
+          "skill_ranks_unchanged": true
+        },
+        "fire_affinity": "Innate, hereditary"
       },
       {
         "name": "Lady Eleanor Ravenshield",
@@ -155,7 +200,25 @@
         "source_use": {
           "neural_g": 10,
           "blood_ml": 5
-        }
+        },
+        "upgrade": {
+          "day": 1804,
+          "turn": 982,
+          "version": 2,
+          "affinities": [
+            "Lightning",
+            "Fire"
+          ],
+          "permanent": true,
+          "consent": true,
+          "validation": "Successful fictional arcane models and living recipient assessments; actual multigenerational inheritance not observed",
+          "source": "Sovereign Inferno Dragon Reproductive Cell Sample",
+          "sample_consumed": 1,
+          "additional_neural_g": 0,
+          "additional_blood_ml": 0,
+          "skill_ranks_unchanged": true
+        },
+        "fire_affinity": "Innate, hereditary"
       }
     ],
     "consent": "Both recipients voluntarily consented before procedure",
@@ -175,7 +238,45 @@
       "hereditary_stability": "Completed lineage architecture validated in descendant-cell models; actual multigenerational inheritance not yet observed",
       "appearance": "Normal human proportions and natural hereditary appearance preserved",
       "activation": "Permanent, passive, no upkeep"
+    },
+    "upgrade": {
+      "day": 1804,
+      "turn": 982,
+      "version": 2,
+      "affinities": [
+        "Lightning",
+        "Fire"
+      ],
+      "permanent": true,
+      "consent": true,
+      "validation": "Successful fictional arcane models and living recipient assessments; actual multigenerational inheritance not observed",
+      "source": "Sovereign Inferno Dragon Reproductive Cell Sample",
+      "sample_consumed": 1,
+      "additional_neural_g": 0,
+      "additional_blood_ml": 0,
+      "skill_ranks_unchanged": true
     }
   },
-  "inheritance_status": "Both living recipients successfully integrated with hereditary architecture; complete physiology and lightning affinity passed to inheritors through normal reproduction, actual descendants not yet observed. Eleanor's legal dynasty remains independent. Warseer Eyes remain separate hereditary trait from Garran."
+  "inheritance_status": "Both affinities and full upgraded architecture hereditary in design; actual multigenerational inheritance unobserved; Eleanor retains independent house; eyes separate",
+  "innate_elemental_affinities": [
+    "Lightning",
+    "Fire"
+  ],
+  "upgrade": {
+    "day": 1804,
+    "turn": 982,
+    "version": 2,
+    "affinities": [
+      "Lightning",
+      "Fire"
+    ],
+    "permanent": true,
+    "consent": true,
+    "validation": "Successful fictional arcane models and living recipient assessments; actual multigenerational inheritance not observed",
+    "source": "Sovereign Inferno Dragon Reproductive Cell Sample",
+    "sample_consumed": 1,
+    "additional_neural_g": 0,
+    "additional_blood_ml": 0,
+    "skill_ranks_unchanged": true
+  }
 }
