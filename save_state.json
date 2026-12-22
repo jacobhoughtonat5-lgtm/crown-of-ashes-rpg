@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1430,
+    "day": 1446,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "13:20",
+    "time": "18:55",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2058080,
-    "date": "Day 1430 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2081455,
+    "date": "Day 1446 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 760,
-  "next_turn": 761,
+  "completed_turn": 768,
+  "next_turn": 769,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 768,
-  "last_verified_github_turn": 760,
+  "next_autosave_turn": 776,
+  "last_verified_github_turn": 768,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Varkessian Empire — Imperial Palace — Private Dining Room",
-  "current_scene": "Imperial family lunch; Emperor asks about territorial expansion methods",
+  "location": "Dravenhold — Royal Castle — Grand Council Chamber",
+  "current_scene": "Southern noble audience; development proposal and agricultural visit timing awaiting sovereign response",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 99842,
@@ -4186,6 +4186,54 @@
         "day": 1430,
         "time": "13:20",
         "action": "Jokes every meal marriage debate, perhaps in a year, intends significant territorial expansion in coming months, reason for military expansion. Emperor asks purchase or military intervention, Victoria asks scale. No marriage commitment or expansion authorisation."
+      },
+      {
+        "turn": 761,
+        "day": 1430,
+        "time": "13:30",
+        "action": "States ambition more than double land/population within year, south and further unexplored south, possibly west towards Valmere and northern frozen beasts. Emperor offers archive access."
+      },
+      {
+        "turn": 762,
+        "day": 1431,
+        "time": "07:30",
+        "action": "Prefers adventure, aspirational epithet The Conqueror. Leaves imperial lunch1420 teleports home1425, relaxes, sleeps2230–0730. Anastasia promises assessment."
+      },
+      {
+        "turn": 763,
+        "day": 1432,
+        "time": "09:25",
+        "action": "Council reviews six assessed expansion regions, total630800km2 population688600+ cost163.5–265M. No authorisation yet."
+      },
+      {
+        "turn": 764,
+        "day": 1432,
+        "time": "09:30",
+        "action": "Suggests adventure with Garran after southern acquisitions. Garran agrees in principle."
+      },
+      {
+        "turn": 765,
+        "day": 1432,
+        "time": "09:50",
+        "action": "Authorises South and Southeast acquisitions, personal meeting then administrative unification, personal agricultural restoration then southern expedition with Garran. Citizen tax holiday90d effective1432 resumes1522, all domestic citizen taxes including businesses waived not deferred, foreign duties unchanged, new citizens included remaining duration."
+      },
+      {
+        "turn": 766,
+        "day": 1439,
+        "time": "18:15",
+        "action": "56h training engineers graduate70, active6700, spellknights96%. Imperial first dose final capacity/regen/circulation Emperor2.1/.7/.8 Empress2.3/.8/.9 Aurelia2.6/.9/.9 Anastasia2.9/1/1 Victoria2.8/.9/1, no adverse effects. Second doses1437, remaining30, results pending. Negotiations south75% southeast60% target109.3M."
+      },
+      {
+        "turn": 767,
+        "day": 1446,
+        "time": "18:40",
+        "action": "56h training all200 spellknights graduate1445, active6900. South acquired45.8M southeast61.2M total107M paid debt-free, territory249310km2 estimated population474842. Harvest1443 +16000 fruit74170. Eight prominent southern nobles attend castle audience, administrative unification pending."
+      },
+      {
+        "turn": 768,
+        "day": 1446,
+        "time": "18:55",
+        "action": "Welcomes southern nobles, candidly recounts inherited poverty and debt, promises golden age substantial development this year and personal assistance, invites immediate concerns. Eight nobles respond favourably with sector concerns. Marcelle proposes37M development not approved. Rowan proposes unified administration. Cedric reports unusual frontier beast activity unverified. Alistair asks when agricultural visit begins."
       }
     ],
     "plantation": {
@@ -15069,6 +15117,151 @@
         "expansion_intent": "significant in coming months, no acquisition authorised",
         "awaiting": "Emperor asks purchase or military intervention; Victoria asks scale"
       }
+    },
+    "day1446": {
+      "territory_km2": 249310,
+      "population_estimate": 474842,
+      "acquisitions": {
+        "south": {
+          "area": 96000,
+          "population": 165000,
+          "price": 45800000
+        },
+        "southeast": {
+          "area": 128000,
+          "population": 210000,
+          "price": 61200000
+        },
+        "paid": 107000000,
+        "debt": 0,
+        "unification": "pending"
+      },
+      "tax_holiday": {
+        "start": 1432,
+        "resume": 1522,
+        "remaining_days": 76,
+        "domestic_citizen_tax_rate": 0,
+        "deferred": false,
+        "foreign_duties_unchanged": true
+      },
+      "military": {
+        "active": 6900,
+        "training": 0,
+        "royal_legion": 5050,
+        "northern": 800,
+        "western": 1050,
+        "heavy_spellknights": 200,
+        "engineers": 100
+      },
+      "orchard": {
+        "fruit": 74170,
+        "next_harvest": 1458
+      },
+      "cultivation_elixir": {
+        "crown_inventory": 1280,
+        "imperial_remaining": 30,
+        "second_dose_day": 1437,
+        "second_results": "pending",
+        "first_results_percent": {
+          "emperor": [
+            2.1,
+            0.7,
+            0.8
+          ],
+          "empress": [
+            2.3,
+            0.8,
+            0.9
+          ],
+          "aurelia": [
+            2.6,
+            0.9,
+            0.9
+          ],
+          "anastasia": [
+            2.9,
+            1,
+            1
+          ],
+          "victoria": [
+            2.8,
+            0.9,
+            1
+          ]
+        }
+      },
+      "southern_nobles": [
+        [
+          "Duke Alistair Ashbourne",
+          57,
+          "South",
+          "agriculture"
+        ],
+        [
+          "Duchess Helena Ravencourt",
+          48,
+          "Southeast",
+          "commerce"
+        ],
+        [
+          "Marquess Cedric Blackmoor",
+          52,
+          "South",
+          "frontier security"
+        ],
+        [
+          "Count Lucian Silvermere",
+          44,
+          "Southeast",
+          "transport"
+        ],
+        [
+          "Countess Elowen Greenvale",
+          39,
+          "South",
+          "rural prosperity"
+        ],
+        [
+          "Count Edmund Ironcrest",
+          61,
+          "Southeast",
+          "mining"
+        ],
+        [
+          "Marquess Adrian Thornfield",
+          36,
+          "Southeast",
+          "governance"
+        ],
+        [
+          "Countess Isolde Dawnmere",
+          46,
+          "South",
+          "education"
+        ]
+      ],
+      "development_proposal": {
+        "approved": false,
+        "total": 37000000,
+        "allocations": {
+          "agriculture": 6500000,
+          "roads": 8000000,
+          "rural": 3500000,
+          "medical": 2500000,
+          "education": 3000000,
+          "mining": 4500000,
+          "commerce": 3000000,
+          "security": 5000000,
+          "administration": 1000000
+        }
+      },
+      "expedition": {
+        "planned": true,
+        "companion": "Garran",
+        "after": "unification and agricultural restoration",
+        "frontier_reports": "unverified unusual beast activity"
+      },
+      "treasury": "unreconciled; 107M acquisition paid, no exact balance"
     }
   }
 }
