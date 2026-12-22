@@ -4,34 +4,34 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1579,
+    "day": 1587,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "20:45",
+    "time": "07:30",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2273085,
-    "date": "Day 1579 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2283810,
+    "date": "Day 1587 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 816,
-  "next_turn": 817,
+  "completed_turn": 824,
+  "next_turn": 825,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 824,
-  "last_verified_github_turn": 816,
+  "next_autosave_turn": 832,
+  "last_verified_github_turn": 824,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Imperial Palace — Private Dining Room",
-  "current_scene": "Emperor asks whether proposed transport network uses spatial gateways or accelerated physical travel; Anastasia offers research.",
+  "location": "Royal Castle — Private Royal Chambers",
+  "current_scene": "Awake after week in Eralith, morning schedule unrestricted.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 474842,
     "territory_km2": 869310,
     "treasury_gold": 172591540,
     "national_debt_gold": 0,
-    "standing_military": 18620,
+    "standing_military": 19840,
     "settlements": null,
     "food_reserve_days": null,
     "economic_strength": 96,
@@ -43,9 +43,9 @@
     "international_influence": 42,
     "committed_gold": 620400,
     "uncommitted_gold": 214741100,
-    "day": 1579,
+    "day": 1587,
     "debt_gold": 0,
-    "military": 18620,
+    "military": 19840,
     "monthly_revenue": 52180,
     "monthly_expenditure": 21940,
     "monthly_surplus": 30240,
@@ -134,8 +134,8 @@
     "military_training": 10226,
     "military_enrolled": 25600,
     "population_note": "Previous census; newly acquired population pending",
-    "military_active": 18620,
-    "military_in_training": 6980
+    "military_active": 19840,
+    "military_in_training": 5760
   },
   "active_events": [
     "elite_academy_admission_confirmed",
@@ -4528,6 +4528,54 @@
         "day": 1579,
         "time": "20:45",
         "action": "Discusses fast transportation network central hub capital adjacent international trade hub, domestic major areas and trade destinations, first foreign connection Imperial capital. Emperor supportive in principle subject customs/security. Anastasia offers research collaboration, asks permanent spatial gateways vs accelerated physical transport. No design selected or construction authorised."
+      },
+      {
+        "turn": 817,
+        "day": 1579,
+        "time": "20:55",
+        "action": "Azra selects magically accelerated physical route, excludes permanent spatial gates due security. Emperor offers corridor/terminal discussion, Anastasia proposes arcane railway, gravity levitation, arcane highway, sovereign arcane transit concepts. No design selected, budget or research authorised."
+      },
+      {
+        "turn": 818,
+        "day": 1580,
+        "time": "07:30",
+        "action": "Farewell imperial family Day1579 21:40, teleport castle21:45, sleep, wake fully rested."
+      },
+      {
+        "turn": 819,
+        "day": 1580,
+        "time": "08:20",
+        "action": "Teleports outside Eralith capital, requests entry in Grandmaster Eltharin, guards recognise and grant entry, offer notify household."
+      },
+      {
+        "turn": 820,
+        "day": 1580,
+        "time": "09:00",
+        "action": "Accepts notification and visits royal household, private reception with Aeltharion, Elyndra, Aeliriel, Lythienne, Vaelora, warm reunion."
+      },
+      {
+        "turn": 821,
+        "day": 1580,
+        "time": "09:10",
+        "action": "Explains social visit, mentions slain behemoth and wyvern and encounter with wingless six-legged five-affinity dragon ~80m in mana-rich cavern. King mentions ancient terrestrial dragon records."
+      },
+      {
+        "turn": 822,
+        "day": 1580,
+        "time": "09:25",
+        "action": "Describes Garran expedition, beasts and dragon 78.4m 23.6m 2800t estimated age3000+ SS, obsidian scales four horns crystalline spine six legs no wings five elemental affinities apparent single core supplementary reservoirs, dormant undisturbed at310m, cavern900x350m. King suggests Aethrakar primordial earthbound sovereign lineage, possibly sapient, dormant decades, unconfirmed. Lythienne offers archives. No coordinates or vault disclosed."
+      },
+      {
+        "turn": 823,
+        "day": 1586,
+        "time": "19:40",
+        "action": "Says specimens safely stored for research. Week in Eralith days1580–1586: ancient archives with Lythienne three consistent accounts inconclusive, Aeliriel gardens, Vaelora archery Azra500/500 Vaelora496/500 and sparring, Lythienne enchanting workshop no restricted disclosure, forest riding picnic all three, capital excursion, final leisure. All three princesses strong growing romantic affection exceptional trust, Azra unaware, no formal courtship. Parents privately supportive no pressure. King proposes family visit. Passive kingdom progress Southreach65 original south95 academy89 citadel74 northern97 spellknights75 rangers49, military19840 active5760 training."
+      },
+      {
+        "turn": 824,
+        "day": 1587,
+        "time": "07:30",
+        "action": "Azra invites Eralith royal family to visit whenever ready with advance letter, promises clear schedule. Family accepts in principle no date. Farewell Day1586 21:15, teleport castle21:20 sleep wake Day1587 07:30 health/mana100."
       }
     ],
     "plantation": {
@@ -15873,6 +15921,62 @@
         "budget": null
       },
       "western_northern_expansion": "consideration only"
+    },
+    "day1587": {
+      "health": 100,
+      "mana": 100,
+      "southreach_progress": 65,
+      "southern_development": 95,
+      "military": {
+        "enrolled": 25600,
+        "active": 19840,
+        "training": 5760,
+        "academy": 89,
+        "citadel": 74,
+        "northern_quality": 97,
+        "spellknights": 75,
+        "rangers": 49
+      },
+      "treasury": {
+        "estimate_uncommitted": 172591540,
+        "estimate_day": 1572,
+        "unresolved": true
+      },
+      "transport_network": {
+        "method": "magically accelerated physical route",
+        "permanent_spatial_gates_excluded": true,
+        "status": "concept only",
+        "first_foreign_connection": "Varkessian Imperial Capital",
+        "imperial_support": "in principle",
+        "research_authorised": false
+      },
+      "eralith_visit": {
+        "days": [
+          1580,
+          1586
+        ],
+        "language": "Eltharin",
+        "dragon_identification": {
+          "candidate": "Aethrakar — Primordial Earthbound Sovereigns",
+          "confirmed": false,
+          "three_consistent_ancient_accounts": true,
+          "coordinates_disclosed": false,
+          "vault_disclosed": false
+        },
+        "relationships": {
+          "aeliriel": "exceptional trust, very high closeness, strong growing romantic affection",
+          "lythienne": "exceptional trust and intellectual compatibility, strong growing romantic affection",
+          "vaelora": "exceptional trust and martial compatibility, strong growing romantic affection",
+          "player_aware": false,
+          "formal_courtship": false
+        },
+        "family_visit": {
+          "invited": true,
+          "accepted_in_principle": true,
+          "advance_letter_required": true,
+          "date": null
+        }
+      }
     }
   }
 }
