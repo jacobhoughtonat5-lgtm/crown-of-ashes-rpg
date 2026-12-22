@@ -4,31 +4,31 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1720,
+    "day": 1782,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "16:20",
+    "time": "10:45",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2475980,
-    "date": "Day 1720 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2564925,
+    "date": "Day 1782 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 872,
-  "next_turn": 873,
+  "completed_turn": 880,
+  "next_turn": 881,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 880,
-  "last_verified_github_turn": 872,
+  "next_autosave_turn": 888,
+  "last_verified_github_turn": 880,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Royal Castle of Dravenhold",
-  "current_scene": "Returned with ratified treaty; preliminary railway planning notified; funding documents pending.",
+  "location": "Varkessian Grand Railway Terminal",
+  "current_scene": "Joint inauguration complete, royal family touring terminal, commercial certification pending.",
   "awaiting_player_action": true,
   "kingdom_summary": {
-    "population": 474842,
-    "territory_km2": 869310,
+    "population": 992840,
+    "territory_km2": 1194310,
     "treasury_gold": 172591540,
     "national_debt_gold": 0,
     "standing_military": 25600,
@@ -123,7 +123,7 @@
     "restored_agricultural_land_ha": 112460,
     "annual_projected_agriculture_tonnes": null,
     "treasury_estimated": true,
-    "capital_population": 15286,
+    "capital_population": 176420,
     "northern_territory": {
       "official_name": "Northern Territory of Dravenhold",
       "guardian": "Magnus Frostward",
@@ -4864,6 +4864,54 @@
         "day": 1720,
         "time": "16:20",
         "action": "Farewell hugs, teleports castle with signed railway treaty, Rowan receives for diplomatic archive, authority notified to coordinate surveys and preliminary planning; Marcelle prepares funding documents. Privately after departure Empress urges daughters to hurry and marry Azra; Emperor advocates autonomy, Aurelia wants genuine love, all three have romantic feelings but no courtship. Azra unaware."
+      },
+      {
+        "turn": 873,
+        "day": 1721,
+        "time": "10:20",
+        "action": "Council treaty delivery, authorises64M railway, capital progress report."
+      },
+      {
+        "turn": 874,
+        "day": 1751,
+        "time": "18:00",
+        "action": "30 days construction, 2400 rotating soldiers, capital projects complete capacity191600 population160080; railway58% spent34.56M; Southreach population65280 urban19980 farmland76800ha."
+      },
+      {
+        "turn": 875,
+        "day": 1751,
+        "time": "18:25",
+        "action": "Authorises38M Southreach Phase II capacity100000, national estimated population824600."
+      },
+      {
+        "turn": 876,
+        "day": 1751,
+        "time": "18:40",
+        "action": "Discusses westward coastal expansion and overseas trade."
+      },
+      {
+        "turn": 877,
+        "day": 1751,
+        "time": "18:50",
+        "action": "Valmere war risk assessed very low, no mobilisation."
+      },
+      {
+        "turn": 878,
+        "day": 1781,
+        "time": "18:00",
+        "action": "Acquires Greater Western Frontier145000km²24M and Western Coastal Plains180000km²36M peacefully, merges with existing Western Territories341200km² population212600 coastline1280km seven harbours. National1194310km² population992840 capital176420. Railway99% spent61.84M of64M, all infrastructure and rolling stock complete final certification pending. Southreach51% spent18.62M of38M capacity59200 urban37840 regional89640 farmland125844ha settlements48 schools27 medical27."
+      },
+      {
+        "turn": 879,
+        "day": 1782,
+        "time": "08:50",
+        "action": "Defers coastal city, travels Imperial palace in Obsidian Sovereign attire for inauguration."
+      },
+      {
+        "turn": 880,
+        "day": 1782,
+        "time": "10:45",
+        "action": "Grants Imperial royal family complimentary royal carriage travel as friends discount. Jointly unveils Varkessian Grand Railway Terminal with Emperor at10:00, tours terminal. Commercial operations pending certification expected1784–1786."
       }
     ],
     "plantation": {
@@ -16789,6 +16837,53 @@
       },
       "railway_treaty_delivered_to_rowan": true,
       "railway_preliminary_planning_notified": true
+    },
+    "day1782": {
+      "territory_km2": 1194310,
+      "population_estimate": 992840,
+      "capital": {
+        "population": 176420,
+        "capacity": 191600,
+        "development_complete": true
+      },
+      "western": {
+        "area_km2": 341200,
+        "population": 212600,
+        "coastline_km": 1280,
+        "harbours": 7,
+        "acquisition_cost": 60000000,
+        "coastal_city_deferred": true
+      },
+      "railway": {
+        "budget": 64000000,
+        "spent": 61840000,
+        "remaining": 2160000,
+        "completion": 99,
+        "international_km": 3200,
+        "domestic_km": 3840,
+        "terminal_inaugurated": true,
+        "inauguration_day": 1782,
+        "commercial_certification_pending": true,
+        "imperial_family_complimentary_royal_carriage": true
+      },
+      "southreach": {
+        "budget": 38000000,
+        "spent": 18620000,
+        "remaining": 19380000,
+        "completion": 51,
+        "capacity": 59200,
+        "target_capacity": 100000,
+        "urban_population": 37840,
+        "regional_population": 89640,
+        "farmland_ha": 125844,
+        "settlements": 48,
+        "schools": 27,
+        "medical_facilities": 27
+      },
+      "military_construction_personnel": 2400,
+      "treasury_reconciliation_pending": true,
+      "health": 100,
+      "mana": 100
     }
   }
 }
