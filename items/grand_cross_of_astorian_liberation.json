@@ -1,0 +1,30 @@
+{
+  "id": "grand_cross_of_astorian_liberation",
+  "name": "Grand Cross of Astorian Liberation",
+  "classification": "Supreme Royal Military Decoration",
+  "rarity": "Legendary",
+  "owner": "Azra Franks",
+  "quantity": 1,
+  "permanent": true,
+  "awarded_by": "King Aldric IV of Astoria",
+  "acquired_day": 1799,
+  "recipient_number": 5,
+  "established_years_before_award": 287,
+  "first_foreign_sovereign": true,
+  "youngest_recipient": true,
+  "appearance": "Gold and white enamel cross, central golden lion, royal crimson gemstones, crown and crimson-and-gold ribbon.",
+  "privileges": [
+    "Liberator of Astoria recognition",
+    "Lifetime honorary Astorian citizenship",
+    "Royal Hall of Heroes recognition",
+    "Permanent invitation to Astorian royal ceremonies",
+    "Formal wear entitlement",
+    "Royal Archives military service record"
+  ],
+  "allegiance_obligation": false,
+  "magical_effects": [],
+  "condition": "Intact",
+  "last_known_location": "Worn on Obsidian Sovereign attire",
+  "source": "Day 1799, turn 976 honours ceremony",
+  "veteran_certificate_separate": true
+}
