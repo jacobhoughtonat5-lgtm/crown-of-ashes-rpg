@@ -4,34 +4,34 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1587,
+    "day": 1648,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "16:30",
+    "time": "19:05",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2284350,
-    "date": "Day 1587 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2372345,
+    "date": "Day 1648 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 827,
-  "next_turn": 828,
+  "completed_turn": 832,
+  "next_turn": 833,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 832,
-  "last_verified_github_turn": 827,
+  "next_autosave_turn": 840,
+  "last_verified_github_turn": 832,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "House Frostward Estate — Grand Reception Hall",
-  "current_scene": "Hereditary blessing completed; Magnus expresses gratitude.",
+  "location": "Royal Castle — Private Biological Research Laboratory",
+  "current_scene": "Sovereign Tidal Dragon Blood purchased and stored, awaiting research instructions.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 474842,
     "territory_km2": 869310,
     "treasury_gold": 172591540,
     "national_debt_gold": 0,
-    "standing_military": 19840,
+    "standing_military": 25600,
     "settlements": null,
     "food_reserve_days": null,
     "economic_strength": 96,
@@ -43,9 +43,9 @@
     "international_influence": 42,
     "committed_gold": 620400,
     "uncommitted_gold": 214741100,
-    "day": 1587,
+    "day": 1648,
     "debt_gold": 0,
-    "military": 19840,
+    "military": 25600,
     "monthly_revenue": 52180,
     "monthly_expenditure": 21940,
     "monthly_surplus": 30240,
@@ -134,8 +134,8 @@
     "military_training": 10226,
     "military_enrolled": 25600,
     "population_note": "Previous census; newly acquired population pending",
-    "military_active": 19840,
-    "military_in_training": 5760
+    "military_active": 25600,
+    "military_in_training": 0
   },
   "active_events": [
     "elite_academy_admission_confirmed",
@@ -4594,6 +4594,36 @@
         "day": 1587,
         "time": "16:30",
         "action": "Family accepts; Azra researches, stabilises and implements Frostward Primordial Physiology in all existing consenting members; frost affinity permanent, hereditary adult heights male200–220 female185–205, no Glacial Dominion, existing traits preserved. GitHub records registered; material quantities pending."
+      },
+      {
+        "turn": 828,
+        "day": 1588,
+        "time": "08:00",
+        "action": "Celebrates Frostward blessing with family feast Day1587, Magnus toast and deep gratitude, departs23:45 teleport castle sleep wake fully rested."
+      },
+      {
+        "turn": 829,
+        "day": 1618,
+        "time": "18:30",
+        "action": "30 days Southreach120h Rangers100h Spellknights100h administration40h Dawnward children16h. Southreach86%, spent18.76M remaining3.24M, settlers28460 urban16840 rural11620, 24 villages58400ha4280 homes326km roads214km irrigation118 wells24 outposts12 schools9 medical486 shops22 gardens. Rangers82% 300 candidates no graduates. Spellknights94% 184 existing recertified72 new graduates272 operational. Military24180 active1420 training. Original south academy northern complete, citadel92%. Edmund beginner sword earth mana intermediate geography; Amelia intermediate mana perception control agriculture botany."
+      },
+      {
+        "turn": 830,
+        "day": 1648,
+        "time": "18:30",
+        "action": "30 days Southreach120h citadel60h Rangers100h Spellknights80h administration40h children16h. All eight major programmes complete. Southreach initial phase100% 43 days early, spent21.68M unspent320k pending release, settlers41280 urban19680 rural21600, 24 villages60000ha6240 homes420km roads280km irrigation150 wells32 outposts18 schools14 medical720 shops36 gardens. Citadel25000 capacity complete14M authorised. Academy20000 capacity complete. All25600 military operational Royal11000 Western5000 Southern8500 Northern800 Rangers300. Spellknights300 incl200 recertified100 new; Rangers300 certified 3 companies100 each5 platoons20. Existing standards unchanged. Edmund intermediate sword earth mana control/perception advanced geography; Amelia intermediate mana control/agriculture advanced perception/botany. Census treasury warhorse equipment reconciliation pending."
+      },
+      {
+        "turn": 831,
+        "day": 1648,
+        "time": "18:55",
+        "action": "Teleports Imperial Hunters Guild, asks Roderic for water-affinity blood catalogue. Sovereign Tidal Dragon S+500ml240000G; Primordial Ocean Leviathan SS250ml850000G; Primordial Water Titan SS500ml720000G; other stock available. No purchase yet."
+      },
+      {
+        "turn": 832,
+        "day": 1648,
+        "time": "19:05",
+        "action": "Buys entire 500ml Sovereign Tidal Dragon Blood S+ for240000G, pristine enchanted crystalline container, teleports private royal biological research lab, stores in secure specimen storage (not spatial treasury). No research consumption."
       }
     ],
     "plantation": {
@@ -16050,6 +16080,99 @@
         "quantity_reconciliation_pending": true,
         "consent": "family accepted",
         "hereditary_validation": "modelled; future births unobserved"
+      }
+    },
+    "day1648": {
+      "southreach": {
+        "progress": 100,
+        "phase": "initial",
+        "budget": 22000000,
+        "spent": 21680000,
+        "unspent": 320000,
+        "release_pending": true,
+        "population": 41280,
+        "urban": 19680,
+        "rural": 21600,
+        "urban_capacity": 20000,
+        "villages": 24,
+        "farmland_ha": 60000,
+        "homes": 6240,
+        "roads_km": 420,
+        "irrigation_km": 280,
+        "wells": 150,
+        "outposts": 32,
+        "schools": 18,
+        "medical": 14,
+        "commercial": 720,
+        "gardens": 36
+      },
+      "military": {
+        "enrolled": 25600,
+        "active": 25600,
+        "training": 0,
+        "royal": 11000,
+        "western": 5000,
+        "southern": 8500,
+        "northern": 800,
+        "rangers": 300,
+        "heavy_spellknights": 300,
+        "recertified": 200,
+        "new_spellknights": 100,
+        "academy_capacity": 20000,
+        "citadel_capacity": 25000,
+        "all_programmes_complete": true,
+        "estimated_monthly_upkeep": 2215000
+      },
+      "projects": {
+        "original_south": 100,
+        "academy": 100,
+        "northern_quality": 100,
+        "citadel": 100,
+        "spellknights": 100,
+        "rangers": 100,
+        "southreach": 100
+      },
+      "research_purchase": {
+        "id": "sovereign_tidal_dragon_blood_day1648",
+        "name": "Sovereign Tidal Dragon Blood",
+        "rank": "S+",
+        "quantity_ml": 500,
+        "remaining_ml": 500,
+        "affinity": "Water",
+        "price_gold": 240000,
+        "owner": "Azra Franks",
+        "location": "Royal Biological Research Laboratory — secure specimen storage",
+        "condition": "pristine, enchanted crystalline container",
+        "properties": [
+          "water mana circulation",
+          "cellular regeneration",
+          "cardiovascular performance",
+          "muscular strength and endurance",
+          "longevity",
+          "water magic resistance"
+        ],
+        "hereditary_potential": "unverified"
+      },
+      "treasury": {
+        "last_estimate": 172591540,
+        "estimate_day": 1572,
+        "new_purchase_debit": 240000,
+        "reconciliation_pending": true
+      },
+      "dawnward_instruction": {
+        "edmund": {
+          "sword": "Intermediate",
+          "earth": "Intermediate",
+          "geography": "Advanced",
+          "mana_control": "Intermediate",
+          "mana_perception": "Intermediate"
+        },
+        "amelia": {
+          "mana_control": "Intermediate",
+          "mana_perception": "Advanced",
+          "agricultural_magic": "Intermediate",
+          "botany": "Advanced"
+        }
       }
     }
   }
