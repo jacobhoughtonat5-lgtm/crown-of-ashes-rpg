@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1655,
+    "day": 1717,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "19:30",
+    "time": "18:15",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2382450,
-    "date": "Day 1655 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2471775,
+    "date": "Day 1717 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 840,
-  "next_turn": 841,
+  "completed_turn": 847,
+  "next_turn": 848,
   "autosave_interval_turns": 8,
   "next_autosave_turn": 848,
-  "last_verified_github_turn": 840,
+  "last_verified_github_turn": 847,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Dawnward Ducal Estate — Private Dining Hall",
-  "current_scene": "Family training and recreation day completed, relaxing after dinner.",
+  "location": "Dravenhold Grand Central Railway Terminal",
+  "current_scene": "Domestic Royal Arcane Railway completed; tariffs and commercial launch awaiting decision.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 474842,
@@ -4672,6 +4672,48 @@
         "day": 1655,
         "time": "19:30",
         "action": "Breakfast with family, teaches all four individual Earth Wind Water magic 09:00–12:00, garden picnic, elemental convergence training13:15–16:00, all demonstrate basic dual-element manipulation, no stable triple-element casting yet. Wind Water and Convergence Beginner all four, Catherine and Amelia Earth Beginner, Edmund Earth Intermediate unchanged, Alexander existing Earth proficiency retained. Amelia agricultural Intermediate unchanged. Family recreation and dinner18:30. No new expenditure or commitments."
+      },
+      {
+        "turn": 841,
+        "day": 1656,
+        "time": "18:15",
+        "action": "Sleeps at Dawnward estate, breakfast, eight hours personal combat instruction Alexander. Expert sword retained improved, enhanced physical control and earth combat Intermediate, wind water combat and imbuement Beginner, simultaneous magic melee Intermediate."
+      },
+      {
+        "turn": 842,
+        "day": 1657,
+        "time": "07:30",
+        "action": "Dinner farewell Dawnward family, teleport castle20:35, sleep22:00, wakes rested."
+      },
+      {
+        "turn": 843,
+        "day": 1657,
+        "time": "09:20",
+        "action": "Council capital population report54280 capacity56400 original16120/16400 Grand Residential38160/40000, monthly growth1420 pending applications3680."
+      },
+      {
+        "turn": 844,
+        "day": 1657,
+        "time": "10:05",
+        "action": "Council reviews16 provisional existing districts and12 proposed new districts; comprehensive66M proposal not authorised."
+      },
+      {
+        "turn": 845,
+        "day": 1657,
+        "time": "10:25",
+        "action": "Selects five expansions: Grand Residential total150000, International Trade, Gardens, Industrial, Medical. Foreign capital estimates Valmere486000 Imperial1840000. Total27.5M estimated."
+      },
+      {
+        "turn": 846,
+        "day": 1657,
+        "time": "18:15",
+        "action": "Authorises and funds27.5M capital programme. Trains300 Rangers, pursuit238 located62 evade, no injuries, certification retained."
+      },
+      {
+        "turn": 847,
+        "day": 1717,
+        "time": "18:15",
+        "action": "60 days completes Royal Arcane Railway domestic network and infrastructure, research and prototype validated, 3840 corridor km double track7680,64 locomotives1284 carriages, Grand Central and Southreach stations, manufacturing and authority8720 civilian workforce. Capital cost71.5M, proposed tariffs pending, international routes not constructed. Asset registered."
       }
     ],
     "plantation": {
@@ -16413,6 +16455,70 @@
         "edmund": "Strong personal attachment and admiration",
         "amelia": "Strong familial affection and trust"
       }
+    },
+    "day1657": {
+      "capital": {
+        "population": 54280,
+        "capacity": 56400,
+        "grand_residential_population": 38160,
+        "grand_residential_capacity": 40000,
+        "monthly_growth_estimate": 1420
+      },
+      "capital_development": {
+        "committed_gold": 27500000,
+        "projects": [
+          {
+            "name": "Grand Residential District Phase II",
+            "budget": 10500000,
+            "target_day": 1837,
+            "target_capacity": 150000
+          },
+          {
+            "name": "International Trade District Phase III",
+            "budget": 6000000,
+            "target_day": 1807
+          },
+          {
+            "name": "Royal Industrial District",
+            "budget": 5000000,
+            "target_day": 1807
+          },
+          {
+            "name": "Medical District",
+            "budget": 3500000,
+            "target_day": 1837
+          },
+          {
+            "name": "Royal Gardens and Recreation District",
+            "budget": 2500000,
+            "target_day": 1777
+          }
+        ],
+        "future_total_capacity": 166400
+      },
+      "foreign_capital_population_estimates": {
+        "Valmere": 486000,
+        "Varkessian_Empire": 1840000
+      }
+    },
+    "day1717": {
+      "railway": {
+        "record": "assets/royal_arcane_railway.json",
+        "status": "domestic complete",
+        "capital_cost": 71500000,
+        "commercial_launch_pending": true,
+        "international_pending": true
+      },
+      "treasury": {
+        "last_estimate": 172591540,
+        "estimate_day": 1572,
+        "subsequent_commitments": 99000000,
+        "purchase_debit": 240000,
+        "reconciliation_pending": true
+      },
+      "capital_development_progress": "Continued concurrently; updated progress and population not yet reported",
+      "health": 100,
+      "mana": 97
     }
   }
 }
