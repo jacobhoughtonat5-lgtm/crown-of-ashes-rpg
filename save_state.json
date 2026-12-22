@@ -4,31 +4,31 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1497,
+    "day": 1511,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "13:45",
+    "time": "19:06",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2154585,
-    "date": "Day 1497 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2175066,
+    "date": "Day 1511 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 792,
-  "next_turn": 793,
+  "completed_turn": 800,
+  "next_turn": 801,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 800,
-  "last_verified_github_turn": 792,
+  "next_autosave_turn": 808,
+  "last_verified_github_turn": 800,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Ashen Highlands — Mountain Range plateau",
-  "current_scene": "Greater Mountain Wyvern defeated by Azra and Garran; corpse awaiting collection.",
+  "location": "Royal Castle — Grand Council Chamber",
+  "current_scene": "Alexander Stoneward and family summoned for Day1512 09:00 audience; founding charter pending.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 474842,
-    "territory_km2": 249310,
+    "territory_km2": 869310,
     "treasury_gold": 215361500,
     "national_debt_gold": 0,
     "standing_military": 6900,
@@ -132,7 +132,10 @@
       "automatic_hereditary_guardian_succession": null
     },
     "military_training": 10226,
-    "military_enrolled": 17126
+    "military_enrolled": 23584,
+    "population_note": "Previous census; newly acquired population pending",
+    "military_active": 6900,
+    "military_in_training": 16684
   },
   "active_events": [
     "elite_academy_admission_confirmed",
@@ -4381,6 +4384,54 @@
         "day": 1497,
         "time": "13:45",
         "action": "Azra uses 5x then 10x gravity to ground wyvern, moderates landing, maintains suppression and barrier. Joint sword combat kills it in 2m14s, both uninjured, Azra mana94.6 Garran95.8. Core wings specialised organs intact; complete corpse unharvested on plateau, not deposited. Preliminary biological examination."
+      },
+      {
+        "turn": 793,
+        "day": 1497,
+        "time": "13:47",
+        "action": "Deposits complete Greater Mountain Wyvern with intact dual-affinity core, verified vault commit eeec8a79f75e171e59c76d4c8e451d8c11d68809. Vault 2 corpses 204600kg estimated. Azra mana94.5."
+      },
+      {
+        "turn": 794,
+        "day": 1497,
+        "time": "15:25",
+        "action": "Second lunch and deeper exploration, unidentified black mana conductive mineral, ambient mana3.8x Dravenhold, cavern entrance42x28m, unknown multi-affinity presence 1.8km underground. Both mana100."
+      },
+      {
+        "turn": 795,
+        "day": 1497,
+        "time": "15:54",
+        "action": "Silently enter cavern, observe C crawlers12 B serpents4 B lizards3 A basilisk1. Primordial chamber900m across350m high, lake, sleeping wingless six-legged four-horned Primordial Abyssal Dragon estimated SS, 78.4m long23.6m standing height2800t age3000+, apparent single five-affinity fire water earth wind lightning core plus distributed reservoirs. Undetected at310m."
+      },
+      {
+        "turn": 796,
+        "day": 1497,
+        "time": "16:00",
+        "action": "Leave dragon undisturbed, memorise spatial coordinates and teleport both to castle. Azra mana99.8 health100. Expedition complete."
+      },
+      {
+        "turn": 797,
+        "day": 1511,
+        "time": "18:25",
+        "action": "14 days academy training140h. Recruitment Royal10240 Western4260 Southern8120 Northern800 Rangers164 total23584 active6900 training16684 vacancies2016. Northern quality35 academy31 citadel26 spellknight17 ranger9%. All three southern regions acquired as directed: Verdant185000 Riverlands240000 Ashen195000 total620000km², kingdom869310 southern844000. Census and acquisition cost pending. Existing southern development admin100 agriculture78 roads46 rural51 health41 education44 mining49 commerce47 security55. Tax holiday11 days left."
+      },
+      {
+        "turn": 798,
+        "day": 1511,
+        "time": "18:45",
+        "action": "Orders settlement planning and major city concept, considers noble house. Proposed confluence Verdant/Riverlands city12km² initial150 reserved capacity20000 then100000 long-term500000+, 180d. Proposed residential1000m² family20ha commercial100ha cooperative500ha, three-year settlement tax exemption and assistance, not finalised. Proposed duke jurisdiction620000 Crown sovereignty."
+      },
+      {
+        "turn": 799,
+        "day": 1511,
+        "time": "19:05",
+        "action": "Approves22M G initial investment: residential4M roads/bridges/port3.5M agriculture3M water/sanitation2M industry/commerce2.5M hospital/education1.5M defence2M admin/estate1.5M settlement assistance2M. Mobilise1512 camps1518 land1525 buildings1541 occupation1556 commerce1601 completion1691. Prefers House Dawnward. Candidates Alaric Westbrook38 administrator, Helena Ashford34 officer, Cedric Greenfield42 agriculture, Selene Ravensmere31 diplomat minor noble, Alexander Stoneward36 commoner frontier superintendent former adventurer Master leadership/admin Expert sword/earth/logistics, Isabelle Thornwell39 engineer. Council recommends Alexander."
+      },
+      {
+        "turn": 800,
+        "day": 1511,
+        "time": "19:06",
+        "action": "Orders private audience with Alexander Stoneward and entire family Day1512 09:00 throne room, council witnesses Rowan Marcelle Garran Eleanor. Wife Catherine34 physician/community administrator, children Edmund12 sword/geography/earth interest and Amelia9 animals/plants/healing interest. Founding charter and ducal appointment prepared for consideration; no formal appointment yet."
       }
     ],
     "plantation": {
@@ -15552,6 +15603,71 @@
         "mana_percent": 95.8
       },
       "beasts_slain": 2
+    },
+    "day1511": {
+      "territory_km2": 869310,
+      "southern_territory_km2": 844000,
+      "acquisition_complete": true,
+      "acquisition_cost": "pending reconciliation",
+      "population_previous": 474842,
+      "census_pending": true,
+      "military": {
+        "royal": 10240,
+        "western": 4260,
+        "southern": 8120,
+        "northern": 800,
+        "rangers": 164,
+        "active": 6900,
+        "training": 16684,
+        "enrolled": 23584,
+        "target": 25600
+      },
+      "settlement": {
+        "budget_authorised": 22000000,
+        "mobilisation_day": 1512,
+        "completion_target": 1691,
+        "city_name": null,
+        "initial_capacity": 20000,
+        "initial_area_km2": 12,
+        "reserved_area_km2": 150
+      },
+      "house_dawnward": {
+        "status": "proposed, not founded",
+        "candidate": "Alexander Stoneward",
+        "family": [
+          {
+            "name": "Catherine Stoneward",
+            "age": 34,
+            "relation": "wife",
+            "occupation": "physician and community administrator"
+          },
+          {
+            "name": "Edmund Stoneward",
+            "age": 12,
+            "relation": "son"
+          },
+          {
+            "name": "Amelia Stoneward",
+            "age": 9,
+            "relation": "daughter"
+          }
+        ],
+        "audience_day": 1512,
+        "audience_time": "09:00",
+        "jurisdiction_km2": 620000
+      },
+      "vault_inventory": [
+        {
+          "id": "ancient_highland_behemoth_day1497",
+          "quantity": 1
+        },
+        {
+          "id": "greater_mountain_wyvern_day1497",
+          "quantity": 1
+        }
+      ],
+      "vault_mass_kg_estimated": 204600,
+      "dragon": "Undisturbed, coordinates memorised"
     }
   }
 }
