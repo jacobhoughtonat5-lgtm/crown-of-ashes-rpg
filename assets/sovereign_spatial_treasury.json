@@ -166,7 +166,7 @@
         "Earth",
         "Mineral manipulation"
       ],
-      "condition": "Complete slain corpse, joints damaged, core and crystalline reservoirs intact, unharvested",
+      "condition": "Complete slain corpse, joints damaged, core and crystalline reservoirs intact, blood and reproductive cell sample selectively harvested; all other materials intact",
       "compartment": "magical_beast_corpses",
       "temporal_stasis": true,
       "owner": "Azra Franks",
@@ -184,7 +184,16 @@
         "reproductive cells",
         "seismic mana organ"
       ],
-      "research_materials_separately_counted": false
+      "research_materials_separately_counted": false,
+      "harvest_history": [
+        {
+          "day": 1649,
+          "blood_ml": 100,
+          "reproductive_cell_samples": 1,
+          "purpose": "dawnward_physiology",
+          "consumed": true
+        }
+      ]
     },
     {
       "id": "greater_mountain_wyvern_day1497",
@@ -205,7 +214,7 @@
         "condition": "Intact",
         "separately_harvested": false
       },
-      "condition": "Complete slain corpse, wings and specialised organs intact, unharvested",
+      "condition": "Complete slain corpse, wings and specialised organs intact, blood and reproductive cell sample selectively harvested; all other materials intact",
       "compartment": "magical_beast_corpses",
       "temporal_stasis": true,
       "owner": "Azra Franks",
@@ -222,7 +231,16 @@
         "reproductive cells",
         "blood"
       ],
-      "research_materials_separately_counted": false
+      "research_materials_separately_counted": false,
+      "harvest_history": [
+        {
+          "day": 1649,
+          "blood_ml": 100,
+          "reproductive_cell_samples": 1,
+          "purpose": "dawnward_physiology",
+          "consumed": true
+        }
+      ]
     }
   ],
   "transactions": [
@@ -245,6 +263,26 @@
       "destination": "magical_beast_corpses",
       "day": 1497,
       "time": "13:46"
+    },
+    {
+      "id": "harvest_day1649_ancient_highland_behemoth_day1497",
+      "type": "selective_harvest",
+      "item_id": "ancient_highland_behemoth_day1497",
+      "day": 1649,
+      "blood_ml": 100,
+      "reproductive_cell_samples": 1,
+      "destination": "Dawnward Physiology research",
+      "other_parts_preserved": true
+    },
+    {
+      "id": "harvest_day1649_greater_mountain_wyvern_day1497",
+      "type": "selective_harvest",
+      "item_id": "greater_mountain_wyvern_day1497",
+      "day": 1649,
+      "blood_ml": 100,
+      "reproductive_cell_samples": 1,
+      "destination": "Dawnward Physiology research",
+      "other_parts_preserved": true
     }
   ],
   "integration_rules": [
