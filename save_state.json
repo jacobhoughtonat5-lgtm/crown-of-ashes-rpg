@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "09:43",
+    "time": "15:20",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2567743,
+    "elapsed_minutes": 2568080,
     "date": "Day 1784 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 896,
-  "next_turn": 897,
+  "completed_turn": 904,
+  "next_turn": 905,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 904,
-  "last_verified_github_turn": 896,
+  "next_autosave_turn": 912,
+  "last_verified_github_turn": 904,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Astorian Central Front Woodlands",
-  "current_scene": "Rangers returned, four minor injuries, enemy approaching, awaiting player command.",
+  "location": "Fort Greywatch vicinity",
+  "current_scene": "Expedition observes besieged fortress, preliminary reconnaissance complete, awaiting player action.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 992840,
@@ -5008,6 +5008,54 @@
         "day": 1784,
         "time": "09:43",
         "action": "First fictional combat engagement; Rangers return all200 accounted for, four minor injuries, enemy losses unconfirmed, remaining force ready, awaiting player command."
+      },
+      {
+        "turn": 897,
+        "day": 1784,
+        "time": "09:50",
+        "action": "Azra charges with Aetherion, Garran and troops engage."
+      },
+      {
+        "turn": 898,
+        "day": 1784,
+        "time": "09:57",
+        "action": "Azra leads Heavy Spellknights against Arcane Order, encounters Viktor Ashborne."
+      },
+      {
+        "turn": 899,
+        "day": 1784,
+        "time": "10:17",
+        "action": "Azra defeats Viktor, enemy resistance collapses."
+      },
+      {
+        "turn": 900,
+        "day": 1784,
+        "time": "10:40",
+        "action": "Woodland victory, prisoners taken, Azra meets enemy herald."
+      },
+      {
+        "turn": 901,
+        "day": 1784,
+        "time": "11:05",
+        "action": "Azra insults Karthain, returns to Garran; 29 minor and 2 serious friendly injuries, zero fatalities."
+      },
+      {
+        "turn": 902,
+        "day": 1784,
+        "time": "11:50",
+        "action": "Azra heals all31 wounded, Karthain abandons offensive."
+      },
+      {
+        "turn": 903,
+        "day": 1784,
+        "time": "12:35",
+        "action": "Lunch, Cedric reports Greywatch siege, 1800 defenders2400 civilians5600 besiegers, provisions5 days."
+      },
+      {
+        "turn": 904,
+        "day": 1784,
+        "time": "15:20",
+        "action": "Azra orders march to save Greywatch; arrives and observes fortress, Rangers preliminary reconnaissance complete, no new combat."
       }
     ],
     "plantation": {
@@ -17033,13 +17081,29 @@
         "azra": true,
         "garran": true,
         "adrian": true,
-        "minor_injuries": 4,
+        "minor_injuries": 0,
         "fatalities": 0,
         "enemy_losses": null
       },
       "domestic_military_administration": "Eleanor",
       "health": 100,
-      "mana": 100
+      "mana": 100,
+      "central_front": {
+        "victory": true,
+        "viktor_ashborne_deceased": true,
+        "enemy_losses": null,
+        "prisoner_count": null,
+        "healed": 31,
+        "fatalities": 0
+      },
+      "greywatch": {
+        "siege_days": 23,
+        "garrison_estimate": 1800,
+        "civilians_estimate": 2400,
+        "besiegers_estimate": 5600,
+        "provisions_days": 5,
+        "engagement_started": false
+      }
     }
   }
 }
