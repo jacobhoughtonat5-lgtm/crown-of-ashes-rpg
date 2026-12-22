@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1811,
+    "day": 1814,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "10:40",
+    "time": "22:55",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2612440,
-    "date": "Day 1811 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2617495,
+    "date": "Day 1814 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 984,
-  "next_turn": 985,
+  "completed_turn": 992,
+  "next_turn": 993,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 992,
-  "last_verified_github_turn": 984,
+  "next_autosave_turn": 1000,
+  "last_verified_github_turn": 992,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Royal Grand Military Academy",
-  "current_scene": "Discussing family plans and proposed noble district with Garran and Eleanor",
+  "location": "Royal Keep — Private Drawing Room",
+  "current_scene": "Princesses propose seven-day coastal holiday and await Azra's response",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 992840,
@@ -5530,6 +5530,54 @@
         "day": 1811,
         "time": "10:40",
         "action": "Discusses children and offers House Voss family estate in proposed noble district; both enthusiastic, no pregnancy or construction authorised."
+      },
+      {
+        "turn": 985,
+        "day": 1812,
+        "time": "10:20",
+        "action": "Meets Aurelia Anastasia Victoria at International Trade District; informal railway visit."
+      },
+      {
+        "turn": 986,
+        "day": 1812,
+        "time": "16:45",
+        "action": "Tours trade district railway terminal residential industrial medical districts academy and gardens; princesses request stay."
+      },
+      {
+        "turn": 987,
+        "day": 1812,
+        "time": "16:50",
+        "action": "Agrees to host princesses, jokes about scandal; imperial notification arranged."
+      },
+      {
+        "turn": 988,
+        "day": 1813,
+        "time": "07:30",
+        "action": "Calls princesses Empire's three suns; dinner gardens games; individual royal suites; notification dispatched."
+      },
+      {
+        "turn": 989,
+        "day": 1814,
+        "time": "10:45",
+        "action": "Council proposes western port city 95M initial budget."
+      },
+      {
+        "turn": 990,
+        "day": 1814,
+        "time": "11:15",
+        "action": "Names Westhaven and authorises full development with doubled commercial harbour and district;122M committed, 55km2 initial,300km2 reserve,100000 housing,620 berths,10M tonnes annual target, completion2114."
+      },
+      {
+        "turn": 991,
+        "day": 1814,
+        "time": "22:50",
+        "action": "Starts weekly Royal Mana Cultivation Elixir routine, dose1814 11:30 projected capacity2.4 regen0.8 circulation0.9 percent after24h; next1821. Spends day with princesses, who suggest week holiday."
+      },
+      {
+        "turn": 992,
+        "day": 1814,
+        "time": "22:55",
+        "action": "Calls proposed holiday a long date; princesses suggest private coastal estate, beach picnic markets caverns riding archery sailing islands sunset dinner. No booking or acceptance yet."
       }
     ],
     "plantation": {
@@ -17924,6 +17972,73 @@
       "railway": "commercially operational",
       "residential_expansion": 70000,
       "residential_budget_pending": 7500000,
+      "treasury_reconciliation_pending": true
+    },
+    "day1814": {
+      "westhaven": {
+        "status": "authorised mobilisation",
+        "budget": 122000000,
+        "spent": null,
+        "initial_area_km2": 55,
+        "reserved_area_km2": 300,
+        "residential_capacity": 100000,
+        "commercial_berths": 620,
+        "annual_cargo_target_tonnes": 10000000,
+        "completion_day": 2114,
+        "allocations": {
+          "harbour": 40000000,
+          "shipyard": 18000000,
+          "residential": 15000000,
+          "commercial": 14000000,
+          "naval_base": 12000000,
+          "railway": 10000000,
+          "utilities_roads": 5000000,
+          "industry": 4000000,
+          "medical_education": 2500000,
+          "gardens_administration": 1500000
+        },
+        "naval_recruitment_authorised": false,
+        "ship_construction_authorised": false
+      },
+      "cultivation": {
+        "weekly": true,
+        "dose_day": 1814,
+        "dose_time": "11:30",
+        "next_day": 1821,
+        "absorption_complete_day": 1815,
+        "projected_increment_percent": {
+          "capacity": 2.4,
+          "regeneration": 0.8,
+          "circulation": 0.9
+        },
+        "inventory_reconciliation_pending": true
+      },
+      "imperial_visit": {
+        "guests": [
+          "Aurelia",
+          "Anastasia",
+          "Victoria"
+        ],
+        "arrival_day": 1812,
+        "individual_guest_suites": true,
+        "notification_dispatched": true,
+        "emperor_response_pending": true,
+        "relationships": "Deep romantic affection; no formal courtship",
+        "shared_memory": "Empire's three suns; Azra called proposed week holiday a long date",
+        "holiday": {
+          "status": "proposed only",
+          "location": "Private coastal estate, unspecified",
+          "duration_days": 7,
+          "activities": [
+            "beach picnic",
+            "markets",
+            "coastal caverns",
+            "riding archery sparring",
+            "sailing islands",
+            "sunset dinner"
+          ]
+        }
+      },
       "treasury_reconciliation_pending": true
     }
   }
