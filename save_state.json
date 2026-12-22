@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1653,
+    "day": 1654,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "19:05",
+    "time": "17:30",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2379545,
-    "date": "Day 1653 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2380890,
+    "date": "Day 1654 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 833,
-  "next_turn": 834,
+  "completed_turn": 838,
+  "next_turn": 839,
   "autosave_interval_turns": 8,
   "next_autosave_turn": 840,
-  "last_verified_github_turn": 833,
+  "last_verified_github_turn": 838,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Royal Castle — Private Biological Research Laboratory",
-  "current_scene": "Dawnward Physiology research complete, awaiting decision on bestowal.",
+  "location": "Dawnward Ducal Estate — Private Drawing Room",
+  "current_scene": "Dawnward hereditary blessing completed; family expresses gratitude.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 474842,
@@ -4630,6 +4630,36 @@
         "day": 1653,
         "time": "19:05",
         "action": "Five days research Dawnward Physiology complete, all modelled tests passed, triple Earth Wind Water affinities and convergence, lightning excluded, natural human appearance, no automatic spell mastery. Selective harvest blood100ml and reproductive sample1 each Behemoth and Wyvern, other parts preserved; Tidal blood50ml consumed450ml remains. No recipient implementation yet."
+      },
+      {
+        "turn": 834,
+        "day": 1654,
+        "time": "15:40",
+        "action": "Visits Southreach, inspects commerce housing schools healthcare port farms; prosperity strong, housing98.4% occupied; arrives Dawnward estate."
+      },
+      {
+        "turn": 835,
+        "day": 1654,
+        "time": "15:50",
+        "action": "Praises city, mentions expansion without authorising funds, declares Voss Frostward Dawnward personal three founding houses, offers hereditary blessing; mentions possible Voss upgrade not authorised."
+      },
+      {
+        "turn": 836,
+        "day": 1654,
+        "time": "16:05",
+        "action": "Alexander and Catherine accept eternal allegiance, permanent dynastic residence, descendants retain name, spouses marry in and swear allegiance, no external distribution."
+      },
+      {
+        "turn": 837,
+        "day": 1654,
+        "time": "16:07",
+        "action": "Explains triple affinities and monster sources; all four recipients willing, parents consent for children."
+      },
+      {
+        "turn": 838,
+        "day": 1654,
+        "time": "17:30",
+        "action": "Bestows complete Dawnward Physiology on all four, successful immediate compatibility and elemental function, no extra materials, existing affinities skills appearance preserved; children develop naturally. Family gratitude."
       }
     ],
     "plantation": {
@@ -5316,6 +5346,12 @@
       },
       "day1587_updates": {
         "magnus": "Azra fulfilled promise to entire family; accepted permanent covenant, grateful, frost affinity demonstrated."
+      },
+      "day1654_updates": {
+        "alexander": "Azra inspected city, praised development, named Dawnward one of three personal founding houses, granted entire family legendary physiology after covenant and consent; profound gratitude and loyalty.",
+        "catherine": "Consented and received physiology, grateful for children's opportunities.",
+        "edmund": "Received triple affinities; briefly maintained earth and wind spells; eager to learn.",
+        "amelia": "Received triple affinities; sensed water and earth around potted flower; delighted."
       }
     },
     "brackenford": {
@@ -15933,30 +15969,48 @@
             "former_name": "Alexander Stoneward",
             "age": 36,
             "title": "Duke and Southern Guardian",
-            "proposed_hereditary_enhancement": {
-              "record": "magic/hereditary/dawnward_physiology.json",
-              "status": "pending consent and implementation"
-            }
+            "engineered_enhancements": [
+              "magic/hereditary/dawnward_physiology.json"
+            ],
+            "guaranteed_elemental_affinities": [
+              "Earth",
+              "Wind",
+              "Water"
+            ],
+            "elemental_convergence": true,
+            "implementation_day": 1654
           },
           {
             "name": "Catherine Dawnward",
             "age": 34,
             "title": "Duchess",
             "occupation": "physician and community administrator",
-            "proposed_hereditary_enhancement": {
-              "record": "magic/hereditary/dawnward_physiology.json",
-              "status": "pending consent and implementation"
-            }
+            "engineered_enhancements": [
+              "magic/hereditary/dawnward_physiology.json"
+            ],
+            "guaranteed_elemental_affinities": [
+              "Earth",
+              "Wind",
+              "Water"
+            ],
+            "elemental_convergence": true,
+            "implementation_day": 1654
           },
           {
             "name": "Edmund Dawnward",
             "age": 12,
             "title": "Lord",
             "succession": "presumptive heir subject to Crown confirmation",
-            "proposed_hereditary_enhancement": {
-              "record": "magic/hereditary/dawnward_physiology.json",
-              "status": "pending consent and implementation"
-            }
+            "engineered_enhancements": [
+              "magic/hereditary/dawnward_physiology.json"
+            ],
+            "guaranteed_elemental_affinities": [
+              "Earth",
+              "Wind",
+              "Water"
+            ],
+            "elemental_convergence": true,
+            "implementation_day": 1654
           },
           {
             "name": "Amelia Dawnward",
@@ -15965,23 +16019,39 @@
             "mana_perception": "Novice",
             "mana_control": "Beginner",
             "agricultural_magic": "introductory instruction",
-            "proposed_hereditary_enhancement": {
-              "record": "magic/hereditary/dawnward_physiology.json",
-              "status": "pending consent and implementation"
-            }
+            "engineered_enhancements": [
+              "magic/hereditary/dawnward_physiology.json"
+            ],
+            "guaranteed_elemental_affinities": [
+              "Earth",
+              "Wind",
+              "Water"
+            ],
+            "elemental_convergence": true,
+            "implementation_day": 1654
           }
         ],
         "charter": "ratified",
         "sovereignty": "Crown retained",
         "hereditary_physiology": {
           "record": "magic/hereditary/dawnward_physiology.json",
-          "status": "research complete; not yet bestowed",
+          "status": "implemented",
           "affinities": [
             "Earth",
             "Wind",
             "Water"
           ],
-          "elemental_convergence": true
+          "elemental_convergence": true,
+          "implementation_day": 1654
+        },
+        "dynastic_covenant": {
+          "accepted_day": 1654,
+          "allegiance": "House Franks and Kingdom of Dravenhold",
+          "permanent_dynastic_residence": "Dravenhold",
+          "descendants_retain_house_name": true,
+          "spouses_marry_in": true,
+          "incoming_spouses_adopt_name_and_swear_allegiance": true,
+          "external_distribution": false
         }
       },
       "southreach": {
@@ -16211,7 +16281,7 @@
       "research": {
         "record": "magic/hereditary/dawnward_physiology.json",
         "status": "completed",
-        "recipient_implementation": false,
+        "recipient_implementation": true,
         "consumed": {
           "tidal_dragon_blood_ml": 50,
           "behemoth_blood_ml": 100,
@@ -16223,6 +16293,38 @@
       },
       "health": 100,
       "mana": 96.8
+    },
+    "founding_houses": {
+      "declared_day": 1654,
+      "houses": [
+        "House Voss",
+        "House Frostward",
+        "House Dawnward"
+      ],
+      "formal_privileges_undefined": true
+    },
+    "day1654": {
+      "dawnward_implementation": {
+        "record": "magic/hereditary/dawnward_physiology.json",
+        "recipients": [
+          "Alexander Dawnward",
+          "Catherine Dawnward",
+          "Edmund Dawnward",
+          "Amelia Dawnward"
+        ],
+        "status": "complete",
+        "consent": "Adults consented; parental permission and children's assent",
+        "additional_materials_consumed": false,
+        "skill_ranks_unchanged": true
+      },
+      "southreach_inspection": {
+        "population": 41280,
+        "urban": 19680,
+        "capacity": 20000,
+        "findings": "Strong prosperity and public services; housing near capacity; expansion discussed not authorised"
+      },
+      "health": 100,
+      "mana": 96.5
     }
   }
 }
