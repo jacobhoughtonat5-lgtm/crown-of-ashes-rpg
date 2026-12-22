@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1787,
+    "day": 1789,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "08:30",
+    "time": "12:40",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2571990,
-    "date": "Day 1787 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2575120,
+    "date": "Day 1789 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 920,
-  "next_turn": 921,
+  "completed_turn": 928,
+  "next_turn": 929,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 928,
-  "last_verified_github_turn": 920,
+  "next_autosave_turn": 936,
+  "last_verified_github_turn": 928,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Eastbridge Municipal Hall",
-  "current_scene": "Morning meeting; proposed Astorian handover awaiting player decision.",
+  "location": "Astorian Central Front",
+  "current_scene": "Combined army assembled, amplified address complete, awaiting player command.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 992840,
@@ -5152,6 +5152,54 @@
         "day": 1787,
         "time": "08:30",
         "action": "Rests, establishes public safety guard rotations, peaceful night; asks future of Eastbridge. Adrian proposes Astorian handover,1500 garrison,30-day food aid, local guard, temporary tax relief, repairs and transfer86 prisoners. Proposal pending."
+      },
+      {
+        "turn": 921,
+        "day": 1787,
+        "time": "18:45",
+        "action": "Reconstruction assistance, 147 homes38 commercial premises460ha8.4km irrigation4.2km roads12 wells124 patients680 households9 facilities; no Crown expenditure; Aldric approves recovery."
+      },
+      {
+        "turn": 922,
+        "day": 1788,
+        "time": "15:05",
+        "action": "Eastbridge handover complete to Colonel Henry Ashford,1500 Astorian troops,24 administrators30 medical60 craftsmen;86 prisoners transferred."
+      },
+      {
+        "turn": 923,
+        "day": 1788,
+        "time": "18:25",
+        "action": "Returns Astorian capital; estimated enemy fatalities8600 across prior fictional battles, remaining54200 including Central9400, North15200, South13000, East4600, reserves12000; unverified intelligence."
+      },
+      {
+        "turn": 924,
+        "day": 1788,
+        "time": "18:40",
+        "action": "Aldric offers10500 temporary personnel, existing contract unchanged."
+      },
+      {
+        "turn": 925,
+        "day": 1788,
+        "time": "18:50",
+        "action": "Azra proposes Central Front campaign against Valcrest."
+      },
+      {
+        "turn": 926,
+        "day": 1788,
+        "time": "19:10",
+        "action": "Aldric approves command arrangement; Garran commands Dravenhold troops, Adrian cavalry, Azra main force."
+      },
+      {
+        "turn": 927,
+        "day": 1789,
+        "time": "09:15",
+        "action": "Formal temporary command transfer completed; Azra addresses combined army, morale very high."
+      },
+      {
+        "turn": 928,
+        "day": 1789,
+        "time": "12:40",
+        "action": "Combined army arrives Central Front; Azra delivers magically amplified speech; Valcrest remains in command; battle not yet commenced."
       }
     ],
     "plantation": {
@@ -17243,10 +17291,13 @@
         "liberated": true,
         "prisoners": 86,
         "guard_rotations": true,
-        "handover_pending": true,
+        "handover_pending": false,
         "proposed_astorian_garrison": 1500,
         "proposed_food_aid_days": 30,
-        "proposal_approved": false
+        "proposal_approved": true,
+        "handover_day": 1788,
+        "prisoners_transferred": 86,
+        "astorian_garrison": 1500
       },
       "expedition": {
         "royal_rangers": 200,
@@ -17262,6 +17313,26 @@
       },
       "health": 100,
       "mana": 100,
+      "panacea_inventory_reconciliation_pending": 39
+    },
+    "day1789": {
+      "health": 100,
+      "mana": 99.9,
+      "combined_army": {
+        "total": 11250,
+        "dravenhold": 750,
+        "astorian": 10500,
+        "cavalry": 1500,
+        "main_combat_force": 8500,
+        "support": 500,
+        "command_transfer_complete": true
+      },
+      "opponent": {
+        "commander": "Roderick Valcrest",
+        "strength_estimate": 9400
+      },
+      "battle_started": false,
+      "contract_day": 6,
       "panacea_inventory_reconciliation_pending": 39
     }
   }
