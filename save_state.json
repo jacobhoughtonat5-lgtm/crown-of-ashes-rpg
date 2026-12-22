@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "12:40",
+    "time": "16:20",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2575120,
+    "elapsed_minutes": 2575340,
     "date": "Day 1789 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 928,
-  "next_turn": 929,
+  "completed_turn": 936,
+  "next_turn": 937,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 936,
-  "last_verified_github_turn": 928,
+  "next_autosave_turn": 944,
+  "last_verified_github_turn": 936,
   "sync_status": "saved",
   "player_id": "azra_franks",
   "location": "Astorian Central Front",
-  "current_scene": "Combined army assembled, amplified address complete, awaiting player command.",
+  "current_scene": "Medical treatment complete; formal enemy surrender pending player decision.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 992840,
@@ -5200,6 +5200,54 @@
         "day": 1789,
         "time": "12:40",
         "action": "Combined army arrives Central Front; Azra delivers magically amplified speech; Valcrest remains in command; battle not yet commenced."
+      },
+      {
+        "turn": 929,
+        "day": 1789,
+        "time": "12:45",
+        "action": "Combined army advances."
+      },
+      {
+        "turn": 930,
+        "day": 1789,
+        "time": "12:51",
+        "action": "Azra protects soldiers with barrier; archers engage."
+      },
+      {
+        "turn": 931,
+        "day": 1789,
+        "time": "13:05",
+        "action": "Battle begins; Azra uses fire and wind magic."
+      },
+      {
+        "turn": 932,
+        "day": 1789,
+        "time": "13:28",
+        "action": "Encounters Royal Guard and Hadrian Blacksteel; lightning imbuement active."
+      },
+      {
+        "turn": 933,
+        "day": 1789,
+        "time": "13:50",
+        "action": "Hadrian defeated in four exchanges; Royal Guard resistance collapses."
+      },
+      {
+        "turn": 934,
+        "day": 1789,
+        "time": "13:56",
+        "action": "Confronts Valcrest."
+      },
+      {
+        "turn": 935,
+        "day": 1789,
+        "time": "14:42",
+        "action": "Valcrest defeated in three exchanges; surviving officers request surrender."
+      },
+      {
+        "turn": 936,
+        "day": 1789,
+        "time": "16:20",
+        "action": "Garran reports casualties; Azra treats 71 Dravenhold and 659 Astorian wounded; 94 preliminary Astorian fatalities, zero Dravenhold fatalities; formal surrender pending."
       }
     ],
     "plantation": {
@@ -17317,23 +17365,32 @@
     },
     "day1789": {
       "health": 100,
-      "mana": 99.9,
+      "mana": 72.4,
       "combined_army": {
-        "total": 11250,
+        "total_initial": 11250,
+        "surviving_preliminary": 11156,
         "dravenhold": 750,
-        "astorian": 10500,
-        "cavalry": 1500,
-        "main_combat_force": 8500,
-        "support": 500,
+        "astorian_surviving_preliminary": 10406,
         "command_transfer_complete": true
       },
       "opponent": {
         "commander": "Roderick Valcrest",
-        "strength_estimate": 9400
+        "strength_estimate": 9400,
+        "commander_deceased": true,
+        "royal_guard_commander": "Hadrian Blacksteel",
+        "royal_guard_commander_deceased": true,
+        "surrender_requested": true,
+        "surrender_formalised": false
       },
-      "battle_started": false,
+      "battle_started": true,
       "contract_day": 6,
-      "panacea_inventory_reconciliation_pending": 39
+      "panacea_inventory_reconciliation_pending": 39,
+      "casualties": {
+        "dravenhold_wounded_healed": 71,
+        "dravenhold_fatalities": 0,
+        "astorian_wounded_treated": 659,
+        "astorian_fatalities_preliminary": 94
+      }
     }
   }
 }
