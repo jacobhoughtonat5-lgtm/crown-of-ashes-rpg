@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1856,
+    "day": 1858,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "19:30",
+    "time": "11:10",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2677770,
-    "date": "Day 1856 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2680150,
+    "date": "Day 1858 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1056,
-  "next_turn": 1057,
+  "completed_turn": 1064,
+  "next_turn": 1065,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1064,
-  "last_verified_github_turn": 1056,
+  "next_autosave_turn": 1072,
+  "last_verified_github_turn": 1064,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Royal Keep — Dravenhold",
-  "current_scene": "Dinner with three imperial princesses, imperial couple arriving tomorrow Day1857.",
+  "location": "Westhaven — Commercial Harbour construction site",
+  "current_scene": "Imperial family touring Westhaven, Emperor offers maritime archive access, awaiting Azra response.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -5969,6 +5969,54 @@
         "day": 1856,
         "time": "19:30",
         "action": "Tell Cedric rural talent needs opportunity, joke Thomas may replace him someday. Cedric promises instruction, Thomas to attend 08:00 tomorrow. Return Royal Keep dinner with three princesses, discuss Brackenford, imperial arrival tomorrow informal. Eye dormant, guests day45."
+      },
+      {
+        "turn": 1057,
+        "day": 1857,
+        "time": "10:20",
+        "action": "Rest morning in private gardens with princesses; Emperor and Empress Lysandra arrive 10:15 informal family visit, modest escort, reunion. Guest day46."
+      },
+      {
+        "turn": 1058,
+        "day": 1857,
+        "time": "10:24",
+        "action": "Tell imperial couple daughters enliven castle and attendants enjoy them; Victoria discloses earlier joking kiss rent suggestion, family teases; no agreement."
+      },
+      {
+        "turn": 1059,
+        "day": 1857,
+        "time": "13:05",
+        "action": "Call Victoria most troublesome, let family settle, lunch at12:30. Victoria discloses73M eye expenditure, parents request demonstration."
+      },
+      {
+        "turn": 1060,
+        "day": 1857,
+        "time": "13:09",
+        "action": "Activate Genesis Eye, use Grandmaster Temporal Foresight to anticipate all five imperial family members' speech, dynamically adapt, deactivate. Parents witness genuine future perception, not telepathy. No biological changes."
+      },
+      {
+        "turn": 1061,
+        "day": 1857,
+        "time": "13:13",
+        "action": "Joke romantic future many princesses and bigger nursery; no actual vision, courtship, pregnancy or commitment. Family amused."
+      },
+      {
+        "turn": 1062,
+        "day": 1857,
+        "time": "17:45",
+        "action": "Joke nursery may cost more than eye; afternoon capital tour international trade phaseIII, industrial, medical/education, residential46%, noble33%, gardens; Westhaven21% estimate. Imperial couple impressed, Lysandra expresses interest in residence, no purchase. Emperor requests Southreach/Westhaven visit."
+      },
+      {
+        "turn": 1063,
+        "day": 1858,
+        "time": "11:05",
+        "action": "Day1858 breakfast, teleport all five to Westhaven. Inspect harbour and construction, overall22%; harbour26 shipyards18 residential24 commercial17 naval15 railway31 roads/utilities39 industrial14 medical/education12 gardens/admin9. Budget122M unchanged, day2114 target. Challenges excavation, material transportation, specialist engineers moderate; no additional funds requested. Emperor expresses commercial presence interest, no agreement; Lysandra seaside residence interest."
+      },
+      {
+        "turn": 1064,
+        "day": 1858,
+        "time": "11:10",
+        "action": "Confirm intention to establish merchant fleet and navy, explore world, intercontinental trade and untouched lands. Emperor offers access to imperial maritime archives, historical charts/journals/foreign ports/unexplored regions; not yet accepted. Princesses express interest in accompanying expeditions. Fleet concepts merchant/exploration/navy/research/expeditionary only, no authorisation or expenditure."
       }
     ],
     "plantation": {
@@ -19164,6 +19212,47 @@
         "start_day": 1856,
         "temporary": true
       }
+    },
+    "day1857": {
+      "imperial_visit": [
+        "Rest morning in private gardens with princesses; Emperor and Empress Lysandra arrive 10:15 informal family visit, modest escort, reunion. Guest day46.",
+        "Tell imperial couple daughters enliven castle and attendants enjoy them; Victoria discloses earlier joking kiss rent suggestion, family teases; no agreement.",
+        "Call Victoria most troublesome, let family settle, lunch at12:30. Victoria discloses73M eye expenditure, parents request demonstration.",
+        "Activate Genesis Eye, use Grandmaster Temporal Foresight to anticipate all five imperial family members' speech, dynamically adapt, deactivate. Parents witness genuine future perception, not telepathy. No biological changes.",
+        "Joke romantic future many princesses and bigger nursery; no actual vision, courtship, pregnancy or commitment. Family amused.",
+        "Joke nursery may cost more than eye; afternoon capital tour international trade phaseIII, industrial, medical/education, residential46%, noble33%, gardens; Westhaven21% estimate. Imperial couple impressed, Lysandra expresses interest in residence, no purchase. Emperor requests Southreach/Westhaven visit."
+      ],
+      "guest_day": 46,
+      "genesis_eye": "Dormant",
+      "project_progress_estimates": {
+        "southreach": 100,
+        "capital_residential_expansion": 46,
+        "noble_district": 33,
+        "westhaven": 21
+      }
+    },
+    "day1858": {
+      "westhaven_inspection": "Day1858 breakfast, teleport all five to Westhaven. Inspect harbour and construction, overall22%; harbour26 shipyards18 residential24 commercial17 naval15 railway31 roads/utilities39 industrial14 medical/education12 gardens/admin9. Budget122M unchanged, day2114 target. Challenges excavation, material transportation, specialist engineers moderate; no additional funds requested. Emperor expresses commercial presence interest, no agreement; Lysandra seaside residence interest.",
+      "maritime_ambitions": "Confirm intention to establish merchant fleet and navy, explore world, intercontinental trade and untouched lands. Emperor offers access to imperial maritime archives, historical charts/journals/foreign ports/unexplored regions; not yet accepted. Princesses express interest in accompanying expeditions. Fleet concepts merchant/exploration/navy/research/expeditionary only, no authorisation or expenditure.",
+      "westhaven_progress_estimates": {
+        "overall": 22,
+        "commercial_harbour": 26,
+        "shipyards": 18,
+        "residential": 24,
+        "commercial": 17,
+        "naval_base": 15,
+        "railway": 31,
+        "roads_utilities": 39,
+        "industrial": 14,
+        "medical_education": 12,
+        "gardens_administration": 9
+      },
+      "budget_gold": 122000000,
+      "actual_expenditure": "Unreconciled",
+      "target_day": 2114,
+      "maritime_archives": "Offered, not accepted",
+      "fleet_authorisation": false,
+      "genesis_eye": "Dormant"
     }
   }
 }
