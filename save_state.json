@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1496,
+    "day": 1497,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "19:40",
+    "time": "13:45",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2153500,
-    "date": "Day 1496 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2154585,
+    "date": "Day 1497 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 784,
-  "next_turn": 785,
+  "completed_turn": 792,
+  "next_turn": 793,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 792,
-  "last_verified_github_turn": 784,
-  "sync_status": "synced",
+  "next_autosave_turn": 800,
+  "last_verified_github_turn": 792,
+  "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Royal Castle — Grand Council Chamber",
-  "current_scene": "Southern acquisition authorised; Garran asks whether to depart tomorrow for Ashen Highlands hunting expedition.",
+  "location": "Ashen Highlands — Mountain Range plateau",
+  "current_scene": "Greater Mountain Wyvern defeated by Azra and Garran; corpse awaiting collection.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 474842,
@@ -182,7 +182,8 @@
     "royal_mana_fruit_tree": "assets/royal_mana_fruit_tree.json",
     "royal_mana_fruit_tree_orchard": "assets/royal_mana_fruit_tree_orchard.json",
     "royal_mana_fruit_tree_orchard_location": "locations/royal_mana_fruit_tree_orchard.json",
-    "royal_mana_cultivation_elixir": "items/royal_mana_cultivation_elixir.json"
+    "royal_mana_cultivation_elixir": "items/royal_mana_cultivation_elixir.json",
+    "sovereign_spatial_treasury": "assets/sovereign_spatial_treasury.json"
   },
   "pending_turns": [],
   "session_checkpoint": {
@@ -4332,6 +4333,54 @@
         "day": 1496,
         "time": "19:40",
         "action": "Authorises acquisition of Verdant Frontier, Great Southern Riverlands and Ashen Highlands total620000km², integrate existing Southern Territories, future voluntary settlement land grants. Survey sovereignty and independent communities first; no annexation yet or development expenditure approved. Projected kingdom869310km² southern844000. Hunting expedition Azra and Garran to Ashen Highlands, departure pending; historical creature reports B Ashfang Direwolf, A Ironhide Highland Bear, Upper A Obsidian Basilisk, S Greater Mountain Wyvern, S–S+ Ancient Highland Behemoth, unknown subterranean creatures unverified."
+      },
+      {
+        "turn": 785,
+        "day": 1497,
+        "time": "11:30",
+        "action": "Azra and Garran depart 07:30, arrive Ashen Highlands 08:15, track ancient behemoth and observe from 350m. Estimated S+ 24.6m length 11.8m shoulder 190t, 600+ years, mineral armour and earth mana."
+      },
+      {
+        "turn": 786,
+        "day": 1497,
+        "time": "11:33",
+        "action": "Azra chooses joint hunt and proposes corpse storage dimension. Garran damages front leg armour; beast seismic rupture and mineral regeneration observed. Beast HP99.8 mana98, Azra100 Garran97 mana."
+      },
+      {
+        "turn": 787,
+        "day": 1497,
+        "time": "11:34",
+        "action": "Azra casts twelve large Thunderbolts at joints and disables all four joints with Aetherion. Beast HP64 mana84 mobility0 armour76; Azra mana96.8 Garran97, both uninjured."
+      },
+      {
+        "turn": 788,
+        "day": 1497,
+        "time": "11:50",
+        "action": "Joint finishing attack kills behemoth, core and reservoirs intact. Estimated age687, research organs identified, corpse unharvested. Azra mana95.9 Garran94.2."
+      },
+      {
+        "turn": 789,
+        "day": 1497,
+        "time": "11:56",
+        "action": "Creates Legendary Sovereign Spatial Treasury — Infinite Dimensional Vault, 100km cube 1M km³, unrestricted mass, indefinite expansion, soul/mana anchor, stasis, isolated compartments, inventory, security, living protection, self sustaining zero passive mana. Small stone tests successful. Azra mana88.4. Asset and player records verified."
+      },
+      {
+        "turn": 790,
+        "day": 1497,
+        "time": "11:58",
+        "action": "Deposits complete behemoth corpse, unique ID ancient_highland_behemoth_day1497, 190t estimated, unharvested. Vault deposit verified commit 62b442b5059b955feef8e889805fc4a4f3e7d2fa. Azra mana87.9."
+      },
+      {
+        "turn": 791,
+        "day": 1497,
+        "time": "13:38",
+        "action": "Travel and lunch, mana fully recovered. Discover Greater Mountain Wyvern S rank 19.4m length 36.8m wingspan 14.6t age280+ estimated, wind/lightning affinities, metallic scales, flight and atmospheric mana organs. Undetected at 420m."
+      },
+      {
+        "turn": 792,
+        "day": 1497,
+        "time": "13:45",
+        "action": "Azra uses 5x then 10x gravity to ground wyvern, moderates landing, maintains suppression and barrier. Joint sword combat kills it in 2m14s, both uninjured, Azra mana94.6 Garran95.8. Core wings specialised organs intact; complete corpse unharvested on plateau, not deposited. Preliminary biological examination."
       }
     ],
     "plantation": {
@@ -15469,6 +15518,40 @@
         "next_production": 1520
       },
       "tax_holiday_end": 1522
+    },
+    "day1497": {
+      "vault_record": "assets/sovereign_spatial_treasury.json",
+      "vault_inventory": [
+        {
+          "id": "ancient_highland_behemoth_day1497",
+          "quantity": 1,
+          "mass_kg_estimated": 190000
+        }
+      ],
+      "wyvern": {
+        "rank": "S",
+        "length_m": 19.4,
+        "wingspan_m": 36.8,
+        "mass_kg_estimated": 14600,
+        "age_estimated": "280+",
+        "affinities": [
+          "wind",
+          "lightning"
+        ],
+        "status": "slain, unharvested, on plateau, not stored",
+        "core": "intact",
+        "wings": "intact",
+        "organs": "intact"
+      },
+      "azra": {
+        "health_percent": 100,
+        "mana_percent": 94.6
+      },
+      "garran": {
+        "health_percent": 100,
+        "mana_percent": 95.8
+      },
+      "beasts_slain": 2
     }
   }
 }
