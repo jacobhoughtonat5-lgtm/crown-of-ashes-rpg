@@ -7,7 +7,7 @@
   "type": "Permanent Engineered Human Physiology",
   "research_days": 5,
   "completed_day": 1653,
-  "status": "completed and stabilised; recipient implementation pending individual consent",
+  "status": "implemented",
   "materials": [
     {
       "name": "Sovereign Tidal Dragon Blood",
@@ -146,6 +146,62 @@
   "wyvern_lightning_excluded": true,
   "existing_affinities_preserved": true,
   "automatic_spell_mastery": false,
-  "validation": "All specified functional assessments passed in arcane research models; recipient and multigenerational outcomes pending.",
-  "recipient_records_pending": true
+  "validation": "Research models passed; immediate recipient compatibility and elemental function passed; long-term performance and actual multigenerational transmission unobserved.",
+  "recipient_records_pending": false,
+  "implementation_day": 1654,
+  "recipients": [
+    {
+      "name": "Alexander Dawnward",
+      "status": "fully integrated",
+      "affinities": [
+        "Earth",
+        "Wind",
+        "Water"
+      ],
+      "elemental_convergence": true,
+      "consent": true
+    },
+    {
+      "name": "Catherine Dawnward",
+      "status": "fully integrated",
+      "affinities": [
+        "Earth",
+        "Wind",
+        "Water"
+      ],
+      "elemental_convergence": true,
+      "consent": true
+    },
+    {
+      "name": "Edmund Dawnward",
+      "status": "fully integrated",
+      "affinities": [
+        "Earth",
+        "Wind",
+        "Water"
+      ],
+      "elemental_convergence": true,
+      "consent": true
+    },
+    {
+      "name": "Amelia Dawnward",
+      "status": "fully integrated",
+      "affinities": [
+        "Earth",
+        "Wind",
+        "Water"
+      ],
+      "elemental_convergence": true,
+      "consent": true
+    }
+  ],
+  "covenant": {
+    "allegiance": "House Franks and Kingdom of Dravenhold",
+    "permanent_dynastic_residence": "Dravenhold",
+    "descendants_retain_house_name": true,
+    "spouses_marry_in": true,
+    "incoming_spouses_adopt_name_and_swear_allegiance": true,
+    "external_distribution": false
+  },
+  "additional_materials_consumed": false
 }
