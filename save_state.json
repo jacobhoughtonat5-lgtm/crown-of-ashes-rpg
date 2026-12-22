@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1718,
+    "day": 1720,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "20:25",
+    "time": "15:40",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2473345,
-    "date": "Day 1718 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2475940,
+    "date": "Day 1720 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 856,
-  "next_turn": 857,
+  "completed_turn": 864,
+  "next_turn": 865,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 864,
-  "last_verified_github_turn": 856,
+  "next_autosave_turn": 872,
+  "last_verified_github_turn": 864,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Dawnward Ducal Estate — Private Reception Lounge",
-  "current_scene": "Preliminary international railway discussion concluded; Amelia asks if Azra is staying tonight.",
+  "location": "Varkessian Imperial Palace — Diplomatic Chamber",
+  "current_scene": "Empress asks about Eralith invitation and daughters; awaiting Azra response.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 474842,
@@ -4768,6 +4768,54 @@
         "day": 1718,
         "time": "20:25",
         "action": "Azra requests all ticket and service fee revenue, dedicated track corridor and Imperial capital terminal funded staffed maintained by Dravenhold, written economic proposal in few days after council discussion. Emperor accepts in principle, route land customs jurisdiction security details pending; no binding agreement or spending."
+      },
+      {
+        "turn": 857,
+        "day": 1719,
+        "time": "07:30",
+        "action": "Returns Imperial family home, farewell hugs, returns Dawnward estate, sleeps."
+      },
+      {
+        "turn": 858,
+        "day": 1719,
+        "time": "20:00",
+        "action": "Family day with Dawnwards, games, garden, sword training, picnic, riding and dinner. Alexander Expert sword approaching Master, Advanced physical control earth combat simultaneous melee, Intermediate wind water convergence."
+      },
+      {
+        "turn": 859,
+        "day": 1720,
+        "time": "11:45",
+        "action": "Council drafts international railway proposal 64M estimated, 3200km, 60m corridor, 6400 track-km, 90–120 days, Crown ownership all revenues, free land tax exemptions, 6 regional stations 8 depots 32 emergency sites, 40 locomotives 844 carriages 6400 staff proposed."
+      },
+      {
+        "turn": 860,
+        "day": 1720,
+        "time": "12:05",
+        "action": "Discusses affordable fares and benefits, first class initially requested500G."
+      },
+      {
+        "turn": 861,
+        "day": 1720,
+        "time": "12:45",
+        "action": "Finalises proposal standard50G first class450G, children half, under5 free, student standard25% discount, medically retired soldiers/adventurers25% discount, luggage included, no standard booking fees, proportional distance pricing. Freight112G/tonne refrigerated176G/tonne full route. Forecast gross36.08M surplus26.28M monthly before discounts, not realised. Domestic tariffs pending."
+      },
+      {
+        "turn": 862,
+        "day": 1720,
+        "time": "14:00",
+        "action": "Personally delivers proposal Imperial court, Emperor accepts all terms, terminal120ha, Imperial customs immigration criminal jurisdiction retained."
+      },
+      {
+        "turn": 863,
+        "day": 1720,
+        "time": "15:35",
+        "action": "Lunch with Imperial family, both sovereigns sign and seal permanent railway treaty, construction permission granted, funding not authorised. Empress asks desired children."
+      },
+      {
+        "turn": 864,
+        "day": 1720,
+        "time": "15:40",
+        "action": "Jokes to Emperor, tells Empress of recent correspondence from King of Eralith inviting return as daughters bored without him, asks if she knows family. Empress recalls diplomatic meetings, asks who suggested daughters missed him; princesses curious. No courtship or visit date."
       }
     ],
     "plantation": {
@@ -16634,6 +16682,49 @@
         "Dawnward_children": "Both regard Azra as honorary uncle; demonstrated garden and sword progress to Imperial family",
         "Imperial_family": "Experienced railway and toured Southreach, enjoyed family dinner; respect technology confidentiality; Emperor receptive to connection"
       }
+    },
+    "day1720": {
+      "international_railway": {
+        "status": "ratified",
+        "signed_day": 1720,
+        "ownership": "Crown of Dravenhold",
+        "revenue_share": 1,
+        "permanent": true,
+        "corridor_km": 3200,
+        "corridor_width_m": 60,
+        "terminal_hectares": 120,
+        "land_cost": 0,
+        "railway_specific_tax_exempt": true,
+        "imperial_jurisdiction_preserved": true,
+        "technology_exclusive": true,
+        "construction_budget_proposed": 64000000,
+        "funding_committed": 0,
+        "construction_days_estimated": [
+          90,
+          120
+        ],
+        "standard_fare": 50,
+        "first_class_fare": 450,
+        "child_discount": 0.5,
+        "under_five_free": true,
+        "student_standard_discount": 0.25,
+        "medically_retired_discount": 0.25,
+        "luggage_included": true,
+        "standard_booking_fee": 0,
+        "proportional_pricing": true,
+        "freight_full_route_per_tonne": 112,
+        "refrigerated_full_route_per_tonne": 176,
+        "forecast_monthly_gross": 36080000,
+        "forecast_monthly_surplus": 26280000,
+        "domestic_tariffs_pending": true
+      },
+      "eralith_correspondence": {
+        "reported_by_player": true,
+        "return_invitation": true,
+        "date_unspecified": true
+      },
+      "health": 100,
+      "mana": 100
     }
   }
 }
