@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1511,
+    "day": 1512,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "19:06",
+    "time": "10:50",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2175066,
-    "date": "Day 1511 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2176010,
+    "date": "Day 1512 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 800,
-  "next_turn": 801,
+  "completed_turn": 808,
+  "next_turn": 809,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 808,
-  "last_verified_github_turn": 800,
+  "next_autosave_turn": 816,
+  "last_verified_github_turn": 808,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Royal Castle — Grand Council Chamber",
-  "current_scene": "Alexander Stoneward and family summoned for Day1512 09:00 audience; founding charter pending.",
+  "location": "Southreach — Southern Frontier",
+  "current_scene": "King, Dawnward family and council visiting Southreach founding site.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 474842,
@@ -4432,6 +4432,54 @@
         "day": 1511,
         "time": "19:06",
         "action": "Orders private audience with Alexander Stoneward and entire family Day1512 09:00 throne room, council witnesses Rowan Marcelle Garran Eleanor. Wife Catherine34 physician/community administrator, children Edmund12 sword/geography/earth interest and Amelia9 animals/plants/healing interest. Founding charter and ducal appointment prepared for consideration; no formal appointment yet."
+      },
+      {
+        "turn": 801,
+        "day": 1512,
+        "time": "09:02",
+        "action": "Casual black shirt trousers boots signet; audience with Stoneward family and council."
+      },
+      {
+        "turn": 802,
+        "day": 1512,
+        "time": "09:08",
+        "action": "Praises Alexander, gives children sweets from vault, learns interests. Alexander father carpenter mother farm worker. Edmund sword maps earth magic, Amelia animals medicinal plants."
+      },
+      {
+        "turn": 803,
+        "day": 1512,
+        "time": "09:35",
+        "action": "Garden agricultural demonstration soil restoration water manipulation biological perception accelerated growth. Amelia introductory mana sensing novice, control beginner, no enhancements."
+      },
+      {
+        "turn": 804,
+        "day": 1512,
+        "time": "09:48",
+        "action": "Demonstrates five simultaneous elements fire water earth wind lightning, spatial gateways apple, gravity orbits. Mana99.7 health100."
+      },
+      {
+        "turn": 805,
+        "day": 1512,
+        "time": "10:02",
+        "action": "Encourages children, asks Alexander development strategy. Proposes 24 villages 500–1000 each 60000ha, phased settlement security and economic independence, accountable governor. Targets 40–60k year1,100–150k year2,300–500k year5,1M+ year10, proposals only."
+      },
+      {
+        "turn": 806,
+        "day": 1512,
+        "time": "10:06",
+        "action": "Offers ennoblement Alexander Dawnward and Southern Guardians. Alexander accepts kneels and swears loyalty House Franks Dravenhold people."
+      },
+      {
+        "turn": 807,
+        "day": 1512,
+        "time": "10:45",
+        "action": "Completes Aetherion investiture, ennobles family, signs seals founding charter ducal appointment family nobility territorial mandate succession and oath, registry complete. Duke Alexander36, Duchess Catherine34, Lord Edmund12 presumptive heir subject Crown confirmation, Lady Amelia9. Jurisdiction620000km² Verdant185000 Riverlands240000 Ashen195000, Crown retains sovereignty military command foreign affairs, audits. Settlement mobilisation commenced."
+      },
+      {
+        "turn": 808,
+        "day": 1512,
+        "time": "10:50",
+        "action": "Names city Southreach and House Dawnward heraldry golden dawning sun on midnight blue shield gold edging, motto pending. Teleports family and council to surveyed city site elevated plateau river confluence, survey camps marking boundaries. Initial12km² reserved150 capacity20000 long-term500000+, budget22M authorised target1691."
       }
     ],
     "plantation": {
@@ -15668,6 +15716,66 @@
       ],
       "vault_mass_kg_estimated": 204600,
       "dragon": "Undisturbed, coordinates memorised"
+    },
+    "day1512": {
+      "house_dawnward": {
+        "status": "founded and ratified",
+        "founding_day": 1512,
+        "allegiance": "House Franks",
+        "title": "Southern Guardians",
+        "rank": "Ducal",
+        "jurisdiction_km2": 620000,
+        "seat": "Southreach",
+        "heraldry": {
+          "emblem": "golden dawning sun",
+          "shield": "midnight blue",
+          "border": "gold",
+          "motto": null
+        },
+        "family": [
+          {
+            "name": "Alexander Dawnward",
+            "former_name": "Alexander Stoneward",
+            "age": 36,
+            "title": "Duke and Southern Guardian"
+          },
+          {
+            "name": "Catherine Dawnward",
+            "age": 34,
+            "title": "Duchess",
+            "occupation": "physician and community administrator"
+          },
+          {
+            "name": "Edmund Dawnward",
+            "age": 12,
+            "title": "Lord",
+            "succession": "presumptive heir subject to Crown confirmation"
+          },
+          {
+            "name": "Amelia Dawnward",
+            "age": 9,
+            "title": "Lady",
+            "mana_perception": "Novice",
+            "mana_control": "Beginner",
+            "agricultural_magic": "introductory instruction"
+          }
+        ],
+        "charter": "ratified",
+        "sovereignty": "Crown retained"
+      },
+      "southreach": {
+        "name": "Southreach",
+        "founding_day": 1512,
+        "location": "Verdant Frontier and Great Southern Riverlands confluence",
+        "initial_area_km2": 12,
+        "reserved_area_km2": 150,
+        "initial_capacity": 20000,
+        "long_term_capacity": 500000,
+        "budget_authorised": 22000000,
+        "completion_target": 1691,
+        "status": "initial mobilisation"
+      },
+      "additional_budget_authorised": 0
     }
   }
 }
