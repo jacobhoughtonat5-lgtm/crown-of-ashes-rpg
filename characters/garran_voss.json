@@ -93,7 +93,25 @@
         "hereditary_stability": "Completed lineage architecture validated in descendant-cell models; actual multigenerational inheritance not yet observed",
         "appearance": "Normal human proportions and natural hereditary appearance preserved",
         "activation": "Permanent, passive, no upkeep"
-      }
+      },
+      "upgrade": {
+        "day": 1804,
+        "turn": 982,
+        "version": 2,
+        "affinities": [
+          "Lightning",
+          "Fire"
+        ],
+        "permanent": true,
+        "consent": true,
+        "validation": "Successful fictional arcane models and living recipient assessments; actual multigenerational inheritance not observed",
+        "source": "Sovereign Inferno Dragon Reproductive Cell Sample",
+        "sample_consumed": 1,
+        "additional_neural_g": 0,
+        "additional_blood_ml": 0,
+        "skill_ranks_unchanged": true
+      },
+      "fire_affinity": "Innate and hereditary"
     },
     "warseer_eyes": {
       "record": "magic/hereditary/warseer_eyes.json",
@@ -102,6 +120,10 @@
     }
   },
   "biological_age": 24,
-  "innate_elemental_affinity": "Lightning",
-  "latest_private_memory": "Continued Western Legion mounted training during king's private research week; no knowledge of physiology or consent assumed. Later Azra privately teased him about Eleanor and future bloodline work. Garran knows only Azra may have another enhancement idea, laughed at the joke, reported no known pregnancy, and asked what it is. No consent or detailed disclosure. Azra explained completed Voss Warseer Physiology privately, source Sovereign Thunder Dragon Neural Tissue and Blood, neural/blood/physical improvements, lightning affinity, Warseer synchronisation, hereditary human architecture, and laboratory validation. Garran impressed, grateful for family's future, asks safety and procedure questions; no implantation and final consent pending. Azra reassured him of safety and offered timing choice. Garran wants treatment today but will speak to Eleanor first out of respect for their shared future; thanked Azra for offering choice. No consultation yet. Azra offered Eleanor the physiology and optional modest rejuvenation as his wife; Garran appreciates gesture, wants Eleanor to decide freely and notes her independent house. Eleanor has not yet been informed. Accompanied Azra to Eleanor; jointly discussed offer, Garran confirmed willing to proceed after consultation, joked about powerful children. Accompanied Eleanor to lab, witnessed her voluntary successful age regression to25 and stable condition; delighted, thanked Azra. Both await physiology. Voluntarily received Voss Warseer Physiology from17:40–19:10, passed living compatibility tests; eyes now synchronised with body, natural lightning affinity confirmed. Grateful and excited to learn lightning magic and train; no mastered spells assumed."
+  "innate_elemental_affinity": "Lightning and Fire",
+  "latest_private_memory": "Day1804: voluntarily accepted Azra's upgraded Voss Warseer Physiology; stable dual affinities; existing skills and appearance preserved.",
+  "innate_elemental_affinities": [
+    "Lightning",
+    "Fire"
+  ]
 }
