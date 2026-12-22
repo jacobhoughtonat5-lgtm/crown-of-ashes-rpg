@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1784,
+    "day": 1785,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "15:20",
+    "time": "13:40",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2568080,
-    "date": "Day 1784 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2569420,
+    "date": "Day 1785 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 904,
-  "next_turn": 905,
+  "completed_turn": 912,
+  "next_turn": 913,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 912,
-  "last_verified_github_turn": 904,
+  "next_autosave_turn": 920,
+  "last_verified_github_turn": 912,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Fort Greywatch vicinity",
-  "current_scene": "Expedition observes besieged fortress, preliminary reconnaissance complete, awaiting player action.",
+  "location": "Eastbridge outskirts",
+  "current_scene": "Garran recommends seeking surrender before fighting in populated town; awaiting player decision.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 992840,
@@ -5056,6 +5056,54 @@
         "day": 1784,
         "time": "15:20",
         "action": "Azra orders march to save Greywatch; arrives and observes fortress, Rangers preliminary reconnaissance complete, no new combat."
+      },
+      {
+        "turn": 905,
+        "day": 1784,
+        "time": "22:00",
+        "action": "Expedition rests before Greywatch engagement."
+      },
+      {
+        "turn": 906,
+        "day": 1784,
+        "time": "22:35",
+        "action": "Greywatch battle begins; Panacea authorised, 12 wounded."
+      },
+      {
+        "turn": 907,
+        "day": 1784,
+        "time": "22:42",
+        "action": "Azra destroys magical barrier, encounters General Alistair Dravencrest."
+      },
+      {
+        "turn": 908,
+        "day": 1784,
+        "time": "22:58",
+        "action": "Dravencrest defeated; siege halted."
+      },
+      {
+        "turn": 909,
+        "day": 1784,
+        "time": "23:55",
+        "action": "Greywatch liberated, 39 wounded, zero fatalities, 39 Panacea doses consumed."
+      },
+      {
+        "turn": 910,
+        "day": 1785,
+        "time": "02:20",
+        "action": "Recovered supplies donated to Greywatch, washing water generated, all39 wounded healed, feast and sleep."
+      },
+      {
+        "turn": 911,
+        "day": 1785,
+        "time": "10:25",
+        "action": "Fully rested, briefing identifies Eastbridge occupation, northern and southern fronts."
+      },
+      {
+        "turn": 912,
+        "day": 1785,
+        "time": "13:40",
+        "action": "Expedition marches to Eastbridge, Garran recommends seeking surrender to protect civilians; awaiting Azra decision."
       }
     ],
     "plantation": {
@@ -17102,8 +17150,39 @@
         "civilians_estimate": 2400,
         "besiegers_estimate": 5600,
         "provisions_days": 5,
-        "engagement_started": false
+        "engagement_started": false,
+        "liberated": true,
+        "commander": "Roland Whitmore",
+        "enemy_commander": "Alistair Dravencrest",
+        "enemy_commander_deceased": true,
+        "wounded": 39,
+        "panacea_consumed": 39,
+        "enemy_losses": null
       }
+    },
+    "day1785": {
+      "eastbridge": {
+        "population_estimate": 18600,
+        "occupation_force_estimate": 3200,
+        "commander": "Frederick Varn",
+        "occupation_months": 4,
+        "engagement_started": false,
+        "surrender_proposed_by_garran": true
+      },
+      "expedition": {
+        "royal_rangers": 200,
+        "northern_vanguard": 450,
+        "heavy_spellknights": 100,
+        "azra": true,
+        "garran": true,
+        "adrian": true,
+        "wounded": 0,
+        "fatalities": 0,
+        "cumulative_healed": 70
+      },
+      "health": 100,
+      "mana": 100,
+      "panacea_inventory_reconciliation_pending": 39
     }
   }
 }
