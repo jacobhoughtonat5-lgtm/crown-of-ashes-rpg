@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "15:40",
+    "time": "16:20",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2475940,
+    "elapsed_minutes": 2475980,
     "date": "Day 1720 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 864,
-  "next_turn": 865,
+  "completed_turn": 872,
+  "next_turn": 873,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 872,
-  "last_verified_github_turn": 864,
+  "next_autosave_turn": 880,
+  "last_verified_github_turn": 872,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Varkessian Imperial Palace — Diplomatic Chamber",
-  "current_scene": "Empress asks about Eralith invitation and daughters; awaiting Azra response.",
+  "location": "Royal Castle of Dravenhold",
+  "current_scene": "Returned with ratified treaty; preliminary railway planning notified; funding documents pending.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 474842,
@@ -4816,6 +4816,54 @@
         "day": 1720,
         "time": "15:40",
         "action": "Jokes to Emperor, tells Empress of recent correspondence from King of Eralith inviting return as daughters bored without him, asks if she knows family. Empress recalls diplomatic meetings, asks who suggested daughters missed him; princesses curious. No courtship or visit date."
+      },
+      {
+        "turn": 865,
+        "day": 1720,
+        "time": "15:45",
+        "action": "Discusses possible Eralith week after railway, joint royal gathering suggested only."
+      },
+      {
+        "turn": 866,
+        "day": 1720,
+        "time": "15:48",
+        "action": "States family aspirations two sons and mischievous daughter, open to more."
+      },
+      {
+        "turn": 867,
+        "day": 1720,
+        "time": "15:52",
+        "action": "Teasingly describes three Imperial princesses' traits; Empress asks about multiple wives."
+      },
+      {
+        "turn": 868,
+        "day": 1720,
+        "time": "15:56",
+        "action": "Says potential wives should get along like sisters."
+      },
+      {
+        "turn": 869,
+        "day": 1720,
+        "time": "16:00",
+        "action": "Jokes potential wives should be like family already; Imperial parents express approval subject to individual choice."
+      },
+      {
+        "turn": 870,
+        "day": 1720,
+        "time": "16:04",
+        "action": "Jokes he meant Elven princesses; Victoria playfully uses cushion."
+      },
+      {
+        "turn": 871,
+        "day": 1720,
+        "time": "16:08",
+        "action": "In fluent Eltharin praises both families, Imperial family's caring nature and daughters' beauty and hearts. Warmly received."
+      },
+      {
+        "turn": 872,
+        "day": 1720,
+        "time": "16:20",
+        "action": "Farewell hugs, teleports castle with signed railway treaty, Rowan receives for diplomatic archive, authority notified to coordinate surveys and preliminary planning; Marcelle prepares funding documents. Privately after departure Empress urges daughters to hurry and marry Azra; Emperor advocates autonomy, Aurelia wants genuine love, all three have romantic feelings but no courtship. Azra unaware."
       }
     ],
     "plantation": {
@@ -16724,7 +16772,23 @@
         "date_unspecified": true
       },
       "health": 100,
-      "mana": 100
+      "mana": 100,
+      "family_aspirations": {
+        "sons": 2,
+        "daughters": 1,
+        "daughter_personality": "mischievous",
+        "open_to_more": true,
+        "potential_multiple_wives": "mutual harmony and close familial bond"
+      },
+      "imperial_relationships": {
+        "parents_approval": true,
+        "princesses_romantic_affection": true,
+        "formal_courtship": false,
+        "private_empress_encouragement": true,
+        "azra_aware": false
+      },
+      "railway_treaty_delivered_to_rowan": true,
+      "railway_preliminary_planning_notified": true
     }
   }
 }
