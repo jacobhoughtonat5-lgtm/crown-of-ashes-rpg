@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1785,
+    "day": 1787,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "13:40",
+    "time": "08:30",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2569420,
-    "date": "Day 1785 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2571990,
+    "date": "Day 1787 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 912,
-  "next_turn": 913,
+  "completed_turn": 920,
+  "next_turn": 921,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 920,
-  "last_verified_github_turn": 912,
+  "next_autosave_turn": 928,
+  "last_verified_github_turn": 920,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Eastbridge outskirts",
-  "current_scene": "Garran recommends seeking surrender before fighting in populated town; awaiting player decision.",
+  "location": "Eastbridge Municipal Hall",
+  "current_scene": "Morning meeting; proposed Astorian handover awaiting player decision.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 992840,
@@ -5104,6 +5104,54 @@
         "day": 1785,
         "time": "13:40",
         "action": "Expedition marches to Eastbridge, Garran recommends seeking surrender to protect civilians; awaiting Azra decision."
+      },
+      {
+        "turn": 913,
+        "day": 1785,
+        "time": "14:05",
+        "action": "Discusses Eastbridge liberation and civilian protection."
+      },
+      {
+        "turn": 914,
+        "day": 1785,
+        "time": "20:20",
+        "action": "Men rest; Azra personally observes civilian conditions and returns undetected."
+      },
+      {
+        "turn": 915,
+        "day": 1785,
+        "time": "20:35",
+        "action": "Command meeting establishes civilian protection priorities."
+      },
+      {
+        "turn": 916,
+        "day": 1785,
+        "time": "21:30",
+        "action": "Eastbridge battle begins, eight preliminary wounded, encounters Colonel Frederick Varn."
+      },
+      {
+        "turn": 917,
+        "day": 1786,
+        "time": "00:05",
+        "action": "Varn defeated, Eastbridge liberated, 42 wounded, zero friendly fatalities, no confirmed civilian fatalities."
+      },
+      {
+        "turn": 918,
+        "day": 1786,
+        "time": "02:50",
+        "action": "Returns confiscated supplies, heals all42 wounded, secures86 prisoners, feast washing and sleep."
+      },
+      {
+        "turn": 919,
+        "day": 1786,
+        "time": "13:05",
+        "action": "Civilian assistance:23 homes14 commercial premises31 stalls86 patients4 wells620m streets3 gardens; no Crown funds spent."
+      },
+      {
+        "turn": 920,
+        "day": 1787,
+        "time": "08:30",
+        "action": "Rests, establishes public safety guard rotations, peaceful night; asks future of Eastbridge. Adrian proposes Astorian handover,1500 garrison,30-day food aid, local guard, temporary tax relief, repairs and transfer86 prisoners. Proposal pending."
       }
     ],
     "plantation": {
@@ -17167,7 +17215,13 @@
         "commander": "Frederick Varn",
         "occupation_months": 4,
         "engagement_started": false,
-        "surrender_proposed_by_garran": true
+        "surrender_proposed_by_garran": true,
+        "liberated": true,
+        "commander_deceased": true,
+        "prisoners": 86,
+        "wounded": 42,
+        "healed": 42,
+        "confirmed_civilian_fatalities": 0
       },
       "expedition": {
         "royal_rangers": 200,
@@ -17179,6 +17233,32 @@
         "wounded": 0,
         "fatalities": 0,
         "cumulative_healed": 70
+      },
+      "health": 100,
+      "mana": 100,
+      "panacea_inventory_reconciliation_pending": 39
+    },
+    "day1787": {
+      "eastbridge": {
+        "liberated": true,
+        "prisoners": 86,
+        "guard_rotations": true,
+        "handover_pending": true,
+        "proposed_astorian_garrison": 1500,
+        "proposed_food_aid_days": 30,
+        "proposal_approved": false
+      },
+      "expedition": {
+        "royal_rangers": 200,
+        "northern_vanguard": 450,
+        "heavy_spellknights": 100,
+        "azra": true,
+        "garran": true,
+        "adrian": true,
+        "wounded": 0,
+        "fatalities": 0,
+        "cumulative_healed": 112,
+        "major_victories": 3
       },
       "health": 100,
       "mana": 100,
