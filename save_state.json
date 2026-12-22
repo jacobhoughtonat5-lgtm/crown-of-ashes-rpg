@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "06:20",
+    "time": "11:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2577620,
+    "elapsed_minutes": 2577900,
     "date": "Day 1791 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 944,
-  "next_turn": 945,
+  "completed_turn": 952,
+  "next_turn": 953,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 952,
-  "last_verified_github_turn": 944,
+  "next_autosave_turn": 960,
+  "last_verified_github_turn": 952,
   "sync_status": "saved",
   "player_id": "azra_franks",
   "location": "Blackpine Highlands",
-  "current_scene": "Morning breakfast complete, Rangers rested and awaiting player orders; Garran preparing southern departure.",
+  "current_scene": "Karthain camp abandoned, beast resting, Rangers observing unharmed; awaiting player action.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 992840,
@@ -5296,6 +5296,54 @@
         "day": 1791,
         "time": "06:20",
         "action": "Overnight rest and rotating watch; no disturbances; breakfast with Rangers, Garran confirms southern departure preparations."
+      },
+      {
+        "turn": 945,
+        "day": 1791,
+        "time": "07:20",
+        "action": "Descends into Blackpine Forest; detects active large magical beast."
+      },
+      {
+        "turn": 946,
+        "day": 1791,
+        "time": "07:35",
+        "action": "Leaves beast undisturbed; solicits Ranger opinions. Captain Alden Hawthorne, Lieutenant Erik Thornwood, Sergeant Marcus Greywood, Lieutenant Cedric Ashwood introduced."
+      },
+      {
+        "turn": 947,
+        "day": 1791,
+        "time": "07:45",
+        "action": "Discusses fictional magical landslide proposal."
+      },
+      {
+        "turn": 948,
+        "day": 1791,
+        "time": "08:35",
+        "action": "Azra establishes dormant fictional earth enchantments; Rangers ready."
+      },
+      {
+        "turn": 949,
+        "day": 1791,
+        "time": "08:45",
+        "action": "Magical landslide occurs; enemy camp damaged; Rangers unharmed."
+      },
+      {
+        "turn": 950,
+        "day": 1791,
+        "time": "09:10",
+        "action": "Rangers ordered to remain concealed; Ancient Glacial Behemoth emerges and engages Karthain."
+      },
+      {
+        "turn": 951,
+        "day": 1791,
+        "time": "09:45",
+        "action": "Preliminary camp estimates6800 original,2100 landslide fatalities480 beast fatalities920 incapacitated3300 combat capable; all estimates unverified."
+      },
+      {
+        "turn": 952,
+        "day": 1791,
+        "time": "11:00",
+        "action": "Continues observation; Karthain withdraws from damaged camp, beast rests and regenerates; Rangers unharmed; Blackthorne unknown."
       }
     ],
     "plantation": {
@@ -17446,7 +17494,7 @@
     },
     "day1791": {
       "health": 100,
-      "mana": 100,
+      "mana": 95.1,
       "northern_expedition": {
         "royal_rangers": 200,
         "independent_command": true,
@@ -17468,7 +17516,50 @@
         "departure_preparing": true
       },
       "contract_day": 8,
-      "panacea_inventory_reconciliation_pending": 39
+      "panacea_inventory_reconciliation_pending": 39,
+      "blackpine": {
+        "camp_operational": false,
+        "enemy_withdrawing": true,
+        "blackthorne_status": "unknown",
+        "enemy_final_losses": null,
+        "preliminary_estimates": {
+          "camp_initial": 6800,
+          "landslide_fatalities": 2100,
+          "beast_fatalities": 480,
+          "wounded": 920,
+          "combat_capable": 3300,
+          "other_regional_personnel": 8400
+        },
+        "beast": {
+          "name": "Ancient Glacial Behemoth",
+          "rank_estimate": "S+",
+          "length_m": 14.8,
+          "shoulder_height_m": 6.4,
+          "mass_kg_estimate": 38000,
+          "age_estimate": "400–600",
+          "affinities": [
+            "Frost",
+            "Earth"
+          ],
+          "health_estimate": 86,
+          "mana_estimate": 71,
+          "regeneration_observed": true,
+          "alive": true,
+          "specimens_acquired": false
+        },
+        "rangers": {
+          "count": 200,
+          "wounded": 0,
+          "fatalities": 0,
+          "engaged": false,
+          "commander": "Alden Hawthorne",
+          "officers": [
+            "Erik Thornwood",
+            "Marcus Greywood",
+            "Cedric Ashwood"
+          ]
+        }
+      }
     }
   }
 }
