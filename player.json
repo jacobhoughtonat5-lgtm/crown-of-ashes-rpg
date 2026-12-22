@@ -72,7 +72,8 @@
         "record": "magic/hereditary/dawnward_physiology.json",
         "completed_day": 1653,
         "classification": "Legendary",
-        "recipient_status": "Pending individual consent and implementation"
+        "recipient_status": "Implemented in Alexander, Catherine, Edmund and Amelia Dawnward",
+        "implementation_day": 1654
       }
     ],
     "achievements": []
