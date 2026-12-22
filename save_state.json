@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1859,
+    "day": 1860,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "23:46",
+    "time": "21:44",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2682346,
-    "date": "Day 1859 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2683664,
+    "date": "Day 1860 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1080,
-  "next_turn": 1081,
+  "completed_turn": 1088,
+  "next_turn": 1089,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1088,
-  "last_verified_github_turn": 1080,
+  "next_autosave_turn": 1096,
+  "last_verified_github_turn": 1088,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Royal Keep — Residential Wing",
-  "current_scene": "Aurelia has retired to her own guest chambers after private mutual declarations of love and confidential romantic evening; Azra in residential wing, next action pending.",
+  "location": "Royal Keep — Rooftop",
+  "current_scene": "Azra seated securely on rooftop with Aurelia sideways on lap, private affectionate conversation, sisters and mother unaware of exact location and mutual love confession.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -6113,6 +6113,54 @@
         "day": 1859,
         "time": "23:46",
         "action": "Azra adopts elderly wise tutor manner, says more practice might not be bad. Lysandra plays along, suggests sisters might benefit too, bids goodnight and leaves. Aurelia privately says hold you to that Master Franks, discreet cheek kiss, goodnight my love, departs own chambers. No disclosure, engagement or formal courtship."
+      },
+      {
+        "turn": 1081,
+        "day": 1860,
+        "time": "07:00",
+        "action": "Azra jokes interesting nickname, Aurelia offers handsome tutor, retires separately. Azra sleeps23:55–07:00 Day1860, fully rested, mana full."
+      },
+      {
+        "turn": 1082,
+        "day": 1860,
+        "time": "07:57",
+        "action": "Breakfast07:30–07:57 with imperial family; Aurelia exceptionally happy, sisters notice humming and smiles, Lysandra mentions dance, sisters request dances, Master Franks nickname revealed but love and kisses remain secret."
+      },
+      {
+        "turn": 1083,
+        "day": 1860,
+        "time": "21:12",
+        "action": "Victoria training08:30–11:50 second day, High Expert retained, illustrative Master progress91% from88%; Anastasia gravity instruction13:30–17:00 maintains three independent fields while moving and secondary casting, no promotion. Afternoon together, dinner, Aurelia dance20:45. Azra whispers spectators watching; Aurelia asks whether to give them something to speculate about."
+      },
+      {
+        "turn": 1084,
+        "day": 1860,
+        "time": "21:15",
+        "action": "Azra quietly suggests scandal or running away together. Aurelia playfully suggests private coastal residence and spatial escape, no actual travel authorised."
+      },
+      {
+        "turn": 1085,
+        "day": 1860,
+        "time": "21:19",
+        "action": "Azra acknowledges balcony spectators, says travel service befitting princess, princess-carries Aurelia and runs through gardens. She laughs, voluntarily embraces him, cheek kiss. Victoria and Anastasia pursue, Lysandra amused."
+      },
+      {
+        "turn": 1086,
+        "day": 1860,
+        "time": "21:34",
+        "action": "Azra evades sisters for13 minutes then reaches keep rooftop21:32 still carrying Aurelia, sits with her sideways on lap in secure section. Sisters lose pursuit. Aurelia asks to stay, cheek kiss."
+      },
+      {
+        "turn": 1087,
+        "day": 1860,
+        "time": "21:39",
+        "action": "Azra kisses Aurelia, asks if lap comfortable or alternative. She reciprocates, chooses current arrangement, expresses happiness that mutual love has not changed their easy companionship, jokes rooftop timetable."
+      },
+      {
+        "turn": 1088,
+        "day": 1860,
+        "time": "21:44",
+        "action": "Azra jokes Elin will schedule, rubs Aurelia's back, kisses top of head, says she still blushes and grins. Aurelia affectionate, admits joy at mutual confession, suspects sisters noticing, cheek kiss. No actual schedule directive."
       }
     ],
     "plantation": {
@@ -19438,6 +19486,40 @@
           "Azra adopts elderly wise tutor manner, says more practice might not be bad. Lysandra plays along, suggests sisters might benefit too, bids goodnight and leaves. Aurelia privately says hold you to that Master Franks, discreet cheek kiss, goodnight my love, departs own chambers. No disclosure, engagement or formal courtship."
         ]
       }
+    },
+    "day1860": {
+      "events": [
+        "Azra jokes interesting nickname, Aurelia offers handsome tutor, retires separately. Azra sleeps23:55–07:00 Day1860, fully rested, mana full.",
+        "Breakfast07:30–07:57 with imperial family; Aurelia exceptionally happy, sisters notice humming and smiles, Lysandra mentions dance, sisters request dances, Master Franks nickname revealed but love and kisses remain secret.",
+        "Victoria training08:30–11:50 second day, High Expert retained, illustrative Master progress91% from88%; Anastasia gravity instruction13:30–17:00 maintains three independent fields while moving and secondary casting, no promotion. Afternoon together, dinner, Aurelia dance20:45. Azra whispers spectators watching; Aurelia asks whether to give them something to speculate about.",
+        "Azra quietly suggests scandal or running away together. Aurelia playfully suggests private coastal residence and spatial escape, no actual travel authorised.",
+        "Azra acknowledges balcony spectators, says travel service befitting princess, princess-carries Aurelia and runs through gardens. She laughs, voluntarily embraces him, cheek kiss. Victoria and Anastasia pursue, Lysandra amused.",
+        "Azra evades sisters for13 minutes then reaches keep rooftop21:32 still carrying Aurelia, sits with her sideways on lap in secure section. Sisters lose pursuit. Aurelia asks to stay, cheek kiss.",
+        "Azra kisses Aurelia, asks if lap comfortable or alternative. She reciprocates, chooses current arrangement, expresses happiness that mutual love has not changed their easy companionship, jokes rooftop timetable.",
+        "Azra jokes Elin will schedule, rubs Aurelia's back, kisses top of head, says she still blushes and grins. Aurelia affectionate, admits joy at mutual confession, suspects sisters noticing, cheek kiss. No actual schedule directive."
+      ],
+      "victoria_training": {
+        "day": 2,
+        "rank": "High Expert",
+        "master_progress_estimate": 91,
+        "rank_promotion": false
+      },
+      "anastasia_gravity_instruction": {
+        "duration_hours": 3.5,
+        "independent_fields": 3,
+        "moving_and_secondary_casting": true,
+        "rank_promotion": false
+      },
+      "aurelia_relationship": {
+        "mutual_love": true,
+        "confidentiality": "Maintained; sisters and mother suspect romance but no confirmed knowledge of declarations or private kisses",
+        "formal_courtship": false,
+        "engagement": false,
+        "rooftop_evening": true
+      },
+      "princesses_residence_day": 49,
+      "genesis_eye": "Dormant",
+      "elin_schedule": "Joke only"
     }
   }
 }
