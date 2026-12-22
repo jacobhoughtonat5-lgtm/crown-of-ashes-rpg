@@ -1,14 +1,16 @@
 {
   "current": {
-    "day": 1,
-    "year": 847,
-    "month": 1,
-    "month_name": "Frostwane",
-    "day_of_month": 1,
+    "day": 1837,
+    "year": 849,
+    "month": "Snowwane",
+    "month_name": "Snowwane",
+    "day_of_month": 30,
     "season": "Winter",
-    "time": "08:00",
+    "time": "11:45",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 0
+    "elapsed_minutes": 2649945,
+    "date": "Day 1837 (calendar date pending reconciliation)",
+    "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
   "calendar_rules": {
     "months": [
@@ -56,7 +58,224 @@
       "day": 1,
       "time": "08:00",
       "event": "Azra inherits Dravenhold following the death of the previous sovereign, and the royal council assembles."
+    },
+    {
+      "turn": 993,
+      "day": 1814,
+      "time": "22:56",
+      "event": "Jokes that sending the Emperor's daughters into a wolf's den in neutral territory is dangerous."
+    },
+    {
+      "turn": 994,
+      "day": 1814,
+      "time": "22:57",
+      "event": "Jokes about locking all three princesses in the wolf's den."
+    },
+    {
+      "turn": 995,
+      "day": 1814,
+      "time": "22:58",
+      "event": "Playfully declines to give an answer they will enjoy."
+    },
+    {
+      "turn": 996,
+      "day": 1821,
+      "time": "19:35",
+      "event": "Spends seven days locally with the imperial princesses: castle, trade district, gardens, dinners, swordsmanship and archery with Victoria, magic study with Anastasia, architecture and culture with Aurelia. No coastal holiday booked. Dose from Day1814 absorbed; next dose due1821, compliance unconfirmed."
+    },
+    {
+      "turn": 997,
+      "day": 1821,
+      "time": "19:36",
+      "event": "Calls the three princesses squatters."
+    },
+    {
+      "turn": 998,
+      "day": 1821,
+      "time": "19:37",
+      "event": "Jokes about rent in daily massages and cooking, then abandons the suggestion."
+    },
+    {
+      "turn": 999,
+      "day": 1821,
+      "time": "19:38",
+      "event": "Explains he was stopping himself from making a ridiculous payment request."
+    },
+    {
+      "turn": 1000,
+      "day": 1821,
+      "time": "19:39",
+      "event": "Explains he nearly joked about morning and goodnight kisses but considered it inappropriate for imperial princesses; no agreement or kisses."
+    },
+    {
+      "turn": 1001,
+      "day": 1821,
+      "time": "19:40",
+      "event": "Reminds Victoria of her cheek kiss after the academy tournament, after asking him to close his eyes. She tells her sisters and does not regret it."
+    },
+    {
+      "turn": 1002,
+      "day": 1821,
+      "time": "19:41",
+      "event": "Reminds Victoria she owes him a favour; obligation remains outstanding."
+    },
+    {
+      "turn": 1003,
+      "day": 1821,
+      "time": "19:42",
+      "event": "Teases about the favour but does not redeem it."
+    },
+    {
+      "turn": 1004,
+      "day": 1821,
+      "time": "19:43",
+      "event": "Tells the princesses he loves spending time with them."
+    },
+    {
+      "turn": 1005,
+      "day": 1821,
+      "time": "23:48",
+      "event": "Spends evening drinking with the princesses. They become somewhat tipsy and speak more openly: Aurelia enjoys freedom from court, Anastasia admits study excuses and was concerned about identity, Victoria admits planning cheek kiss and missing him; they discuss marriage and love."
+    },
+    {
+      "turn": 1006,
+      "day": 1822,
+      "time": "07:30",
+      "event": "Says he will marry for love, never political gain, pats each princess on head, calls them his beautiful squatters, goes to sleep. Sisters privately discuss their feelings; Azra unaware."
+    },
+    {
+      "turn": 1007,
+      "day": 1822,
+      "time": "09:20",
+      "event": "Breakfast then council: Westhaven 122M budget target2114; Southreach 38M last day1782 progress51%, expenditure18.62M; commercial railway 7040km; proposed 70k residential expansion7.5M and noble district."
+    },
+    {
+      "turn": 1008,
+      "day": 1822,
+      "time": "09:21",
+      "event": "Approves capital residential expansion for 7.5M G, capacity191600 to261600; discusses preliminary noble district."
+    },
+    {
+      "turn": 1009,
+      "day": 1822,
+      "time": "09:24",
+      "event": "Increases proposed noble district large estates to70, standard residences200, luxury townhouses600; retains12 grand estates."
+    },
+    {
+      "turn": 1010,
+      "day": 1822,
+      "time": "09:25",
+      "event": "Approves noble district, 25.85M G, 900ha developed+400 reserve, 8000 capacity,882 properties; grand10ha, large3ha, standard0.75ha,townhouse1200m2; 552ha property/348 communal; 210 days target2032; Voss/Frostward/Dawnward allocated10ha estates, other9 Crown-held, total commitments33.35M with residence expansion; projected overall capital residential capacity269600."
+    },
+    {
+      "turn": 1011,
+      "day": 1829,
+      "time": "18:30",
+      "event": "Spends week significantly helping construction and spending time with princesses; estimated progress Westhaven7%, Southreach76%, Capital Residential Expansion18%, Noble District12%."
+    },
+    {
+      "turn": 1012,
+      "day": 1829,
+      "time": "18:31",
+      "event": "Jokes about petitioning emperor for extradition of princesses."
+    },
+    {
+      "turn": 1013,
+      "day": 1829,
+      "time": "18:32",
+      "event": "Jokes about royal duties and working instead of rent; no appointment or employment authorised."
+    },
+    {
+      "turn": 1014,
+      "day": 1830,
+      "time": "09:23",
+      "event": "Teleports to imperial court wearing casual clothes; Empress named Lysandra in this scene."
+    },
+    {
+      "turn": 1015,
+      "day": 1830,
+      "time": "09:24",
+      "event": "Asks whether Empire is at war or under noble pressure; Emperor says neither, informal marriage proposals not binding."
+    },
+    {
+      "turn": 1016,
+      "day": 1830,
+      "time": "09:25",
+      "event": "Jokes about princesses bringing clothes, decorating guest rooms and becoming squatters; Empress sent belongings."
+    },
+    {
+      "turn": 1017,
+      "day": 1830,
+      "time": "09:26",
+      "event": "Confirms daughters are welcome; imperial parents approve indefinite voluntary stay, no return deadline or noble conflict."
+    },
+    {
+      "turn": 1018,
+      "day": 1830,
+      "time": "09:27",
+      "event": "Says no confessions received, turns away courtship daily, will not marry for roughly two more years until kingdom needs less work; wishes further wars/adventures. Marriage for love, not diplomacy."
+    },
+    {
+      "turn": 1019,
+      "day": 1830,
+      "time": "10:35",
+      "event": "Joins imperial couple for tea and describes projects; they suggest private informal visit."
+    },
+    {
+      "turn": 1020,
+      "day": 1830,
+      "time": "11:05",
+      "event": "Welcomes them anytime and asks for access to secret vault for monster materials."
+    },
+    {
+      "turn": 1021,
+      "day": 1830,
+      "time": "11:07",
+      "event": "Purchases Sovereign Void Dragon Neural Tissue100g and Primordial Celestial Serpent Neural Tissue150g, total3.9M G."
+    },
+    {
+      "turn": 1022,
+      "day": 1830,
+      "time": "11:09",
+      "event": "Purchases Chronos Dragon neural80g, Celestial Serpent ocular sample, Nine-Tailed Spirit Fox reproductive vial and Void Dragon reproductive vial, total16.3M G."
+    },
+    {
+      "turn": 1023,
+      "day": 1830,
+      "time": "11:10",
+      "event": "Asks about more ancestral specimens; emperor shows further inventory."
+    },
+    {
+      "turn": 1024,
+      "day": 1830,
+      "time": "11:16",
+      "event": "Purchases Dreamweaver Dragon ocular pair and Sovereign Chimera reproductive vial,22.5M G."
+    },
+    {
+      "turn": 1025,
+      "day": 1830,
+      "time": "11:30",
+      "event": "Thanks emperor, jokes about finances and commercial products, teleports to laboratory. Emperor will notify unusual vault acquisitions."
+    },
+    {
+      "turn": 1026,
+      "day": 1830,
+      "time": "11:35",
+      "event": "Teleports to imperial hunters guild and requests best available monster eyes."
+    },
+    {
+      "turn": 1027,
+      "day": 1830,
+      "time": "11:38",
+      "event": "Purchases Primordial Aether Dragon Eye, Primordial Oracle Dragon Eye, Primordial Chronos Dragon Eye for30.5M G. No reservation authorised."
+    },
+    {
+      "turn": 1028,
+      "day": 1837,
+      "time": "11:45",
+      "event": "Returns to private royal laboratory, spends seven days successfully engineering a single Genesis Eye with all eleven source materials, validating full two-state design, supernatural ocular abilities and model compatibility. Organ stable in arcane preservation; not implanted. Both natural eyes intact. Materials consumption registered. Ongoing construction advances independently."
     }
   ],
-  "scheduled": []
+  "scheduled": [],
+  "historical_detail_reference": "save_state.json#session_checkpoint"
 }

@@ -72,5 +72,63 @@
   "data_notes": "Blackstone Keep counted separately as an administrative settlement; Ironhollow Mine is a resource site. Settlement names, allocation and economic details are GM-created initialization canon.",
   "royal_assets": {
     "royal_moonveil_plantation": "assets/royal_moonveil_plantation.json"
+  },
+  "latest_project_status": {
+    "day": 1837,
+    "projects": {
+      "westhaven": {
+        "budget_gold": 122000000,
+        "completion_day": 2114,
+        "progress_estimate_percent": 10,
+        "prior_estimate_percent": 7,
+        "ship_construction_authorised": false,
+        "naval_recruitment_authorised": false
+      },
+      "southreach": {
+        "budget_gold": 38000000,
+        "progress_estimate_percent": 82,
+        "prior_estimate_percent": 76
+      },
+      "capital_residential_expansion": {
+        "budget_gold": 7500000,
+        "additional_capacity": 70000,
+        "progress_estimate_percent": 24,
+        "prior_estimate_percent": 18,
+        "approved_day": 1822
+      },
+      "noble_district": {
+        "budget_gold": 25850000,
+        "approved_day": 1822,
+        "completion_day": 2032,
+        "progress_estimate_percent": 16,
+        "prior_estimate_percent": 12,
+        "developed_ha": 900,
+        "reserve_ha": 400,
+        "property_ha": 552,
+        "communal_ha": 348,
+        "capacity": 8000,
+        "properties": {
+          "grand_estates": 12,
+          "large_estates": 70,
+          "standard_residences": 200,
+          "luxury_townhouses": 600
+        },
+        "estate_area_ha": {
+          "grand": 10,
+          "large": 3,
+          "standard": 0.75,
+          "townhouse": 0.12
+        },
+        "founding_house_estates": [
+          "House Voss",
+          "House Frostward",
+          "House Dawnward"
+        ],
+        "crown_retained_grand_estates": 9
+      }
+    },
+    "population_last_estimate": 1008460,
+    "census_pending": true,
+    "records": "save_state.json"
   }
 }

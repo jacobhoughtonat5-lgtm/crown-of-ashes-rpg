@@ -23,6 +23,48 @@
       "day": 1,
       "type": "opening_balance",
       "gold": 1850
+    },
+    {
+      "turn": 1008,
+      "day": 1822,
+      "type": "commitment",
+      "gold": -7500000,
+      "description": "Capital residential expansion; not disbursement"
+    },
+    {
+      "turn": 1010,
+      "day": 1822,
+      "type": "commitment",
+      "gold": -25850000,
+      "description": "Noble district; not disbursement"
+    },
+    {
+      "turn": 1021,
+      "day": 1830,
+      "type": "purchase",
+      "gold": -3900000,
+      "description": "Genesis Eye source research specimen purchases"
+    },
+    {
+      "turn": 1022,
+      "day": 1830,
+      "type": "purchase",
+      "gold": -16300000,
+      "description": "Genesis Eye source research specimen purchases"
+    },
+    {
+      "turn": 1024,
+      "day": 1830,
+      "type": "purchase",
+      "gold": -22500000,
+      "description": "Genesis Eye source research specimen purchases"
+    },
+    {
+      "turn": 1027,
+      "day": 1830,
+      "type": "purchase",
+      "gold": -30500000,
+      "description": "Genesis Eye source research specimen purchases"
     }
   ],
   "taxation": {
@@ -53,5 +95,11 @@
   "employment": "High unemployment; census pending",
   "inflation": "No reliable price series",
   "construction_projects": [],
-  "trade_agreements": []
+  "trade_agreements": [],
+  "latest_reconciliation": {
+    "day": 1837,
+    "treasury_gold": null,
+    "status": "Pending; historical opening-balance fields not current",
+    "records": "save_state.json"
+  }
 }

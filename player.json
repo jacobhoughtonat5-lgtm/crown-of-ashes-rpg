@@ -91,6 +91,14 @@
         "classification": "Legendary",
         "recipient_status": "Implemented in Alexander, Catherine, Edmund and Amelia Dawnward",
         "implementation_day": 1654
+      },
+      {
+        "id": "genesis_eye",
+        "name": "Genesis Eye",
+        "record": "items/genesis_eye.json",
+        "completed_day": 1837,
+        "classification": "Primordial — Artificial Magical Eye",
+        "recipient_status": "No implantation; one organ stored"
       }
     ],
     "achievements": []
@@ -101,12 +109,14 @@
   "possessions": [
     "Royal signet",
     "Inherited court attire",
-    "Grand Cross of Astorian Liberation"
+    "Grand Cross of Astorian Liberation",
+    "Genesis Eye (one; preserved in Royal Research Laboratory, not implanted)"
   ],
   "relationships": {},
   "personality": "Player controlled",
   "morality": "Player controlled",
   "secrets": [
     "Innate potential not known by surviving council or foreign rulers."
-  ]
+  ],
+  "latest_checkpoint_reference": "save_state.json"
 }

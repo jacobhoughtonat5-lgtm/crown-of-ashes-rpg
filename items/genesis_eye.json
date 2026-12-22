@@ -1,0 +1,207 @@
+{
+  "id": "genesis_eye",
+  "name": "Genesis Eye",
+  "creator": "King Azra Franks",
+  "owner": "azra_franks",
+  "classification": "Primordial — Artificial Magical Eye",
+  "type": "Engineered Biological Ocular Organ",
+  "quantity": 1,
+  "permanent_possession": true,
+  "completed_day": 1837,
+  "completed_turn": 1028,
+  "status": "Created; stable; privately stored; not implanted",
+  "location": "Royal Keep — Private Royal Research Laboratory, arcane preservation vessel",
+  "host": null,
+  "innate_magical_affinities": [
+    "Spatial",
+    "Temporal",
+    "Illusion"
+  ],
+  "hereditary_compatibility": "Potential integration into a compatible genetic architecture; no hereditary implementation or multigenerational observation yet",
+  "appearance": "Divine Empyrean",
+  "activation_states": [
+    "Dormant",
+    "Activated"
+  ],
+  "biological_enhancements_active_dormant": true,
+  "supernatural_abilities_active_only": true,
+  "appearance_details": {
+    "dormant": "Natural human eye, host-matching iris colour, round pupil, no luminescence or markings",
+    "activated": "Luminous pearl-white iris, two thin violet concentric rings, eight evenly spaced golden celestial diamond markings between rings, obsidian four-pointed star-shaped pupil, delicate silver radial fibres and faint platinum luminescence"
+  },
+  "abilities": [
+    "Sovereign Perception",
+    "Sovereign Spatial Vision",
+    "Spatial Authority",
+    "Sovereign Temporal Vision",
+    "Temporal Foresight",
+    "Temporal Authority",
+    "Sovereign Dreamweaving",
+    "Dreamscape Dominion",
+    "Sovereign Arcane Analysis",
+    "Sovereign Unified Perception"
+  ],
+  "validation": {
+    "status": "Successful in fictional arcane laboratory validation and compatible-host magical models; no implantation or recipient testing undertaken",
+    "tested": [
+      "Ocular stability",
+      "Neural processing",
+      "Host nervous system compatibility in models",
+      "Mana efficiency and circulation",
+      "360-degree perception",
+      "Spatial perception",
+      "Direct temporal perception",
+      "Genuine branching future foresight",
+      "Illusion projection and resistance",
+      "Arcane analysis",
+      "Unified simultaneous operation",
+      "Overload resistance",
+      "Two-state transition",
+      "Appearance consistency"
+    ],
+    "long_term": "Stable during week and sustained-preservation testing; long-term actual observation pending",
+    "hereditary": "Model-compatible; actual lineage transmission untested"
+  },
+  "limitations": [
+    "No automatic mastery of unfamiliar magic; Spatial and Temporal Authority require corresponding existing proficiency and sufficient mana",
+    "Temporal Foresight perceives shifting possibilities, not a fixed guaranteed future",
+    "Dreamscape Dominion does not alter physical reality",
+    "Unified Perception is part of Activated, not a third state",
+    "No continuous activation mana cost while dormant"
+  ],
+  "materials": [
+    {
+      "id": "sovereign_void_dragon_neural_tissue",
+      "name": "Sovereign Void Dragon Neural Tissue",
+      "unit": "g",
+      "quantity_acquired": 100,
+      "quantity_consumed": 30,
+      "quantity_remaining": 70,
+      "purchase_day": 1830,
+      "cost_gold": 1800000,
+      "purpose": "Spatial processing and neural transmission",
+      "storage": "Royal research laboratory, arcane-preserved"
+    },
+    {
+      "id": "primordial_celestial_serpent_neural_tissue",
+      "name": "Primordial Celestial Serpent Neural Tissue",
+      "unit": "g",
+      "quantity_acquired": 150,
+      "quantity_consumed": 45,
+      "quantity_remaining": 105,
+      "purchase_day": 1830,
+      "cost_gold": 2100000,
+      "purpose": "Parallel sensory processing; magical perception",
+      "storage": "Royal research laboratory, arcane-preserved"
+    },
+    {
+      "id": "primordial_chronos_dragon_neural_tissue",
+      "name": "Primordial Chronos Dragon Neural Tissue",
+      "unit": "g",
+      "quantity_acquired": 80,
+      "quantity_consumed": 25,
+      "quantity_remaining": 55,
+      "purchase_day": 1830,
+      "cost_gold": 4800000,
+      "purpose": "Accelerated cognition and temporal processing",
+      "storage": "Royal research laboratory, arcane-preserved"
+    },
+    {
+      "id": "primordial_celestial_serpent_ocular_tissue",
+      "name": "Primordial Celestial Serpent Ocular Tissue",
+      "unit": "sample",
+      "quantity_acquired": 1,
+      "quantity_consumed": 1,
+      "quantity_remaining": 0,
+      "purchase_day": 1830,
+      "cost_gold": 2400000,
+      "purpose": "Visual architecture and multidirectional vision",
+      "storage": "Incorporated into Genesis Eye"
+    },
+    {
+      "id": "primordial_nine_tailed_spirit_fox_reproductive_cell_sample",
+      "name": "Primordial Nine-Tailed Spirit Fox Reproductive Cell Sample",
+      "unit": "vial",
+      "quantity_acquired": 1,
+      "quantity_consumed": 1,
+      "quantity_remaining": 0,
+      "purchase_day": 1830,
+      "cost_gold": 3600000,
+      "purpose": "Illusion affinity and sensory control",
+      "storage": "Incorporated into Genesis Eye"
+    },
+    {
+      "id": "primordial_void_dragon_reproductive_cell_sample",
+      "name": "Primordial Void Dragon Reproductive Cell Sample",
+      "unit": "vial",
+      "quantity_acquired": 1,
+      "quantity_consumed": 1,
+      "quantity_remaining": 0,
+      "purchase_day": 1830,
+      "cost_gold": 5500000,
+      "purpose": "Spatial affinity and dimensional perception",
+      "storage": "Incorporated into Genesis Eye"
+    },
+    {
+      "id": "primordial_dreamweaver_dragon_ocular_tissue",
+      "name": "Primordial Dreamweaver Dragon Ocular Tissue",
+      "unit": "eye sample",
+      "quantity_acquired": 2,
+      "quantity_consumed": 1,
+      "quantity_remaining": 1,
+      "purchase_day": 1830,
+      "cost_gold": 7500000,
+      "purpose": "Illusion projection and mental perception",
+      "storage": "Royal research laboratory, arcane-preserved"
+    },
+    {
+      "id": "primordial_sovereign_chimera_reproductive_cell_sample",
+      "name": "Primordial Sovereign Chimera Reproductive Cell Sample",
+      "unit": "vial",
+      "quantity_acquired": 1,
+      "quantity_consumed": 1,
+      "quantity_remaining": 0,
+      "purchase_day": 1830,
+      "cost_gold": 15000000,
+      "purpose": "Unified architecture, stability and compatibility",
+      "storage": "Incorporated into Genesis Eye"
+    },
+    {
+      "id": "primordial_aether_dragon_eye",
+      "name": "Primordial Aether Dragon Eye",
+      "unit": "eye",
+      "quantity_acquired": 1,
+      "quantity_consumed": 1,
+      "quantity_remaining": 0,
+      "purchase_day": 1830,
+      "cost_gold": 16500000,
+      "purpose": "Mana perception and arcane analysis",
+      "storage": "Incorporated into Genesis Eye"
+    },
+    {
+      "id": "primordial_oracle_dragon_eye",
+      "name": "Primordial Oracle Dragon Eye",
+      "unit": "eye",
+      "quantity_acquired": 1,
+      "quantity_consumed": 1,
+      "quantity_remaining": 0,
+      "purchase_day": 1830,
+      "cost_gold": 7500000,
+      "purpose": "Genuine prophetic vision and probability analysis",
+      "storage": "Incorporated into Genesis Eye"
+    },
+    {
+      "id": "primordial_chronos_dragon_eye",
+      "name": "Primordial Chronos Dragon Eye",
+      "unit": "eye",
+      "quantity_acquired": 1,
+      "quantity_consumed": 1,
+      "quantity_remaining": 0,
+      "purchase_day": 1830,
+      "cost_gold": 6500000,
+      "purpose": "Direct temporal perception, foresight and temporal focal point",
+      "storage": "Incorporated into Genesis Eye"
+    }
+  ],
+  "design_specification": "# Genesis Eye\n\n**Creator:** King Azra Franks  \n**Classification:** Primordial — Artificial Magical Eye  \n**Type:** Engineered Biological Ocular Organ  \n**Quantity:** One artificial eye  \n**Innate Magical Affinities:** Spatial, Temporal and Illusion  \n**Hereditary Compatibility:** Capable of hereditary integration if incorporated into a compatible genetic architecture.  \n**Activation States:** Dormant and Activated.  \n**Ocular Appearance:** Divine Empyrean.\n\nAn entirely new magical eye engineered using eleven exceptional biological materials, combining superior ocular biology, neurological processing, spatial perception, temporal perception, prophetic vision, arcane analysis and illusion magic into a single unified organ.\n\n## 1. Primary Biological Materials\n\n| Material | Purpose |\n|---|---|\n| Sovereign Void Dragon Neural Tissue | Spatial processing and neurological transmission. |\n| Primordial Celestial Serpent Neural Tissue | Parallel sensory processing and magical perception. |\n| Primordial Chronos Dragon Neural Tissue | Accelerated cognition and temporal processing. |\n| Primordial Celestial Serpent Ocular Tissue | Superior visual architecture and multidirectional vision. |\n| Primordial Nine-Tailed Spirit Fox Reproductive Cell Sample | Illusion affinity, sensory refinement and magical control. |\n| Primordial Void Dragon Reproductive Cell Sample | Spatial affinity and dimensional perception. |\n| Primordial Dreamweaver Dragon Ocular Tissue | Illusion projection and mental perception. |\n| Primordial Sovereign Chimera Reproductive Cell Sample | Genetic integration, biological stability and compatibility. |\n| Primordial Aether Dragon Eye | Superior mana perception, magical analysis and perception of underlying arcane structures. |\n| Primordial Oracle Dragon Eye | Prophetic vision, future perception and probability analysis. |\n| Primordial Chronos Dragon Eye | Direct temporal perception, temporal foresight and temporal magical control. |\n\n## 2. Ocular Appearance — Divine Empyrean\n\n### Dormant State\n\n- Completely natural human eye appearance.\n- Iris colour matches the wielder's natural eye colour.\n- Normal circular pupil.\n- No visible magical markings or luminescence.\n- Indistinguishable from a natural human eye through ordinary visual observation.\n\n### Activated State\n\n- Luminous pearl-white iris.\n- Two thin violet concentric rings.\n- Eight evenly distributed golden celestial diamond markings between the concentric rings.\n- Obsidian four-pointed star-shaped pupil.\n- Delicate silver radial fibres throughout the iris.\n- Faint platinum luminescence.\n\nThe eye retains completely human dimensions and anatomy despite its extraordinarily complex internal biological architecture.\n\nThe Divine Empyrean appearance remains consistent regardless of which abilities are being utilised. No additional markings, transformations or appearance changes occur when specialised abilities are used.\n\n## 3. Primordial Ocular Biology\n\nCombine all eleven biological materials through the genetic adaptability of the Primordial Sovereign Chimera, creating a single stable ocular architecture.\n\n- Exceptionally accelerated ocular neural transmission.\n- Advanced parallel neurological processing.\n- Perfect visual memory.\n- Exceptional visual acuity and microscopic vision.\n- Extreme long-distance vision.\n- Perfect low-light vision.\n- Accelerated visual tracking.\n- Automatic adaptation to environmental conditions.\n- Resistance to blinding light and magical interference.\n- Advanced ocular regeneration.\n- Exceptional mana efficiency.\n- Enhanced ocular mana capacity and circulation.\n- Superior processing of physical, magical, spatial and temporal information.\n- Resistance to neurological and sensory overload.\n- Seamless synchronisation with the host's nervous system.\n\nPassive biological enhancements remain functional in both states, while supernatural sensory capabilities become available upon activation.\n\n## 4. Sovereign Perception\n\nThe eye's fundamental sensory ability, enhanced through the Primordial Celestial Serpent and Primordial Aether Dragon ocular architectures.\n\n- Perfect 360-degree vision without blind spots.\n- Adjustable telescopic and microscopic vision.\n- Selective vision through physical obstructions.\n- Perception of mana, magical affinities and mana circulation.\n- Detailed observation of internal biological structures.\n- Detection of concealed individuals and magical entities.\n- Perception of magical barriers, enchantments and spell formations.\n- Identification of structural weaknesses and magical vulnerabilities.\n- Perception of ambient mana currents and concentrations.\n- Identification of individual magical signatures.\n- Detection of subtle magical disturbances.\n- Simultaneous observation and processing of numerous targets.\n\nAll sensory functions can be independently utilised, adjusted or suppressed while the eye is activated.\n\n## 5. Sovereign Spatial Vision\n\nDerived from the Sovereign and Primordial Void Dragons, enhanced through the Primordial Aether Dragon Eye.\n\nAllows the eye to directly perceive the underlying spatial architecture of reality.\n\n- Perceive spatial coordinates and dimensional boundaries.\n- Detect spatial distortions and concealed dimensional passages.\n- Observe spatial storage spaces and magical pocket dimensions.\n- Identify teleportation destinations and spatial anchors.\n- Detect incoming spatial magic before manifestation.\n- Observe the interior of spatially concealed structures.\n- Calculate exceptionally precise teleportation coordinates.\n- Perceive the structural stability of dimensional barriers.\n- Identify weaknesses within spatial formations.\n- Significantly enhance the accuracy and efficiency of spatial magic.\n\n### Spatial Authority\n\nAllows the wielder to use the eye as a biological focal point for spatial magic.\n\n- Spatial displacement.\n- Spatial compression and expansion.\n- Spatial severance.\n- Dimensional portals.\n- Spatial anchoring.\n- Localised spatial distortion.\n\nThese abilities remain dependent on the wielder's magical proficiency and available mana.\n\n## 6. Sovereign Temporal Vision\n\nDerived from the combined Primordial Chronos Dragon Neural Tissue and Primordial Chronos Dragon Eye.\n\nAllows the wielder to directly perceive temporal phenomena while processing events at extraordinary speeds.\n\n- Dramatically accelerated subjective perception.\n- Observe extremely fast movements in exceptional detail.\n- Analyse movement trajectories instantaneously.\n- Predict probable future movements.\n- Directly perceive temporal distortions.\n- Detect temporal magic and irregularities.\n- Observe variations in the local passage of time.\n- Identify areas affected by temporal acceleration, deceleration or suspension.\n- Perceive the temporal architecture of active magical techniques.\n- Process numerous potential outcomes simultaneously.\n- Enhanced resistance to temporal sensory interference.\n\n### Temporal Foresight\n\nCombine the direct temporal perception of the Primordial Chronos Dragon Eye with the prophetic capabilities of the Primordial Oracle Dragon Eye.\n\n- Directly observe possible future events.\n- Perceive multiple branching future outcomes simultaneously.\n- Identify the most probable future developments.\n- Observe the potential consequences of different actions.\n- Continuously update future perceptions as circumstances change.\n- Detect future dangers before their physical manifestation.\n- Distinguish between probable and increasingly unlikely outcomes.\n- Observe future magical attacks and environmental developments.\n\nUnlike ordinary movement prediction, Temporal Foresight incorporates genuine magical perception of possible futures alongside neurological analysis.\n\nFuture outcomes remain subject to change. The accuracy, range and duration of foresight depend on mana expenditure, temporal proficiency and the complexity of surrounding events.\n\n### Temporal Authority\n\nProvides a specialised biological focal point for temporal magic.\n\n- Localised temporal acceleration.\n- Localised temporal deceleration.\n- Temporary temporal suspension.\n- Temporal anchoring.\n- Temporal stabilisation.\n- Disruption of hostile temporal magic.\n- Enhanced precision and efficiency when manipulating time.\n\nAdvanced temporal manipulation requires mastery of the corresponding magic and sufficient mana.\n\n## 7. Sovereign Dreamweaving\n\nDerived from the Primordial Dreamweaver Dragon and Primordial Nine-Tailed Spirit Fox.\n\nGrants extraordinary illusion magic capabilities through direct ocular projection.\n\n- Cast illusions through eye contact.\n- Manipulate visual, auditory, tactile and other sensory perceptions.\n- Create exceptionally realistic illusory environments.\n- Project illusions onto multiple targets simultaneously.\n- Conceal individuals, objects and magical signatures.\n- Detect and dismantle foreign illusions.\n- Identify mental magical interference.\n- Significantly enhance resistance to mental magic.\n- Analyse the structure and underlying mana architecture of illusions.\n- Distinguish physical reality from magical sensory manipulation.\n\n### Dreamscape Dominion\n\nCreate an entirely artificial mental environment within a target's perception.\n\nThe wielder can manipulate the environment, sensory experiences and perceived passage of time within the illusion.\n\nThe combined temporal and illusionary architectures provide exceptional control over subjective time within the constructed dreamscape.\n\nDreamscape Dominion does not physically alter reality.\n\n## 8. Sovereign Arcane Analysis\n\nCombine all eleven biological materials, with the Primordial Aether Dragon Eye serving as the primary foundation for advanced magical perception and analysis.\n\n- Observe the internal architecture of unfamiliar spells.\n- Identify magical affinities and casting methods.\n- Analyse enchantments and magical formations.\n- Detect inefficiencies in mana circulation.\n- Identify weaknesses in magical barriers.\n- Analyse biological and hereditary magical characteristics.\n- Accelerate the understanding and reconstruction of observed magic.\n- Observe interactions between different magical disciplines.\n- Perceive the fundamental mana structures underlying magical phenomena.\n- Analyse the composition, density and purity of mana.\n- Identify the precise magical principles governing observed spells.\n- Observe the formation of spells before their completion.\n- Identify weaknesses and inefficiencies within magical techniques.\n- Analyse magical artefacts, mana cores and enchanted materials.\n- Observe the interaction between mana, physical matter, space and time.\n- Significantly accelerate magical research and spell development.\n\nThis ability is particularly powerful when combined with Azra's existing absolute aptitude and extraordinary intelligence.\n\nObservation and analysis do not automatically grant mastery of unfamiliar magic.\n\n## 9. Sovereign Unified Perception\n\nThe fundamental integrated operating architecture of the Genesis Eye.\n\nAll ocular, spatial, temporal, prophetic, neurological and illusionary capabilities can operate simultaneously through a unified sensory network whenever the eye is activated.\n\nThe wielder can perceive physical reality, magical activity, spatial architecture, temporal phenomena and possible future developments while independently analysing multiple targets and casting magic.\n\nThe Primordial Sovereign Chimera's genetic architecture prevents the different biological systems from conflicting, while the combined neurological tissues manage the immense sensory information.\n\n- Simultaneous operation of all ocular abilities.\n- Independent control over individual sensory and magical functions.\n- Automatic prioritisation and filtering of sensory information.\n- Seamless integration of physical, magical, spatial, temporal and prophetic perception.\n- Dynamic allocation of neurological processing capacity.\n- Automatic mana distribution according to the abilities being utilised.\n- Simultaneous observation of present circumstances and possible future developments.\n- Continuous analysis of magical and environmental changes.\n- Enhanced coordination between perception, decision-making and magical execution.\n\nSovereign Unified Perception is an integrated capability of the activated eye rather than a separate activation state.\n\n## 10. Activation States\n\nThe Genesis Eye possesses only two operating states.\n\n### Dormant\n\n- Functions as a normal human eye.\n- Retains its natural human appearance.\n- Passive biological enhancements remain functional.\n- Ocular regeneration and biological resistances remain active.\n- Supernatural sensory and magical abilities remain inactive.\n- No continuous magical activation cost.\n\n### Activated\n\n- Immediately assumes its distinctive Divine Empyrean appearance.\n- Grants access to all established ocular abilities.\n- Sovereign Perception.\n- Sovereign Spatial Vision and Spatial Authority.\n- Sovereign Temporal Vision, Temporal Foresight and Temporal Authority.\n- Sovereign Dreamweaving and Dreamscape Dominion.\n- Sovereign Arcane Analysis.\n- Sovereign Unified Perception.\n- All abilities can be utilised independently or simultaneously.\n- Mana consumption automatically adjusts according to the abilities being utilised and their intensity.\n\nThe wielder can freely and instantaneously transition between Dormant and Activated states through conscious intent.\n\nThere are no intermediate activation stages, specialised transformations or additional ascension states.\n\n## 11. Research and Permanent Implementation\n\nAzra conducts the necessary arcane biological research, ocular engineering, genetic integration and magical compatibility testing using all eleven designated biological materials.\n\nUtilise the Primordial Sovereign Chimera's genetic adaptability to unify the distinct draconic, celestial serpent and spirit fox characteristics into a single stable biological ocular organ.\n\nVerify:\n\n- Ocular biological stability.\n- Neurological processing capabilities.\n- Host nervous system compatibility.\n- Mana circulation and efficiency.\n- Perfect multidirectional vision.\n- Spatial and dimensional perception.\n- Direct temporal perception.\n- Prophetic vision and future probability analysis.\n- Illusion projection and resistance.\n- Advanced arcane analysis.\n- Simultaneous operation of all ocular abilities.\n- Resistance to neurological and sensory overload.\n- Reliable transition between Dormant and Activated states.\n- Consistency of the Divine Empyrean activated appearance.\n- Long-term biological stability.\n- Potential hereditary integration.\n\nUpon successful completion, permanently register the **Genesis Eye** within the `crown-of-ashes-rpg` GitHub repository.\n\nRecord its complete biological architecture, source materials, consumed quantities, magical affinities, Divine Empyrean appearance, established abilities and activation mechanics.\n\nThe completed eye must remain a single unified biological organ rather than a collection of separate ocular abilities or transformations.\n\n## 12. Original pre-research design status (historical; superseded by completion record above)\n\nConcept only. All eleven biological materials contribute to the design, but their required consumption quantities have not been determined.\n\nNo specimens have been consumed, no eye has been created, and no campaign time has advanced.\n\nTemporal Authority, advanced spatial manipulation and prophetic perception remain proposed research capabilities requiring successful development and magical mastery."
+}
