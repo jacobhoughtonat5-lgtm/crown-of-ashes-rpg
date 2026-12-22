@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1782,
+    "day": 1783,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "10:45",
+    "time": "10:35",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2564925,
-    "date": "Day 1782 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2566355,
+    "date": "Day 1783 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 880,
-  "next_turn": 881,
+  "completed_turn": 888,
+  "next_turn": 889,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 888,
-  "last_verified_github_turn": 880,
+  "next_autosave_turn": 896,
+  "last_verified_github_turn": 888,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Varkessian Grand Railway Terminal",
-  "current_scene": "Joint inauguration complete, royal family touring terminal, commercial certification pending.",
+  "location": "Astorian Royal Palace — Council Chamber",
+  "current_scene": "Preliminary contract agreed, unsigned; Astorian commanders request friendly demonstration.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 992840,
@@ -4912,6 +4912,54 @@
         "day": 1782,
         "time": "10:45",
         "action": "Grants Imperial royal family complimentary royal carriage travel as friends discount. Jointly unveils Varkessian Grand Railway Terminal with Emperor at10:00, tours terminal. Commercial operations pending certification expected1784–1786."
+      },
+      {
+        "turn": 881,
+        "day": 1782,
+        "time": "12:55",
+        "action": "Imperial luncheon, discusses western acquisitions, capital housing and Southreach, princesses request future overseas expedition."
+      },
+      {
+        "turn": 882,
+        "day": 1782,
+        "time": "13:05",
+        "action": "Warns of mythical beasts and hostile lands, Emperor grants conditional expedition permission subject to tested vessel and destination review."
+      },
+      {
+        "turn": 883,
+        "day": 1782,
+        "time": "13:25",
+        "action": "Discusses giant magical flagship and corvettes, foreign military contracts; Emperor offers intelligence."
+      },
+      {
+        "turn": 884,
+        "day": 1782,
+        "time": "13:45",
+        "action": "Astoria and Blackhaven intelligence and preliminary offers. Astoria defending against Karthain 14 months, 18% occupied, military42000 vs68000. Blackhaven civil war eight months, loyalists12800 rebels19400. Astoria elite rate5000G/month 90 days, Blackhaven6500G/month60 days."
+      },
+      {
+        "turn": 885,
+        "day": 1782,
+        "time": "13:55",
+        "action": "Selects Astoria conflict and intends to use Rangers, Vanguard and Heavy Spellknights."
+      },
+      {
+        "turn": 886,
+        "day": 1782,
+        "time": "14:45",
+        "action": "Selects200 Royal Rangers450 Northern Vanguard100 Heavy Spellknights; Imperial introduction, audience confirmed next day10:00."
+      },
+      {
+        "turn": 887,
+        "day": 1783,
+        "time": "10:15",
+        "action": "Returns castle overnight, teleports with10 of each elite formation in Obsidian Sovereign attire to Astorian capital outskirts, enters palace. Meets Aldric IV, Queen Elenora, Crown Prince Adrian, Marshal Cedric Hawthorne, Lady Helena Ashcroft, Chancellor Edmund Fairfax, Treasurer Victor Sterling. Astoria31500 committed vs Karthain46800, elites1200 vs3400, battlemages840 vs1460."
+      },
+      {
+        "turn": 888,
+        "day": 1783,
+        "time": "10:35",
+        "action": "Accepts preliminary contract rate, expresses intent to fight alongside soldiers, explains three elite formations and training without revealing proprietary manufacturing. Aldric accepts independent Dravenhold command, welcomes participation, final contract being prepared unsigned. Cedric and Adrian request friendly ten-versus-ten demonstrations, awaiting player decision."
       }
     ],
     "plantation": {
@@ -16884,6 +16932,42 @@
       "treasury_reconciliation_pending": true,
       "health": 100,
       "mana": 100
+    },
+    "day1783": {
+      "astoria": {
+        "ruler": "King Aldric IV",
+        "opponent": "Karthain",
+        "war_months": 14,
+        "occupied_percent": 18,
+        "astoria_military": 42000,
+        "karthain_military": 68000,
+        "proposed_force": {
+          "royal_rangers": 200,
+          "northern_vanguard": 450,
+          "heavy_spellknights": 100
+        },
+        "delegation": {
+          "royal_rangers": 10,
+          "northern_vanguard": 10,
+          "heavy_spellknights": 10
+        },
+        "contract_days": 90,
+        "monthly_per_soldier": 5000,
+        "monthly_gross": 3750000,
+        "total_gross": 11250000,
+        "independent_command_accepted": true,
+        "contract_signed": false,
+        "combat_deployed": 0,
+        "player_intends_participation": true,
+        "demonstration_requested": true
+      },
+      "maritime": {
+        "flagship_and_corvettes_concept": true,
+        "imperial_princesses_permission_conditional": true,
+        "construction_authorised": false
+      },
+      "health": 100,
+      "mana": 99.7
     }
   }
 }
