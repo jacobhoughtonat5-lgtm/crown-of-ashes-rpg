@@ -84,7 +84,9 @@
   },
   "compartments": {
     "magical_beast_corpses": {
-      "contents": [],
+      "contents": [
+        "ancient_highland_behemoth_day1497"
+      ],
       "stasis": true,
       "isolated": true
     },
@@ -149,13 +151,58 @@
       "isolated": true
     }
   },
-  "inventory": [],
-  "transactions": [],
+  "inventory": [
+    {
+      "id": "ancient_highland_behemoth_day1497",
+      "name": "Ancient Highland Behemoth",
+      "rank": "S+",
+      "quantity": 1,
+      "mass_kg_estimated": 190000,
+      "age_years_estimated": 687,
+      "length_m": 24.6,
+      "shoulder_height_m": 11.8,
+      "affinities": [
+        "Earth",
+        "Mineral manipulation"
+      ],
+      "condition": "Complete slain corpse, joints damaged, core and crystalline reservoirs intact, unharvested",
+      "compartment": "magical_beast_corpses",
+      "temporal_stasis": true,
+      "owner": "Azra Franks",
+      "deposited_day": 1497,
+      "deposited_time": "11:57",
+      "research_materials": [
+        "mana core",
+        "crystalline mana reservoirs",
+        "living mineral armour",
+        "muscle",
+        "skeletal tissue",
+        "connective tissue",
+        "mineral assimilation organ",
+        "blood",
+        "reproductive cells",
+        "seismic mana organ"
+      ],
+      "research_materials_separately_counted": false
+    }
+  ],
+  "transactions": [
+    {
+      "id": "deposit_day1497_1157_behemoth",
+      "type": "deposit",
+      "item_id": "ancient_highland_behemoth_day1497",
+      "quantity": 1,
+      "source": "Ashen Highlands — Behemoth Valley",
+      "destination": "magical_beast_corpses",
+      "day": 1497,
+      "time": "11:57"
+    }
+  ],
   "integration_rules": [
     "Each transfer updates vault and source inventory together in persistent records; use unique object IDs and exact quantities",
     "No automatic transfer of existing treasury equipment or specimens",
     "No duplication or disappearance",
     "Persist contents compartments permissions and expansions across sessions"
   ],
-  "validation": "Small stone storage/retrieval tested; large transfer not yet tested. Behemoth corpse remains in valley."
+  "validation": "Small object tests and successful complete 190-tonne estimated Behemoth corpse transfer."
 }
