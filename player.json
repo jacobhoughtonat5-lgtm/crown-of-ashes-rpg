@@ -65,6 +65,14 @@
         "completed_day": 1587,
         "classification": "Legendary Hereditary Biological Enhancement",
         "recipient_status": "Magnus and all existing consenting House Frostward members; individual roster not established"
+      },
+      {
+        "id": "dawnward_physiology",
+        "name": "Dawnward Physiology",
+        "record": "magic/hereditary/dawnward_physiology.json",
+        "completed_day": 1653,
+        "classification": "Legendary",
+        "recipient_status": "Pending individual consent and implementation"
       }
     ],
     "achievements": []
