@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "12:05",
+    "time": "23:46",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2681645,
+    "elapsed_minutes": 2682346,
     "date": "Day 1859 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1072,
-  "next_turn": 1073,
+  "completed_turn": 1080,
+  "next_turn": 1081,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1080,
-  "last_verified_github_turn": 1072,
+  "next_autosave_turn": 1088,
+  "last_verified_github_turn": 1080,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Royal Keep — Private Training Grounds",
-  "current_scene": "Victoria recovering after first morning of swordsmanship instruction; Anastasia requests Gravity Magic instruction this afternoon.",
+  "location": "Royal Keep — Residential Wing",
+  "current_scene": "Aurelia has retired to her own guest chambers after private mutual declarations of love and confidential romantic evening; Azra in residential wing, next action pending.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -6065,6 +6065,54 @@
         "day": 1859,
         "time": "12:05",
         "action": "Final controlled exchange, nearly allow Victoria counter then redirect and poke forehead, praise progress toward Master. Victoria pleased, legs briefly buckle then steadies on post. No injury, very high fatigue, High Expert retained. Scores precision87 footwork87 defense88 awareness88 adaptation86 efficiency85 creativity87; illustrative progression88%. Anastasia requests gravity instruction this afternoon, awaiting response."
+      },
+      {
+        "turn": 1073,
+        "day": 1859,
+        "time": "22:32",
+        "action": "Lunch imperial family, Anastasia gravity instruction13:30–17:30, selective directional fields compression dispersion independent fields efficiency movement defense; successfully maintains three independent fields, moderate fatigue, no rank promotion. Dinner18:30, Aurelia takes Azra for private garden walk and pavilion evening19:45–22:32, expresses affection and asks whether one sister could be part of future."
+      },
+      {
+        "turn": 1074,
+        "day": 1859,
+        "time": "22:47",
+        "action": "Azra bows kisses Aurelia's hand, asks tonight's second moon for dance; slow romantic dance. Explicitly says all three sisters in his future, desires marrying all three, jokes about troublesome mother-in-law, kingdom duties delaying courtship, hopes not much longer. Aurelia explicitly confesses love and willingness to marry someday, cannot consent for sisters, advises not waiting for perfect kingdom. Kisses cheek, asks permission to tell sisters."
+      },
+      {
+        "turn": 1075,
+        "day": 1859,
+        "time": "22:55",
+        "action": "Azra requests to tell sisters personally, tonight secret; Aurelia agrees. First mutual romantic kiss, reciprocated voluntarily, asks stay longer."
+      },
+      {
+        "turn": 1076,
+        "day": 1859,
+        "time": "23:18",
+        "action": "Azra agrees and explicitly says I love you too. Aurelia deeply moved, kisses him, recalls academy alias and identity reveal, promises wait for him to tell sisters. Spend twenty minutes holding hands."
+      },
+      {
+        "turn": 1077,
+        "day": 1859,
+        "time": "23:23",
+        "action": "Azra jokes larger nursery and three wives causing bad back and hip. Aurelia amused, expresses hypothetical desire for family someday, recalls Edmund Amelia, no pregnancy or binding plans."
+      },
+      {
+        "turn": 1078,
+        "day": 1859,
+        "time": "23:37",
+        "action": "Azra jokes several kisses from princess not bad for king of backwater kingdom. Walk hand in hand to keep, release before entering, encounter Lysandra11:35. Aurelia says gardens and talking, mother suspects romance but no confirmed knowledge."
+      },
+      {
+        "turn": 1079,
+        "day": 1859,
+        "time": "23:40",
+        "action": "Azra says moon and dancing and rather affectionate mother. Lysandra teases, suggests private family ball, not authorised; asks if more dance lessons needed. Aurelia maintains secrecy."
+      },
+      {
+        "turn": 1080,
+        "day": 1859,
+        "time": "23:46",
+        "action": "Azra adopts elderly wise tutor manner, says more practice might not be bad. Lysandra plays along, suggests sisters might benefit too, bids goodnight and leaves. Aurelia privately says hold you to that Master Franks, discreet cheek kiss, goodnight my love, departs own chambers. No disclosure, engagement or formal courtship."
       }
     ],
     "plantation": {
@@ -19352,8 +19400,44 @@
         "injuries": "None",
         "master_promotion": false
       },
-      "anastasia_gravity_instruction": "Requested, awaiting acceptance",
-      "genesis_eye": "Dormant"
+      "anastasia_gravity_instruction": {
+        "duration_hours": 4,
+        "independent_fields": 3,
+        "rank_promotion": false,
+        "fatigue": "Moderate"
+      },
+      "genesis_eye": "Dormant",
+      "afternoon_evening": [
+        "Lunch imperial family, Anastasia gravity instruction13:30–17:30, selective directional fields compression dispersion independent fields efficiency movement defense; successfully maintains three independent fields, moderate fatigue, no rank promotion. Dinner18:30, Aurelia takes Azra for private garden walk and pavilion evening19:45–22:32, expresses affection and asks whether one sister could be part of future.",
+        "Azra bows kisses Aurelia's hand, asks tonight's second moon for dance; slow romantic dance. Explicitly says all three sisters in his future, desires marrying all three, jokes about troublesome mother-in-law, kingdom duties delaying courtship, hopes not much longer. Aurelia explicitly confesses love and willingness to marry someday, cannot consent for sisters, advises not waiting for perfect kingdom. Kisses cheek, asks permission to tell sisters.",
+        "Azra requests to tell sisters personally, tonight secret; Aurelia agrees. First mutual romantic kiss, reciprocated voluntarily, asks stay longer.",
+        "Azra agrees and explicitly says I love you too. Aurelia deeply moved, kisses him, recalls academy alias and identity reveal, promises wait for him to tell sisters. Spend twenty minutes holding hands.",
+        "Azra jokes larger nursery and three wives causing bad back and hip. Aurelia amused, expresses hypothetical desire for family someday, recalls Edmund Amelia, no pregnancy or binding plans.",
+        "Azra jokes several kisses from princess not bad for king of backwater kingdom. Walk hand in hand to keep, release before entering, encounter Lysandra11:35. Aurelia says gardens and talking, mother suspects romance but no confirmed knowledge.",
+        "Azra says moon and dancing and rather affectionate mother. Lysandra teases, suggests private family ball, not authorised; asks if more dance lessons needed. Aurelia maintains secrecy.",
+        "Azra adopts elderly wise tutor manner, says more practice might not be bad. Lysandra plays along, suggests sisters might benefit too, bids goodnight and leaves. Aurelia privately says hold you to that Master Franks, discreet cheek kiss, goodnight my love, departs own chambers. No disclosure, engagement or formal courtship."
+      ],
+      "aurelia_relationship": {
+        "mutual_love_explicit": true,
+        "first_mutual_romantic_kiss": true,
+        "future_marriage_intentions": "Mutual, nonbinding; Azra desires all three sisters, Aurelia consents only for herself",
+        "formal_courtship": false,
+        "engagement": false,
+        "confidentiality": "Azra and Aurelia only; Aurelia promised Azra will tell sisters personally",
+        "other_sisters_knowledge": "Unaware",
+        "imperial_parents_knowledge": "Unaware; Lysandra suspects romance only",
+        "family_plans": "Hypothetical, no pregnancy",
+        "private_ball": "Suggested, not authorised",
+        "memory": [
+          "Azra bows kisses Aurelia's hand, asks tonight's second moon for dance; slow romantic dance. Explicitly says all three sisters in his future, desires marrying all three, jokes about troublesome mother-in-law, kingdom duties delaying courtship, hopes not much longer. Aurelia explicitly confesses love and willingness to marry someday, cannot consent for sisters, advises not waiting for perfect kingdom. Kisses cheek, asks permission to tell sisters.",
+          "Azra requests to tell sisters personally, tonight secret; Aurelia agrees. First mutual romantic kiss, reciprocated voluntarily, asks stay longer.",
+          "Azra agrees and explicitly says I love you too. Aurelia deeply moved, kisses him, recalls academy alias and identity reveal, promises wait for him to tell sisters. Spend twenty minutes holding hands.",
+          "Azra jokes larger nursery and three wives causing bad back and hip. Aurelia amused, expresses hypothetical desire for family someday, recalls Edmund Amelia, no pregnancy or binding plans.",
+          "Azra jokes several kisses from princess not bad for king of backwater kingdom. Walk hand in hand to keep, release before entering, encounter Lysandra11:35. Aurelia says gardens and talking, mother suspects romance but no confirmed knowledge.",
+          "Azra says moon and dancing and rather affectionate mother. Lysandra teases, suggests private family ball, not authorised; asks if more dance lessons needed. Aurelia maintains secrecy.",
+          "Azra adopts elderly wise tutor manner, says more practice might not be bad. Lysandra plays along, suggests sisters might benefit too, bids goodnight and leaves. Aurelia privately says hold you to that Master Franks, discreet cheek kiss, goodnight my love, departs own chambers. No disclosure, engagement or formal courtship."
+        ]
+      }
     }
   }
 }
