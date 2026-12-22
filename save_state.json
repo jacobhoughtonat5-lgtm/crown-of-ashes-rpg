@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1792,
+    "day": 1795,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "13:35",
+    "time": "07:30",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2579495,
-    "date": "Day 1792 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2583450,
+    "date": "Day 1795 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 960,
-  "next_turn": 961,
+  "completed_turn": 968,
+  "next_turn": 969,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 968,
-  "last_verified_github_turn": 960,
+  "next_autosave_turn": 976,
+  "last_verified_github_turn": 968,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Blackpine Forest",
-  "current_scene": "Composite fictional magic active; Rangers observing; awaiting player action.",
+  "location": "Southern Army Headquarters",
+  "current_scene": "Southern front liberated; breakfast with Garran and Adrian; Aldric requests return to capital.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 992840,
@@ -5392,6 +5392,54 @@
         "day": 1792,
         "time": "13:35",
         "action": "Adds fictional earth-softening enchantment and subterranean phantom voices; observes disruption, no direct engagement."
+      },
+      {
+        "turn": 961,
+        "day": 1792,
+        "time": "14:35",
+        "action": "Observes magical effects; Blackthorne identified alive."
+      },
+      {
+        "turn": 962,
+        "day": 1792,
+        "time": "16:20",
+        "action": "Fictional magical battle; enemy resistance collapsing;16 Rangers wounded."
+      },
+      {
+        "turn": 963,
+        "day": 1792,
+        "time": "17:40",
+        "action": "Organised northern resistance ends;22 Rangers wounded; Blackthorne missing."
+      },
+      {
+        "turn": 964,
+        "day": 1792,
+        "time": "18:00",
+        "action": "Preliminary northern losses11840 dead1426 prisoners684 incapacitated1250 unaccounted;20 Rangers search for Blackthorne."
+      },
+      {
+        "turn": 965,
+        "day": 1792,
+        "time": "20:45",
+        "action": "Heals22 Rangers; Blackthorne dies fighting, body returned;1240 prisoners transferred to Ravenscroft; northern front liberated."
+      },
+      {
+        "turn": 966,
+        "day": 1793,
+        "time": "07:00",
+        "action": "Spares wild Ancient Glacial Behemoth, celebrates and rests."
+      },
+      {
+        "turn": 967,
+        "day": 1793,
+        "time": "07:50",
+        "action": "Teleports200 Rangers to Garran; southern preliminary report5420 enemy dead2180 prisoners5400 remaining;684 Astorian fatalities54 Dravenhold wounded."
+      },
+      {
+        "turn": 968,
+        "day": 1795,
+        "time": "07:30",
+        "action": "Heals54, fights two days with Garran and Adrian; Redwyne defeated and deceased; southern front liberated;61 further injuries healed;750 Dravenhold survive; Aldric requests return."
       }
     ],
     "plantation": {
@@ -17636,6 +17684,44 @@
       },
       "garran": "Southern Front",
       "contract_day": 9
+    },
+    "day1795": {
+      "health": 100,
+      "mana": 100,
+      "contract_day": 12,
+      "dravenhold": {
+        "royal_rangers": 200,
+        "northern_vanguard": 450,
+        "heavy_spellknights": 100,
+        "fatalities": 0,
+        "wounded": 0,
+        "cumulative_injuries_healed": 327
+      },
+      "northern": {
+        "liberated": true,
+        "blackthorne_deceased": true,
+        "estimated_enemy_fatalities": 11840,
+        "prisoners": 1426,
+        "incapacitated": 684,
+        "unaccounted": 1250,
+        "behemoth_spared": true
+      },
+      "southern": {
+        "liberated": true,
+        "redwyne_deceased": true,
+        "enemy_initial": 13000,
+        "enemy_fatalities_estimated": 8940,
+        "prisoners": 3410,
+        "unaccounted": 650,
+        "astorian_initial": 16753,
+        "astorian_fatalities": 1126,
+        "astorian_survivors": 15627
+      },
+      "central_liberated": true,
+      "eastern_unresolved": true,
+      "strategic_reserves_unresolved": true,
+      "return_requested": true,
+      "return_completed": false
     }
   }
 }
