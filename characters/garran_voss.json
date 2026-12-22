@@ -125,5 +125,40 @@
   "innate_elemental_affinities": [
     "Lightning",
     "Fire"
-  ]
+  ],
+  "fire_training_day1811": {
+    "hours": 56,
+    "teacher": "Azra Franks",
+    "proficiencies": {
+      "fire_magic": "Expert",
+      "fire_mana_manipulation": "Expert",
+      "fireball": "Expert",
+      "flame_projection": "Expert",
+      "flame_barrier": "Advanced",
+      "temperature_manipulation": "Advanced",
+      "fire_physical_reinforcement": "Advanced",
+      "fire_sword_imbuement": "Expert",
+      "simultaneous_elemental_manipulation": "Advanced",
+      "lightning_fire_combination": "Intermediate",
+      "plasma_magic": "Unlearned"
+    }
+  },
+  "cultivation_elixir_allocation_day1804": {
+    "gifted": 20,
+    "consumed": 1,
+    "remaining": 19,
+    "next_eligible_day": 1811,
+    "permanent_increment_percent": {
+      "capacity": 2.9,
+      "regeneration": 1,
+      "circulation": 0.9
+    }
+  },
+  "family_discussion_day1811": {
+    "wants_children": true,
+    "pregnancy_confirmed": false,
+    "estate_offered": true,
+    "estate_preference": "Comfortable spacious family home, garden and training courtyard",
+    "speaker": "Azra Franks"
+  }
 }
