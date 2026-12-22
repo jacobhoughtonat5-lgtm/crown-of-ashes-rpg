@@ -1,0 +1,161 @@
+{
+  "id": "sovereign_spatial_treasury",
+  "name": "Sovereign Spatial Treasury — Infinite Dimensional Vault",
+  "creator": "Azra Franks",
+  "owner": "Azra Franks",
+  "classification": "Legendary Spatial Magic",
+  "type": "Permanent Personal Storage Dimension",
+  "created_day": 1497,
+  "created_time": "11:56",
+  "disciplines": [
+    "Spatial Magic",
+    "Dimensional Architecture",
+    "Temporal Stasis",
+    "Barrier Magic"
+  ],
+  "architecture": {
+    "dimensions_km": [
+      100,
+      100,
+      100
+    ],
+    "volume_km3": 1000000,
+    "weight_capacity": "unrestricted",
+    "expansion": "indefinite with active mana expenditure",
+    "environment": "stable empty dimensional space",
+    "external_presence": "none",
+    "anchor": "unique soul and mana signature",
+    "physical_weight_added": 0
+  },
+  "access": [
+    "instant individual and simultaneous storage/retrieval",
+    "remote storage within spatial perception",
+    "adjustable gateways",
+    "retrieval into hands or designated locations",
+    "selective quantities",
+    "any geographical location or compatible dimension",
+    "conscious intent without incantation gesture or circle"
+  ],
+  "preservation": [
+    "complete temporal stasis",
+    "prevents ageing decay corrosion decomposition chemical reactions and deterioration",
+    "preserves food liquids medicine biological specimens magical materials enchantments mana temperature and original condition",
+    "selectively disable stasis per compartment"
+  ],
+  "inventory_management": [
+    "automatic identification categorisation organisation",
+    "mental awareness of quantity location condition",
+    "search and filtering",
+    "designated compartments",
+    "hazard separation",
+    "automatic deposit and withdrawal records",
+    "precise retrieval"
+  ],
+  "security": [
+    "exclusive soul and mana authentication",
+    "reject unauthorised entry and extraction",
+    "resist hostile spatial manipulation",
+    "prevent external detection and tracking",
+    "independent containment barriers",
+    "protect against collapse and instability",
+    "revocable restricted compartment permissions"
+  ],
+  "core": {
+    "self_sustaining": true,
+    "passive_mana_cost": 0,
+    "automatic_maintenance_and_repair": true,
+    "maintains_stasis_and_barriers": true,
+    "operates_during": "sleep unconsciousness exhaustion temporary mana suppression",
+    "active_mana_cost": "manipulation expansion and exceptionally large transfers"
+  },
+  "expansion": [
+    "no disturbance to existing contents",
+    "additional independent layers",
+    "expandable compartments",
+    "automatic reinforcement",
+    "no predetermined maximum volume",
+    "stable regardless of mass",
+    "no additional passive upkeep"
+  ],
+  "living_protection": {
+    "automatic_living_detection": true,
+    "ordinary_stasis_entry": "blocked for living organisms",
+    "special_compartments": "optional breathable atmosphere suitable environment normal temporal progression"
+  },
+  "compartments": {
+    "magical_beast_corpses": {
+      "contents": [],
+      "stasis": true,
+      "isolated": true
+    },
+    "biological_research_specimens": {
+      "contents": [],
+      "stasis": true,
+      "isolated": true
+    },
+    "mana_cores_and_magical_organs": {
+      "contents": [],
+      "stasis": true,
+      "isolated": true
+    },
+    "raw_minerals": {
+      "contents": [],
+      "stasis": true,
+      "isolated": true
+    },
+    "refined_magical_alloys": {
+      "contents": [],
+      "stasis": true,
+      "isolated": true
+    },
+    "weapons_and_armour": {
+      "contents": [],
+      "stasis": true,
+      "isolated": true
+    },
+    "magical_artefacts": {
+      "contents": [],
+      "stasis": true,
+      "isolated": true
+    },
+    "food_and_medicinal_supplies": {
+      "contents": [],
+      "stasis": true,
+      "isolated": true
+    },
+    "currency_and_valuables": {
+      "contents": [],
+      "stasis": true,
+      "isolated": true
+    },
+    "construction_materials": {
+      "contents": [],
+      "stasis": true,
+      "isolated": true
+    },
+    "military_supplies": {
+      "contents": [],
+      "stasis": true,
+      "isolated": true
+    },
+    "personal_belongings": {
+      "contents": [],
+      "stasis": true,
+      "isolated": true
+    },
+    "hazardous_magical_materials": {
+      "contents": [],
+      "stasis": true,
+      "isolated": true
+    }
+  },
+  "inventory": [],
+  "transactions": [],
+  "integration_rules": [
+    "Each transfer updates vault and source inventory together in persistent records; use unique object IDs and exact quantities",
+    "No automatic transfer of existing treasury equipment or specimens",
+    "No duplication or disappearance",
+    "Persist contents compartments permissions and expansions across sessions"
+  ],
+  "validation": "Small stone storage/retrieval tested; large transfer not yet tested. Behemoth corpse remains in valley."
+}
