@@ -4,34 +4,34 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1446,
+    "day": 1468,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "18:55",
+    "time": "11:40",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2081455,
-    "date": "Day 1446 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2112700,
+    "date": "Day 1468 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 768,
-  "next_turn": 769,
+  "completed_turn": 776,
+  "next_turn": 777,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 776,
-  "last_verified_github_turn": 768,
+  "next_autosave_turn": 784,
+  "last_verified_github_turn": 776,
   "sync_status": "synced",
   "player_id": "azra_franks",
   "location": "Dravenhold — Royal Castle — Grand Council Chamber",
-  "current_scene": "Southern noble audience; development proposal and agricultural visit timing awaiting sovereign response",
+  "current_scene": "Revised military targets and elite Spellknight doctrine; Marcelle awaits additional funding approval",
   "awaiting_player_action": true,
   "kingdom_summary": {
-    "population": 99842,
-    "territory_km2": 25310,
+    "population": 474842,
+    "territory_km2": 249310,
     "treasury_gold": 215361500,
     "national_debt_gold": 0,
-    "standing_military": 2450,
+    "standing_military": 6900,
     "settlements": null,
     "food_reserve_days": null,
     "economic_strength": 96,
@@ -43,9 +43,9 @@
     "international_influence": 42,
     "committed_gold": 620400,
     "uncommitted_gold": 214741100,
-    "day": 1309,
+    "day": 1468,
     "debt_gold": 0,
-    "military": 2450,
+    "military": 6900,
     "monthly_revenue": 52180,
     "monthly_expenditure": 21940,
     "monthly_surplus": 30240,
@@ -73,7 +73,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Working estimate Day1309; orchard remaining92400 plus prior residential528000; pending military8.2M not approved; other ledger reconciliation pending.",
+    "report_note": "Treasury value is stale Day1309 working estimate; unreconciled. Southern acquisition107M paid, development50M committed incl9.65M spent, military construction26M committed; additional29.9M pending.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -4234,6 +4234,54 @@
         "day": 1446,
         "time": "18:55",
         "action": "Welcomes southern nobles, candidly recounts inherited poverty and debt, promises golden age substantial development this year and personal assistance, invites immediate concerns. Eight nobles respond favourably with sector concerns. Marcelle proposes37M development not approved. Rowan proposes unified administration. Cedric reports unusual frontier beast activity unverified. Alistair asks when agricultural visit begins."
+      },
+      {
+        "turn": 769,
+        "day": 1446,
+        "time": "19:20",
+        "action": "Approves southern development50M G committed, allocations agriculture9M roads11M rural5M hospitals4M schools4M mining6M commerce4M security6M admin1M; immediate mobilisation, three-week personal tour, administrative integration begins."
+      },
+      {
+        "turn": 770,
+        "day": 1468,
+        "time": "08:45",
+        "action": "Tour Days1447–1467 with Elara, 210h work,63 settlements28 estates,38600ha restored incl8450 reclaimed,24800ha additional water benefits,286km irrigation174km drainage96 orchards47 water systems4280 farmers instructed. Projected treated yields cereal+78 vegetable+92 orchard+65 pasture+54%; water efficiency+46 waterlogging losses−72%. Development spent9.65M remaining40.35M, progress agriculture42 roads14 rural19 health11 education12 mining16 commerce13 security21 admin78%. Oswald Fenwick68 and Martha Bellwood met; informal Muddy King nickname. Returns castle; fruit59770 elixirs1600 reported, fruit inventory needs reconciliation. Garran expedition pending."
+      },
+      {
+        "turn": 771,
+        "day": 1468,
+        "time": "10:15",
+        "action": "Council proposes30k military and ten infrastructure projects90M, total115M preliminary; no approval."
+      },
+      {
+        "turn": 772,
+        "day": 1468,
+        "time": "10:35",
+        "action": "Authorises Southern Grand Military Citadel14M capacity25000 completion1648 and Royal Grand Military Academy12M training capacity20000 completion1618, parallel mobilisation. Other projects deferred."
+      },
+      {
+        "turn": 773,
+        "day": 1468,
+        "time": "10:55",
+        "action": "Establishes Royal Rangers concept: archery close combat monster hunting universal environment adaptation, southern HQ kingdom-wide deployment; initial proposal2000 not approved."
+      },
+      {
+        "turn": 774,
+        "day": 1468,
+        "time": "11:15",
+        "action": "Sets Rangers elite cap300, Master archery sword survival tracking hunting conditioning mental discipline, Expert combat magic mana control; strict merit selection, proposed3 companies100, budget1.9M and9–12mo pending. Southerners may join regular military."
+      },
+      {
+        "turn": 775,
+        "day": 1468,
+        "time": "11:35",
+        "action": "Excludes Northern Legion expansion; retains800. Provisional targets Royal12000 Western5000 Southern8700 Rangers300; revised budget30.9M pending."
+      },
+      {
+        "turn": 776,
+        "day": 1468,
+        "time": "11:40",
+        "action": "Sets Royal Guard200 Heavy Cavalry1000 Heavy Spellknights300, elite Spellknight doctrine upgrade all existing200 reassessed plus100 new, Master melee heavy armour reinforcement imbuement barriers mana control conditioning discipline simultaneous combat formation, Expert offensive magic; existing Nivalsteel equipment preserved. Southern Battlemages500 support300. Correct arithmetic Royal11000 Western5000 Southern8500 Northern800 Rangers300 total25600 additional18700. Revised proposed budget29.9M plus authorised26M, monthly2.215M estimated; funding pending."
       }
     ],
     "plantation": {
@@ -15262,6 +15310,69 @@
         "frontier_reports": "unverified unusual beast activity"
       },
       "treasury": "unreconciled; 107M acquisition paid, no exact balance"
+    },
+    "day1468": {
+      "southern_tour": {
+        "days": 21,
+        "settlements": 63,
+        "estates": 28,
+        "restored_ha": 38600,
+        "reclaimed_included_ha": 8450,
+        "additional_water_benefit_ha": 24800,
+        "development_budget": 50000000,
+        "spent": 9650000,
+        "remaining": 40350000
+      },
+      "construction": {
+        "approved": 26000000,
+        "southern_citadel": {
+          "budget": 14000000,
+          "capacity": 25000,
+          "target_day": 1648
+        },
+        "grand_academy": {
+          "budget": 12000000,
+          "training_capacity": 20000,
+          "target_day": 1618
+        }
+      },
+      "military": {
+        "active": 6900,
+        "target": 25600,
+        "royal": {
+          "guard": 200,
+          "infantry": 5000,
+          "archers": 2500,
+          "scouts": 1000,
+          "heavy_cavalry": 1000,
+          "engineers": 1000,
+          "heavy_spellknights": 300,
+          "total": 11000
+        },
+        "western": {
+          "heavy_cavalry": 2000,
+          "horse_archers": 2500,
+          "support": 500,
+          "total": 5000
+        },
+        "northern": 800,
+        "southern": {
+          "heavy_infantry": 3000,
+          "archers": 2000,
+          "scouts": 1200,
+          "cavalry": 1000,
+          "battlemages": 500,
+          "engineers": 500,
+          "support": 300,
+          "total": 8500
+        },
+        "rangers": 300,
+        "additional_budget_pending": 29900000,
+        "monthly_upkeep_estimate": 2215000,
+        "elite_spellknights_and_rangers": true
+      },
+      "treasury_unreconciled": true,
+      "expedition_pending": true
     }
   }
 }
