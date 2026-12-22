@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1789,
+    "day": 1791,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "16:20",
+    "time": "06:20",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2575340,
-    "date": "Day 1789 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2577620,
+    "date": "Day 1791 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 936,
-  "next_turn": 937,
+  "completed_turn": 944,
+  "next_turn": 945,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 944,
-  "last_verified_github_turn": 936,
+  "next_autosave_turn": 952,
+  "last_verified_github_turn": 944,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Astorian Central Front",
-  "current_scene": "Medical treatment complete; formal enemy surrender pending player decision.",
+  "location": "Blackpine Highlands",
+  "current_scene": "Morning breakfast complete, Rangers rested and awaiting player orders; Garran preparing southern departure.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 992840,
@@ -5248,6 +5248,54 @@
         "day": 1789,
         "time": "16:20",
         "action": "Garran reports casualties; Azra treats 71 Dravenhold and 659 Astorian wounded; 94 preliminary Astorian fatalities, zero Dravenhold fatalities; formal surrender pending."
+      },
+      {
+        "turn": 937,
+        "day": 1790,
+        "time": "12:05",
+        "action": "Returns to Aldric after Central Front victory; final Astorian fatalities2047 (19.49%), survivors8453; supersedes preliminary94; Dravenhold750 intact."
+      },
+      {
+        "turn": 938,
+        "day": 1790,
+        "time": "12:20",
+        "action": "Discusses remaining fronts; estimated Karthain operational strength44800, northern15200 southern13000 eastern4600 reserves12000."
+      },
+      {
+        "turn": 939,
+        "day": 1790,
+        "time": "13:05",
+        "action": "Assigns Garran southern expedition with550 Dravenhold and8453 surviving Astorian personnel plus8300 existing southern army; Adrian accompanies; Azra takes200 Rangers north."
+      },
+      {
+        "turn": 940,
+        "day": 1790,
+        "time": "18:15",
+        "action": "Azra departs early and meets General Thomas Ravenscroft, northern army10800."
+      },
+      {
+        "turn": 941,
+        "day": 1790,
+        "time": "18:40",
+        "action": "Independent Ranger command confirmed; selects fictional Blackpine Highlands."
+      },
+      {
+        "turn": 942,
+        "day": 1790,
+        "time": "20:50",
+        "action": "Arrives highlands; preliminary survey, unidentified potential S-rank beast."
+      },
+      {
+        "turn": 943,
+        "day": 1790,
+        "time": "23:00",
+        "action": "50 Rangers complete two-hour observation-only reconnaissance, all return safely, no combat."
+      },
+      {
+        "turn": 944,
+        "day": 1791,
+        "time": "06:20",
+        "action": "Overnight rest and rotating watch; no disturbances; breakfast with Rangers, Garran confirms southern departure preparations."
       }
     ],
     "plantation": {
@@ -17371,7 +17419,9 @@
         "surviving_preliminary": 11156,
         "dravenhold": 750,
         "astorian_surviving_preliminary": 10406,
-        "command_transfer_complete": true
+        "command_transfer_complete": true,
+        "surviving_final": 9203,
+        "astorian_surviving_final": 8453
       },
       "opponent": {
         "commander": "Roderick Valcrest",
@@ -17389,8 +17439,36 @@
         "dravenhold_wounded_healed": 71,
         "dravenhold_fatalities": 0,
         "astorian_wounded_treated": 659,
-        "astorian_fatalities_preliminary": 94
+        "astorian_fatalities_preliminary": 94,
+        "astorian_fatalities_final": 2047,
+        "astorian_fatalities_preliminary_superseded": true
       }
+    },
+    "day1791": {
+      "health": 100,
+      "mana": 100,
+      "northern_expedition": {
+        "royal_rangers": 200,
+        "independent_command": true,
+        "location": "Blackpine Highlands",
+        "wounded": 0,
+        "fatalities": 0,
+        "rested": true,
+        "scouts_returned": 50,
+        "combat_started": false
+      },
+      "southern_expedition": {
+        "garran": true,
+        "adrian": true,
+        "northern_vanguard": 450,
+        "heavy_spellknights": 100,
+        "astorian_reassigned": 8453,
+        "existing_southern_army": 8300,
+        "combined_planned": 17303,
+        "departure_preparing": true
+      },
+      "contract_day": 8,
+      "panacea_inventory_reconciliation_pending": 39
     }
   }
 }
