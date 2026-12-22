@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1717,
+    "day": 1718,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "18:15",
+    "time": "08:40",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2471775,
-    "date": "Day 1717 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2472640,
+    "date": "Day 1718 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 847,
-  "next_turn": 848,
+  "completed_turn": 848,
+  "next_turn": 849,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 848,
-  "last_verified_github_turn": 847,
+  "next_autosave_turn": 856,
+  "last_verified_github_turn": 848,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Dravenhold Grand Central Railway Terminal",
-  "current_scene": "Domestic Royal Arcane Railway completed; tariffs and commercial launch awaiting decision.",
+  "location": "Varkessian Imperial Palace — Private Morning Reception Room",
+  "current_scene": "Imperial family accepts railway demonstration invitation; awaiting Azra to transport them to Grand Central.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 474842,
@@ -4714,6 +4714,12 @@
         "day": 1717,
         "time": "18:15",
         "action": "60 days completes Royal Arcane Railway domestic network and infrastructure, research and prototype validated, 3840 corridor km double track7680,64 locomotives1284 carriages, Grand Central and Southreach stations, manufacturing and authority8720 civilian workforce. Capital cost71.5M, proposed tariffs pending, international routes not constructed. Asset registered."
+      },
+      {
+        "turn": 848,
+        "day": 1718,
+        "time": "08:40",
+        "action": "Arranges royal railway demonstration for Imperial family, council prepares royal train and discreet security, returns castle dinner sleep. Morning teleports Imperial Palace, warmly greeted by Emperor Empress Aurelia Anastasia Victoria, explains 3200km journey could be reduced to hours, invites all to Southreach. Emperor agrees to clear schedule. No foreign railway built; demonstration domestic capital–Southreach 780km, teleport transfer pending."
       }
     ],
     "plantation": {
@@ -16519,6 +16525,25 @@
       "capital_development_progress": "Continued concurrently; updated progress and population not yet reported",
       "health": 100,
       "mana": 97
+    },
+    "day1718": {
+      "imperial_visit": {
+        "purpose": "Royal Arcane Railway demonstration and Southreach visit",
+        "invitees": [
+          "Emperor",
+          "Empress",
+          "Aurelia",
+          "Anastasia",
+          "Victoria"
+        ],
+        "accepted": true,
+        "departed": false,
+        "foreign_railway_constructed": false,
+        "stated_long_distance_km": 3200,
+        "domestic_demonstration_km": 780
+      },
+      "health": 100,
+      "mana": 99.9
     }
   }
 }
