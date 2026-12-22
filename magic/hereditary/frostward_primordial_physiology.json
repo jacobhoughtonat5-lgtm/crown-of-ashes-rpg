@@ -1,0 +1,99 @@
+{
+  "id": "frostward_primordial_physiology",
+  "name": "Frostward Primordial Physiology",
+  "creator": "King Azra Franks",
+  "bloodline": "House Frostward",
+  "classification": "Legendary Hereditary Biological Enhancement",
+  "type": "Permanent Engineered Human Physiology",
+  "innate_elemental_affinity": "Frost",
+  "implementation_day": 1587,
+  "status": "implemented",
+  "recipients": "Magnus and all existing consenting House Frostward members; individual roster not established",
+  "materials": [
+    "Primordial Frost Giant Blood",
+    "Primordial Frost Giant Reproductive Cell Sample"
+  ],
+  "material_consumption": "Exact quantities not established; reconcile before reuse",
+  "research": "Combine reproductive cell genetic architecture and blood biological characteristics, isolate adapt and integrate unified human-compatible physiology preserving anatomy and reproductive compatibility.",
+  "architecture": {
+    "muscular": [
+      "extraordinary strength and explosive power",
+      "enhanced fibre density contraction efficiency recruitment lifting capacity",
+      "exceptional endurance stamina fatigue resistance accelerated recovery",
+      "athletic development without excessive bulk"
+    ],
+    "skeletal": [
+      "reinforced skeleton increased bone density integrity",
+      "increased adult stature",
+      "reinforced tendons ligaments cartilage joints",
+      "impact absorption load distribution trauma and fracture resistance",
+      "preserved flexibility mobility"
+    ],
+    "blood": [
+      "cellular vitality",
+      "oxygen nutrient transport",
+      "regeneration wound healing",
+      "cardiovascular respiratory performance",
+      "disease toxin infection resistance",
+      "metabolic efficiency",
+      "physical and magical recovery",
+      "extended lifespan prolonged prime reduced ageing"
+    ],
+    "mana": [
+      "increased capacity regeneration circulation distribution control",
+      "high-output tolerance",
+      "reduced spell expenditure",
+      "exhaustion backlash resistance",
+      "physical reinforcement compatibility"
+    ],
+    "frost": [
+      "guaranteed permanent hereditary frost affinity from birth",
+      "ice and frost compatibility potency efficiency learning mastery manipulation control",
+      "frost reinforcement compatibility reduced expenditure and strain",
+      "other affinities preserved"
+    ],
+    "environment": [
+      "ordinary cold freezing frostbite hypothermia immunity",
+      "supernatural cold and frost damage resistance",
+      "temperature regulation performance preservation in extreme cold",
+      "temperature fluctuation resistance cold metabolic efficiency",
+      "no mana upkeep or heat/fire weakness"
+    ],
+    "heredity": [
+      "all enhancements hereditary",
+      "guaranteed frost affinity and increased stature",
+      "stable successive transmission",
+      "existing hereditary characteristics preserved",
+      "natural development from birth",
+      "human fertility and reproductive compatibility",
+      "prevention of degradation and harmful mutations",
+      "no further giant materials or external intervention"
+    ]
+  },
+  "appearance": {
+    "adult_height_cm": {
+      "male": [
+        200,
+        220
+      ],
+      "female": [
+        185,
+        205
+      ]
+    },
+    "features": "Tall commanding athletic powerful proportionate broader frame long limbs defined musculature; natural facial features skin hair eyes preserved; no deformities frost emissions abnormal temperature or visible mutations.",
+    "development": "Natural childhood and adolescent growth; controlled adult restructuring; permanently active without transformation."
+  },
+  "validation": {
+    "physical_structural_regenerative_mana_frost_environmental": "passed in campaign",
+    "hereditary": "modelling passed; actual multigenerational transmission not yet observed"
+  },
+  "covenant": {
+    "all_descendants_remain_frostward": true,
+    "spouses_marry_in": true,
+    "allegiance": "Dravenhold and House Franks",
+    "external_distribution": false,
+    "northern_guardian_succession": "merit-based"
+  },
+  "glacial_dominion": false
+}
