@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1957,
+    "day": 1958,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "10:22",
+    "time": "00:50:36",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2822662,
-    "date": "Day 1948 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2823530.6,
+    "date": "Day 1958 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1240,
-  "next_turn": 1241,
+  "completed_turn": 1248,
+  "next_turn": 1249,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1248,
-  "last_verified_github_turn": 1240,
-  "sync_status": "saved",
+  "next_autosave_turn": 1256,
+  "last_verified_github_turn": 1248,
+  "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Ancient Sovereign's Sanctuary",
-  "current_scene": "Vaeltharion welcomes Azra, offers ancient mana organ and transfiguration records, asks about recent activities and artificial mana heart plans.",
+  "location": "Royal Chronos Sanctum — Magical Metallurgy and Engineering Workshop",
+  "current_scene": "Eternal Sovereign design completed after 90 internal days at 1:1000; ratio restored to 1:1; construction estimate and authorisation pending.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -7074,6 +7074,54 @@
         "day": 1957,
         "time": "10:22",
         "action": "Approves finalisation merchant agreement and Westhaven maritime trade administration; council told secret temporal lab exists, no details; reserves ship design personally, no procurement; teleports to Vaeltharion sanctuary, dragon offers texts and asks mana heart plans."
+      },
+      {
+        "turn": 1241,
+        "day": 1957,
+        "time": "10:29",
+        "action": "Tells Vaeltharion courtship permission, alcohol business, coastal city, construction company and temporal lab; dragon asks details."
+      },
+      {
+        "turn": 1242,
+        "day": 1957,
+        "time": "11:06",
+        "action": "Discloses Royal Chronos Sanctum location, architecture, ratios and limits; Vaeltharion offers five manuscripts and collaboration."
+      },
+      {
+        "turn": 1243,
+        "day": 1957,
+        "time": "11:51",
+        "action": "Teleports with Vaeltharion to Sanctum, tours eight wings; accompanied access; proposed 30 internal day upgrades."
+      },
+      {
+        "turn": 1244,
+        "day": 1957,
+        "time": "22:15",
+        "action": "Completes collaborative 30 internal day upgrades; all ratios through 1000 validated for living occupancy; detrimental ageing follows external time after preservation validation; reactor generation +60%, refinement +35%, consumption -40%, reserve +100%; long term century validation pending."
+      },
+      {
+        "turn": 1245,
+        "day": 1957,
+        "time": "22:26",
+        "action": "Grants Vaeltharion permanent independent humanoid teleport access after voluntary oath respecting property, secrecy, no theft damage dragon transformation or guests; Azra sole owner."
+      },
+      {
+        "turn": 1246,
+        "day": 1957,
+        "time": "22:34",
+        "action": "Gifts ten 700ml whisky bottles from experimental stock; dragon opens one, stores nine, personal rating100; stock reconciliation pending."
+      },
+      {
+        "turn": 1247,
+        "day": 1957,
+        "time": "22:41",
+        "action": "Prioritises naval design and overseas exploration; mana heart deferred; dragon offers historical overseas knowledge and naval suggestions."
+      },
+      {
+        "turn": 1248,
+        "day": 1958,
+        "time": "00:50:36",
+        "action": "Spends 90 internal days at 1:1000 designing Eternal Sovereign; external7776 seconds; design and prototypes complete, full-scale construction not authorised."
       }
     ],
     "plantation": {
@@ -7293,8 +7341,10 @@
       "Temporal Anchoring": "Grandmaster",
       "Dimensional Construction": "Grandmaster",
       "Autonomous Mana Reactor Engineering": "Grandmaster",
-      "Biological Temporal Protection": "Master",
-      "Biological Age Preservation": "Expert — experimental"
+      "Biological Temporal Protection": "Grandmaster",
+      "Biological Age Preservation": "Grandmaster",
+      "Temporal Mana Equilibrium": "Grandmaster",
+      "Temporal Biological Engineering": "Grandmaster"
     },
     "grain_offers": [
       {
@@ -22143,7 +22193,58 @@
         "dragon_reviewing_prior_textbooks": true,
         "mana_organ_and_transfiguration_records_located": true,
         "research_started": false
+      },
+      "sanctum_upgrade": {
+        "internal_days": 30,
+        "max_safe_ratio": 1000,
+        "age_preservation": "detrimental ageing external time after validation; beneficial development internal",
+        "reactor_generation_pct": 60,
+        "refinement_pct": 35,
+        "temporal_consumption_pct": -40,
+        "reserve_pct": 100,
+        "century_scale_test_pending": true,
+        "initial_ageing_and_cost_unreconciled": true,
+        "access": {
+          "Azra": "owner",
+          "Vaeltharion": "permanent independent humanoid access, voluntary oath, no theft damage disclosure guests or dragon transformation; revocable"
+        },
+        "ratio": 1
+      },
+      "vaeltharion_latest": {
+        "friendship": 98,
+        "trust": 100,
+        "respect": 100,
+        "scholarly_interest": 100,
+        "whisky_gift_bottles": 10,
+        "unopened": 9,
+        "whisky_inventory_reconciliation_pending": true,
+        "manuscripts": [
+          "Principles of Draconic Cellular Longevity",
+          "Advanced Temporal Biological Synchronisation",
+          "Sustained Temporal Domain Architecture",
+          "Mana Equilibrium Within Isolated Dimensions",
+          "Preservation of Consciousness Across Temporal Fields"
+        ],
+        "mana_heart": "deferred",
+        "overseas_knowledge": "historical"
       }
+    },
+    "day1958": {
+      "eternal_sovereign": {
+        "path": "navy/eternal_sovereign.json",
+        "status": "design completed; experimental prototypes validated; construction not authorised",
+        "internal_days": 90,
+        "external_seconds": 7776,
+        "ratio": 1000,
+        "construction_cost": null,
+        "materials": null,
+        "crew_assigned": 0,
+        "full_scale_trials_pending": true
+      },
+      "sanctum_ratio": 1,
+      "health": "excellent",
+      "mana_percent": 100,
+      "genesis_eye": "dormant"
     }
   }
 }
