@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "13:06",
+    "time": "14:08",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2809866,
+    "elapsed_minutes": 2809928,
     "date": "Day 1948 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1208,
-  "next_turn": 1209,
+  "completed_turn": 1216,
+  "next_turn": 1217,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1216,
-  "last_verified_github_turn": 1208,
+  "next_autosave_turn": 1224,
+  "last_verified_github_turn": 1216,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Imperial Palace — Family Dining Room",
-  "current_scene": "After family lunch, Lysandra plans private tea with daughters; Emperor invites Azra to private study for whisky instead of immediate Aldric visit. Awaiting response.",
+  "location": "Imperial Palace — Emperor's Private Study",
+  "current_scene": "Emperor has granted paternal blessing for courtship of all three princesses; separate garden tea disclosure to Lysandra, unknown to Azra and Emperor. Emperor proposes rejoining women, awaiting response.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -6882,6 +6882,54 @@
         "day": 1948,
         "time": "13:06",
         "action": "Azra welcomes private tea for princesses, plans stay in capital and walk to visit Aldric. Lysandra agrees, Emperor invites Azra to private study for whisky instead; awaiting response."
+      },
+      {
+        "turn": 1209,
+        "day": 1948,
+        "time": "13:18",
+        "action": "Accepts Emperor whisky invitation; private study, one gift bottle opened, princesses attend private tea."
+      },
+      {
+        "turn": 1210,
+        "day": 1948,
+        "time": "13:25",
+        "action": "Describes ambition Dravenhold as safe healthy happy home, projected billion G exports, Emperor asks children."
+      },
+      {
+        "turn": 1211,
+        "day": 1948,
+        "time": "13:32",
+        "action": "Wants children, marriage in couple or few years, delegation through construction company; Emperor asks prospective wife."
+      },
+      {
+        "turn": 1212,
+        "day": 1948,
+        "time": "13:39",
+        "action": "Confesses equal love for all three princesses, requests permission to court. Emperor grants personal paternal blessing conditional on daughters wishes, no political obligations."
+      },
+      {
+        "turn": 1213,
+        "day": 1948,
+        "time": "13:46",
+        "action": "Explains mutual confessions during previous imperial visit, Aurelia first; Emperor pleased."
+      },
+      {
+        "turn": 1214,
+        "day": 1948,
+        "time": "13:53",
+        "action": "Explains individual and shared dates, occasional schedule, all enjoy arrangement. Emperor confirms blessing, no deadline, proposes temporary confidentiality."
+      },
+      {
+        "turn": 1215,
+        "day": 1948,
+        "time": "14:01",
+        "action": "Explains secrecy was playful to keep Lysandra investigating, daughters nearly exposed secret at lunch. Emperor proposes prank, not accepted."
+      },
+      {
+        "turn": 1216,
+        "day": 1948,
+        "time": "14:08",
+        "action": "Predicts Lysandra happy and tearful due love for daughters. Emperor agrees and suggests abandoning prank. Separate NPC scene: daughters disclose mutual relationships to Lysandra, who is tearful and delighted; Azra and Emperor do not yet know. Emperor proposes rejoining women, awaiting response."
       }
     ],
     "plantation": {
@@ -21538,6 +21586,23 @@
         "private_afternoon_tea_planned": true,
         "emperor_private_whisky_invitation_pending": true,
         "aldric_visit_planned_not_completed": true
+      },
+      "private_family_conversations": {
+        "emperor_knows_all_three_relationships": true,
+        "paternal_courtship_blessing": true,
+        "conditional_on_daughters_wishes": true,
+        "political_conditions": [],
+        "formal_engagement": false,
+        "azra_intended_marriage_years": "couple or few",
+        "lysandra_knows_all_three_relationships": true,
+        "lysandra_reaction": "tearful, delighted, asks confirmation of happiness, embraces daughters",
+        "lysandra_formal_blessing_not_yet_given": true,
+        "azra_and_emperor_know_lysandra_disclosure": false,
+        "princesses_know_paternal_blessing": false,
+        "prank_not_executed": true,
+        "whisky_gift_bottle_opened": 1,
+        "remaining_unopened_gift_bottles": 3,
+        "reunion_proposed_not_started": true
       }
     }
   }
