@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "13:23",
+    "time": "16:52",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2778203,
+    "elapsed_minutes": 2778412,
     "date": "Day 1926 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1160,
-  "next_turn": 1161,
+  "completed_turn": 1168,
+  "next_turn": 1169,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1168,
-  "last_verified_github_turn": 1160,
+  "next_autosave_turn": 1176,
+  "last_verified_github_turn": 1168,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Ancient Southern Forests — Eastern Cliffs",
-  "current_scene": "Celestial Storm Serpent grounded alive at23% health21% mana preparing final burst; Azra at120m health100 mana68%. Awaiting player action.",
+  "location": "Ancient Southern Forests — Ancient Sovereign's Domain",
+  "current_scene": "Friendly conversation with Vaeltharion; conditional ancient archive access and research exchange offered, awaiting Azra response.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -6594,6 +6594,54 @@
         "day": 1926,
         "time": "13:23",
         "action": "Chases serpent with large-scale gravity field, twelve10m fireballs, glacial barrage. Enemy crashes on eastern rocky plateau, health23% mana21%, lower right wing incapacitated upper left severe other wings moderate, flight lost barrier collapsed regeneration weakened. Preparing concentrated final Celestial Storm Burst. Azra100% health68% mana, Genesis Eye active Aetherion equipped unused against serpent, distance120m. Victoria and20 Rangers support safe. No finishing strike."
+      },
+      {
+        "turn": 1161,
+        "day": 1926,
+        "time": "13:27",
+        "action": "Waits for serpent final concentrated burst, teleports away at release then behind attack above head, clean Aetherion cervical strike kills serpent. Azra66% mana health100. Potential harvest heart1 eyes2 neural5kg reproductive viable blood850L scales2.8t feathers1200 marrow75kg tendons90kg muscle6t estimates."
+      },
+      {
+        "turn": 1162,
+        "day": 1926,
+        "time": "13:31",
+        "action": "Stores entire Celestial Storm Serpent carcass in Dimensional Spatial Storage Vault, unharvested. Azra65% mana. Detects powerful deeper forest signature."
+      },
+      {
+        "turn": 1163,
+        "day": 1926,
+        "time": "16:16",
+        "action": "Lunch 13:35–14:20, Azra91% mana Rangers100%; travels14km deeper, ambient mana up to8.4x capital. Discovers ancient ruins and 64m six-winged dragon wingspan110m, black silver scales violet eyes six platinum horns, estimated SS, spatial gravity darkness and unknown affinity, passive spatial field. Dragon notices party at780m, no hostility. Azra100% mana."
+      },
+      {
+        "turn": 1164,
+        "day": 1926,
+        "time": "16:26",
+        "action": "Orders everyone stay, approaches unarmed Aetherion stored, Genesis Eye active. Spatial Detection Domain identified, one primary mana heart six auxiliary organs, fourth affinity Temporal, ambient absorption, advanced spatial temporal ocular and neural architecture. Stops25m from dragon, party755m behind. Dragon speaks, sapience confirmed, asks identity and purpose. Azra99% mana."
+      },
+      {
+        "turn": 1165,
+        "day": 1926,
+        "time": "16:29",
+        "action": "Introduces King Azra Franks of Dravenhold, curiosity and intelligent dragon observation. Dragon identifies as Vaeltharion, Sovereign of Eternal Horizon, male, self-reported4863 years old, last concerned with humans700 years ago, curious cordial. Asks origin of artificial eye."
+      },
+      {
+        "turn": 1166,
+        "day": 1926,
+        "time": "16:34",
+        "action": "Azra explains personally created Genesis Eye at small kingdom fortune. Vaeltharion impressed by integration, describes ancient civilisation biological arts and says ruins belonged to such civilisation. Asks age and experience. Exact costs and materials undisclosed."
+      },
+      {
+        "turn": 1167,
+        "day": 1926,
+        "time": "16:38",
+        "action": "Azra states age20 and just over5 years magical practice. Vaeltharion astonished, offers informal knowledge exchange and asks disciplines. No transfer."
+      },
+      {
+        "turn": 1168,
+        "day": 1926,
+        "time": "16:52",
+        "action": "Azra lists recorded magical disciplines including elemental techniques, spatial gravity temporal barrier illusion mental regeneration, soul expert, biological/genetic engineering, runecraft/enchantment, alchemy, agricultural magic and Genesis Eye combat specialisations. Vaeltharion offers conditional access to preserved ancient archive in exchange for research discussion, particularly multi-architecture biological integration. Claimed archive topics soul magic, artificial life, mana organs, heredity, spatial temporal, ancient languages runes, longevity and extinct species. No acceptance or knowledge transfer."
       }
     ],
     "plantation": {
@@ -20245,7 +20293,15 @@
         "Turn 1157 13:08: Follows tracks2.8km then discovers basin, lake, northern cavern, mature22m S+ Behemoth guarding three healthy85cm eggs Earth/Gravity, unknown28m four-winged serpent east, distances420m/610m. Azra95% mana. Expedition undetected.",
         "Turn 1158 13:11: Orders support only, recalls Aetherion, teleports40m before serpent, casts18m fireball. Serpent wind barrier, lightning acceleration and atmospheric lightning, Light regeneration. Provisional Celestial Storm Serpent upper S+, wingspan36m, flight450–650km/h estimated, health94% mana92%, Azra91%. Behemoth nest undisturbed.",
         "Turn 1159 13:18: Ranged magic engagement Fire Ice Lightning Gravity Barrier Spatial, damages lower right wing, discovers Celestial Storm Burst combined Wind Lightning Light. Enemy58% health54% mana, Azra82%, retreats east. All expedition healthy.",
-        "Turn 1160 13:23: Chases serpent with large-scale gravity field, twelve10m fireballs, glacial barrage. Enemy crashes on eastern rocky plateau, health23% mana21%, lower right wing incapacitated upper left severe other wings moderate, flight lost barrier collapsed regeneration weakened. Preparing concentrated final Celestial Storm Burst. Azra100% health68% mana, Genesis Eye active Aetherion equipped unused against serpent, distance120m. Victoria and20 Rangers support safe. No finishing strike."
+        "Turn 1160 13:23: Chases serpent with large-scale gravity field, twelve10m fireballs, glacial barrage. Enemy crashes on eastern rocky plateau, health23% mana21%, lower right wing incapacitated upper left severe other wings moderate, flight lost barrier collapsed regeneration weakened. Preparing concentrated final Celestial Storm Burst. Azra100% health68% mana, Genesis Eye active Aetherion equipped unused against serpent, distance120m. Victoria and20 Rangers support safe. No finishing strike.",
+        "Turn 1161 13:27: Waits for serpent final concentrated burst, teleports away at release then behind attack above head, clean Aetherion cervical strike kills serpent. Azra66% mana health100. Potential harvest heart1 eyes2 neural5kg reproductive viable blood850L scales2.8t feathers1200 marrow75kg tendons90kg muscle6t estimates.",
+        "Turn 1162 13:31: Stores entire Celestial Storm Serpent carcass in Dimensional Spatial Storage Vault, unharvested. Azra65% mana. Detects powerful deeper forest signature.",
+        "Turn 1163 16:16: Lunch 13:35–14:20, Azra91% mana Rangers100%; travels14km deeper, ambient mana up to8.4x capital. Discovers ancient ruins and 64m six-winged dragon wingspan110m, black silver scales violet eyes six platinum horns, estimated SS, spatial gravity darkness and unknown affinity, passive spatial field. Dragon notices party at780m, no hostility. Azra100% mana.",
+        "Turn 1164 16:26: Orders everyone stay, approaches unarmed Aetherion stored, Genesis Eye active. Spatial Detection Domain identified, one primary mana heart six auxiliary organs, fourth affinity Temporal, ambient absorption, advanced spatial temporal ocular and neural architecture. Stops25m from dragon, party755m behind. Dragon speaks, sapience confirmed, asks identity and purpose. Azra99% mana.",
+        "Turn 1165 16:29: Introduces King Azra Franks of Dravenhold, curiosity and intelligent dragon observation. Dragon identifies as Vaeltharion, Sovereign of Eternal Horizon, male, self-reported4863 years old, last concerned with humans700 years ago, curious cordial. Asks origin of artificial eye.",
+        "Turn 1166 16:34: Azra explains personally created Genesis Eye at small kingdom fortune. Vaeltharion impressed by integration, describes ancient civilisation biological arts and says ruins belonged to such civilisation. Asks age and experience. Exact costs and materials undisclosed.",
+        "Turn 1167 16:38: Azra states age20 and just over5 years magical practice. Vaeltharion astonished, offers informal knowledge exchange and asks disciplines. No transfer.",
+        "Turn 1168 16:52: Azra lists recorded magical disciplines including elemental techniques, spatial gravity temporal barrier illusion mental regeneration, soul expert, biological/genetic engineering, runecraft/enchantment, alchemy, agricultural magic and Genesis Eye combat specialisations. Vaeltharion offers conditional access to preserved ancient archive in exchange for research discussion, particularly multi-architecture biological integration. Claimed archive topics soul magic, artificial life, mana organs, heredity, spatial temporal, ancient languages runes, longevity and extinct species. No acceptance or knowledge transfer."
       ],
       "house_voss": {
         "pregnancy_confirmed": true,
@@ -20262,7 +20318,7 @@
       },
       "player_condition": "Fully recovered",
       "mana": {
-        "current_percent_estimate": 68
+        "current_percent_estimate": 99
       },
       "genesis_eye": "Activated",
       "formal_engagement": false,
@@ -20275,7 +20331,7 @@
           "royal_rangers": 20
         },
         "rangers_health": "All healthy; support formation",
-        "rangers_mana_average_approx": 76,
+        "rangers_mana_average_approx": 100,
         "victoria_health": "Uninjured",
         "victoria_swordsmanship": "High Expert",
         "victoria_master_progress_estimate": 95,
@@ -20313,10 +20369,10 @@
         },
         "azra": {
           "health": 100,
-          "mana_percent_estimate": 68,
-          "weapon": "Aetherion",
+          "mana_percent_estimate": 99,
+          "weapon": "Aetherion stored",
           "genesis_eye": "Activated",
-          "position": "Eastern cliffs, approximately120m from serpent"
+          "position": "25m from Vaeltharion; party755m behind"
         },
         "illusions_active": "Original Behemoth battlefield; current status unconfirmed",
         "samples_collected": [],
@@ -20330,6 +20386,12 @@
               45,
               60
             ],
+            "harvested": false
+          },
+          {
+            "name": "Celestial Storm Serpent — Whole Carcass",
+            "quantity": 1,
+            "rank": "Upper S+",
             "harvested": false
           }
         ],
@@ -20367,18 +20429,68 @@
             "Radiant Regeneration",
             "Celestial Storm Burst"
           ],
-          "health_percent_estimate": 23,
-          "mana_percent_estimate": 21,
-          "status": "Alive, grounded",
+          "health_percent_estimate": 0,
+          "mana_percent_estimate": 0,
+          "status": "Deceased; whole carcass stored",
           "injuries": [
             "Lower right wing incapacitated",
             "Upper left wing severely damaged",
             "Other wings moderately damaged"
           ],
-          "next_action": "Preparing concentrated final Celestial Storm Burst",
+          "next_action": null,
           "distance_m_approx": 120
+        },
+        "dragon": {
+          "name": "Vaeltharion",
+          "title": "Sovereign of the Eternal Horizon",
+          "species": "Ancient Sovereign Dragon (provisional)",
+          "rank_estimate": "SS",
+          "age_self_reported": 4863,
+          "gender": "Male",
+          "length_m_approx": 64,
+          "wingspan_m_approx": 110,
+          "wings": 6,
+          "affinities": [
+            "Spatial",
+            "Temporal",
+            "Gravity",
+            "Darkness"
+          ],
+          "mana_organs": {
+            "primary": 1,
+            "auxiliary": 6
+          },
+          "observed_abilities": [
+            "Spatial Detection Domain",
+            "Ambient mana absorption",
+            "Sound manipulation"
+          ],
+          "sapient": true,
+          "disposition": "Friendly, exceptional intellectual respect, developing trust",
+          "hostility": false,
+          "distance_m": 25,
+          "archive_offer": {
+            "conditional": true,
+            "accepted": false,
+            "contents_unverified": true,
+            "requested_exchange": "Discussion of Azra's biological magical architecture integration research"
+          },
+          "knowledge_of_azra": [
+            "Name and kingship of Dravenhold",
+            "Age20",
+            "Just over five years magical practice",
+            "Personally created Genesis Eye at great expense",
+            "Recorded magical disciplines disclosed turn1168"
+          ],
+          "unknown_to_dragon": [
+            "Exact Genesis Eye cost",
+            "Constituent materials",
+            "Full ocular abilities"
+          ],
+          "alliance": false
         }
-      }
+      },
+      "azra_age_confirmed": 20
     }
   }
 }
