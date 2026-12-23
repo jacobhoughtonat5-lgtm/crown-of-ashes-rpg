@@ -4,32 +4,32 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1968,
+    "day": 1971,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "09:30:00",
+    "time": "10:31:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2838469.9967,
-    "date": "Day 1968 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2842850.9967,
+    "date": "Day 1971 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1280,
-  "next_turn": 1281,
+  "completed_turn": 1288,
+  "next_turn": 1289,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1288,
-  "last_verified_github_turn": 1280,
+  "next_autosave_turn": 1296,
+  "last_verified_github_turn": 1288,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Royal Keep — Council Chamber",
-  "current_scene": "Council project reports delivered; awaits Azra response; no new authorisations.",
+  "location": "Westhaven — Royal Administrative Building",
+  "current_scene": "Military expansion authorised; council present; recruitment orders issued.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
     "territory_km2": 1194310,
-    "treasury_gold": 101131882,
+    "treasury_gold": 84190940,
     "national_debt_gold": 0,
     "standing_military": 25600,
     "settlements": null,
@@ -42,7 +42,7 @@
     "food_security": 99,
     "international_influence": 42,
     "committed_gold": 620400,
-    "uncommitted_gold": 101131882,
+    "uncommitted_gold": 84190940,
     "day": 1648,
     "debt_gold": 0,
     "military": 25600,
@@ -73,7 +73,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day1968 provisional 96,759,177 + two days estimated surplus 4,372,705; manufacturing and Sanctum costs unreconciled.",
+    "report_note": "Day1971 provisional treasury107690940 less military reservation23500000; municipal revenues and company costs unreconciled.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -7315,6 +7315,54 @@
         "day": 1968,
         "time": "09:30",
         "action": "Mentions possible future mercenary contract; next morning council project reports; no new spending."
+      },
+      {
+        "turn": 1281,
+        "day": 1970,
+        "time": "10:52",
+        "action": "Two days leisure with princesses; railway trip with council to completed Westhaven; construction company fully operational."
+      },
+      {
+        "turn": 1282,
+        "day": 1970,
+        "time": "20:15",
+        "action": "Full Westhaven inspection and dinner; population34680, occupied berths86."
+      },
+      {
+        "turn": 1283,
+        "day": 1971,
+        "time": "09:15",
+        "action": "Deploys all six company brigades to active projects; revised targets."
+      },
+      {
+        "turn": 1284,
+        "day": 1971,
+        "time": "09:27",
+        "action": "Southreach report population72840, net municipal revenue1565000 monthly pending reconciliation."
+      },
+      {
+        "turn": 1285,
+        "day": 1971,
+        "time": "09:42",
+        "action": "Military report standing25600 upkeep2215000 monthly."
+      },
+      {
+        "turn": 1286,
+        "day": 1971,
+        "time": "09:53",
+        "action": "Detailed troop groups reviewed."
+      },
+      {
+        "turn": 1287,
+        "day": 1971,
+        "time": "10:24",
+        "action": "Council proposes expansion to39800, budget23.5M, additional upkeep1023500, 210 days."
+      },
+      {
+        "turn": 1288,
+        "day": 1971,
+        "time": "10:31",
+        "action": "Approves entire military expansion; reserves23.5M; recruitment orders issued."
       }
     ],
     "plantation": {
@@ -22817,6 +22865,125 @@
         "navy": "Production and engineering preparation; no principal vessels completed",
         "new_authorisations": []
       }
+    },
+    "day1970": {
+      "westhaven": {
+        "completion": 100,
+        "population": 34680,
+        "capacity": 100000,
+        "occupied_berths": 86,
+        "total_berths": 620,
+        "inspection": "No major deficiencies"
+      },
+      "company_completion": 100,
+      "treasury": 105504587
+    },
+    "day1971": {
+      "projects": {
+        "brackenhold": 80,
+        "brewery": 56,
+        "naval_academy": 16,
+        "drydock": 8
+      },
+      "company_deployment": {
+        "brackenhold": 250,
+        "brewery": 250,
+        "academy": 250,
+        "drydock": 500,
+        "frigate_facilities": 250
+      },
+      "targets": {
+        "brackenhold": 1983,
+        "brewery": 1981,
+        "academy": 2000,
+        "drydock": 2015,
+        "frigate_facilities": 1985
+      },
+      "southreach": {
+        "population": 72840,
+        "capacity": 100000,
+        "net_growth_daily": 180,
+        "monthly_revenue": 1950000,
+        "monthly_cost": 385000,
+        "net": 1565000,
+        "reconciliation_pending": true
+      },
+      "military_expansion": {
+        "approved": true,
+        "turn": 1288,
+        "start_day": 1971,
+        "completion_day": 2181,
+        "current": 25600,
+        "target": 39800,
+        "recruits": 14200,
+        "budget_reserved": 23500000,
+        "additional_monthly_upkeep": 1023500,
+        "targets": {
+          "royal_guard": 200,
+          "royal_infantry": 15000,
+          "royal_archers": 5000,
+          "royal_mounted_scouts": 2000,
+          "royal_heavy_cavalry": 1000,
+          "royal_engineers": 1500,
+          "heavy_spellknights": 300,
+          "southern_heavy_infantry": 3000,
+          "southern_archers": 2000,
+          "southern_scouts": 1200,
+          "southern_cavalry": 1000,
+          "southern_battlemages": 500,
+          "southern_engineers": 500,
+          "southern_support": 300,
+          "western_heavy_cavalry": 2000,
+          "western_horse_archers": 2500,
+          "western_support": 500,
+          "northern_vanguard": 650,
+          "other_northern": 350,
+          "royal_rangers": 300
+        },
+        "recruitment": [
+          {
+            "unit": "infantry",
+            "count": 10000,
+            "cost": 12000000,
+            "training_days": 90
+          },
+          {
+            "unit": "archers",
+            "count": 2500,
+            "cost": 2750000,
+            "training_days": 120
+          },
+          {
+            "unit": "scouts",
+            "count": 1000,
+            "cost": 2800000,
+            "training_days": 150
+          },
+          {
+            "unit": "engineers",
+            "count": 500,
+            "cost": 1100000,
+            "training_days": 150
+          },
+          {
+            "unit": "vanguard",
+            "count": 200,
+            "cost": 900000,
+            "training_days": 180
+          }
+        ],
+        "additional_costs": {
+          "instructors": 450000,
+          "accommodation": 1500000,
+          "equipment_reserves": 750000,
+          "medical_logistics": 500000,
+          "contingency": 750000
+        },
+        "recruitment_days": 30,
+        "progress": 0,
+        "navy_separate": true
+      },
+      "treasury": 84190940
     }
   }
 }
