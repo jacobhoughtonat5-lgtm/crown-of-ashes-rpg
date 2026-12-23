@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "10:49",
+    "time": "13:06",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2809729,
+    "elapsed_minutes": 2809866,
     "date": "Day 1948 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1200,
-  "next_turn": 1201,
+  "completed_turn": 1208,
+  "next_turn": 1209,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1208,
-  "last_verified_github_turn": 1200,
+  "next_autosave_turn": 1216,
+  "last_verified_github_turn": 1208,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Varkessian Empire — Imperial Grand Courtroom",
-  "current_scene": "Imperial court after alcohol tasting and price disclosure; merchant proposes 235M L annual allocation, Emperor offers banquet introduction; awaiting Azra response",
+  "location": "Imperial Palace — Family Dining Room",
+  "current_scene": "After family lunch, Lysandra plans private tea with daughters; Emperor invites Azra to private study for whisky instead of immediate Aldric visit. Awaiting response.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -6834,6 +6834,54 @@
         "day": 1948,
         "time": "10:49",
         "action": "Discloses wholesale and suggested retail prices. Merchant proposes annual allocation150M L premium,80M amber,5M whisky, subject to demand assessment and negotiations. No contract or exclusivity. Emperor offers banquet introduction."
+      },
+      {
+        "turn": 1201,
+        "day": 1948,
+        "time": "10:56",
+        "action": "Accepts imperial commercial negotiations in principle; private meeting offered."
+      },
+      {
+        "turn": 1202,
+        "day": 1948,
+        "time": "11:42",
+        "action": "Attends commercial meeting with imperial family and guild leadership Goldcrest, Ashford, Blackwell, Sterling. Proposed annual235M L allocation, corrected revenue52877000 G, five years nonexclusive, 90-day price notice, prepayment, freight separate, import duty exemption proposed. Intro order3608750 G, 25% deposit902187.5 G."
+      },
+      {
+        "turn": 1203,
+        "day": 1948,
+        "time": "12:43",
+        "action": "Approves arrangements in principle, open to renegotiating greater supply, requests proposal sent to council Marcelle. Guild promises within24h. No signed contract or deposit. Lunch imperial family."
+      },
+      {
+        "turn": 1204,
+        "day": 1948,
+        "time": "12:47",
+        "action": "Jokes princesses have taken over castle and may paint black stone white or pink; family teases about marriage."
+      },
+      {
+        "turn": 1205,
+        "day": 1948,
+        "time": "12:50",
+        "action": "Lysandra teases Aurelia for calling Azra darling; Aurelia acknowledges affection but no formal disclosure."
+      },
+      {
+        "turn": 1206,
+        "day": 1948,
+        "time": "12:54",
+        "action": "Azra says Aurelia romantic and affectionate lately; parents suspicious but unaware of established relationships."
+      },
+      {
+        "turn": 1207,
+        "day": 1948,
+        "time": "13:02",
+        "action": "Politically deflects relationship inquiry to council, family laughs. Lysandra proposes private afternoon tea with daughters. No actual council inquiry."
+      },
+      {
+        "turn": 1208,
+        "day": 1948,
+        "time": "13:06",
+        "action": "Azra welcomes private tea for princesses, plans stay in capital and walk to visit Aldric. Lysandra agrees, Emperor invites Azra to private study for whisky instead; awaiting response."
       }
     ],
     "plantation": {
@@ -21464,12 +21512,32 @@
           "amber": 80000000,
           "whisky": 5000000
         },
-        "annual_gross_revenue_estimate_gold": 72900571,
+        "annual_gross_revenue_estimate_gold": 52877000,
         "proposal_only": true,
         "contracts": [],
         "imperial_banquet_introduction_offered": true,
         "treasury_gold": 338963886,
-        "mana_percent": 99
+        "mana_percent": 99,
+        "approved_in_principle": true,
+        "council_review_pending": true,
+        "proposal_delivery_within_hours": 24,
+        "contract_years": 5,
+        "nonexclusive": true,
+        "price_revision_notice_days": 90,
+        "prepayment": true,
+        "freight_separate": true,
+        "import_duty_exemption_in_principle": true,
+        "introductory_order_gold": 3608750,
+        "advance_deposit_gold": 902187.5,
+        "deposit_received_gold": 0
+      },
+      "family_lunch": {
+        "parents_know_relationships": false,
+        "parents_suspect_romance": true,
+        "formal_engagement": false,
+        "private_afternoon_tea_planned": true,
+        "emperor_private_whisky_invitation_pending": true,
+        "aldric_visit_planned_not_completed": true
       }
     }
   }
