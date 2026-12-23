@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1861,
+    "day": 1862,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "21:34",
+    "time": "21:22",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2685094,
+    "elapsed_minutes": 2686522,
     "date": "Day 1860 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1104,
-  "next_turn": 1105,
+  "completed_turn": 1112,
+  "next_turn": 1113,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1112,
-  "last_verified_github_turn": 1104,
+  "next_autosave_turn": 1120,
+  "last_verified_github_turn": 1112,
   "sync_status": "saved",
   "player_id": "azra_franks",
   "location": "Royal Gardens — Lakeside Pavilion",
-  "current_scene": "Azra and Victoria alone after mutual love confession, hour of conversation and private dance. Victoria affectionate, favour unredeemed. Tomorrow morning Aurelia Southreach, afternoon/evening Anastasia.",
+  "current_scene": "Azra and Anastasia alone after private romantic dance, she remains close, affectionate and hopeful. Explicit love confession pending. Victoria knows Aurelia confession and planned Anastasia confession, maintains secrecy.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -6257,6 +6257,54 @@
         "day": 1861,
         "time": "21:34",
         "action": "Azra jokes special dress needed for wedding duel. Victoria jokes armoured wedding dress, no commission. Talks privately 20:10–21:10 about academy, ambitions swordsmanship military leadership expeditions and future together, no appointment. Dance 21:12–21:32, affectionate kiss. Mutual love strengthened, favour unredeemed, no engagement."
+      },
+      {
+        "turn": 1105,
+        "day": 1861,
+        "time": "22:37",
+        "action": "Azra and Victoria relax another hour21:35–22:35. Victoria deduces Aurelia's recent happiness may reflect confession, asks if Azra told Aurelia he loves her."
+      },
+      {
+        "turn": 1106,
+        "day": 1861,
+        "time": "22:43",
+        "action": "Azra confirms love confession to Aurelia, intends confess to Anastasia tomorrow evening individually, marriage remains future. Victoria accepts shared romantic feelings, promises secrecy from Anastasia, proposes future evening together with all three, no schedule agreed."
+      },
+      {
+        "turn": 1107,
+        "day": 1861,
+        "time": "23:54",
+        "action": "Azra says Lysandra likely suspects and may cry because loves daughters. Victoria agrees, discusses family and childhood. Relax10:45–11:45 PM, return keep23:50. Lysandra and Aurelia see Victoria happy; Aurelia suspects confession, no explicit confirmation. Anastasia and Emperor retired."
+      },
+      {
+        "turn": 1108,
+        "day": 1862,
+        "time": "08:18",
+        "action": "Azra says as long as daughters happy he is happy, bids goodnight, sleeps shortly after midnight until07:15 Day1862, rested mana full. Breakfast07:45–08:15. Anastasia requests recreational afternoon not magical study, sisters keep secrets."
+      },
+      {
+        "turn": 1109,
+        "day": 1862,
+        "time": "17:48",
+        "action": "Southreach with Aurelia08:30–12:00, commercial tour, proposals direct freight Westhaven, imperial merchant agreements, refrigerated storage, commodities exchange, no authorisation. Gardens affection, Aurelia suspects Victoria confession and supportive. Return lunch. Anastasia afternoon13:15–17:45 trade district, desserts, gardens, tea, promenade; reveals academy study excuses to spend time with Azra, research institute ambitions, no appointment/funding."
+      },
+      {
+        "turn": 1110,
+        "day": 1862,
+        "time": "19:28",
+        "action": "Azra confirms evening with Anastasia. Return keep, dinner imperial family18:30, dessert19:20, Anastasia requests garden walk and dance. Sisters maintain confidentiality."
+      },
+      {
+        "turn": 1111,
+        "day": 1862,
+        "time": "20:55",
+        "action": "Garden walk with Anastasia, private pavilion conversation19:45–20:50. Discuss academy, ambitions, fear identity reveal would end friendship, desire to remain Dravenhold, research institute for merit regardless status. Expresses deep attachment but no explicit love confession."
+      },
+      {
+        "turn": 1112,
+        "day": 1862,
+        "time": "21:22",
+        "action": "Azra royally and charmingly offers dance, bows and kisses back of hand. Anastasia accepts, slow romantic dance20:58–21:20, rests head against chest, says prefers private dance to Winter Ball and would rather lifetime of moments than temporal extension. No temporal magic used, no explicit confession yet."
       }
     ],
     "plantation": {
@@ -19653,7 +19701,10 @@
         "Azra ponders and asks Victoria to close eyes. She voluntarily does, trusts him.",
         "Azra gently cups Victoria jaw, kisses her, explicitly says I love you Victoria. She reciprocates kiss and declares love since academy before identity reveal, embraces and kisses him again. First mutual romantic kiss. She says kiss need not redeem favour, asks to claim him. No formal courtship or engagement. Victoria unaware of Aurelia confession.",
         "Azra jokes should have used favour smarter, says she can claim him. Victoria affectionately claims him, kisses him, talks about sisters' longstanding shared affection and asks about marrying princess who challenges him to wedding morning duel. No exclusivity or formal agreement.",
-        "Azra jokes special dress needed for wedding duel. Victoria jokes armoured wedding dress, no commission. Talks privately 20:10–21:10 about academy, ambitions swordsmanship military leadership expeditions and future together, no appointment. Dance 21:12–21:32, affectionate kiss. Mutual love strengthened, favour unredeemed, no engagement."
+        "Azra jokes special dress needed for wedding duel. Victoria jokes armoured wedding dress, no commission. Talks privately 20:10–21:10 about academy, ambitions swordsmanship military leadership expeditions and future together, no appointment. Dance 21:12–21:32, affectionate kiss. Mutual love strengthened, favour unredeemed, no engagement.",
+        "Azra and Victoria relax another hour21:35–22:35. Victoria deduces Aurelia's recent happiness may reflect confession, asks if Azra told Aurelia he loves her.",
+        "Azra confirms love confession to Aurelia, intends confess to Anastasia tomorrow evening individually, marriage remains future. Victoria accepts shared romantic feelings, promises secrecy from Anastasia, proposes future evening together with all three, no schedule agreed.",
+        "Azra says Lysandra likely suspects and may cry because loves daughters. Victoria agrees, discusses family and childhood. Relax10:45–11:45 PM, return keep23:50. Lysandra and Aurelia see Victoria happy; Aurelia suspects confession, no explicit confirmation. Anastasia and Emperor retired."
       ],
       "victoria_training": {
         "day": 3,
@@ -19668,12 +19719,16 @@
         "engagement": false,
         "favour_owed_to": "Azra",
         "favour_redeemed": false,
-        "confidentiality": "Victoria unaware of Aurelia mutual confession; imperial family unaware of Victoria private confession",
+        "confidentiality": "Victoria knows Aurelia mutual love; Aurelia suspects Victoria confession but no confirmation; Anastasia and parents unaware of explicit confessions.",
         "ambitions": [
           "Swordsmanship",
           "Military leadership",
           "Expeditions"
-        ]
+        ],
+        "knows_aurelia_confession": true,
+        "knows_planned_anastasia_confession": true,
+        "accepts_shared_romantic_feelings": true,
+        "promises_confidentiality": true
       },
       "aurelia_relationship": {
         "mutual_love": true,
@@ -19689,6 +19744,43 @@
         "victoria_training": "unscheduled"
       },
       "genesis_eye": "Dormant"
+    },
+    "day1862": {
+      "events": [
+        "Azra says as long as daughters happy he is happy, bids goodnight, sleeps shortly after midnight until07:15 Day1862, rested mana full. Breakfast07:45–08:15. Anastasia requests recreational afternoon not magical study, sisters keep secrets.",
+        "Southreach with Aurelia08:30–12:00, commercial tour, proposals direct freight Westhaven, imperial merchant agreements, refrigerated storage, commodities exchange, no authorisation. Gardens affection, Aurelia suspects Victoria confession and supportive. Return lunch. Anastasia afternoon13:15–17:45 trade district, desserts, gardens, tea, promenade; reveals academy study excuses to spend time with Azra, research institute ambitions, no appointment/funding.",
+        "Azra confirms evening with Anastasia. Return keep, dinner imperial family18:30, dessert19:20, Anastasia requests garden walk and dance. Sisters maintain confidentiality.",
+        "Garden walk with Anastasia, private pavilion conversation19:45–20:50. Discuss academy, ambitions, fear identity reveal would end friendship, desire to remain Dravenhold, research institute for merit regardless status. Expresses deep attachment but no explicit love confession.",
+        "Azra royally and charmingly offers dance, bows and kisses back of hand. Anastasia accepts, slow romantic dance20:58–21:20, rests head against chest, says prefers private dance to Winter Ball and would rather lifetime of moments than temporal extension. No temporal magic used, no explicit confession yet."
+      ],
+      "princesses_residence_day": 51,
+      "aurelia_relationship": {
+        "mutual_love": true,
+        "southreach_morning": true,
+        "suspects_victoria_confession": true,
+        "supportive": true
+      },
+      "victoria_relationship": {
+        "mutual_love": true,
+        "knows_aurelia_confession": true,
+        "favour_redeemed": false,
+        "confidentiality_maintained": true
+      },
+      "anastasia_relationship": {
+        "romantic_attachment": true,
+        "explicit_mutual_love": false,
+        "mutual_romantic_kiss": false,
+        "private_dance": true,
+        "ambitions": [
+          "Magical research institute",
+          "Spatial and gravitational architecture",
+          "Magical infrastructure"
+        ],
+        "appointment": false,
+        "unaware_of_sisters_confessions": true
+      },
+      "genesis_eye": "Dormant",
+      "commercial_proposals_authorised": false
     }
   }
 }
