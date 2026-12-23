@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1863,
+    "day": 1864,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "00:15",
+    "time": "23:35",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2686695,
+    "elapsed_minutes": 2689535,
     "date": "Day 1860 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1120,
-  "next_turn": 1121,
+  "completed_turn": 1128,
+  "next_turn": 1129,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1128,
-  "last_verified_github_turn": 1120,
+  "next_autosave_turn": 1136,
+  "last_verified_github_turn": 1128,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Royal Keep — Private Royal Chambers",
-  "current_scene": "Azra retired to private chambers after bidding goodnight, sleep not explicitly initiated. Sisters privately discussed all three mutual confessions after mother departed, agreed confidentiality and future shared dates without scheduling. Azra unaware of discussion.",
+  "location": "Royal Gardens — Lakeside Pavilion",
+  "current_scene": "First shared romantic date completed with Aurelia Anastasia Victoria; all four relaxing privately at pavilion 23:35, no engagement. Imperial parents departed earlier today.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -6353,6 +6353,54 @@
         "day": 1863,
         "time": "00:15",
         "action": "Azra says daughters enjoyed his company and bids goodnight. Anastasia slips darling nickname, explains mother uses it. Azra departs private chambers. Private NPC interaction after Lysandra leaves at00:05 Day1863: all three sisters disclose individual mutual confessions to one another, happy and supportive, agree privacy from parents and respect future marriage timing, discuss shared dates without scheduling. Azra unaware of private discussion."
+      },
+      {
+        "turn": 1121,
+        "day": 1863,
+        "time": "18:02",
+        "action": "Day1863 sleep after midnight, breakfast imperial family07:30, teleport Dawnward estate08:45. Edmund training09:30–11:30 sword defense feints earth formations wind movement mana circulation; Amelia11:30–12:30 earth water wind convergence agriculture perception healing theory. Lunch and recreation13:30–17:30. No formal promotions. Both healthy stable Dawnward Physiology. Edmund intermediate sword earth mana control, beginner wind water convergence, advanced geography; Amelia intermediate agriculture mana control, advanced perception botany, beginner earth water wind convergence healing theory. Catherine invites dinner."
+      },
+      {
+        "turn": 1122,
+        "day": 1864,
+        "time": "07:00",
+        "action": "Stay overnight Dawnward estate, keep informed. Dinner18:30, games and harmless illusions19:15–21:00, children bedtime21:10, talk Alexander Catherine21:30–22:30. Sleep22:45 wake Day1864 07:00 fully rested mana full."
+      },
+      {
+        "turn": 1123,
+        "day": 1864,
+        "time": "11:53",
+        "action": "Day1864 breakfast07:30, morning recreation and minor reinforcement Edmund sword and Amelia elemental gardening08:15–11:30 no promotions. Farewell11:45 teleport keep11:50. Sisters openly acknowledge mutual relationships privately, propose shared holiday no destination/date."
+      },
+      {
+        "turn": 1124,
+        "day": 1864,
+        "time": "12:02",
+        "action": "Azra jokes one handsome king, mutually affectionate kisses all three in one another's presence for first time. Asks parents departure, planned15:00, sisters remain indefinitely, propose shared evening."
+      },
+      {
+        "turn": 1125,
+        "day": 1864,
+        "time": "13:28",
+        "action": "Azra accepts shared evening, lunch imperial family12:30–13:28. Emperor confirms departure15:00, Lysandra hints closer family relationship, no explicit confirmation."
+      },
+      {
+        "turn": 1126,
+        "day": 1864,
+        "time": "15:06",
+        "action": "Azra casually says future unknown, family goodbyes14:50, imperial couple departs15:00 Day1864, seven-day visit successful, maritime archives offer outstanding, no new treaty. Parents suspicions unconfirmed."
+      },
+      {
+        "turn": 1127,
+        "day": 1864,
+        "time": "15:18",
+        "action": "Azra delegates evening choices to princesses. They arrange refreshments games private candlelit dinner dancing and stargazing. Privately use boyfriend nickname. No major expenditure."
+      },
+      {
+        "turn": 1128,
+        "day": 1864,
+        "time": "23:35",
+        "action": "First shared romantic date Day1864: refreshments and garden games15:30–18:00, candlelit dinner lakeside pavilion18:30, individual dances and mutual kisses20:00–21:30, relaxed conversation together21:30–23:30. Aurelia international relations, Anastasia research institute, Victoria Master swordsmanship and adventures ambitions remain no appointments. All express love, want regular dates, no formal engagement or holiday booked."
       }
     ],
     "plantation": {
@@ -19844,7 +19892,9 @@
     },
     "day1863": {
       "events": [
-        "Azra says daughters enjoyed his company and bids goodnight. Anastasia slips darling nickname, explains mother uses it. Azra departs private chambers. Private NPC interaction after Lysandra leaves at00:05 Day1863: all three sisters disclose individual mutual confessions to one another, happy and supportive, agree privacy from parents and respect future marriage timing, discuss shared dates without scheduling. Azra unaware of private discussion."
+        "Azra says daughters enjoyed his company and bids goodnight. Anastasia slips darling nickname, explains mother uses it. Azra departs private chambers. Private NPC interaction after Lysandra leaves at00:05 Day1863: all three sisters disclose individual mutual confessions to one another, happy and supportive, agree privacy from parents and respect future marriage timing, discuss shared dates without scheduling. Azra unaware of private discussion.",
+        "Day1863 sleep after midnight, breakfast imperial family07:30, teleport Dawnward estate08:45. Edmund training09:30–11:30 sword defense feints earth formations wind movement mana circulation; Amelia11:30–12:30 earth water wind convergence agriculture perception healing theory. Lunch and recreation13:30–17:30. No formal promotions. Both healthy stable Dawnward Physiology. Edmund intermediate sword earth mana control, beginner wind water convergence, advanced geography; Amelia intermediate agriculture mana control, advanced perception botany, beginner earth water wind convergence healing theory. Catherine invites dinner.",
+        "Stay overnight Dawnward estate, keep informed. Dinner18:30, games and harmless illusions19:15–21:00, children bedtime21:10, talk Alexander Catherine21:30–22:30. Sleep22:45 wake Day1864 07:00 fully rested mana full."
       ],
       "princesses_residence_day": 52,
       "relationship_knowledge": {
@@ -19857,6 +19907,32 @@
       "shared_dates": "Discussed privately, not scheduled",
       "formal_engagement": false,
       "genesis_eye": "Dormant"
+    },
+    "day1864": {
+      "events": [
+        "Day1864 breakfast07:30, morning recreation and minor reinforcement Edmund sword and Amelia elemental gardening08:15–11:30 no promotions. Farewell11:45 teleport keep11:50. Sisters openly acknowledge mutual relationships privately, propose shared holiday no destination/date.",
+        "Azra jokes one handsome king, mutually affectionate kisses all three in one another's presence for first time. Asks parents departure, planned15:00, sisters remain indefinitely, propose shared evening.",
+        "Azra accepts shared evening, lunch imperial family12:30–13:28. Emperor confirms departure15:00, Lysandra hints closer family relationship, no explicit confirmation.",
+        "Azra casually says future unknown, family goodbyes14:50, imperial couple departs15:00 Day1864, seven-day visit successful, maritime archives offer outstanding, no new treaty. Parents suspicions unconfirmed.",
+        "Azra delegates evening choices to princesses. They arrange refreshments games private candlelit dinner dancing and stargazing. Privately use boyfriend nickname. No major expenditure.",
+        "First shared romantic date Day1864: refreshments and garden games15:30–18:00, candlelit dinner lakeside pavilion18:30, individual dances and mutual kisses20:00–21:30, relaxed conversation together21:30–23:30. Aurelia international relations, Anastasia research institute, Victoria Master swordsmanship and adventures ambitions remain no appointments. All express love, want regular dates, no formal engagement or holiday booked."
+      ],
+      "princesses_residence_day": 53,
+      "imperial_visit": {
+        "departed": true,
+        "departure_time": "15:00",
+        "parents_explicitly_informed": false,
+        "maritime_archives_offer_accepted": false
+      },
+      "first_shared_romantic_date": true,
+      "mutual_love_all_three": true,
+      "formal_engagement": false,
+      "genesis_eye": "Dormant",
+      "dawnward_visit": {
+        "overnight": true,
+        "formal_promotions": false,
+        "loyalty": 100
+      }
     }
   }
 }
