@@ -1,0 +1,221 @@
+{
+  "name": "Royal Chronos Sanctum",
+  "creator": "King Azra Franks",
+  "classification": "Primordial — Secret Arcane Research Facility",
+  "ownership": "Exclusive personal ownership of Azra",
+  "location": "Concealed subterranean dimensional complex beneath Royal Keep",
+  "completed_day": 1956,
+  "turn": 1238,
+  "dimensions_m": [
+    500,
+    500,
+    30
+  ],
+  "floor_area_m2": 250000,
+  "volume_m3": 7500000,
+  "expandable": true,
+  "access": {
+    "permanent_authority": "Azra",
+    "authorized": [
+      "Azra"
+    ],
+    "authentication": [
+      "mana signature",
+      "biological identity"
+    ],
+    "protections": [
+      "anti-scrying",
+      "signature concealment",
+      "spatial intrusion prevention",
+      "anti-teleportation",
+      "temporal intrusion detection",
+      "mental interference protection",
+      "independent vault security"
+    ]
+  },
+  "ratios": [
+    1,
+    5,
+    10,
+    25,
+    50,
+    100,
+    365,
+    1000
+  ],
+  "max_validated_occupancy_ratio": 50,
+  "max_experimental_ratio": 1000,
+  "default_ratio": 1,
+  "independent_chambers": true,
+  "temporal_architecture": [
+    "uniform local time",
+    "independent regulation",
+    "stable boundaries",
+    "automatic fluctuation correction",
+    "dual clocks",
+    "gradual transitions",
+    "causal anchoring",
+    "no timeline rewriting or time travel"
+  ],
+  "biological_protection": {
+    "validated_through": 50,
+    "systems": [
+      "cellular synchronisation",
+      "neurological protection",
+      "uniform bodily time",
+      "metabolic and cardiovascular stability",
+      "mana circulation",
+      "entry and exit shock protection"
+    ],
+    "age_preservation": {
+      "status": "prototype; long-term validation pending",
+      "preserves": [
+        "memory",
+        "learning",
+        "cultivation",
+        "physical adaptation",
+        "healing",
+        "metabolism"
+      ],
+      "rule": "Until independently validated, biological age advances by subjective elapsed time."
+    }
+  },
+  "facilities": {
+    "Central Temporal Control Chamber": [
+      "ratio control",
+      "dual clocks",
+      "anchoring",
+      "reactor regulation",
+      "emergency restoration"
+    ],
+    "Arcane Research Laboratory": [
+      "spell development",
+      "analysis",
+      "enchantment",
+      "mana manipulation",
+      "spatial temporal experimentation",
+      "artefacts"
+    ],
+    "Biological and Genetic Engineering Laboratory": [
+      "specimen analysis",
+      "artificial organs",
+      "heredity",
+      "genetics",
+      "eyes",
+      "regeneration",
+      "cultivation",
+      "preservation vaults"
+    ],
+    "Alchemical Research Laboratory": [
+      "potions",
+      "elixirs",
+      "refinement",
+      "pharmaceuticals",
+      "reaction chambers",
+      "maturation"
+    ],
+    "Magical Metallurgy and Engineering Workshop": [
+      "furnaces",
+      "forging",
+      "alloys",
+      "inscription",
+      "machinery",
+      "reactors",
+      "weapons armour"
+    ],
+    "Experimental Combat Chamber": [
+      "barriers",
+      "gravity",
+      "training constructs",
+      "spell testing",
+      "output measurement",
+      "independent time",
+      "automatic restoration"
+    ],
+    "Royal Research Library": [
+      "research records",
+      "genetic archives",
+      "spell architecture",
+      "schematics",
+      "enchantment records",
+      "secure preservation"
+    ],
+    "Private Royal Residence": [
+      "bedroom",
+      "bathroom",
+      "kitchen dining",
+      "lounge",
+      "study",
+      "indoor garden",
+      "physical training",
+      "mana cultivation"
+    ]
+  },
+  "power": {
+    "source": "Independent self-recharging ambient mana reactors",
+    "systems": [
+      "refinement",
+      "reservoirs",
+      "distribution",
+      "dedicated temporal and spatial supplies",
+      "redundancy",
+      "emergency reserves",
+      "overload protection",
+      "environmental power"
+    ],
+    "quantitative_capacity": "not yet measured",
+    "consumption": "increases with ratio and internal elapsed time; quantitative calibration pending",
+    "personal_mana_dependency": false
+  },
+  "environment": [
+    "air purification",
+    "oxygen generation",
+    "temperature humidity",
+    "water recycling",
+    "waste processing",
+    "daylight",
+    "food cultivation preservation",
+    "cleaning sterilisation",
+    "maintenance",
+    "equipment monitoring",
+    "automated observation recording"
+  ],
+  "emergency": [
+    "continuous monitoring",
+    "automatic ratio reduction",
+    "independent stabilisation",
+    "gradual 1:1 restoration",
+    "spatial evacuation",
+    "emergency reserves",
+    "chamber isolation",
+    "entry lockout",
+    "safe transfer chambers"
+  ],
+  "genesis_eye": "development and calibration only; no ongoing dependency",
+  "construction": {
+    "external_days": 7,
+    "days": [
+      1950,
+      1956
+    ],
+    "cost_G": null,
+    "resource_consumption": "reconciliation pending",
+    "personal_internal_elapsed_hours": null,
+    "accelerated_test_chamber_elapsed_hours": null
+  },
+  "tracking": {
+    "internal_and_external_separate": true,
+    "external_world_uses_external_time": true,
+    "research_and_consumption_use_internal_time": true,
+    "occupancy_log": []
+  },
+  "proficiencies": {
+    "Temporal Enchantment Architecture": "Grandmaster",
+    "Temporal Anchoring": "Grandmaster",
+    "Dimensional Construction": "Grandmaster",
+    "Autonomous Mana Reactor Engineering": "Grandmaster",
+    "Biological Temporal Protection": "Master",
+    "Biological Age Preservation": "Expert — experimental"
+  },
+  "status": "operational; high-ratio occupancy and long-term age preservation pending validation"
+}
