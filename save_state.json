@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "15:41:29",
+    "time": "15:44:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2835961.48,
+    "elapsed_minutes": 2835963.9967,
     "date": "Day 1966 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1267,
-  "next_turn": 1268,
+  "completed_turn": 1269,
+  "next_turn": 1270,
   "autosave_interval_turns": 8,
   "next_autosave_turn": 1272,
-  "last_verified_github_turn": 1267,
+  "last_verified_github_turn": 1269,
   "sync_status": "synced",
   "player_id": "azra_franks",
   "location": "Royal Chronos Sanctum — Magical Metallurgy and Engineering Workshop",
-  "current_scene": "All 199.7kg Astralium refined to 30 folds and stored; workshop 1:1; no armour created.",
+  "current_scene": "Legacy personal storage vault dismantled; Sovereign Spatial Treasury exclusive personal storage.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -7237,6 +7237,18 @@
         "day": 1966,
         "time": "15:41:29",
         "action": "Thirty internal days bulk refinement and recovery; all 199.7kg usable Astralium now 30-fold, no further losses."
+      },
+      {
+        "turn": 1268,
+        "day": 1966,
+        "time": "15:43",
+        "action": "Transfers all contents of Dimensional Spatial Storage Vault to Sovereign Spatial Treasury, including 199.7kg thirty-fold Astralium and both unharvested S+ carcasses; no losses."
+      },
+      {
+        "turn": 1269,
+        "day": 1966,
+        "time": "15:44",
+        "action": "Permanently dismantles empty legacy vault; Sovereign Spatial Treasury exclusive personal storage for all future actions."
       }
     ],
     "plantation": {
@@ -22484,7 +22496,7 @@
         "kg_per_ingot": 10,
         "classification": "Primordial",
         "appearance": "graphite black with platinum crystalline veins",
-        "storage": "Dimensional Spatial Storage Vault",
+        "storage": "Sovereign Spatial Treasury — Infinite Dimensional Vault",
         "cost": 10000000,
         "unit_price": 50000,
         "standard_price": 65000,
@@ -22556,7 +22568,7 @@
           "raw_kg": 0,
           "samples_kg": 0,
           "cumulative_loss_kg": 0.3,
-          "storage": "Dimensional Spatial Storage Vault",
+          "storage": "Sovereign Spatial Treasury — Infinite Dimensional Vault",
           "multipliers_vs_unmodified_aetherium": {
             "tensile": 28,
             "compressive": 34,
@@ -22580,6 +22592,18 @@
           "additional_loss_kg": 0
         }
       }
+    },
+    "personal_spatial_storage": {
+      "exclusive_destination": "Sovereign Spatial Treasury — Infinite Dimensional Vault",
+      "owner": "Azra Franks",
+      "legacy_vault": {
+        "name": "Dimensional Spatial Storage Vault",
+        "status": "permanently dismantled",
+        "contents": "empty; all transferred turn 1268",
+        "removed_turn": 1269
+      },
+      "rule": "All current and future personal spatial storage uses the Sovereign Spatial Treasury exclusively. Historical references to old vault are historical only; all its contents migrated. Independent facilities unaffected.",
+      "inventory_reconciliation": "Complete transfer in-game; individual inventory enumeration pending."
     }
   }
 }
