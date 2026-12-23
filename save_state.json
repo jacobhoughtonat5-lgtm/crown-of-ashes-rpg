@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1860,
+    "day": 1861,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "23:26",
+    "time": "21:34",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2683766,
+    "elapsed_minutes": 2685094,
     "date": "Day 1860 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1096,
-  "next_turn": 1097,
+  "completed_turn": 1104,
+  "next_turn": 1105,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1104,
-  "last_verified_github_turn": 1096,
+  "next_autosave_turn": 1112,
+  "last_verified_github_turn": 1104,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Royal Keep — Imperial Lounge",
-  "current_scene": "Azra with Aurelia, Anastasia, Victoria and Lysandra after returning from private rooftop evening. Aurelia preparing to retire; Lysandra sincerely thanked Azra. Sisters request private evenings, no schedule agreed.",
+  "location": "Royal Gardens — Lakeside Pavilion",
+  "current_scene": "Azra and Victoria alone after mutual love confession, hour of conversation and private dance. Victoria affectionate, favour unredeemed. Tomorrow morning Aurelia Southreach, afternoon/evening Anastasia.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -6209,6 +6209,54 @@
         "day": 1860,
         "time": "23:26",
         "action": "Azra says eldest daughter great company, addresses Lysandra by name, returned before midnight for beauty sleep, perfectly respectable outing. Lysandra amused and sincerely thanks him for caring for Aurelia. Victoria requests transportation service tomorrow, Anastasia wants evening, no commitment made. Aurelia prepares to retire; mutual love remains confidential."
+      },
+      {
+        "turn": 1097,
+        "day": 1861,
+        "time": "17:57",
+        "action": "Azra bids goodnight, sleeps23:45–07:00 Day1861. Breakfast imperial family. Victoria swordsmanship day3 08:30–11:45 High Expert retained estimated Master progress95% from91%, precision92 footwork93 defense94 awareness93 adaptability92 efficiency90 creativity93. Lunch family. Teleports Aurelia Southreach13:15, tour commercial/residential/market/gardens, café15:40, brief Dawnward estate visit17:15, family well. Aurelia expresses marriage and commercial ambitions, no appointment. Southreach prior estimates unchanged."
+      },
+      {
+        "turn": 1098,
+        "day": 1861,
+        "time": "19:28",
+        "action": "Teleports both back17:58, Aurelia discreet cheek kiss. Dinner imperial family18:30, dessert19:25. Victoria requests private evening."
+      },
+      {
+        "turn": 1099,
+        "day": 1861,
+        "time": "19:48",
+        "action": "Accepts Victoria evening, promises tomorrow morning Southreach with Aurelia, afternoon and evening Anastasia. Walks gardens Victoria, she recalls academy kiss and favour, asks whether he noticed feelings."
+      },
+      {
+        "turn": 1100,
+        "day": 1861,
+        "time": "19:53",
+        "action": "Azra confirms noticed Victoria's feelings, corrects favour owed to him, considers redeeming tonight. Victoria acknowledges and asks what he wants. Favour unredeemed."
+      },
+      {
+        "turn": 1101,
+        "day": 1861,
+        "time": "19:55",
+        "action": "Azra ponders and asks Victoria to close eyes. She voluntarily does, trusts him."
+      },
+      {
+        "turn": 1102,
+        "day": 1861,
+        "time": "20:00",
+        "action": "Azra gently cups Victoria jaw, kisses her, explicitly says I love you Victoria. She reciprocates kiss and declares love since academy before identity reveal, embraces and kisses him again. First mutual romantic kiss. She says kiss need not redeem favour, asks to claim him. No formal courtship or engagement. Victoria unaware of Aurelia confession."
+      },
+      {
+        "turn": 1103,
+        "day": 1861,
+        "time": "20:07",
+        "action": "Azra jokes should have used favour smarter, says she can claim him. Victoria affectionately claims him, kisses him, talks about sisters' longstanding shared affection and asks about marrying princess who challenges him to wedding morning duel. No exclusivity or formal agreement."
+      },
+      {
+        "turn": 1104,
+        "day": 1861,
+        "time": "21:34",
+        "action": "Azra jokes special dress needed for wedding duel. Victoria jokes armoured wedding dress, no commission. Talks privately 20:10–21:10 about academy, ambitions swordsmanship military leadership expeditions and future together, no appointment. Dance 21:12–21:32, affectionate kiss. Mutual love strengthened, favour unredeemed, no engagement."
       }
     ],
     "plantation": {
@@ -19595,6 +19643,52 @@
       "genesis_eye": "Dormant",
       "elin_schedule": "Joke only",
       "rooftop_descent": "Controlled Gravity Magic, no injuries"
+    },
+    "day1861": {
+      "events": [
+        "Azra bids goodnight, sleeps23:45–07:00 Day1861. Breakfast imperial family. Victoria swordsmanship day3 08:30–11:45 High Expert retained estimated Master progress95% from91%, precision92 footwork93 defense94 awareness93 adaptability92 efficiency90 creativity93. Lunch family. Teleports Aurelia Southreach13:15, tour commercial/residential/market/gardens, café15:40, brief Dawnward estate visit17:15, family well. Aurelia expresses marriage and commercial ambitions, no appointment. Southreach prior estimates unchanged.",
+        "Teleports both back17:58, Aurelia discreet cheek kiss. Dinner imperial family18:30, dessert19:25. Victoria requests private evening.",
+        "Accepts Victoria evening, promises tomorrow morning Southreach with Aurelia, afternoon and evening Anastasia. Walks gardens Victoria, she recalls academy kiss and favour, asks whether he noticed feelings.",
+        "Azra confirms noticed Victoria's feelings, corrects favour owed to him, considers redeeming tonight. Victoria acknowledges and asks what he wants. Favour unredeemed.",
+        "Azra ponders and asks Victoria to close eyes. She voluntarily does, trusts him.",
+        "Azra gently cups Victoria jaw, kisses her, explicitly says I love you Victoria. She reciprocates kiss and declares love since academy before identity reveal, embraces and kisses him again. First mutual romantic kiss. She says kiss need not redeem favour, asks to claim him. No formal courtship or engagement. Victoria unaware of Aurelia confession.",
+        "Azra jokes should have used favour smarter, says she can claim him. Victoria affectionately claims him, kisses him, talks about sisters' longstanding shared affection and asks about marrying princess who challenges him to wedding morning duel. No exclusivity or formal agreement.",
+        "Azra jokes special dress needed for wedding duel. Victoria jokes armoured wedding dress, no commission. Talks privately 20:10–21:10 about academy, ambitions swordsmanship military leadership expeditions and future together, no appointment. Dance 21:12–21:32, affectionate kiss. Mutual love strengthened, favour unredeemed, no engagement."
+      ],
+      "victoria_training": {
+        "day": 3,
+        "proficiency": "High Expert",
+        "master_progress_estimate": 95,
+        "promotion": false
+      },
+      "victoria_relationship": {
+        "mutual_love": true,
+        "first_mutual_romantic_kiss_day": 1861,
+        "formal_courtship": false,
+        "engagement": false,
+        "favour_owed_to": "Azra",
+        "favour_redeemed": false,
+        "confidentiality": "Victoria unaware of Aurelia mutual confession; imperial family unaware of Victoria private confession",
+        "ambitions": [
+          "Swordsmanship",
+          "Military leadership",
+          "Expeditions"
+        ]
+      },
+      "aurelia_relationship": {
+        "mutual_love": true,
+        "southreach_outing": true,
+        "confidentiality": "Maintained"
+      },
+      "princesses_residence_day": 50,
+      "tomorrow_arrangements": {
+        "day": 1862,
+        "morning": "Southreach with Aurelia",
+        "afternoon": "Anastasia",
+        "evening": "Anastasia",
+        "victoria_training": "unscheduled"
+      },
+      "genesis_eye": "Dormant"
     }
   }
 }
