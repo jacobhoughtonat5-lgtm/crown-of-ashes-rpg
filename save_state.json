@@ -4,32 +4,32 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1980,
+    "day": 1981,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "16:10:00",
+    "time": "10:21:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2856149.9967,
-    "date": "Day 1980 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2857240.9967,
+    "date": "Day 1981 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1344,
-  "next_turn": 1345,
+  "completed_turn": 1352,
+  "next_turn": 1353,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1352,
-  "last_verified_github_turn": 1344,
+  "next_autosave_turn": 1360,
+  "last_verified_github_turn": 1352,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Dravenhold Royal Keep — Reception Hall",
-  "current_scene": "Azra returned, prisoners transferred to Royal Guard for processing; Garran and Marcelle await report; no tribute or Consortium money received.",
+  "location": "Ancient Southern Forests — Behemoth clearing",
+  "current_scene": "Azra defeated upper S+ Primordial Astral Behemoth, provisional identification; carcass unharvested in clearing; awaits player action.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
     "territory_km2": 1194310,
-    "treasury_gold": 94495409,
+    "treasury_gold": 101054467,
     "national_debt_gold": 0,
     "standing_military": 25600,
     "settlements": null,
@@ -42,7 +42,7 @@
     "food_security": 99,
     "international_influence": 42,
     "committed_gold": 620400,
-    "uncommitted_gold": 94495409,
+    "uncommitted_gold": 101054467,
     "day": 1648,
     "debt_gold": 0,
     "military": 25600,
@@ -73,7 +73,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day1971 after 23.5M land expansion and 5M Phoenix Medic reservation; unreconciled municipal revenues and company costs.",
+    "report_note": "Day1981 provisional baseline; municipal and industrial costs unreconciled; no tribute or Consortium proceeds received.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -7699,6 +7699,54 @@
         "day": 1980,
         "time": "16:10",
         "action": "Teleports to Royal Keep and transfers prisoners to Royal Guard custody for processing; Garran and Marcelle arrive."
+      },
+      {
+        "turn": 1345,
+        "day": 1980,
+        "time": "16:17",
+        "action": "Reports tribute to council; princesses arrive."
+      },
+      {
+        "turn": 1346,
+        "day": 1980,
+        "time": "16:23",
+        "action": "Reports Adelaide appointment and former royals' sentence; council and princesses react."
+      },
+      {
+        "turn": 1347,
+        "day": 1980,
+        "time": "16:29",
+        "action": "Reports half Consortium assets, corrected estimate262M versus naval reservations265M."
+      },
+      {
+        "turn": 1348,
+        "day": 1980,
+        "time": "16:41",
+        "action": "Proposes Valmerian railway investment funded by recovered assets; no authorisation."
+      },
+      {
+        "turn": 1349,
+        "day": 1980,
+        "time": "21:42",
+        "action": "Celebratory dinner with princesses, council and Eleanor; catering unreconciled."
+      },
+      {
+        "turn": 1350,
+        "day": 1981,
+        "time": "09:38",
+        "action": "Morning council report; treasury estimate101054467, project and recruitment updates."
+      },
+      {
+        "turn": 1351,
+        "day": 1981,
+        "time": "10:04",
+        "action": "Orders construction deployment optimisation and accelerated asset recovery and railway; equips armour, teleports to forest and locates upper S+ creature."
+      },
+      {
+        "turn": 1352,
+        "day": 1981,
+        "time": "10:21",
+        "action": "Battles and kills provisional Primordial Astral Behemoth; no injuries or armour damage; carcass remains in clearing."
       }
     ],
     "plantation": {
@@ -23848,6 +23896,75 @@
         "actual_recovered": 0,
         "embargo_lifted": true
       }
+    },
+    "day1981": {
+      "treasury_estimate": 101054467,
+      "projects": {
+        "westhaven": 100,
+        "company": 100,
+        "brewery": 100,
+        "brewery_status": "commissioning",
+        "brackenhold": 97,
+        "frigate_facilities": 74,
+        "naval_academy": 46,
+        "drydock": 30
+      },
+      "southreach_population": 74640,
+      "westhaven_population": 37120,
+      "westhaven_occupied_berths": 112,
+      "recruitment_applicants": {
+        "infantry": 5420,
+        "archers": 1340,
+        "scouts": 535,
+        "engineers": 238,
+        "vanguard": 124,
+        "phoenix_medics": 168
+      },
+      "directives": [
+        "Optimise construction company deployment",
+        "Accelerate Consortium asset recovery and Valmerian railway negotiations and survey; no new budget authorised"
+      ],
+      "southern_forest_creature": {
+        "name": "Primordial Astral Behemoth",
+        "identification": "provisional",
+        "rank": "Upper S+",
+        "length_m": 24,
+        "shoulder_height_m": 7,
+        "weight_t_estimate": 82,
+        "limbs": 6,
+        "affinities": [
+          "Gravity",
+          "Earth",
+          "Lightning"
+        ],
+        "regeneration": "mineral-assisted scale restoration",
+        "status": "deceased",
+        "combat_start": "10:05",
+        "combat_end": "10:19",
+        "carcass": "in clearing, not stored or harvested",
+        "potential_materials": {
+          "mana_heart": 1,
+          "auxiliary_mana_organs": 3,
+          "eyes": 2,
+          "neural_tissue_kg": 12,
+          "reproductive_samples": "viability untested",
+          "blood_l": 3800,
+          "scales_t": 16,
+          "horns": 2,
+          "marrow_kg": 240,
+          "connective_tissue_kg": 1200,
+          "muscle_t": 38
+        },
+        "player": {
+          "health_percent": 100,
+          "mana_percent": 94.2,
+          "eternal_armor": "equipped undamaged",
+          "aetherion": "drawn undamaged",
+          "genesis_eye": "activated",
+          "fatigue": "minimal"
+        }
+      },
+      "maritime": "Three merchant vessels missing, approximately 74 personnel; unresolved"
     }
   }
 }
