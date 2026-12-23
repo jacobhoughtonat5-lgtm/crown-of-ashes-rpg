@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1949,
+    "day": 1957,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "14:07",
+    "time": "10:22",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2811367,
+    "elapsed_minutes": 2822662,
     "date": "Day 1948 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1232,
-  "next_turn": 1233,
+  "completed_turn": 1240,
+  "next_turn": 1241,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1240,
-  "last_verified_github_turn": 1232,
+  "next_autosave_turn": 1248,
+  "last_verified_github_turn": 1240,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Valerius Estate Training Courtyard",
-  "current_scene": "Lucien offers practice longsword and asks whether sparring allows magical reinforcement; family observing; awaiting Azra response, combat not started.",
+  "location": "Ancient Sovereign's Sanctuary",
+  "current_scene": "Vaeltharion welcomes Azra, offers ancient mana organ and transfiguration records, asks about recent activities and artificial mana heart plans.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -7026,6 +7026,54 @@
         "day": 1949,
         "time": "14:07",
         "action": "Recounts two S+ hunts before lunch, describes serpent as nearly70m four-winged three affinities and Astoria victory over15000+ with200 Rangers as spoken recollection, accepts spar. Family moves to courtyard, Lucien offers practice longsword, asks sword-only or magical reinforcement; no combat started."
+      },
+      {
+        "turn": 1233,
+        "day": 1949,
+        "time": "14:55",
+        "action": "45 minute sword-only spar and training Lucien; no reinforcement, injuries, sweat or mana use; Expert improvements."
+      },
+      {
+        "turn": 1234,
+        "day": 1949,
+        "time": "15:15",
+        "action": "Azra assesses Lucien 80% toward Master, open invitation whole Valerius family, gifts Cassian four 700ml whisky bottles."
+      },
+      {
+        "turn": 1235,
+        "day": 1949,
+        "time": "16:49",
+        "action": "Relaxes with Valerius family 90 minutes then returns to princesses imperial palace."
+      },
+      {
+        "turn": 1236,
+        "day": 1949,
+        "time": "17:03",
+        "action": "Princesses choose return to Dravenhold; farewell imperial parents."
+      },
+      {
+        "turn": 1237,
+        "day": 1949,
+        "time": "22:42",
+        "action": "Group teleport home, garden dinner, dancing, affectionate relaxation with all three."
+      },
+      {
+        "turn": 1238,
+        "day": 1956,
+        "time": "18:30",
+        "action": "Seven external days 1950–1956 construct Royal Chronos Sanctum; operational, occupancy ratios through50, experimental1000, ageing preservation prototype, costs and internal elapsed time pending. Standalone facility saved."
+      },
+      {
+        "turn": 1239,
+        "day": 1957,
+        "time": "10:05",
+        "action": "Council update treasury estimated356454708 before Sanctum costs, Westhaven92 construction company76 Brackenford69 brewery33; merchant proposal received, no deposit."
+      },
+      {
+        "turn": 1240,
+        "day": 1957,
+        "time": "10:22",
+        "action": "Approves finalisation merchant agreement and Westhaven maritime trade administration; council told secret temporal lab exists, no details; reserves ship design personally, no procurement; teleports to Vaeltharion sanctuary, dragon offers texts and asks mana heart plans."
       }
     ],
     "plantation": {
@@ -7240,7 +7288,13 @@
       "Temporal Combat Integration": "Grandmaster",
       "Spatial-Temporal Combat Integration": "Grandmaster",
       "Predictive Combat Processing": "Grandmaster",
-      "Simultaneous Magical Control": "Grandmaster"
+      "Simultaneous Magical Control": "Grandmaster",
+      "Temporal Enchantment Architecture": "Grandmaster",
+      "Temporal Anchoring": "Grandmaster",
+      "Dimensional Construction": "Grandmaster",
+      "Autonomous Mana Reactor Engineering": "Grandmaster",
+      "Biological Temporal Protection": "Master",
+      "Biological Age Preservation": "Expert — experimental"
     },
     "grain_offers": [
       {
@@ -21766,13 +21820,329 @@
           "does_not_override_prior_records": true
         },
         "spar": {
-          "accepted": true,
-          "started": false,
-          "location": "Valerius Estate Training Courtyard",
-          "lucien_swordsmanship": "Expert — provisional assessment",
-          "practice_longsword_offered": true,
-          "reinforcement_rules_pending": true
-        }
+          "completed": true,
+          "duration_minutes": 45,
+          "reinforcement": false,
+          "injuries": false,
+          "azra_sweat": false,
+          "lucien_rank": "High Expert",
+          "master_progress_percent": 80
+        },
+        "family_open_invitation": true,
+        "visit_date": null,
+        "cassian_whisky_gift_bottles": 4,
+        "whisky_inventory_reconciliation_pending": true,
+        "departure": "16:45"
+      },
+      "return_to_keep": {
+        "time": "17:03",
+        "princesses": [
+          "Aurelia",
+          "Anastasia",
+          "Victoria"
+        ],
+        "garden_dinner": true,
+        "dancing": true,
+        "affectionate_evening": true
+      }
+    },
+    "day1956": {
+      "royal_chronos_sanctum": {
+        "name": "Royal Chronos Sanctum",
+        "creator": "King Azra Franks",
+        "classification": "Primordial — Secret Arcane Research Facility",
+        "ownership": "Exclusive personal ownership of Azra",
+        "location": "Concealed subterranean dimensional complex beneath Royal Keep",
+        "completed_day": 1956,
+        "turn": 1238,
+        "dimensions_m": [
+          500,
+          500,
+          30
+        ],
+        "floor_area_m2": 250000,
+        "volume_m3": 7500000,
+        "expandable": true,
+        "access": {
+          "permanent_authority": "Azra",
+          "authorized": [
+            "Azra"
+          ],
+          "authentication": [
+            "mana signature",
+            "biological identity"
+          ],
+          "protections": [
+            "anti-scrying",
+            "signature concealment",
+            "spatial intrusion prevention",
+            "anti-teleportation",
+            "temporal intrusion detection",
+            "mental interference protection",
+            "independent vault security"
+          ]
+        },
+        "ratios": [
+          1,
+          5,
+          10,
+          25,
+          50,
+          100,
+          365,
+          1000
+        ],
+        "max_validated_occupancy_ratio": 50,
+        "max_experimental_ratio": 1000,
+        "default_ratio": 1,
+        "independent_chambers": true,
+        "temporal_architecture": [
+          "uniform local time",
+          "independent regulation",
+          "stable boundaries",
+          "automatic fluctuation correction",
+          "dual clocks",
+          "gradual transitions",
+          "causal anchoring",
+          "no timeline rewriting or time travel"
+        ],
+        "biological_protection": {
+          "validated_through": 50,
+          "systems": [
+            "cellular synchronisation",
+            "neurological protection",
+            "uniform bodily time",
+            "metabolic and cardiovascular stability",
+            "mana circulation",
+            "entry and exit shock protection"
+          ],
+          "age_preservation": {
+            "status": "prototype; long-term validation pending",
+            "preserves": [
+              "memory",
+              "learning",
+              "cultivation",
+              "physical adaptation",
+              "healing",
+              "metabolism"
+            ],
+            "rule": "Until independently validated, biological age advances by subjective elapsed time."
+          }
+        },
+        "facilities": {
+          "Central Temporal Control Chamber": [
+            "ratio control",
+            "dual clocks",
+            "anchoring",
+            "reactor regulation",
+            "emergency restoration"
+          ],
+          "Arcane Research Laboratory": [
+            "spell development",
+            "analysis",
+            "enchantment",
+            "mana manipulation",
+            "spatial temporal experimentation",
+            "artefacts"
+          ],
+          "Biological and Genetic Engineering Laboratory": [
+            "specimen analysis",
+            "artificial organs",
+            "heredity",
+            "genetics",
+            "eyes",
+            "regeneration",
+            "cultivation",
+            "preservation vaults"
+          ],
+          "Alchemical Research Laboratory": [
+            "potions",
+            "elixirs",
+            "refinement",
+            "pharmaceuticals",
+            "reaction chambers",
+            "maturation"
+          ],
+          "Magical Metallurgy and Engineering Workshop": [
+            "furnaces",
+            "forging",
+            "alloys",
+            "inscription",
+            "machinery",
+            "reactors",
+            "weapons armour"
+          ],
+          "Experimental Combat Chamber": [
+            "barriers",
+            "gravity",
+            "training constructs",
+            "spell testing",
+            "output measurement",
+            "independent time",
+            "automatic restoration"
+          ],
+          "Royal Research Library": [
+            "research records",
+            "genetic archives",
+            "spell architecture",
+            "schematics",
+            "enchantment records",
+            "secure preservation"
+          ],
+          "Private Royal Residence": [
+            "bedroom",
+            "bathroom",
+            "kitchen dining",
+            "lounge",
+            "study",
+            "indoor garden",
+            "physical training",
+            "mana cultivation"
+          ]
+        },
+        "power": {
+          "source": "Independent self-recharging ambient mana reactors",
+          "systems": [
+            "refinement",
+            "reservoirs",
+            "distribution",
+            "dedicated temporal and spatial supplies",
+            "redundancy",
+            "emergency reserves",
+            "overload protection",
+            "environmental power"
+          ],
+          "quantitative_capacity": "not yet measured",
+          "consumption": "increases with ratio and internal elapsed time; quantitative calibration pending",
+          "personal_mana_dependency": false
+        },
+        "environment": [
+          "air purification",
+          "oxygen generation",
+          "temperature humidity",
+          "water recycling",
+          "waste processing",
+          "daylight",
+          "food cultivation preservation",
+          "cleaning sterilisation",
+          "maintenance",
+          "equipment monitoring",
+          "automated observation recording"
+        ],
+        "emergency": [
+          "continuous monitoring",
+          "automatic ratio reduction",
+          "independent stabilisation",
+          "gradual 1:1 restoration",
+          "spatial evacuation",
+          "emergency reserves",
+          "chamber isolation",
+          "entry lockout",
+          "safe transfer chambers"
+        ],
+        "genesis_eye": "development and calibration only; no ongoing dependency",
+        "construction": {
+          "external_days": 7,
+          "days": [
+            1950,
+            1956
+          ],
+          "cost_G": null,
+          "resource_consumption": "reconciliation pending",
+          "personal_internal_elapsed_hours": null,
+          "accelerated_test_chamber_elapsed_hours": null
+        },
+        "tracking": {
+          "internal_and_external_separate": true,
+          "external_world_uses_external_time": true,
+          "research_and_consumption_use_internal_time": true,
+          "occupancy_log": []
+        },
+        "proficiencies": {
+          "Temporal Enchantment Architecture": "Grandmaster",
+          "Temporal Anchoring": "Grandmaster",
+          "Dimensional Construction": "Grandmaster",
+          "Autonomous Mana Reactor Engineering": "Grandmaster",
+          "Biological Temporal Protection": "Master",
+          "Biological Age Preservation": "Expert — experimental"
+        },
+        "status": "operational; high-ratio occupancy and long-term age preservation pending validation"
+      },
+      "facility_path": "facilities/royal_chronos_sanctum.json",
+      "estimated_treasury_G": 356454708,
+      "estimated_construction_percent": {
+        "westhaven": 92,
+        "construction_company": 76,
+        "brackenford": 69,
+        "brewery": 33
+      }
+    },
+    "day1957": {
+      "council_report": {
+        "estimated_treasury_G": 356454708,
+        "monthly_revenue_G": 80900800,
+        "monthly_expenditure_G": 15310220,
+        "monthly_surplus_G": 65590580,
+        "debt_G": 0,
+        "estimates_not_audited": true,
+        "sanctum_cost_pending": true,
+        "merchant_proposal_received": true
+      },
+      "merchant_agreement": {
+        "royal_approval": true,
+        "execution_authorized": true,
+        "counterparty_signature_confirmed": false,
+        "annual_volume_L": 235000000,
+        "annual_revenue_G": 52877000,
+        "term_years": 5,
+        "initial_order_G": 3608750,
+        "advance_due_G": 902187.5,
+        "advance_received_G": 0,
+        "nonexclusive": true,
+        "freight_merchant_paid": true,
+        "annual_review": true,
+        "crown_IP": true,
+        "full_payment_before_dispatch": true
+      },
+      "westhaven_maritime_trade_administration": {
+        "approved": true,
+        "oversight": [
+          "Rowan",
+          "Marcelle"
+        ],
+        "headquarters": "Westhaven Commercial Harbour",
+        "staffing_and_budget_pending": true,
+        "functions": [
+          "merchant registration",
+          "harbour management",
+          "customs",
+          "cargo inspections",
+          "shipping agreements",
+          "licensing",
+          "trade statistics",
+          "revenue collection",
+          "rail coordination",
+          "overseas commercial relationships"
+        ]
+      },
+      "navy": {
+        "design_reserved_to_Azra": true,
+        "procurement_authorized": false,
+        "construction_authorized": false
+      },
+      "sanctum_disclosure": {
+        "council_knows_exists": true,
+        "location_disclosed": false,
+        "ratios_disclosed": false,
+        "access_granted": false
+      },
+      "vaeltharion_visit": {
+        "arrived": "10:19",
+        "location": "Ancient Sovereign's Sanctuary",
+        "dragon_humanoid": true,
+        "dragon_reviewing_prior_textbooks": true,
+        "mana_organ_and_transfiguration_records_located": true,
+        "research_started": false
       }
     }
   }
