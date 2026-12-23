@@ -4,32 +4,32 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1959,
+    "day": 1966,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "11:43:00",
+    "time": "14:41:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2825643,
-    "date": "Day 1959 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2835901,
+    "date": "Day 1966 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1256,
-  "next_turn": 1257,
+  "completed_turn": 1264,
+  "next_turn": 1265,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1264,
-  "last_verified_github_turn": 1256,
+  "next_autosave_turn": 1272,
+  "last_verified_github_turn": 1264,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Royal Keep — Council Chamber",
-  "current_scene": "Garran asks what Azra plans to research next; naval decrees authorised, no more spending today.",
+  "location": "Royal Chronos Sanctum — Magical Metallurgy and Engineering Workshop",
+  "current_scene": "Azra returned with 200kg unused Primordial Astralium; armour design not started.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
     "territory_km2": 1194310,
-    "treasury_gold": 91454708,
+    "treasury_gold": 96759177,
     "national_debt_gold": 0,
     "standing_military": 25600,
     "settlements": null,
@@ -42,7 +42,7 @@
     "food_security": 99,
     "international_influence": 42,
     "committed_gold": 620400,
-    "uncommitted_gold": 91454708,
+    "uncommitted_gold": 96759177,
     "day": 1648,
     "debt_gold": 0,
     "military": 25600,
@@ -73,7 +73,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day1959 provisional council baseline 356454708 less 265M naval reservations; recent revenue and Sanctum costs unreconciled.",
+    "report_note": "Day1966 provisional 91,454,708 + 15,304,469 weekly surplus - 10M Astralium; costs unreconciled.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -7171,6 +7171,54 @@
         "day": 1959,
         "time": "11:43",
         "action": "Promises no more spending today; jokes designs took only three hours in lab (actual 3h36m); council reacts, Garran asks future research."
+      },
+      {
+        "turn": 1257,
+        "day": 1959,
+        "time": "11:47",
+        "action": "Discusses spontaneous research, training, weapons or armour; no project authorised."
+      },
+      {
+        "turn": 1258,
+        "day": 1959,
+        "time": "11:50",
+        "action": "Jokes 91M treasury means broke, leaves council."
+      },
+      {
+        "turn": 1259,
+        "day": 1966,
+        "time": "11:50",
+        "action": "Week with princesses and 1000 active sword hours at 1:1000; project progress and 15,304,469 G surplus."
+      },
+      {
+        "turn": 1260,
+        "day": 1966,
+        "time": "13:49",
+        "action": "Upgrades combat chamber to validated 1:10000; 10000 active weapon training hours; Universal Weapon Mastery Grandmaster."
+      },
+      {
+        "turn": 1261,
+        "day": 1966,
+        "time": "14:12",
+        "action": "Visits Emperor for finest metal; five catalogue entries introduced."
+      },
+      {
+        "turn": 1262,
+        "day": 1966,
+        "time": "14:18",
+        "action": "Emperor offers up to 420kg Primordial Astralium at 50k G/kg."
+      },
+      {
+        "turn": 1263,
+        "day": 1966,
+        "time": "14:40",
+        "action": "Purchases 200kg Astralium for 10M G; stored in dimensional vault."
+      },
+      {
+        "turn": 1264,
+        "day": 1966,
+        "time": "14:41",
+        "action": "Tells Emperor daughters happy, temporal lab exists and rounded 270M spending; farewells and teleports to secret lab."
       }
     ],
     "plantation": {
@@ -7393,7 +7441,8 @@
       "Biological Temporal Protection": "Grandmaster",
       "Biological Age Preservation": "Grandmaster",
       "Temporal Mana Equilibrium": "Grandmaster",
-      "Temporal Biological Engineering": "Grandmaster"
+      "Temporal Biological Engineering": "Grandmaster",
+      "Universal Weapon Mastery": "Grandmaster"
     },
     "grain_offers": [
       {
@@ -22362,6 +22411,82 @@
       "health": "excellent",
       "mana_percent": 100,
       "genesis_eye": "dormant"
+    },
+    "day1966": {
+      "week": {
+        "active_sword_hours": 1000,
+        "ratio": 1000,
+        "external_active_hours": 1,
+        "princesses": "Week together; Southreach Aurelia, magical study Anastasia, sword training Victoria, shared outings.",
+        "gains": {
+          "precision": 9,
+          "efficiency": 8,
+          "counter": 10,
+          "defense": 9,
+          "footwork": 8,
+          "multi_opponent": 11,
+          "gravity": 14,
+          "eye_sync": 12
+        },
+        "projects": {
+          "westhaven": 96,
+          "construction_company": 86,
+          "brackenhold": 75,
+          "brewery": 46,
+          "naval_academy": 8,
+          "flagship_drydock": 3
+        },
+        "surplus": 15304469
+      },
+      "training": {
+        "active_hours": 10000,
+        "recovery_hours": 5000,
+        "upgrade_hours": 480,
+        "ratio": 10000,
+        "external_elapsed_minutes": 119,
+        "validated_scope": "Experimental Combat Chamber only",
+        "universal_weapon_mastery": "Grandmaster",
+        "weapon_families": "longswords greatswords shortswords sabres rapiers daggers dual wield spears pikes halberds glaives staffs axes hammers maces flails scythes bows crossbows thrown weapons shields improvised weapons integrated combat",
+        "gains": {
+          "hand_eye": 18,
+          "fine_motor": 20,
+          "adaptation": 35,
+          "movement": 15,
+          "endurance": 22,
+          "bilateral": 25,
+          "decision": 20,
+          "transition": 30,
+          "eye_sync": 18
+        },
+        "costs": "unreconciled"
+      },
+      "astralium": {
+        "quantity_kg": 200,
+        "ingots": 20,
+        "kg_per_ingot": 10,
+        "classification": "Primordial",
+        "appearance": "graphite black with platinum crystalline veins",
+        "storage": "Dimensional Spatial Storage Vault",
+        "cost": 10000000,
+        "unit_price": 50000,
+        "standard_price": 65000,
+        "imperial_remaining_kg": 640,
+        "properties": "high structural strength, mana conductivity, enchantment capacity, physical magical elemental spatial resistance, folding limit untested",
+        "unused": true
+      },
+      "imperial_catalogue": [
+        "Primordial Astralium",
+        "Eternium",
+        "Void Adamantine",
+        "Draconium",
+        "Celestial Orichalcum"
+      ],
+      "emperor_knowledge": "Daughters happy; temporal research lab exists, no location or ratio disclosed; Azra mentioned rounded 270M expenditure; teleported away.",
+      "treasury": 96759177,
+      "health": "excellent",
+      "mana_percent": 100,
+      "genesis_eye": "dormant",
+      "sanctum_ratio": 1
     }
   }
 }
