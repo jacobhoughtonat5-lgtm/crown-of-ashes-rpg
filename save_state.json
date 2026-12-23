@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "14:41:00",
+    "time": "15:41:29",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2835901,
+    "elapsed_minutes": 2835961.48,
     "date": "Day 1966 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1264,
-  "next_turn": 1265,
+  "completed_turn": 1267,
+  "next_turn": 1268,
   "autosave_interval_turns": 8,
   "next_autosave_turn": 1272,
-  "last_verified_github_turn": 1264,
+  "last_verified_github_turn": 1267,
   "sync_status": "synced",
   "player_id": "azra_franks",
   "location": "Royal Chronos Sanctum — Magical Metallurgy and Engineering Workshop",
-  "current_scene": "Azra returned with 200kg unused Primordial Astralium; armour design not started.",
+  "current_scene": "All 199.7kg Astralium refined to 30 folds and stored; workshop 1:1; no armour created.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -7219,6 +7219,24 @@
         "day": 1966,
         "time": "14:41",
         "action": "Tells Emperor daughters happy, temporal lab exists and rounded 270M spending; farewells and teleports to secret lab."
+      },
+      {
+        "turn": 1265,
+        "day": 1966,
+        "time": "14:51:05",
+        "action": "Seven internal days raw Astralium analysis at 1:1000; 30 folds validated small samples; 0.1kg loss."
+      },
+      {
+        "turn": 1266,
+        "day": 1966,
+        "time": "14:58:17",
+        "action": "Five internal days thirty-fold testing; 4.8kg refined,194kg raw,0.9kg samples; cumulative loss 0.3kg."
+      },
+      {
+        "turn": 1267,
+        "day": 1966,
+        "time": "15:41:29",
+        "action": "Thirty internal days bulk refinement and recovery; all 199.7kg usable Astralium now 30-fold, no further losses."
       }
     ],
     "plantation": {
@@ -22461,8 +22479,8 @@
         "costs": "unreconciled"
       },
       "astralium": {
-        "quantity_kg": 200,
-        "ingots": 20,
+        "quantity_kg": 199.7,
+        "ingots": 19,
         "kg_per_ingot": 10,
         "classification": "Primordial",
         "appearance": "graphite black with platinum crystalline veins",
@@ -22472,7 +22490,10 @@
         "standard_price": 65000,
         "imperial_remaining_kg": 640,
         "properties": "high structural strength, mana conductivity, enchantment capacity, physical magical elemental spatial resistance, folding limit untested",
-        "unused": true
+        "unused": true,
+        "remaining_billet_kg": 9.7,
+        "folds": 30,
+        "raw_kg": 0
       },
       "imperial_catalogue": [
         "Primordial Astralium",
@@ -22486,7 +22507,79 @@
       "health": "excellent",
       "mana_percent": 100,
       "genesis_eye": "dormant",
-      "sanctum_ratio": 1
+      "sanctum_ratio": 1,
+      "astralium_research": {
+        "raw": {
+          "density": 11.8,
+          "melting_point_c": 4850,
+          "multipliers": [
+            2.8,
+            3.4,
+            3.6,
+            2.7,
+            4.2,
+            5.5,
+            4.6,
+            3.8,
+            5.2,
+            3.1
+          ],
+          "folding_limit": 30,
+          "instability_at": 35,
+          "fracture_at": 40,
+          "internal_days": 7
+        },
+        "folded": {
+          "internal_days": 5,
+          "tests": "Aetherion controlled unreinforced scoring; reinforced local deformation; sufficiently powerful Grandmaster magic can damage; 1000 years simulated exposure, 10M stress cycles, 1M mana cycles negligible degradation; gravity reduction 99.9% stable, 100% active stabilisation, inertia unchanged",
+          "enchantment_improvements": {
+            "conductivity": 12,
+            "capacity": 15,
+            "retention": 11,
+            "precision": 10,
+            "overload": 14,
+            "stability": 12
+          }
+        },
+        "final": {
+          "name": "Thirty-Fold Primordial Astralium",
+          "classification": "Primordial — Magically Refined Metal",
+          "creator": "King Azra Franks",
+          "folds": 30,
+          "density_g_cm3": 11.8,
+          "appearance": "Deep obsidian-black with fine interconnected platinum crystalline veins",
+          "quantity_kg": 199.7,
+          "billets": {
+            "ten_kg": 19,
+            "remainder_kg": 9.7
+          },
+          "raw_kg": 0,
+          "samples_kg": 0,
+          "cumulative_loss_kg": 0.3,
+          "storage": "Dimensional Spatial Storage Vault",
+          "multipliers_vs_unmodified_aetherium": {
+            "tensile": 28,
+            "compressive": 34,
+            "impact": 43.2,
+            "hardness": 24.3,
+            "mana_conductivity": 50.4,
+            "enchantment_capacity": 82.5,
+            "magical_resistance": 55.2,
+            "structural_stability": 45.6,
+            "spatial_resistance": 62.4,
+            "thermal_resistance": 24.8
+          },
+          "raw_melting_point_c": 4850,
+          "folded_melting_point": "not measured",
+          "permanent_enchantments": [],
+          "armour_created": false
+        },
+        "bulk_refinement": {
+          "internal_days": 30,
+          "ratio": 1000,
+          "additional_loss_kg": 0
+        }
+      }
     }
   }
 }
