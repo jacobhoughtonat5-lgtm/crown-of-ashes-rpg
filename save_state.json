@@ -4,32 +4,32 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1966,
+    "day": 1968,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "16:22:00",
+    "time": "09:30:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2836001.9967,
-    "date": "Day 1966 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2838469.9967,
+    "date": "Day 1968 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1272,
-  "next_turn": 1273,
+  "completed_turn": 1280,
+  "next_turn": 1281,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1280,
-  "last_verified_github_turn": 1272,
+  "next_autosave_turn": 1288,
+  "last_verified_github_turn": 1280,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Royal Training Grounds",
-  "current_scene": "Victoria finished controlled live trial of equipped Eternal Armor; Aurelia and Anastasia observing; no damage.",
+  "location": "Royal Keep — Council Chamber",
+  "current_scene": "Council project reports delivered; awaits Azra response; no new authorisations.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
     "territory_km2": 1194310,
-    "treasury_gold": 96759177,
+    "treasury_gold": 101131882,
     "national_debt_gold": 0,
     "standing_military": 25600,
     "settlements": null,
@@ -42,7 +42,7 @@
     "food_security": 99,
     "international_influence": 42,
     "committed_gold": 620400,
-    "uncommitted_gold": 96759177,
+    "uncommitted_gold": 101131882,
     "day": 1648,
     "debt_gold": 0,
     "military": 25600,
@@ -73,7 +73,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day1966 provisional 91,454,708 + 15,304,469 weekly surplus - 10M Astralium; costs unreconciled.",
+    "report_note": "Day1968 provisional 96,759,177 + two days estimated surplus 4,372,705; manufacturing and Sanctum costs unreconciled.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -7267,6 +7267,54 @@
         "day": 1966,
         "time": "16:22",
         "action": "Tells princesses 10M for 200kg Astralium, almost170kg remains, intends another weapon or two; controlled 20-minute Victoria trial, all attacks intercepted, integrity100 core98.6 personal mana100."
+      },
+      {
+        "turn": 1273,
+        "day": 1967,
+        "time": "09:23",
+        "action": "Invites Victoria to two-week private lab training and romantic retreat; accepts."
+      },
+      {
+        "turn": 1274,
+        "day": 1967,
+        "time": "09:43:10",
+        "action": "Fourteen internal days at 1:1000 with Victoria; Master swordsmanship achieved day6, 12% progression; accompanied access only."
+      },
+      {
+        "turn": 1275,
+        "day": 1967,
+        "time": "10:06",
+        "action": "Returns with Victoria then visits Voss estate; Eleanor healthy pregnancy approximately14 weeks due2149."
+      },
+      {
+        "turn": 1276,
+        "day": 1967,
+        "time": "13:12",
+        "action": "Jokes children maybe two years; visits nursery, lunch, shows Eternal Armor."
+      },
+      {
+        "turn": 1277,
+        "day": 1967,
+        "time": "13:56",
+        "action": "Explains armour; Garran controlled thirty-minute trial all strikes intercepted; core91.8%, no damage."
+      },
+      {
+        "turn": 1278,
+        "day": 1967,
+        "time": "13:59",
+        "action": "Mentions almost170kg remaining and personal weapons."
+      },
+      {
+        "turn": 1279,
+        "day": 1967,
+        "time": "14:04",
+        "action": "Attached to Aetherion; considers halberd polehammer bastard sword; spoken1000 days not actual training record."
+      },
+      {
+        "turn": 1280,
+        "day": 1968,
+        "time": "09:30",
+        "action": "Mentions possible future mercenary contract; next morning council project reports; no new spending."
       }
     ],
     "plantation": {
@@ -22688,6 +22736,87 @@
       },
       "rule": "All current and future personal spatial storage uses the Sovereign Spatial Treasury exclusively. Historical references to old vault are historical only; all its contents migrated. Independent facilities unaffected.",
       "inventory_reconciliation": "Complete transfer in-game; individual inventory enumeration pending."
+    },
+    "day1967": {
+      "victoria_retreat": {
+        "internal_days": 14,
+        "ratio": 1000,
+        "external_seconds": 1209.6,
+        "training_hours": 112,
+        "romance_meals_recreation_hours": 112,
+        "recovery_hours": 112,
+        "access": "accompanied only",
+        "swordsmanship": "Master",
+        "master_progress_percent": 12,
+        "breakthrough_day": 6,
+        "gains": {
+          "precision": 18,
+          "footwork": 16,
+          "counter": 22,
+          "defense": 19,
+          "awareness": 17,
+          "mana_reinforcement": 15,
+          "endurance": 14,
+          "multi_opponent": 24
+        },
+        "age_preservation": true
+      },
+      "eleanor": {
+        "health": "excellent",
+        "pregnancy_weeks": 14,
+        "due_day": 2149,
+        "sex": "unknown",
+        "inheritance": "unknown",
+        "nursery": "ivory and pale gold; protective enchantments commissioned",
+        "godfather": "Azra"
+      },
+      "garran_trial": {
+        "duration_minutes": 30,
+        "core_remaining_percent": 91.8,
+        "personal_mana_percent": 100,
+        "integrity_percent": 100,
+        "results": "All controlled strikes including Warseer Eyes, physiology and lightning reinforcement intercepted; visible ripple at high output; no breach or damage."
+      },
+      "weapon_plans": "Retains Aetherion; considering halberd polehammer bastard sword; no manufacture authorised. Spoken 1000 days does not overwrite actual 645 subjective days.",
+      "mercenary": "Possible future contract only"
+    },
+    "day1968": {
+      "council": {
+        "projects": {
+          "westhaven": 97,
+          "construction_company": 89,
+          "brackenhold": 77,
+          "brewery": 50,
+          "naval_academy": 11,
+          "flagship_drydock": 5
+        },
+        "westhaven": {
+          "harbour": 99,
+          "commercial": 98,
+          "residential": 100,
+          "rail": 100,
+          "roads": 100,
+          "shipyards": 96,
+          "naval": 94,
+          "industrial": 95,
+          "medical_education": 98,
+          "gardens_admin": 94
+        },
+        "brewery": {
+          "agriculture": 64,
+          "buildings": 58,
+          "brewing": 42,
+          "distillation": 39,
+          "maturation": 38,
+          "packaging": 35,
+          "storage": 44
+        },
+        "treasury": 101131882,
+        "treasury_provisional": true,
+        "merchant_contract": "Finalisation pending; no advance confirmed",
+        "navy": "Production and engineering preparation; no principal vessels completed",
+        "new_authorisations": []
+      }
     }
   }
 }
