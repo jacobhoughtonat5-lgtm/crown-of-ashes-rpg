@@ -10,26 +10,26 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "10:31:00",
+    "time": "11:02:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2842850.9967,
+    "elapsed_minutes": 2842881.9967,
     "date": "Day 1971 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1288,
-  "next_turn": 1289,
+  "completed_turn": 1289,
+  "next_turn": 1290,
   "autosave_interval_turns": 8,
   "next_autosave_turn": 1296,
-  "last_verified_github_turn": 1288,
+  "last_verified_github_turn": 1289,
   "sync_status": "synced",
   "player_id": "azra_franks",
   "location": "Westhaven — Royal Administrative Building",
-  "current_scene": "Military expansion authorised; council present; recruitment orders issued.",
+  "current_scene": "Phoenix Medics established and recruitment preparation authorised; council present.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
     "territory_km2": 1194310,
-    "treasury_gold": 84190940,
+    "treasury_gold": 79190940,
     "national_debt_gold": 0,
     "standing_military": 25600,
     "settlements": null,
@@ -42,7 +42,7 @@
     "food_security": 99,
     "international_influence": 42,
     "committed_gold": 620400,
-    "uncommitted_gold": 84190940,
+    "uncommitted_gold": 79190940,
     "day": 1648,
     "debt_gold": 0,
     "military": 25600,
@@ -73,7 +73,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day1971 provisional treasury107690940 less military reservation23500000; municipal revenues and company costs unreconciled.",
+    "report_note": "Day1971 after 23.5M land expansion and 5M Phoenix Medic reservation; unreconciled municipal revenues and company costs.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -7363,6 +7363,12 @@
         "day": 1971,
         "time": "10:31",
         "action": "Approves entire military expansion; reserves23.5M; recruitment orders issued."
+      },
+      {
+        "turn": 1289,
+        "day": 1971,
+        "time": "11:02",
+        "action": "Approves 300 Phoenix Medics, permanent classification and 5M establishment allocation, 270-day programme, 150k monthly upkeep when operational; land target40100."
       }
     ],
     "plantation": {
@@ -22983,7 +22989,192 @@
         "progress": 0,
         "navy_separate": true
       },
-      "treasury": 84190940
+      "treasury": 79190940,
+      "phoenix_medics": {
+        "name": "Phoenix Medics",
+        "classification": "Elite Special Forces Medical Soldier",
+        "branch": "Dravenhold Royal Special Forces",
+        "motto": "Where Others Fall, We Stand.",
+        "approved_turn": 1289,
+        "approved_day": 1971,
+        "target": 300,
+        "operational": 0,
+        "roles": [
+          "Frontline healing",
+          "Critical injury treatment",
+          "Casualty protection",
+          "Defensive combat",
+          "Casualty extraction"
+        ],
+        "disciplines": [
+          "Regenerative Magic",
+          "Biological Magic",
+          "Barrier Magic",
+          "Physical Reinforcement Magic"
+        ],
+        "regeneration": [
+          "Rapid wound closure",
+          "Blood and tissue regeneration",
+          "Muscle tendon ligament restoration",
+          "Bone reconstruction",
+          "Internal organ restoration",
+          "Severe burn treatment",
+          "Emergency haemorrhage control",
+          "Pain management",
+          "Accelerated natural recovery",
+          "Internal and external injuries",
+          "Healing while moving and defending"
+        ],
+        "life_preservation": [
+          "Cardiac and respiratory restoration where biologically possible",
+          "Near-fatal injury stabilisation",
+          "Prevent circulatory collapse",
+          "Shock treatment",
+          "Preserve damaged organs",
+          "Restore essential biological functions",
+          "Life-preservation enchantments",
+          "Casualty assessment and prioritisation",
+          "Multiple casualty stabilisation"
+        ],
+        "no_resurrection": true,
+        "barriers": [
+          "Personal",
+          "Patient",
+          "Temporary medical sanctuary",
+          "Adaptive elemental",
+          "Impact absorption and dispersion",
+          "Hostile magic protection",
+          "Mobile evacuation",
+          "Simultaneous healing and barrier maintenance"
+        ],
+        "combat": [
+          "Advanced one-handed swordsmanship",
+          "Shield defense",
+          "Close quarters",
+          "Physical reinforcement",
+          "Battlefield awareness",
+          "Defensive formations",
+          "Patient protection",
+          "Independent survival",
+          "Continuous self-healing",
+          "Casualty extraction"
+        ],
+        "armour": {
+          "type": "Enchanted medium half-plate",
+          "underlayer": "Reinforced flexible full-body",
+          "components": [
+            "Articulated gauntlets and vambraces",
+            "Reinforced leg protection"
+          ],
+          "enchantments": [
+            "Physical and magical resistance",
+            "Gravity weight reduction",
+            "Autonomous minor repair",
+            "Independent self-recharging mana core",
+            "Unrestricted movement and spellcasting"
+          ],
+          "colors": [
+            "Ivory white",
+            "Obsidian black",
+            "Polished silver"
+          ],
+          "insignia": "Crimson phoenix with outstretched wings surrounding golden medical cross"
+        },
+        "equipment": [
+          "Enchanted one-handed longsword",
+          "Medium enchanted shield",
+          "Emergency mana crystals",
+          "Advanced medical equipment",
+          "Surgical instruments",
+          "Regenerative potions",
+          "Emergency life-preservation artefacts",
+          "Spatial medical storage pouch",
+          "Medical supplies and emergency treatment materials"
+        ],
+        "techniques": {
+          "Phoenix Restoration": "Severe tissue muscle bone organ regeneration",
+          "Phoenix Resuscitation": "Recoverable cardiac respiratory restoration",
+          "Guardian Sanctuary": "Protected treatment area",
+          "Lifewarden's Touch": "Rapid contact healing",
+          "Vitality Preservation": "Temporary critical stabilisation",
+          "Regenerative Pulse": "Controlled area healing multiple allies",
+          "Guardian Escort": "Mobile casualty barrier",
+          "Phoenix Renewal": "Self regeneration",
+          "Sovereign Stabilisation": "Simultaneous cardiovascular respiratory neurological stabilisation"
+        },
+        "requirements": {
+          "regenerative_magic": "Expert",
+          "biological_magic": "Expert",
+          "emergency_medical_treatment": "Expert",
+          "battlefield_medicine": "Expert",
+          "barrier_magic": "Advanced",
+          "physical_reinforcement": "Advanced",
+          "swordsmanship": "Advanced",
+          "shield_combat": "Advanced",
+          "mana_control": "Expert",
+          "simultaneous_spellcasting": "Advanced",
+          "physical_conditioning": "Elite",
+          "casualty_extraction": "Advanced"
+        },
+        "deployment": [
+          "Royal Special Forces",
+          "Heavy Spellknights",
+          "Elite infantry",
+          "Royal Guard",
+          "Monster hunting",
+          "Naval operations",
+          "Independent medical detachments",
+          "Emergency rescue",
+          "Disaster relief",
+          "Royal expeditions"
+        ],
+        "ratio": "1 per 10 military personnel, adjustable",
+        "organisation": {
+          "companies": 3,
+          "company_size": 100,
+          "platoons": 12,
+          "platoon_size": 25,
+          "detachments": 60,
+          "detachment_size": 5,
+          "command_included": true
+        },
+        "training": {
+          "recruitment_days": 30,
+          "regenerative_biological_days": 60,
+          "emergency_days": 45,
+          "defensive_days": 45,
+          "combat_days": 60,
+          "examination_days": 30,
+          "total_days": 270,
+          "target_day": 2241,
+          "certification": "All requirements mandatory; experienced healers prioritised"
+        },
+        "costs": {
+          "per_medic": {
+            "recruitment": 300,
+            "medical_training": 4000,
+            "combat_training": 1000,
+            "armour_core": 4500,
+            "sword_shield": 1200,
+            "medical_equipment": 2000,
+            "spatial_storage": 1000,
+            "consumables": 500
+          },
+          "instructors_facilities": 400000,
+          "reserves": 250000,
+          "total": 5000000,
+          "monthly": {
+            "salary": 75000,
+            "consumables": 30000,
+            "maintenance": 15000,
+            "training": 10000,
+            "logistics": 20000,
+            "total": 150000
+          }
+        },
+        "implementation": "Permanent classification; integrate recruitment, training, deployment, casualty treatment and logistics. Track mana, injury severity, treatment time and supplies; no automatic survival or resurrection."
+      },
+      "combined_land_target": 40100
     }
   }
 }
