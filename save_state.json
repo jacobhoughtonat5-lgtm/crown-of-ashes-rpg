@@ -4,32 +4,32 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1971,
+    "day": 1978,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "11:02:00",
+    "time": "12:48:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2842881.9967,
-    "date": "Day 1971 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2853067.9967,
+    "date": "Day 1978 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1289,
-  "next_turn": 1290,
+  "completed_turn": 1296,
+  "next_turn": 1297,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1296,
-  "last_verified_github_turn": 1289,
+  "next_autosave_turn": 1304,
+  "last_verified_github_turn": 1296,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Westhaven — Royal Administrative Building",
-  "current_scene": "Phoenix Medics established and recruitment preparation authorised; council present.",
+  "location": "Royal Military Citadel",
+  "current_scene": "Counterintelligence operation authorised; Garran and Rowan coordinating; awaits player action.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
     "territory_km2": 1194310,
-    "treasury_gold": 79190940,
+    "treasury_gold": 94495409,
     "national_debt_gold": 0,
     "standing_military": 25600,
     "settlements": null,
@@ -42,7 +42,7 @@
     "food_security": 99,
     "international_influence": 42,
     "committed_gold": 620400,
-    "uncommitted_gold": 79190940,
+    "uncommitted_gold": 94495409,
     "day": 1648,
     "debt_gold": 0,
     "military": 25600,
@@ -7369,6 +7369,48 @@
         "day": 1971,
         "time": "11:02",
         "action": "Approves 300 Phoenix Medics, permanent classification and 5M establishment allocation, 270-day programme, 150k monthly upkeep when operational; land target40100."
+      },
+      {
+        "turn": 1290,
+        "day": 1971,
+        "time": "11:09",
+        "action": "Phoenix Medics civilian relief mandate; allocations and free treatment proposed only."
+      },
+      {
+        "turn": 1291,
+        "day": 1978,
+        "time": "11:09",
+        "action": "Week Southreach with princesses; 21h Dawnward instruction; project and recruitment updates."
+      },
+      {
+        "turn": 1292,
+        "day": 1978,
+        "time": "11:52",
+        "action": "Council reports southern creature, maritime disappearances and industrial espionage."
+      },
+      {
+        "turn": 1293,
+        "day": 1978,
+        "time": "12:16",
+        "action": "Visits two detainees at citadel; Cedric asks assurances."
+      },
+      {
+        "turn": 1294,
+        "day": 1978,
+        "time": "12:21",
+        "action": "Threatens Cedric verbally, visits Matthias, activates Genesis Eye and bypasses mental protection without injury."
+      },
+      {
+        "turn": 1295,
+        "day": 1978,
+        "time": "12:35",
+        "action": "Compels Matthias disclosure: Aureate Consortium, Veyr, nine suspects, 18000G payment; no confirmed Valmere sponsorship or classified theft."
+      },
+      {
+        "turn": 1296,
+        "day": 1978,
+        "time": "12:48",
+        "action": "Orders apprehension of all nine suspects and immediate investigation of Veyr; operations underway."
       }
     ],
     "plantation": {
@@ -23174,7 +23216,92 @@
         },
         "implementation": "Permanent classification; integrate recruitment, training, deployment, casualty treatment and logistics. Track mana, injury severity, treatment time and supplies; no automatic survival or resurrection."
       },
-      "combined_land_target": 40100
+      "combined_land_target": 40100,
+      "phoenix_peacetime": {
+        "mandate": "civilian village healing and relief in addition to military",
+        "proposed_allocations": {
+          "rural": 100,
+          "hospital": 50,
+          "military": 60,
+          "reserve": 60,
+          "training": 30
+        },
+        "free_treatment": "proposed, not approved"
+      }
+    },
+    "day1978": {
+      "treasury": 94495409,
+      "projects": {
+        "brewery": 87,
+        "brackenhold": 92,
+        "frigate_facilities": 55,
+        "naval_academy": 37,
+        "drydock": 23
+      },
+      "southreach_population": 74100,
+      "recruitment_applicants": {
+        "infantry": 3850,
+        "archers": 940,
+        "scouts": 380,
+        "engineers": 165,
+        "vanguard": 86,
+        "phoenix_medics": 112
+      },
+      "dawnward_training": {
+        "hours": 21,
+        "gains": {
+          "mana_control": 16,
+          "spellcasting": 14,
+          "circulation": 12,
+          "theory": 19,
+          "defense": 11,
+          "reinforcement": 10
+        }
+      },
+      "security": {
+        "southern_forest": {
+          "status": "Unidentified powerful creature; four monster remains highest S rank; 85km from settlement; no casualties; reconnaissance suspended"
+        },
+        "maritime": {
+          "status": "Three missing merchant vessels, estimated74 missing, cause unknown"
+        },
+        "espionage": {
+          "organisation": "Aureate Consortium",
+          "handler": "Lord Albrecht Veyr",
+          "detained": [
+            "Cedric Vane",
+            "Matthias Krell"
+          ],
+          "matthias_payment": 18000,
+          "operation_duration": "approximately four months",
+          "suspects": {
+            "capital": 4,
+            "westhaven": 3,
+            "southreach": 2
+          },
+          "targets": [
+            "Panacea",
+            "Mana Recovery Potion",
+            "autonomous reactors",
+            "railway",
+            "engineered agriculture",
+            "naval development"
+          ],
+          "evidence": [
+            "forged credentials",
+            "partial diagrams",
+            "encrypted crystal",
+            "spatial ring",
+            "payment records"
+          ],
+          "mental_protection": "Expert three-layer sanctuary bypassed without injury",
+          "intelligence_source": "Matthias compelled disclosure; corroboration pending",
+          "valmere": "government involvement unconfirmed; existing agreement remains in force",
+          "classified_theft": "none confirmed",
+          "orders": "Apprehend all nine suspects and investigate Veyr immediately; operation underway, no new arrests confirmed",
+          "first_report": "expected evening Day1978"
+        }
+      }
     }
   }
 }
