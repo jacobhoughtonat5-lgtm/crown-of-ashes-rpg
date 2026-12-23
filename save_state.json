@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1948,
+    "day": 1949,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "14:08",
+    "time": "09:39",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2809928,
+    "elapsed_minutes": 2811099,
     "date": "Day 1948 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1216,
-  "next_turn": 1217,
+  "completed_turn": 1224,
+  "next_turn": 1225,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1224,
-  "last_verified_github_turn": 1216,
+  "next_autosave_turn": 1232,
+  "last_verified_github_turn": 1224,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Imperial Palace — Emperor's Private Study",
-  "current_scene": "Emperor has granted paternal blessing for courtship of all three princesses; separate garden tea disclosure to Lysandra, unknown to Azra and Emperor. Emperor proposes rejoining women, awaiting response.",
+  "location": "Imperial Grand Arcane Academy — Headmaster's Office",
+  "current_scene": "Private meeting with Aldric; disclosed living dragon friendship and ancient archive; Aldric asks about disciplines and personal instruction. Awaiting Azra response.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -6930,6 +6930,54 @@
         "day": 1948,
         "time": "14:08",
         "action": "Predicts Lysandra happy and tearful due love for daughters. Emperor agrees and suggests abandoning prank. Separate NPC scene: daughters disclose mutual relationships to Lysandra, who is tearful and delighted; Azra and Emperor do not yet know. Emperor proposes rejoining women, awaiting response."
+      },
+      {
+        "turn": 1217,
+        "day": 1948,
+        "time": "14:17",
+        "action": "Rejoins women with Emperor; Lysandra embraces Azra, grants maternal blessing for all three courtships; family now mutually informed."
+      },
+      {
+        "turn": 1218,
+        "day": 1948,
+        "time": "14:51",
+        "action": "Recounts individual confessions and shared declaration Day1864 to imperial parents; Lysandra welcomes Azra as family."
+      },
+      {
+        "turn": 1219,
+        "day": 1948,
+        "time": "14:55",
+        "action": "Jokes three sets of triplets each, 27 children; family laughs; no commitment."
+      },
+      {
+        "turn": 1220,
+        "day": 1948,
+        "time": "22:42",
+        "action": "Spends afternoon and evening with imperial family, private dinner and cards; second gift whisky bottle opened; overnight invitation."
+      },
+      {
+        "turn": 1221,
+        "day": 1949,
+        "time": "08:50",
+        "action": "Accepts overnight guest suite, sleeps 23:20, breakfast with family. Guild proposal reportedly forwarded to council; no signed agreement or deposit. Estimated treasury341150239 G, Westhaven88%, construction company66%, Brackenford63%, brewery21%."
+      },
+      {
+        "turn": 1222,
+        "day": 1949,
+        "time": "09:26",
+        "action": "Mentions dragon friend and intention to visit Cassian Valerius; Victoria tells imperial parents dragon age and forest habitat, Anastasia mentions archive. Visits Aldric privately."
+      },
+      {
+        "turn": 1223,
+        "day": 1949,
+        "time": "09:31",
+        "action": "Asks Aldric about Vaeltharion; Aldric recognises historical title and spatial/gravity accounts, unverified temporal claims, no credible recent sightings."
+      },
+      {
+        "turn": 1224,
+        "day": 1949,
+        "time": "09:39",
+        "action": "Tells Aldric Vaeltharion friendly, interested in eye, lent ocular and hereditary research, guards over5000 texts over3000 years old. Aldric excited asks disciplines and personal instruction. Sanctuary location, catalogue, confidentiality arrangements not disclosed."
       }
     ],
     "plantation": {
@@ -21596,14 +21644,44 @@
         "azra_intended_marriage_years": "couple or few",
         "lysandra_knows_all_three_relationships": true,
         "lysandra_reaction": "tearful, delighted, asks confirmation of happiness, embraces daughters",
-        "lysandra_formal_blessing_not_yet_given": true,
-        "azra_and_emperor_know_lysandra_disclosure": false,
-        "princesses_know_paternal_blessing": false,
+        "lysandra_formal_blessing_not_yet_given": false,
+        "azra_and_emperor_know_lysandra_disclosure": true,
+        "princesses_know_paternal_blessing": true,
         "prank_not_executed": true,
         "whisky_gift_bottle_opened": 1,
-        "remaining_unopened_gift_bottles": 3,
-        "reunion_proposed_not_started": true
+        "remaining_unopened_gift_bottles": 2,
+        "reunion_proposed_not_started": false,
+        "maternal_courtship_blessing": true,
+        "public_announcement": false,
+        "children_joke": 27
       }
+    },
+    "day1949": {
+      "imperial_breakfast": true,
+      "merchant_proposal_reportedly_forwarded": true,
+      "merchant_contract_signed": false,
+      "deposit_received": false,
+      "estimated_treasury_G": 341150239,
+      "estimated_construction_percent": {
+        "westhaven": 88,
+        "construction_company": 66,
+        "brackenford": 63,
+        "brewery": 21
+      },
+      "aldric_visit": {
+        "private": true,
+        "vaeltharion_survival_disclosed": true,
+        "friendship_disclosed": true,
+        "ocular_and_hereditary_research_loan_disclosed": true,
+        "archive_size_disclosed": "5000+",
+        "archive_age_disclosed": "3000+ years",
+        "sanctuary_location_disclosed": false,
+        "detailed_catalogue_disclosed": false,
+        "access_granted": false,
+        "awaiting_response": "What research disciplines and personal instruction offered?"
+      },
+      "cassian_visit_intended": true,
+      "dragon_visit_intended": true
     }
   }
 }
