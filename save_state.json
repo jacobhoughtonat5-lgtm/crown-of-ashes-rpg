@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "09:55",
+    "time": "15:51",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2779435,
+    "elapsed_minutes": 2779791,
     "date": "Day 1927 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1176,
-  "next_turn": 1177,
+  "completed_turn": 1184,
+  "next_turn": 1185,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1184,
-  "last_verified_github_turn": 1176,
+  "next_autosave_turn": 1192,
+  "last_verified_github_turn": 1184,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Brackenford — Village Training Grounds",
-  "current_scene": "Thomas asks Azra whether he could become a Heavy Spellknight after training assessment.",
+  "location": "Royal Keep — Council Chamber",
+  "current_scene": "Marcelle presents provisional Southreach bulk beer and whisky export proposal; awaiting Azra's decision.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -6690,6 +6690,54 @@
         "day": 1927,
         "time": "09:55",
         "action": "Uses branch to train Thomas45min, assesses High Beginner swordsmanship, fundamentals74 footwork77 defense69 awareness65 discipline95. Thomas reports completed28-day Ironvale programme, demonstrates controlled lightning and earth, high beginner mana circulation/control, beginner affinities/reinforcement, foundational combat integration. Aspires Heavy Spellknight, asks if he could become one. No admission or permanent posting."
+      },
+      {
+        "turn": 1177,
+        "day": 1927,
+        "time": "10:15",
+        "action": "Encourages Thomas to pursue Heavy Spellknight and potentially general through warfare/tactics aptitude. Walks to grandparents' home, tea bread butter preserves; grandparents grateful."
+      },
+      {
+        "turn": 1178,
+        "day": 1927,
+        "time": "10:19",
+        "action": "Discusses busy life and three princesses helping relaxation, jokes dragons easier than women. Thomas asks if fought dragon."
+      },
+      {
+        "turn": 1179,
+        "day": 1927,
+        "time": "10:33",
+        "action": "Recounts yesterday's S+ Obsidian Forest Behemoth and upper S+ Celestial Storm Serpent hunts, affinities and Rangers involvement. Thomas interested in lightning and combined combat, asks to see carcasses."
+      },
+      {
+        "turn": 1180,
+        "day": 1927,
+        "time": "12:58",
+        "action": "Explains carcasses and other monsters stored in special spatial vault for research/equipment. Walks Brackenford, speaks residents, positive feedback, machinery interest and labour/material constraints; no orders. Teleports House Frostward, Magnus welcomes lunch."
+      },
+      {
+        "turn": 1181,
+        "day": 1927,
+        "time": "14:52",
+        "action": "Compliments Magnus healthier/taller from giant blood, lunch with family, returns Royal Keep14:35. Marcelle reports construction company557 provisional applicants, estimated spend382500 G from reserved11.25M, no additional funding or deployments."
+      },
+      {
+        "turn": 1182,
+        "day": 1927,
+        "time": "15:18",
+        "action": "Jokes princesses prefer spoiling to muddy construction. Asks export opportunities; Marcelle proposes agricultural machinery, construction materials, alchemy, textiles, appliances, alloys, preserved food and shipbuilding; no authorisation."
+      },
+      {
+        "turn": 1183,
+        "day": 1927,
+        "time": "15:29",
+        "action": "Suggests alcohol instead. Marcelle proposes beer, wine, whisky, mead, spirits and cider, preliminary estimates, no approval."
+      },
+      {
+        "turn": 1184,
+        "day": 1927,
+        "time": "15:51",
+        "action": "Prefers Southreach bulk export industry focused on one or two beers and whisky, Empire primary market. Marcelle proposes Crown-owned Southreach Royal Brewing & Distilling Company, two lagers and single malt, 15M G investment, 2500ha, 1800 jobs, 31.5M monthly revenue/10.5M costs/21M profit at mature full sales. No authorisation, research, contracts or expenditure."
       }
     ],
     "plantation": {
@@ -19885,7 +19933,7 @@
         ],
         "swordsmanship": "High Beginner",
         "magic": "Beginner — Foundations",
-        "ambition": "Heavy Spellknight",
+        "ambition": "Heavy Spellknight; long-term general",
         "respect": 100,
         "loyalty": 100,
         "scores": {
@@ -19902,7 +19950,11 @@
         "reinforcement": "Beginner",
         "combat_magic_integration": "Foundational",
         "last_training_day": 1927,
-        "admission": false
+        "admission": false,
+        "military_strategy_interest": true,
+        "motivation": 100,
+        "knows_yesterdays_beast_hunts": true,
+        "knows_carcasses_stored": true
       },
       "instructor": {
         "name": "Cedric Ironvale",
@@ -20610,10 +20662,18 @@
     "day1927": {
       "events": [
         "Turn 1175 08:56: Spends evening with sisters cards conversation affection, retires23:35, wakes07:15 full mana, breakfast then teleports Brackenford08:45. Reviews estimated expansion49%, population3184 capacity3960 farmland4880ha. Thomas greets him.",
-        "Turn 1176 09:55: Uses branch to train Thomas45min, assesses High Beginner swordsmanship, fundamentals74 footwork77 defense69 awareness65 discipline95. Thomas reports completed28-day Ironvale programme, demonstrates controlled lightning and earth, high beginner mana circulation/control, beginner affinities/reinforcement, foundational combat integration. Aspires Heavy Spellknight, asks if he could become one. No admission or permanent posting."
+        "Turn 1176 09:55: Uses branch to train Thomas45min, assesses High Beginner swordsmanship, fundamentals74 footwork77 defense69 awareness65 discipline95. Thomas reports completed28-day Ironvale programme, demonstrates controlled lightning and earth, high beginner mana circulation/control, beginner affinities/reinforcement, foundational combat integration. Aspires Heavy Spellknight, asks if he could become one. No admission or permanent posting.",
+        "Turn 1177 10:15: Encourages Thomas to pursue Heavy Spellknight and potentially general through warfare/tactics aptitude. Walks to grandparents' home, tea bread butter preserves; grandparents grateful.",
+        "Turn 1178 10:19: Discusses busy life and three princesses helping relaxation, jokes dragons easier than women. Thomas asks if fought dragon.",
+        "Turn 1179 10:33: Recounts yesterday's S+ Obsidian Forest Behemoth and upper S+ Celestial Storm Serpent hunts, affinities and Rangers involvement. Thomas interested in lightning and combined combat, asks to see carcasses.",
+        "Turn 1180 12:58: Explains carcasses and other monsters stored in special spatial vault for research/equipment. Walks Brackenford, speaks residents, positive feedback, machinery interest and labour/material constraints; no orders. Teleports House Frostward, Magnus welcomes lunch.",
+        "Turn 1181 14:52: Compliments Magnus healthier/taller from giant blood, lunch with family, returns Royal Keep14:35. Marcelle reports construction company557 provisional applicants, estimated spend382500 G from reserved11.25M, no additional funding or deployments.",
+        "Turn 1182 15:18: Jokes princesses prefer spoiling to muddy construction. Asks export opportunities; Marcelle proposes agricultural machinery, construction materials, alchemy, textiles, appliances, alloys, preserved food and shipbuilding; no authorisation.",
+        "Turn 1183 15:29: Suggests alcohol instead. Marcelle proposes beer, wine, whisky, mead, spirits and cider, preliminary estimates, no approval.",
+        "Turn 1184 15:51: Prefers Southreach bulk export industry focused on one or two beers and whisky, Empire primary market. Marcelle proposes Crown-owned Southreach Royal Brewing & Distilling Company, two lagers and single malt, 15M G investment, 2500ha, 1800 jobs, 31.5M monthly revenue/10.5M costs/21M profit at mature full sales. No authorisation, research, contracts or expenditure."
       ],
       "mana": {
-        "current_percent_estimate": 100
+        "current_percent_estimate": 99
       },
       "genesis_eye": "Dormant",
       "player_condition": "Fully rested, healthy",
@@ -20653,7 +20713,7 @@
           ],
           "swordsmanship": "High Beginner",
           "magic": "Beginner — Foundations",
-          "ambition": "Heavy Spellknight",
+          "ambition": "Heavy Spellknight; long-term general",
           "respect": 100,
           "loyalty": 100,
           "scores": {
@@ -20670,7 +20730,11 @@
           "reinforcement": "Beginner",
           "combat_magic_integration": "Foundational",
           "last_training_day": 1927,
-          "admission": false
+          "admission": false,
+          "military_strategy_interest": true,
+          "motivation": 100,
+          "knows_yesterdays_beast_hunts": true,
+          "knows_carcasses_stored": true
         },
         "instructor": {
           "name": "Cedric Ironvale",
@@ -20682,6 +20746,120 @@
           "children_enrolled": 286
         },
         "figures_estimated": true
+      },
+      "construction_company_report": {
+        "status": "Mobilising",
+        "provisional_applicants": 557,
+        "applicants_by_role": [
+          126,
+          87,
+          61,
+          34,
+          183,
+          39,
+          12,
+          15
+        ],
+        "progress_percent": [
+          8,
+          5,
+          6,
+          12,
+          7,
+          24,
+          18,
+          32
+        ],
+        "progress_labels": [
+          "capital HQ",
+          "Westhaven HQ",
+          "magical equipment",
+          "conventional equipment",
+          "storage",
+          "training",
+          "medical assessment",
+          "administration"
+        ],
+        "estimated_spent_gold": 382500,
+        "reserved_remaining_gold": 10867500,
+        "additional_funding": 0
+      },
+      "southreach_beverage_proposal": {
+        "status": "Proposed, not authorised",
+        "ownership": "Crown 100%",
+        "location": "Southreach Industrial District",
+        "investment_gold": 15000000,
+        "facility_allocations_gold": [
+          3500000,
+          2500000,
+          1800000,
+          1200000,
+          1500000,
+          1800000,
+          700000,
+          500000,
+          1500000
+        ],
+        "facility_labels": [
+          "brewery",
+          "distillery",
+          "plantations",
+          "malting",
+          "bottling",
+          "maturation",
+          "rail freight",
+          "research",
+          "operating capital"
+        ],
+        "land_ha": 2500,
+        "crop_ha": {
+          "brewing_barley": 1400,
+          "distilling_barley": 700,
+          "hops": 250,
+          "reserve": 150
+        },
+        "products": [
+          {
+            "name": "Royal Premium Lager",
+            "abv": 5,
+            "litres_month": 2100000,
+            "bottle_ml": 350,
+            "wholesale_gold": 2,
+            "retail_gold": 3,
+            "keg_50l_gold": 260
+          },
+          {
+            "name": "Royal Amber Lager",
+            "abv": 5.4,
+            "litres_month": 1400000,
+            "bottle_ml": 350,
+            "wholesale_gold": 3,
+            "retail_gold": 4.5,
+            "keg_50l_gold": 390
+          },
+          {
+            "name": "Royal Single Malt Whisky",
+            "abv": 43,
+            "litres_month": 210000,
+            "bottle_ml": 700,
+            "wholesale_gold": 25,
+            "retail_gold": 40
+          }
+        ],
+        "market_share_target": {
+          "empire": 60,
+          "other_continental": 20,
+          "domestic": 10,
+          "overseas": 10
+        },
+        "monthly_revenue_gold": 31500000,
+        "monthly_expenses_gold": 10500000,
+        "monthly_profit_gold": 21000000,
+        "estimated_jobs": 1800,
+        "contracts": false,
+        "research_started": false,
+        "expenditure_gold": 0,
+        "provisional": true
       }
     }
   }
