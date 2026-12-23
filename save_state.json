@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "15:51:12",
+    "time": "16:22:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2835971.1967,
+    "elapsed_minutes": 2836001.9967,
     "date": "Day 1966 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1270,
-  "next_turn": 1271,
+  "completed_turn": 1272,
+  "next_turn": 1273,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1272,
-  "last_verified_github_turn": 1270,
+  "next_autosave_turn": 1280,
+  "last_verified_github_turn": 1272,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Royal Chronos Sanctum — Magical Metallurgy and Engineering Workshop",
-  "current_scene": "Eternal Armor completed and registered; workshop ratio 1:1; armour in Sovereign Spatial Treasury.",
+  "location": "Royal Training Grounds",
+  "current_scene": "Victoria finished controlled live trial of equipped Eternal Armor; Aurelia and Anastasia observing; no damage.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -7255,6 +7255,18 @@
         "day": 1966,
         "time": "15:51:12",
         "action": "Creates Eternal Armor in five internal days at 1:1000; 32kg Astralium consumed, 167.7kg remaining; all specified systems integrated, controlled tests successful; other costs unreconciled."
+      },
+      {
+        "turn": 1271,
+        "day": 1966,
+        "time": "15:55",
+        "action": "Equips Eternal Armor, teleports to Royal Gardens, shows Aurelia Anastasia Victoria; affectionate reactions and Victoria proposes testing."
+      },
+      {
+        "turn": 1272,
+        "day": 1966,
+        "time": "16:22",
+        "action": "Tells princesses 10M for 200kg Astralium, almost170kg remains, intends another weapon or two; controlled 20-minute Victoria trial, all attacks intercepted, integrity100 core98.6 personal mana100."
       }
     ],
     "plantation": {
@@ -22651,6 +22663,18 @@
         "day": 1966,
         "internal_days": 5,
         "ratio": 1000
+      },
+      "eternal_armor_live_trial": {
+        "turn": 1272,
+        "location": "Royal Training Grounds",
+        "duration_minutes": 20,
+        "opponent": "Victoria",
+        "conditions": "Controlled sword strikes, no personal mana reinforcement or active defense by Azra",
+        "results": "All unreinforced and reinforced slashes, thrusts, rapid combinations, controlled full-strength strikes and uncovered shoulder/head attacks intercepted by autonomous barriers; no contact or damage; maximum output not established.",
+        "integrity_percent": 100,
+        "core_percent": 98.6,
+        "personal_mana_percent": 100,
+        "equipped": true
       }
     },
     "personal_spatial_storage": {
