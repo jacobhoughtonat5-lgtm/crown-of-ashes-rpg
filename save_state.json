@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "11:41:00",
+    "time": "12:36:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2855880.9967,
+    "elapsed_minutes": 2855935.9967,
     "date": "Day 1980 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1320,
-  "next_turn": 1321,
+  "completed_turn": 1328,
+  "next_turn": 1329,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1328,
-  "last_verified_github_turn": 1320,
+  "next_autosave_turn": 1336,
+  "last_verified_github_turn": 1328,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Valmere Royal Palace entrance",
-  "current_scene": "Azra outside palace with banner and evidence, Aetherion drawn; chancellor and guard captain present; no combat; 10B demand outstanding.",
+  "location": "Valmere Royal Palace — Throne Room",
+  "current_scene": "Azra seated on throne steps; king and duke kneeling; Adelaide negotiating; proposed permanent tribute 15M monthly, no agreement or punishment; awaits player action.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -7555,6 +7555,54 @@
         "day": 1980,
         "time": "11:41",
         "action": "Warmly thanks Martha, speaks of rebuilding villages, walks to palace eating pastry; personal guard denies entry, chancellor reports constitutional crisis."
+      },
+      {
+        "turn": 1321,
+        "day": 1980,
+        "time": "11:44",
+        "action": "Three-minute ultimatum expires; royals refuse; palace guards stand aside."
+      },
+      {
+        "turn": 1322,
+        "day": 1980,
+        "time": "11:50",
+        "action": "Walks into throne room without resistance, king and duke present."
+      },
+      {
+        "turn": 1323,
+        "day": 1980,
+        "time": "11:56",
+        "action": "Dismisses Aetherion; confronts royals; preliminary assets disclosed 1.3974B."
+      },
+      {
+        "turn": 1324,
+        "day": 1980,
+        "time": "12:04",
+        "action": "Threatens repeated punishment; proposes permanent tributary status 15M monthly and removal of king; Adelaide suggested."
+      },
+      {
+        "turn": 1325,
+        "day": 1980,
+        "time": "12:09",
+        "action": "Asks about Adelaide reaction to execution or lifelong sewer labour; advisers suggest custody; punishment undecided."
+      },
+      {
+        "turn": 1326,
+        "day": 1980,
+        "time": "12:20",
+        "action": "Summons Adelaide, sits throne steps, orders king and duke to kneel under threat; both comply; Adelaide arrives."
+      },
+      {
+        "turn": 1327,
+        "day": 1980,
+        "time": "12:28",
+        "action": "Asks Adelaide what she would do and seek; she supports accountability, permanent imprisonment, reparations and oversight, conditional tribute."
+      },
+      {
+        "turn": 1328,
+        "day": 1980,
+        "time": "12:36",
+        "action": "Challenges Adelaide on deterrence and weakness; she acknowledges prior mercy failed, supports severe enduring consequences but opposes execution; no agreement finalised."
       }
     ],
     "plantation": {
@@ -23572,7 +23620,7 @@
       },
       "planned_valmere_visit": "alone, not commenced",
       "valmere_visit": {
-        "status": "At royal palace entrance; entry denied by personal Royal Guard captain; chancellor reports constitutional crisis",
+        "status": "Inside throne room, Azra seated on throne steps, king and Maximilian kneeling, Adelaide negotiating",
         "compensation_demand": 10000000000,
         "compensation_received": 0,
         "royal_surrender": "refused",
@@ -23581,10 +23629,27 @@
         "casualties": 0,
         "war_declared": false,
         "standard": "carried with certified evidence attached",
-        "aetherion": "drawn",
+        "aetherion": "stored in Sovereign Spatial Treasury",
         "eternal_armor": "equipped",
         "genesis_eye": "dormant",
-        "mana_percent": 99.6
+        "mana_percent": 99.6,
+        "proposed_tribute_monthly": 15000000,
+        "proposed_tribute_annual": 180000000,
+        "tribute_duration": "permanent",
+        "tribute_signed": false,
+        "prior_10B_demand_relationship": "unresolved",
+        "proposed_status": "tributary state",
+        "succession": "Adelaide under assessment",
+        "royal_assets_preliminary": {
+          "treasury": 286400000,
+          "investments": 174000000,
+          "industrial": 312000000,
+          "estates": 245000000,
+          "private": 380000000,
+          "total": 1397400000,
+          "overlap_possible": true
+        },
+        "punishment": "threatened; none administered"
       },
       "martha_whitmore": {
         "age": 72,
@@ -23599,6 +23664,30 @@
         "relationship": "friendly and grateful",
         "gift": "apple and cinnamon pastry accepted and eaten",
         "conversation": "Azra warmly thanked her and described rebuilding villages through muddy field work; Martha welcomed future visit"
+      },
+      "adelaide_vaelmont": {
+        "age": 26,
+        "height_cm": 173,
+        "hair": "chestnut brown",
+        "eyes": "emerald green",
+        "position": "Crown Princess and heir apparent",
+        "magic": "Advanced",
+        "education": [
+          "economics",
+          "diplomacy",
+          "public administration"
+        ],
+        "provincial_administration_years": 4,
+        "personality": [
+          "composed",
+          "pragmatic",
+          "compassionate",
+          "independent"
+        ],
+        "consortium_involvement": "none identified; not independently verified",
+        "negotiation": "Supports removal of father, permanent imprisonment of father and uncle, dissolution of Consortium, evidence-based confiscation, substantial reparations, independent oversight, tributary status in principle; 15M monthly subject to financial assessment; opposes execution; seeks stable functioning kingdom and respectful relations",
+        "relationship": "cautious, increasingly candid; Azra expressed approval of answers; addressed Azra by name",
+        "succession_confirmed": false
       }
     }
   }
