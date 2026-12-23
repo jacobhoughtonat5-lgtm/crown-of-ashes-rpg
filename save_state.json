@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1925,
+    "day": 1926,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "15:17",
+    "time": "09:05",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2776877,
+    "elapsed_minutes": 2777945,
     "date": "Day 1860 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1136,
-  "next_turn": 1137,
+  "completed_turn": 1144,
+  "next_turn": 1145,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1144,
-  "last_verified_github_turn": 1136,
+  "next_autosave_turn": 1152,
+  "last_verified_github_turn": 1144,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Royal Council Chamber",
-  "current_scene": "Garran jokes about family and says Eleanor wants to speak to Azra personally. No pregnancy confirmed.",
+  "location": "Royal Keep — Private Dining Room",
+  "current_scene": "Breakfast concluded with three princesses, Azra fully recovered, awaiting player action.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -6450,6 +6450,54 @@
         "day": 1925,
         "time": "15:17",
         "action": "Azra jokes asks Garran about nephews/nieces. Garran and Eleanor seriously discussing family; Eleanor wishes to speak personally, no pregnancy confirmed. Garran jokes about Azra courting three princesses."
+      },
+      {
+        "turn": 1137,
+        "day": 1925,
+        "time": "15:23",
+        "action": "Garran confirms recently occupying 10ha House Voss grand estate with Eleanor, invites Azra and princesses for dinner."
+      },
+      {
+        "turn": 1138,
+        "day": 1925,
+        "time": "19:05",
+        "action": "Azra accepts; arrives noble district18:00 manor18:10 tour dinner18:35. Eleanor announces medically confirmed pregnancy approximately8 weeks healthy, estimated birth2149, sex and inheritance unknown."
+      },
+      {
+        "turn": 1139,
+        "day": 1925,
+        "time": "19:12",
+        "action": "Azra hugs and congratulates Eleanor and Garran, jokes about celibacy. Both offer godfather role."
+      },
+      {
+        "turn": 1140,
+        "day": 1926,
+        "time": "00:00",
+        "action": "Azra accepts godfather role and pledges lifelong care. Celebrate until midnight, Azra and Garran tipsy. Eleanor sober."
+      },
+      {
+        "turn": 1141,
+        "day": 1926,
+        "time": "00:55",
+        "action": "Walk back with princesses, keep00:32, asleep sofa00:48, sisters provide blanket cushion remove boots and retire."
+      },
+      {
+        "turn": 1142,
+        "day": 1926,
+        "time": "07:44",
+        "action": "Wake07:42 Aurelia cuddling, joined07:12, mild thirst, intoxication cleared."
+      },
+      {
+        "turn": 1143,
+        "day": 1926,
+        "time": "07:49",
+        "action": "Azra jokes about future children with three princesses, Aurelia expresses desire for marriage first and family, sisters tease. No engagement."
+      },
+      {
+        "turn": 1144,
+        "day": 1926,
+        "time": "09:05",
+        "action": "Gets up08:05, washes changes, breakfast08:30 with princesses, fully recovered by09:05, mana full Genesis Eye dormant."
       }
     ],
     "plantation": {
@@ -20001,7 +20049,10 @@
         "Teleports with princesses to keep, council treasury request, company proposal supported, preliminary operating costs380k/month, no approval yet.",
         "Orders treasury reconciliation. New campaign estimated available treasury331486833 G, monthly gross80900800 expenses15310220 surplus65590580, debt0. Historical incomplete records reconstructed with estimates, not audited. Historical table arithmetic discrepancy requires correction: sum331486833? Check below.",
         "Approves company 50% larger:1500 personnel675 mages (300 retired225 medically discharged150 civilian), engineers113 skilled525 logistics112 medical38 admin37; six250-person brigades, eight divisions including naval construction, 11.25M reserved, monthly operating570k, full capacity target1970. Available treasury320236833 per reported baseline. No ship orders.",
-        "Azra jokes asks Garran about nephews/nieces. Garran and Eleanor seriously discussing family; Eleanor wishes to speak personally, no pregnancy confirmed. Garran jokes about Azra courting three princesses."
+        "Azra jokes asks Garran about nephews/nieces. Garran and Eleanor seriously discussing family; Eleanor wishes to speak personally, no pregnancy confirmed. Garran jokes about Azra courting three princesses.",
+        "Garran confirms recently occupying 10ha House Voss grand estate with Eleanor, invites Azra and princesses for dinner.",
+        "Azra accepts; arrives noble district18:00 manor18:10 tour dinner18:35. Eleanor announces medically confirmed pregnancy approximately8 weeks healthy, estimated birth2149, sex and inheritance unknown.",
+        "Azra hugs and congratulates Eleanor and Garran, jokes about celibacy. Both offer godfather role."
       ],
       "princesses_residence_day": 114,
       "progress": {
@@ -20063,9 +20114,45 @@
         "naval_vessels_ordered": false
       },
       "house_voss": {
-        "pregnancy_confirmed": false,
-        "eleanor_wishes_to_speak": true
+        "pregnancy_confirmed": true,
+        "gestational_weeks_approx": 8,
+        "expected_birth_day_approx": 2149,
+        "health": "Healthy at initial assessment",
+        "sex": "Unknown",
+        "hereditary_traits": "Undetermined",
+        "estate_occupied": true,
+        "estate_hectares": 10,
+        "godfather": "Azra Franks",
+        "godfather_accepted": true,
+        "pledge": "Lifelong protection and care"
       }
+    },
+    "day1926": {
+      "events": [
+        "Azra accepts godfather role and pledges lifelong care. Celebrate until midnight, Azra and Garran tipsy. Eleanor sober.",
+        "Walk back with princesses, keep00:32, asleep sofa00:48, sisters provide blanket cushion remove boots and retire.",
+        "Wake07:42 Aurelia cuddling, joined07:12, mild thirst, intoxication cleared.",
+        "Azra jokes about future children with three princesses, Aurelia expresses desire for marriage first and family, sisters tease. No engagement.",
+        "Gets up08:05, washes changes, breakfast08:30 with princesses, fully recovered by09:05, mana full Genesis Eye dormant."
+      ],
+      "house_voss": {
+        "pregnancy_confirmed": true,
+        "gestational_weeks_approx": 8,
+        "expected_birth_day_approx": 2149,
+        "health": "Healthy at initial assessment",
+        "sex": "Unknown",
+        "hereditary_traits": "Undetermined",
+        "estate_occupied": true,
+        "estate_hectares": 10,
+        "godfather": "Azra Franks",
+        "godfather_accepted": true,
+        "pledge": "Lifelong protection and care"
+      },
+      "player_condition": "Fully recovered",
+      "mana": "Full",
+      "genesis_eye": "Dormant",
+      "formal_engagement": false,
+      "princesses_residence_day": 115
     }
   }
 }
