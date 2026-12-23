@@ -4,32 +4,32 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1958,
+    "day": 1959,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "00:50:36",
+    "time": "11:43:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2823530.6,
-    "date": "Day 1958 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2825643,
+    "date": "Day 1959 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1248,
-  "next_turn": 1249,
+  "completed_turn": 1256,
+  "next_turn": 1257,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1256,
-  "last_verified_github_turn": 1248,
+  "next_autosave_turn": 1264,
+  "last_verified_github_turn": 1256,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Royal Chronos Sanctum — Magical Metallurgy and Engineering Workshop",
-  "current_scene": "Eternal Sovereign design completed after 90 internal days at 1:1000; ratio restored to 1:1; construction estimate and authorisation pending.",
+  "location": "Royal Keep — Council Chamber",
+  "current_scene": "Garran asks what Azra plans to research next; naval decrees authorised, no more spending today.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
     "territory_km2": 1194310,
-    "treasury_gold": 338963886,
+    "treasury_gold": 91454708,
     "national_debt_gold": 0,
     "standing_military": 25600,
     "settlements": null,
@@ -42,7 +42,7 @@
     "food_security": 99,
     "international_influence": 42,
     "committed_gold": 620400,
-    "uncommitted_gold": 338963886,
+    "uncommitted_gold": 91454708,
     "day": 1648,
     "debt_gold": 0,
     "military": 25600,
@@ -73,7 +73,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day1947 estimate based on reconstructed baseline surplus; actual ledger unreconciled.",
+    "report_note": "Day1959 provisional council baseline 356454708 less 265M naval reservations; recent revenue and Sanctum costs unreconciled.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -142,7 +142,8 @@
       "capital_residential_expansion": 24,
       "noble_district": 16
     },
-    "capital_capacity": 269600
+    "capital_capacity": 269600,
+    "naval_reserved_gold": 265000000
   },
   "active_events": [
     "elite_academy_admission_confirmed",
@@ -7122,6 +7123,54 @@
         "day": 1958,
         "time": "00:50:36",
         "action": "Spends 90 internal days at 1:1000 designing Eternal Sovereign; external7776 seconds; design and prototypes complete, full-scale construction not authorised."
+      },
+      {
+        "turn": 1249,
+        "day": 1958,
+        "time": "02:17:00",
+        "action": "60 internal days at 1:1000 designing Wayfarer frigate, external 5184 seconds; standalone design created."
+      },
+      {
+        "turn": 1250,
+        "day": 1959,
+        "time": "09:51",
+        "action": "Presents Wayfarer to council; estimates 4.5M G each, 18k monthly, prototype 90 days."
+      },
+      {
+        "turn": 1251,
+        "day": 1959,
+        "time": "10:18",
+        "action": "Authorises 20 frigates and naval academy establishment; reserves 90M G."
+      },
+      {
+        "turn": 1252,
+        "day": 1959,
+        "time": "10:24",
+        "action": "Questions academy size; possible future 40 frigates, revised academy proposed 1000 cadets."
+      },
+      {
+        "turn": 1253,
+        "day": 1959,
+        "time": "10:30",
+        "action": "Approves revised academy 3M G, 35ha plus 35ha reserve."
+      },
+      {
+        "turn": 1254,
+        "day": 1959,
+        "time": "11:25",
+        "action": "Reveals Eternal Sovereign; council estimates 160M G vessel and 12M G drydock."
+      },
+      {
+        "turn": 1255,
+        "day": 1959,
+        "time": "11:39",
+        "action": "Royal decree authorises flagship and drydock; total naval allocation 265M G."
+      },
+      {
+        "turn": 1256,
+        "day": 1959,
+        "time": "11:43",
+        "action": "Promises no more spending today; jokes designs took only three hours in lab (actual 3h36m); council reacts, Garran asks future research."
       }
     ],
     "plantation": {
@@ -22232,16 +22281,84 @@
     "day1958": {
       "eternal_sovereign": {
         "path": "navy/eternal_sovereign.json",
-        "status": "design completed; experimental prototypes validated; construction not authorised",
+        "status": "construction authorised Day1959; full-scale trials pending",
         "internal_days": 90,
         "external_seconds": 7776,
         "ratio": 1000,
-        "construction_cost": null,
+        "construction_cost": 160000000,
         "materials": null,
         "crew_assigned": 0,
         "full_scale_trials_pending": true
       },
       "sanctum_ratio": 1,
+      "health": "excellent",
+      "mana_percent": 100,
+      "genesis_eye": "dormant",
+      "wayfarer": {
+        "path": "navy/wayfarer_class_frigate.json",
+        "internal_days": 60,
+        "external_seconds": 5184,
+        "ratio": 1000,
+        "status": "design complete; prototype validation only"
+      }
+    },
+    "day1959": {
+      "naval_programme": {
+        "frigates": {
+          "quantity": 20,
+          "budget": 90000000,
+          "unit_cost": 4500000,
+          "crew_per_vessel": 80,
+          "monthly_operating": 360000,
+          "prototype_days": 90,
+          "subsequent_days": "45–60",
+          "estimated_total_days": 330,
+          "concurrent_capacity": 6,
+          "long_term_possible_quantity": 40
+        },
+        "academy": {
+          "name": "Royal Naval Academy of Westhaven",
+          "budget": 3000000,
+          "area_ha": 35,
+          "reserve_ha": 35,
+          "cadets": 1000,
+          "annual_graduates": 2000,
+          "instructors": 60,
+          "support": 40,
+          "monthly_operating": 60000,
+          "construction_days": 60,
+          "target_day": 2019,
+          "departments": [
+            "Naval Command",
+            "Navigation",
+            "Arcane Naval Engineering",
+            "Mana Reactor Engineering",
+            "Naval Battlemage Training",
+            "Naval Armaments",
+            "Maritime Logistics",
+            "Naval Medicine",
+            "Maritime Security",
+            "Maritime Diplomacy"
+          ]
+        },
+        "flagship": {
+          "quantity": 1,
+          "budget": 160000000,
+          "drydock_budget": 12000000,
+          "crew": 800,
+          "workforce": 4000,
+          "construction_days": 360,
+          "monthly_operating": 450000
+        },
+        "total_reserved": 265000000,
+        "monthly_operating": 870000,
+        "projected_monthly_surplus": 64720580,
+        "provisional_unallocated_treasury": 91454708,
+        "baseline": 356454708,
+        "financial_note": "Council baseline Day1957 carried forward; old kingdom_summary baseline stale; recent revenues and Sanctum costs unreconciled.",
+        "status": "Authorised, construction starts pending workforce and shipyard readiness; embarked flagship vehicles separate budget; no additional spending turn1256"
+      },
+      "council_knowledge": "Both ship designs shown; aware lab accelerates research, not precise ratio, location or preservation technology",
       "health": "excellent",
       "mana_percent": 100,
       "genesis_eye": "dormant"
