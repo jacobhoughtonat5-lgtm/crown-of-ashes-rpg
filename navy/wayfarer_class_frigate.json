@@ -1,0 +1,138 @@
+{
+  "name": "Wayfarer-Class Frigate",
+  "classification": "Royal Multipurpose Arcane Frigate",
+  "designer": "King Azra Franks",
+  "owner": "Crown of Dravenhold",
+  "status": "design complete, prototype validation; production not authorised",
+  "day": 1958,
+  "turn": 1249,
+  "research": {
+    "internal_days": 60,
+    "ratio": 1000,
+    "external_seconds": 5184
+  },
+  "specifications": {
+    "length_m": 165,
+    "beam_m": 23,
+    "height_above_waterline_m": 25,
+    "draught_m": 5.5,
+    "displacement_t": 8500,
+    "crew": 80,
+    "military": 200,
+    "passengers": 40,
+    "cruise_knots": 50,
+    "max_knots": 90,
+    "reactors": 4,
+    "decks": 6,
+    "spatial_expansion": 5,
+    "auxiliary_vessels": 4,
+    "range": "effectively unlimited with maintenance and resupply",
+    "surface_only": true
+  },
+  "appearance": "Obsidian black streamlined hull, silver platinum detailing, angular bow, low armoured superstructure, enclosed bridge, white crowned eagle both sides, Above All Sovereign banners, forward and rear turrets, auxiliary deployment deck, concealed defenses, no exposed propulsion chimneys sails or illuminated structural lines",
+  "hull": "Royal Enchanted Naval Steel, tensile compressive strength, impact corrosion temperature and interference resistance, mana conductivity, multilayer armour, impact dispersion, watertight compartments, gravity reinforcement, automatic damage detection and minor repair",
+  "reactors": [
+    "Primary propulsion",
+    "Armaments and defense",
+    "Spatial and auxiliary",
+    "Secondary propulsion and emergency"
+  ],
+  "reactor_features": "Ambient absorption, refinement, reservoirs, regulated adjustable distribution, overload protection, independent shutdown, replaceable components, interconnected, no onboard mage dependency",
+  "propulsion": "Scaled Eternal Sovereign gravity water wind architecture, surface only, no conventional propellers",
+  "armaments": {
+    "twin_heavy": 2,
+    "secondary_defensive": 10,
+    "interception": 6,
+    "underwater_defense": 4,
+    "long_range_projection": 2,
+    "disciplines": [
+      "Fire",
+      "Lightning",
+      "Water",
+      "Wind",
+      "Ice",
+      "Gravity",
+      "Arcane Energy"
+    ]
+  },
+  "barriers": [
+    "External",
+    "Adaptive elemental",
+    "Kinetic dispersion",
+    "Spatial anchoring",
+    "Temporal stabilisation",
+    "Internal compartment",
+    "Mental protection",
+    "Environmental"
+  ],
+  "decks": [
+    "Command officers diplomacy",
+    "Crew medical",
+    "Military training",
+    "Agriculture environment",
+    "Spatial cargo workshops auxiliary vessels",
+    "Reactors propulsion"
+  ],
+  "crew": {
+    "captain": 1,
+    "executive": 1,
+    "command_navigation": 6,
+    "engineers": 12,
+    "reactor_specialists": 8,
+    "armament_operators": 12,
+    "battlemages": 8,
+    "deck_auxiliary": 12,
+    "medical": 4,
+    "security": 6,
+    "logistics_environment": 10
+  },
+  "military_facilities": "Sleeping quarters, infantry Heavy Spellknight battlemage accommodation, equipment storage, physical gravity and sparring training, dining briefing maintenance",
+  "auxiliary": {
+    "patrol": 2,
+    "transport": 2,
+    "compact_self_recharging_reactors": true,
+    "designs_pending": true
+  },
+  "agriculture": "Spatial indoor fields, mana soil, accelerated crops, fruit vegetables medicinal plants, aquaculture, automated machinery, preservation and nutrient recycling",
+  "environment": "Air purification, desalination, water recycling, waste nutrient recycling, temperature humidity, daylight, cleaning sterilisation monitoring",
+  "maintenance": "Furnace, forging, inscription, components, reactor servicing, armour equipment and auxiliary maintenance, repair constructs, raw materials, machinery; minor repair consumes stored materials; major repair dedicated operations",
+  "medical": {
+    "beds": 30,
+    "intensive": 6,
+    "surgical": 2,
+    "isolation": 4,
+    "features": "Regeneration, alchemy, emergency equipment, preservation, biological analysis, emergency mana"
+  },
+  "command": "Maps detection secure communications navigation weather currents underwater threats signatures structure defense reactor monitoring intelligence emergency command fleet coordination",
+  "officer_accommodation": "Captain suite, executive quarters, senior officers, eight diplomatic guest suites, meeting chamber, dining, observation, recreation, cultivation, privacy and independent environment, black white silver",
+  "automation": "Navigation propulsion gravity structure reactors environment agriculture cargo equipment maintenance cleaning security damage emergency",
+  "security_emergency": "Mana authentication, command restrictions, anti-scrying, teleport prevention, compartment access, encryption, reserves, watertight isolation, flotation, fire suppression, spatial evacuation, redundant propulsion, communications, life support, reactor isolation, food and medical reserves",
+  "roles": [
+    "Escort",
+    "Patrol",
+    "Naval combat",
+    "Commercial protection",
+    "Anti-piracy",
+    "Sea monster suppression",
+    "Exploration",
+    "Expeditions",
+    "Military transport",
+    "Coastal defense",
+    "Diplomacy",
+    "Search rescue",
+    "Humanitarian",
+    "Overseas logistics",
+    "Maritime border protection"
+  ],
+  "production": "Modular hull, interchangeable components, standard enchantments and reactors, shared flagship technologies, efficient materials, reduced costs, simplified maintenance, standard training, upgrade compatibility, simultaneous production",
+  "construction": {
+    "authorised": false,
+    "cost": null,
+    "materials": null,
+    "duration": null,
+    "workforce": null,
+    "operating_cost": null,
+    "individual_vessels": [],
+    "full_scale_trials_pending": true
+  }
+}
