@@ -1,0 +1,142 @@
+{
+  "name": "Eternal Sovereign",
+  "classification": "Royal Arcane Super Dreadnought",
+  "creator": "King Azra Franks",
+  "owner": "Crown of Dravenhold",
+  "command": "King Azra Franks",
+  "status": "design completed; prototypes and simulations validated; full-scale construction not authorised",
+  "day": 1958,
+  "turn": 1248,
+  "research": {
+    "internal_days": 90,
+    "ratio": 1000,
+    "external_seconds": 7776
+  },
+  "specifications": {
+    "length_m": 500,
+    "beam_m": 90,
+    "height_above_waterline_m": 65,
+    "draught_m": 18,
+    "estimated_displacement_t": 500000,
+    "crew": 800,
+    "military_capacity": 5000,
+    "passengers": 1000,
+    "cruise_knots": 60,
+    "max_knots": 120,
+    "decks": 10,
+    "spatial_expansion": 5,
+    "reactors": 12,
+    "range": "effectively unlimited with maintenance and resupply",
+    "surface_only": true
+  },
+  "appearance": "Obsidian black streamlined hull, platinum and silver detailing, angular bow, low armoured superstructure, central command tower, white crowned eagle both sides, Above All Sovereign banners, heavy turrets, concealed secondary systems, rear aviation deck, no chimneys sails or exposed propulsion",
+  "steel": "Royal Enchanted Naval Steel: tensile/compressive strength, impact resistance, corrosion protection, temperature resistance, mana conductivity, interference resistance, flexibility, self-repair compatibility, durability",
+  "hull": [
+    "Exterior armour",
+    "Impact dispersion",
+    "Structural framework",
+    "Sealed buffers",
+    "Internal hull"
+  ],
+  "reactor_allocation": {
+    "propulsion": 4,
+    "defense": 2,
+    "armaments": 2,
+    "spatial_gravity": 2,
+    "environment": 1,
+    "emergency": 1
+  },
+  "reactors": "Ambient absorption, refinement, reservoirs, regulated adjustable output, overload protection, independent shutdown, redundant circulation, replaceable components, interconnected distribution, no personal mana dependency",
+  "propulsion": "Gravity weight and draught control, water directional flow and manoeuvring, wind resistance reduction, internal stabilisation, no propellers",
+  "armaments": {
+    "triple_heavy_turrets": 4,
+    "twin_secondary": 12,
+    "rapid_defensive": 48,
+    "anti_air_arrays": 24,
+    "underwater_arrays": 12,
+    "long_range_arrays": 8,
+    "disciplines": [
+      "Fire",
+      "Lightning",
+      "Water",
+      "Wind",
+      "Ice",
+      "Gravity",
+      "Arcane Energy"
+    ]
+  },
+  "barriers": [
+    "External",
+    "Adaptive elemental",
+    "Kinetic dispersion",
+    "Spatial anchoring",
+    "Temporal stabilisation",
+    "Internal compartment",
+    "Mental protection",
+    "Environmental"
+  ],
+  "decks": [
+    "Royal residence and diplomacy",
+    "Naval command and intelligence",
+    "Carrier hangars",
+    "Military accommodation and training",
+    "Crew accommodation and recreation",
+    "Medical and biological laboratories",
+    "Agriculture and environment",
+    "Manufacturing and engineering",
+    "Spatial cargo storage",
+    "Reactors and propulsion"
+  ],
+  "royal_residence": {
+    "master_suite": 1,
+    "royal_suites": 3,
+    "guest_suites": 12,
+    "facilities": [
+      "Bathrooms and dressing rooms",
+      "Household staff accommodation",
+      "Dining hall",
+      "Reception hall",
+      "Council chamber",
+      "Library and study",
+      "Indoor botanical garden",
+      "Swimming pool and bathing",
+      "Kitchen",
+      "Recreation lounge",
+      "Physical training",
+      "Mana cultivation",
+      "Ocean observation lounge",
+      "Private teleportation chamber"
+    ]
+  },
+  "carrier": {
+    "aerial_combat": 60,
+    "aerial_transport": 20,
+    "patrol": 12,
+    "amphibious": 20,
+    "recon_constructs": 100,
+    "heavy_transport_constructs": 30,
+    "facilities": "Launch recovery, hangars, deployment, maintenance, storage, recharging, command, lifts, cargo handling"
+  },
+  "military": "5000 independent of crew; infantry, Heavy Spellknights, battlemages, command, equipment storage, training gravity and sparring, dining, medical, workshops, briefing",
+  "medical": {
+    "standard_beds": 500,
+    "intensive_beds": 100,
+    "facilities": "Surgery, regeneration, biological analysis, alchemy, emergency wards, isolation, preservation, rehabilitation, staff quarters, independent mana"
+  },
+  "manufacturing": "Furnaces, forging, inscription, components, machinery, vessel maintenance, armour, reactor servicing, repair constructs, materials, research; minor repair consumes stored materials, major repair dedicated operations",
+  "agriculture": "Indoor fields, mana soil, accelerated crops, fruit vegetables medicinal plants, aquaculture, automated machinery, food preservation",
+  "environment": "Air purification, oxygen, water recycling, desalination, waste and nutrient recycling, temperature humidity, daylight, cleaning sterilisation, monitoring",
+  "command_systems": "Maps, detection, fleet tracking, secure communications, weather currents, underwater threats, signature analysis, navigation, coordination, defense reactor structure monitoring, planning, intelligence, emergency command",
+  "automation": "Navigation propulsion, gravity structure, environment, reactors, agriculture, cargo, equipment, maintenance, cleaning, security, damage and emergency response",
+  "security": "Mana signature and biological identity, royal authorisation, restricted command, anti-scrying, spatial intrusion and teleport prevention, vaults, compartment access, constructs, encrypted communications; only Azra grants permanent classified access",
+  "emergency": "Independent mana, watertight isolation, flotation, gravity, fire suppression, spatial evacuation, life support, communications, reactor isolation, redundant navigation propulsion, spatial compartment isolation, barriers, food and medical reserves",
+  "construction": {
+    "authorised": false,
+    "cost": null,
+    "materials": null,
+    "workforce": null,
+    "crew_assigned": 0,
+    "operating_cost": null,
+    "full_scale_trials_pending": true
+  }
+}
