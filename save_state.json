@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1926,
+    "day": 1927,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "16:52",
+    "time": "09:55",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2778412,
-    "date": "Day 1926 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2779435,
+    "date": "Day 1927 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1168,
-  "next_turn": 1169,
+  "completed_turn": 1176,
+  "next_turn": 1177,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1176,
-  "last_verified_github_turn": 1168,
+  "next_autosave_turn": 1184,
+  "last_verified_github_turn": 1176,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Ancient Southern Forests — Ancient Sovereign's Domain",
-  "current_scene": "Friendly conversation with Vaeltharion; conditional ancient archive access and research exchange offered, awaiting Azra response.",
+  "location": "Brackenford — Village Training Grounds",
+  "current_scene": "Thomas asks Azra whether he could become a Heavy Spellknight after training assessment.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -6642,6 +6642,54 @@
         "day": 1926,
         "time": "16:52",
         "action": "Azra lists recorded magical disciplines including elemental techniques, spatial gravity temporal barrier illusion mental regeneration, soul expert, biological/genetic engineering, runecraft/enchantment, alchemy, agricultural magic and Genesis Eye combat specialisations. Vaeltharion offers conditional access to preserved ancient archive in exchange for research discussion, particularly multi-architecture biological integration. Claimed archive topics soul magic, artificial life, mana organs, heredity, spatial temporal, ancient languages runes, longevity and extinct species. No acceptance or knowledge transfer."
+      },
+      {
+        "turn": 1169,
+        "day": 1926,
+        "time": "17:05",
+        "action": "Accepts scholarly exchange, offers Genesis Eye first and Crown-exclusive agricultural/alchemy research. Vaeltharion pledges confidentiality, grants archive access, reveals catalogue5355 records, transforms to humanoid silver hair violet eyes platinum horns black robes. No research transfer yet."
+      },
+      {
+        "turn": 1170,
+        "day": 1926,
+        "time": "17:13",
+        "action": "Recalls Genesis Eye research textbook and hands to Vaeltharion, calls Victoria and20 Rangers over. All healthy. Dragon offers Transfiguration instruction and sanctuary hospitality."
+      },
+      {
+        "turn": 1171,
+        "day": 1926,
+        "time": "17:17",
+        "action": "Proposes permanent spatial marker and return visits to avoid worrying princesses. Dragon permits marker on pillar, accompanying guests, offers to prepare soul magic mana organ transfiguration research."
+      },
+      {
+        "turn": 1172,
+        "day": 1926,
+        "time": "17:24",
+        "action": "Allows dragon to keep Genesis Eye textbook and supplies Voss Warseer, Frostward Primordial and Dawnward hereditary research textbooks under confidentiality. Discusses supplementary artificial mana heart, dragon offers living mana architecture examination and collaboration. No project authorised."
+      },
+      {
+        "turn": 1173,
+        "day": 1926,
+        "time": "18:22",
+        "action": "Thanks dragon joking about being eaten, places authorised spatial marker integrated into domain, group teleport capital17:28, Rangers return HQ, dinner with three princesses18:15. Eye dormant, both carcasses unharvested."
+      },
+      {
+        "turn": 1174,
+        "day": 1926,
+        "time": "19:05",
+        "action": "Promises Anastasia future visit after other tasks, enjoys dinner with sisters. No date scheduled."
+      },
+      {
+        "turn": 1175,
+        "day": 1927,
+        "time": "08:56",
+        "action": "Spends evening with sisters cards conversation affection, retires23:35, wakes07:15 full mana, breakfast then teleports Brackenford08:45. Reviews estimated expansion49%, population3184 capacity3960 farmland4880ha. Thomas greets him."
+      },
+      {
+        "turn": 1176,
+        "day": 1927,
+        "time": "09:55",
+        "action": "Uses branch to train Thomas45min, assesses High Beginner swordsmanship, fundamentals74 footwork77 defense69 awareness65 discipline95. Thomas reports completed28-day Ironvale programme, demonstrates controlled lightning and earth, high beginner mana circulation/control, beginner affinities/reinforcement, foundational combat integration. Aspires Heavy Spellknight, asks if he could become one. No admission or permanent posting."
       }
     ],
     "plantation": {
@@ -19803,11 +19851,11 @@
       "guest_day": 45
     },
     "brackenford_latest": {
-      "day": 1856,
-      "population": 2846,
+      "day": 1927,
+      "population": 3184,
       "households": 724,
-      "farmland_ha": 2480,
-      "capacity": 3100,
+      "farmland_ha": 4880,
+      "capacity": 3960,
       "loyalty": 100,
       "satisfaction": 100,
       "expansion": {
@@ -19815,8 +19863,19 @@
         "land_grant_ha": 5000,
         "target_farmland_ha": 7480,
         "target_capacity": 5000,
-        "status": "Authorised",
-        "actual_expenditure": "Unverified"
+        "status": "In progress",
+        "actual_expenditure": "Unverified",
+        "overall_percent_estimate": 49,
+        "progress_estimate": {
+          "farmland": 48,
+          "housing": 43,
+          "railway": 52,
+          "medical": 46,
+          "education": 58,
+          "warehouses": 50,
+          "roads_utilities": 64,
+          "recreation": 35
+        }
       },
       "thomas": {
         "age_approx": 11,
@@ -19824,19 +19883,37 @@
           "Lightning",
           "Earth"
         ],
-        "swordsmanship": "Beginner",
+        "swordsmanship": "High Beginner",
         "magic": "Beginner — Foundations",
         "ambition": "Heavy Spellknight",
         "respect": 100,
-        "loyalty": 100
+        "loyalty": 100,
+        "scores": {
+          "fundamentals": 74,
+          "footwork": 77,
+          "defense": 69,
+          "awareness": 65,
+          "discipline": 95
+        },
+        "mana_circulation": "High Beginner",
+        "mana_control": "High Beginner",
+        "lightning": "Beginner",
+        "earth": "Beginner",
+        "reinforcement": "Beginner",
+        "combat_magic_integration": "Foundational",
+        "last_training_day": 1927,
+        "admission": false
       },
       "instructor": {
         "name": "Cedric Ironvale",
         "rank": "Heavy Spellknight Commander",
         "duration_days": 28,
         "start_day": 1856,
-        "temporary": true
-      }
+        "temporary": true,
+        "status": "Completed",
+        "children_enrolled": 286
+      },
+      "figures_estimated": true
     },
     "day1857": {
       "imperial_visit": [
@@ -20301,7 +20378,13 @@
         "Turn 1165 16:29: Introduces King Azra Franks of Dravenhold, curiosity and intelligent dragon observation. Dragon identifies as Vaeltharion, Sovereign of Eternal Horizon, male, self-reported4863 years old, last concerned with humans700 years ago, curious cordial. Asks origin of artificial eye.",
         "Turn 1166 16:34: Azra explains personally created Genesis Eye at small kingdom fortune. Vaeltharion impressed by integration, describes ancient civilisation biological arts and says ruins belonged to such civilisation. Asks age and experience. Exact costs and materials undisclosed.",
         "Turn 1167 16:38: Azra states age20 and just over5 years magical practice. Vaeltharion astonished, offers informal knowledge exchange and asks disciplines. No transfer.",
-        "Turn 1168 16:52: Azra lists recorded magical disciplines including elemental techniques, spatial gravity temporal barrier illusion mental regeneration, soul expert, biological/genetic engineering, runecraft/enchantment, alchemy, agricultural magic and Genesis Eye combat specialisations. Vaeltharion offers conditional access to preserved ancient archive in exchange for research discussion, particularly multi-architecture biological integration. Claimed archive topics soul magic, artificial life, mana organs, heredity, spatial temporal, ancient languages runes, longevity and extinct species. No acceptance or knowledge transfer."
+        "Turn 1168 16:52: Azra lists recorded magical disciplines including elemental techniques, spatial gravity temporal barrier illusion mental regeneration, soul expert, biological/genetic engineering, runecraft/enchantment, alchemy, agricultural magic and Genesis Eye combat specialisations. Vaeltharion offers conditional access to preserved ancient archive in exchange for research discussion, particularly multi-architecture biological integration. Claimed archive topics soul magic, artificial life, mana organs, heredity, spatial temporal, ancient languages runes, longevity and extinct species. No acceptance or knowledge transfer.",
+        "Turn 1169 17:05: Accepts scholarly exchange, offers Genesis Eye first and Crown-exclusive agricultural/alchemy research. Vaeltharion pledges confidentiality, grants archive access, reveals catalogue5355 records, transforms to humanoid silver hair violet eyes platinum horns black robes. No research transfer yet.",
+        "Turn 1170 17:13: Recalls Genesis Eye research textbook and hands to Vaeltharion, calls Victoria and20 Rangers over. All healthy. Dragon offers Transfiguration instruction and sanctuary hospitality.",
+        "Turn 1171 17:17: Proposes permanent spatial marker and return visits to avoid worrying princesses. Dragon permits marker on pillar, accompanying guests, offers to prepare soul magic mana organ transfiguration research.",
+        "Turn 1172 17:24: Allows dragon to keep Genesis Eye textbook and supplies Voss Warseer, Frostward Primordial and Dawnward hereditary research textbooks under confidentiality. Discusses supplementary artificial mana heart, dragon offers living mana architecture examination and collaboration. No project authorised.",
+        "Turn 1173 18:22: Thanks dragon joking about being eaten, places authorised spatial marker integrated into domain, group teleport capital17:28, Rangers return HQ, dinner with three princesses18:15. Eye dormant, both carcasses unharvested.",
+        "Turn 1174 19:05: Promises Anastasia future visit after other tasks, enjoys dinner with sisters. No date scheduled."
       ],
       "house_voss": {
         "pregnancy_confirmed": true,
@@ -20318,9 +20401,9 @@
       },
       "player_condition": "Fully recovered",
       "mana": {
-        "current_percent_estimate": 99
+        "current_percent_estimate": null
       },
-      "genesis_eye": "Activated",
+      "genesis_eye": "Dormant",
       "formal_engagement": false,
       "princesses_residence_day": 115,
       "expedition": {
@@ -20371,8 +20454,8 @@
           "health": 100,
           "mana_percent_estimate": 99,
           "weapon": "Aetherion stored",
-          "genesis_eye": "Activated",
-          "position": "25m from Vaeltharion; party755m behind"
+          "genesis_eye": "Dormant",
+          "position": "Royal Keep"
         },
         "illusions_active": "Original Behemoth battlefield; current status unconfirmed",
         "samples_collected": [],
@@ -20466,14 +20549,14 @@
             "Sound manipulation"
           ],
           "sapient": true,
-          "disposition": "Friendly, exceptional intellectual respect, developing trust",
+          "disposition": "Friendly, high trust, exceptional intellectual respect",
           "hostility": false,
           "distance_m": 25,
           "archive_offer": {
-            "conditional": true,
-            "accepted": false,
-            "contents_unverified": true,
-            "requested_exchange": "Discussion of Azra's biological magical architecture integration research"
+            "accepted": true,
+            "access_granted": true,
+            "confidentiality_pledged": true,
+            "records_reported": 5355
           },
           "knowledge_of_azra": [
             "Name and kingship of Dravenhold",
@@ -20487,10 +20570,119 @@
             "Constituent materials",
             "Full ocular abilities"
           ],
-          "alliance": false
-        }
+          "alliance": false,
+          "archive_catalogue": {
+            "soul": 486,
+            "artificial_life": 312,
+            "mana_organs": 278,
+            "heredity": 394,
+            "spatial": 627,
+            "temporal": 413,
+            "runecraft": 812,
+            "longevity": 236,
+            "extinct_species": 573,
+            "alchemy": 348,
+            "agriculture": 192,
+            "general": 684
+          },
+          "humanoid_form": "Tall distinguished man, long silver hair, violet eyes, black robes, two small platinum horns",
+          "research_textbooks_entrusted": [
+            "Genesis Eye",
+            "Voss Warseer Physiology",
+            "Frostward Primordial Physiology",
+            "Dawnward Physiology"
+          ],
+          "agriculture_alchemy_shared": false,
+          "transfiguration_instruction_offered": true,
+          "mana_heart_collaboration_offered": true,
+          "spatial_marker": {
+            "name": "Ancient Sovereign's Sanctuary",
+            "location": "Pillar beside archive entrance",
+            "status": "Operational",
+            "signature_authorised": true,
+            "accompanying_guests_permitted": true
+          }
+        },
+        "status": "Expedition concluded, all returned safely"
       },
       "azra_age_confirmed": 20
+    },
+    "day1927": {
+      "events": [
+        "Turn 1175 08:56: Spends evening with sisters cards conversation affection, retires23:35, wakes07:15 full mana, breakfast then teleports Brackenford08:45. Reviews estimated expansion49%, population3184 capacity3960 farmland4880ha. Thomas greets him.",
+        "Turn 1176 09:55: Uses branch to train Thomas45min, assesses High Beginner swordsmanship, fundamentals74 footwork77 defense69 awareness65 discipline95. Thomas reports completed28-day Ironvale programme, demonstrates controlled lightning and earth, high beginner mana circulation/control, beginner affinities/reinforcement, foundational combat integration. Aspires Heavy Spellknight, asks if he could become one. No admission or permanent posting."
+      ],
+      "mana": {
+        "current_percent_estimate": 100
+      },
+      "genesis_eye": "Dormant",
+      "player_condition": "Fully rested, healthy",
+      "princesses_residence_day": 116,
+      "brackenford": {
+        "day": 1927,
+        "population": 3184,
+        "households": 724,
+        "farmland_ha": 4880,
+        "capacity": 3960,
+        "loyalty": 100,
+        "satisfaction": 100,
+        "expansion": {
+          "budget_gold": 3846667,
+          "land_grant_ha": 5000,
+          "target_farmland_ha": 7480,
+          "target_capacity": 5000,
+          "status": "In progress",
+          "actual_expenditure": "Unverified",
+          "overall_percent_estimate": 49,
+          "progress_estimate": {
+            "farmland": 48,
+            "housing": 43,
+            "railway": 52,
+            "medical": 46,
+            "education": 58,
+            "warehouses": 50,
+            "roads_utilities": 64,
+            "recreation": 35
+          }
+        },
+        "thomas": {
+          "age_approx": 11,
+          "affinities": [
+            "Lightning",
+            "Earth"
+          ],
+          "swordsmanship": "High Beginner",
+          "magic": "Beginner — Foundations",
+          "ambition": "Heavy Spellknight",
+          "respect": 100,
+          "loyalty": 100,
+          "scores": {
+            "fundamentals": 74,
+            "footwork": 77,
+            "defense": 69,
+            "awareness": 65,
+            "discipline": 95
+          },
+          "mana_circulation": "High Beginner",
+          "mana_control": "High Beginner",
+          "lightning": "Beginner",
+          "earth": "Beginner",
+          "reinforcement": "Beginner",
+          "combat_magic_integration": "Foundational",
+          "last_training_day": 1927,
+          "admission": false
+        },
+        "instructor": {
+          "name": "Cedric Ironvale",
+          "rank": "Heavy Spellknight Commander",
+          "duration_days": 28,
+          "start_day": 1856,
+          "temporary": true,
+          "status": "Completed",
+          "children_enrolled": 286
+        },
+        "figures_estimated": true
+      }
     }
   }
 }
