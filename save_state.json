@@ -4,32 +4,32 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1864,
+    "day": 1925,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "23:35",
+    "time": "15:17",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2689535,
+    "elapsed_minutes": 2776877,
     "date": "Day 1860 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1128,
-  "next_turn": 1129,
+  "completed_turn": 1136,
+  "next_turn": 1137,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1136,
-  "last_verified_github_turn": 1128,
+  "next_autosave_turn": 1144,
+  "last_verified_github_turn": 1136,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Royal Gardens — Lakeside Pavilion",
-  "current_scene": "First shared romantic date completed with Aurelia Anastasia Victoria; all four relaxing privately at pavilion 23:35, no engagement. Imperial parents departed earlier today.",
+  "location": "Royal Council Chamber",
+  "current_scene": "Garran jokes about family and says Eleanor wants to speak to Azra personally. No pregnancy confirmed.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
     "territory_km2": 1194310,
-    "treasury_gold": 172591540,
+    "treasury_gold": 320236833,
     "national_debt_gold": 0,
     "standing_military": 25600,
     "settlements": null,
@@ -42,13 +42,13 @@
     "food_security": 99,
     "international_influence": 42,
     "committed_gold": 620400,
-    "uncommitted_gold": 214741100,
+    "uncommitted_gold": 320236833,
     "day": 1648,
     "debt_gold": 0,
     "military": 25600,
-    "monthly_revenue": 52180,
-    "monthly_expenditure": 21940,
-    "monthly_surplus": 30240,
+    "monthly_revenue": 80900800,
+    "monthly_expenditure": 15310220,
+    "monthly_surplus": 65590580,
     "food_days": null,
     "moonveil_kg": 22446.4,
     "moonveil_monthly_kg": 1800,
@@ -73,7 +73,7 @@
       "morale": 100,
       "loyalty": 100
     },
-    "report_note": "Day1572 estimated uncommitted funds after full major commitments, not audited cash; unresolved historical upkeep, ordinary income/expenses, distribution and new frontier acquisition costs. Day1837 cash reconciliation pending; recorded new commitments33.35M and purchases73.2M; existing treasury figure historical, not current.",
+    "report_note": "Day1925 reconstructed available treasury estimate, reported baseline retained pending arithmetic reconciliation; historical ledger incomplete. Company budget reserved.",
     "construction_remaining": 400000,
     "military_remaining": 0,
     "immigration": {
@@ -141,7 +141,8 @@
       "southreach": 82,
       "capital_residential_expansion": 24,
       "noble_district": 16
-    }
+    },
+    "capital_capacity": 269600
   },
   "active_events": [
     "elite_academy_admission_confirmed",
@@ -6401,6 +6402,54 @@
         "day": 1864,
         "time": "23:35",
         "action": "First shared romantic date Day1864: refreshments and garden games15:30–18:00, candlelit dinner lakeside pavilion18:30, individual dances and mutual kisses20:00–21:30, relaxed conversation together21:30–23:30. Aurelia international relations, Anastasia research institute, Victoria Master swordsmanship and adventures ambitions remain no appointments. All express love, want regular dates, no formal engagement or holiday booked."
+      },
+      {
+        "turn": 1129,
+        "day": 1865,
+        "time": "07:30",
+        "action": "Azra declares deep love to all three princesses, they reciprocate, return keep00:05 Day1865, separate chambers, wake07:30 rested."
+      },
+      {
+        "turn": 1130,
+        "day": 1895,
+        "time": "08:00",
+        "action": "30 days capital construction assistance and shared/individual dates to Day1895. Residential expansion94%, noble81%, Westhaven38%; no additional funding or promotions."
+      },
+      {
+        "turn": 1131,
+        "day": 1925,
+        "time": "08:00",
+        "action": "30 days Westhaven magical construction assistance with princesses to Day1925. Westhaven79% harbour85 shipyards72 residential88 commercial78 naval69 railway97 utilities98 industry72 medical education76 gardens admin65; estimated completion1955–1970. Capital residential and noble districts complete, capacity269600. No vessels ordered or coastal estate authorised. Princesses residence114."
+      },
+      {
+        "turn": 1132,
+        "day": 1925,
+        "time": "08:25",
+        "action": "Proposes Royal Arcane Construction Company employing retired and medically discharged mages, preliminary1000 personnel 7.5M budget."
+      },
+      {
+        "turn": 1133,
+        "day": 1925,
+        "time": "10:15",
+        "action": "Teleports with princesses to keep, council treasury request, company proposal supported, preliminary operating costs380k/month, no approval yet."
+      },
+      {
+        "turn": 1134,
+        "day": 1925,
+        "time": "14:40",
+        "action": "Orders treasury reconciliation. New campaign estimated available treasury331486833 G, monthly gross80900800 expenses15310220 surplus65590580, debt0. Historical incomplete records reconstructed with estimates, not audited. Historical table arithmetic discrepancy requires correction: sum331486833? Check below."
+      },
+      {
+        "turn": 1135,
+        "day": 1925,
+        "time": "15:10",
+        "action": "Approves company 50% larger:1500 personnel675 mages (300 retired225 medically discharged150 civilian), engineers113 skilled525 logistics112 medical38 admin37; six250-person brigades, eight divisions including naval construction, 11.25M reserved, monthly operating570k, full capacity target1970. Available treasury320236833 per reported baseline. No ship orders."
+      },
+      {
+        "turn": 1136,
+        "day": 1925,
+        "time": "15:17",
+        "action": "Azra jokes asks Garran about nephews/nieces. Garran and Eleanor seriously discussing family; Eleanor wishes to speak personally, no pregnancy confirmed. Garran jokes about Azra courting three princesses."
       }
     ],
     "plantation": {
@@ -19932,6 +19981,90 @@
         "overnight": true,
         "formal_promotions": false,
         "loyalty": 100
+      }
+    },
+    "day1895": {
+      "events": [
+        "Azra declares deep love to all three princesses, they reciprocate, return keep00:05 Day1865, separate chambers, wake07:30 rested.",
+        "30 days capital construction assistance and shared/individual dates to Day1895. Residential expansion94%, noble81%, Westhaven38%; no additional funding or promotions."
+      ],
+      "progress": {
+        "residential": 94,
+        "noble": 81,
+        "westhaven": 38
+      }
+    },
+    "day1925": {
+      "events": [
+        "30 days Westhaven magical construction assistance with princesses to Day1925. Westhaven79% harbour85 shipyards72 residential88 commercial78 naval69 railway97 utilities98 industry72 medical education76 gardens admin65; estimated completion1955–1970. Capital residential and noble districts complete, capacity269600. No vessels ordered or coastal estate authorised. Princesses residence114.",
+        "Proposes Royal Arcane Construction Company employing retired and medically discharged mages, preliminary1000 personnel 7.5M budget.",
+        "Teleports with princesses to keep, council treasury request, company proposal supported, preliminary operating costs380k/month, no approval yet.",
+        "Orders treasury reconciliation. New campaign estimated available treasury331486833 G, monthly gross80900800 expenses15310220 surplus65590580, debt0. Historical incomplete records reconstructed with estimates, not audited. Historical table arithmetic discrepancy requires correction: sum331486833? Check below.",
+        "Approves company 50% larger:1500 personnel675 mages (300 retired225 medically discharged150 civilian), engineers113 skilled525 logistics112 medical38 admin37; six250-person brigades, eight divisions including naval construction, 11.25M reserved, monthly operating570k, full capacity target1970. Available treasury320236833 per reported baseline. No ship orders.",
+        "Azra jokes asks Garran about nephews/nieces. Garran and Eleanor seriously discussing family; Eleanor wishes to speak personally, no pregnancy confirmed. Garran jokes about Azra courting three princesses."
+      ],
+      "princesses_residence_day": 114,
+      "progress": {
+        "westhaven": 79,
+        "harbour": 85,
+        "shipyards": 72,
+        "residential": 88,
+        "commercial": 78,
+        "naval": 69,
+        "railway": 97,
+        "utilities": 98,
+        "industry": 72,
+        "medical_education": 76,
+        "gardens_admin": 65,
+        "capital_residential": 100,
+        "noble": 100
+      },
+      "treasury": {
+        "reported_available_before_company": 331486833,
+        "reported_available_after_company": 320236833,
+        "ledger_sum": 331486833,
+        "arithmetic_discrepancy": 0,
+        "monthly_gross": 80900800,
+        "monthly_expenses": 15310220,
+        "monthly_surplus": 65590580,
+        "estimated": true,
+        "debt": 0
+      },
+      "construction_company": {
+        "name": "Royal Arcane Construction Company",
+        "owner": "Crown",
+        "approved_day": 1925,
+        "budget": 11250000,
+        "spent": 0,
+        "workforce": 1500,
+        "mages": 675,
+        "retired": 300,
+        "medically_discharged": 225,
+        "civilian_mages": 150,
+        "engineers": 113,
+        "skilled_workers": 525,
+        "logistics": 112,
+        "medical": 38,
+        "administration": 37,
+        "brigades": 6,
+        "monthly_operating": 570000,
+        "target_day": 1970,
+        "divisions": [
+          "Urban Development",
+          "Civil Infrastructure",
+          "Maritime Engineering",
+          "Naval Construction",
+          "Industrial Engineering",
+          "Renovation and Restoration",
+          "Magical Infrastructure",
+          "Agricultural Engineering"
+        ],
+        "status": "Authorised, mobilisation pending",
+        "naval_vessels_ordered": false
+      },
+      "house_voss": {
+        "pregnancy_confirmed": false,
+        "eleanor_wishes_to_speak": true
       }
     }
   }
