@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1979,
+    "day": 1980,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "12:09:00",
+    "time": "09:24:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2854468.9967,
-    "date": "Day 1979 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2855743.9967,
+    "date": "Day 1980 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1304,
-  "next_turn": 1305,
+  "completed_turn": 1312,
+  "next_turn": 1313,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1312,
-  "last_verified_github_turn": 1304,
+  "next_autosave_turn": 1320,
+  "last_verified_github_turn": 1312,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Golden Exchange — Cassandra's Private Office",
-  "current_scene": "Cassandra seated awaiting questioning; Garran and imperial magistrate present; premises secured, spatial barrier active.",
+  "location": "Imperial Royal Court",
+  "current_scene": "Imperial authentication complete; Azra has certified evidence, plans solo Valmere visit; no war declared.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -7459,6 +7459,54 @@
         "day": 1979,
         "time": "12:09",
         "action": "Joint force arrives Golden Exchange; Azra spatial barrier, amplified warnings, kicks doors down, orders security; finds Cassandra seated in office; no injuries; vault search pending."
+      },
+      {
+        "turn": 1305,
+        "day": 1979,
+        "time": "12:16",
+        "action": "Questions Cassandra; admits consortium and funding; reveals royal audience report in vault."
+      },
+      {
+        "turn": 1306,
+        "day": 1979,
+        "time": "12:22",
+        "action": "States annual income just over 1B; Cassandra offers 75M, not accepted."
+      },
+      {
+        "turn": 1307,
+        "day": 1979,
+        "time": "12:29",
+        "action": "Demands at least 1B; Cassandra identifies Maximilian as Golden Sovereign and offers vault access."
+      },
+      {
+        "turn": 1308,
+        "day": 1979,
+        "time": "13:46",
+        "action": "Recovers 615 evidence items, 524M declared assets, 34.95M secured assets, royal authorisation and Veyr report."
+      },
+      {
+        "turn": 1309,
+        "day": 1979,
+        "time": "14:26",
+        "action": "Returns to Emperor, imperial authentication ordered, Cassandra assets frozen, barrier released."
+      },
+      {
+        "turn": 1310,
+        "day": 1979,
+        "time": "14:39",
+        "action": "Announces intended embargo and personal visit; previous treaty compensation35M."
+      },
+      {
+        "turn": 1311,
+        "day": 1979,
+        "time": "15:18",
+        "action": "Returns with escort, orders permanent total Valmere trade embargo; imperial anti-circumvention ordered."
+      },
+      {
+        "turn": 1312,
+        "day": 1980,
+        "time": "09:24",
+        "action": "Informs princesses, spends evening together, next morning returns imperial court alone; evidence independently authenticated and certified copies received; king involvement confirmed."
       }
     ],
     "plantation": {
@@ -23409,7 +23457,24 @@
           "Aureate Research Institute",
           "Golden Exchange"
         ],
-        "agricultural_samples": "limited acquired per Hadrian; corroboration pending"
+        "agricultural_samples": "limited acquired per Hadrian; corroboration pending",
+        "golden_sovereign": "Grand Duke Maximilian Vaelmont, younger brother of Valmere king",
+        "declared_assets": 524000000,
+        "asset_breakdown": {
+          "liquid": 86400000,
+          "investments": 142000000,
+          "property": 118500000,
+          "industrial": 96000000,
+          "research": 38600000,
+          "receivables": 42500000
+        },
+        "members": 218,
+        "compensation_demand_minimum": 1000000000,
+        "compensation_received": 0,
+        "initial_offer": 75000000,
+        "offer_accepted": false,
+        "vault_evidence_items": 615,
+        "royal_audience_report": "Veyr reports king informed and approved discreet acquisition; royal directive authorises intelligence resources"
       },
       "golden_exchange": {
         "location": "Imperial Capital Upper Commercial District",
@@ -23428,13 +23493,36 @@
           "intelligence": 4,
           "magistrate": 1
         },
-        "status": "Spatial anchoring barrier active; entrance doors kicked down; premises secured; guards disarmed; Cassandra seated in fourth-floor office detained for questioning; vaults secured examination pending; no injuries or fatalities"
+        "status": "Imperial custody; Cassandra detained cooperating; spatial barrier released; assets frozen, no permanent confiscation",
+        "secured_assets_estimate": 34950000
       },
       "player": {
         "eternal_armor": "equipped",
         "genesis_eye": "activated",
         "mana_percent": 97.2
+      },
+      "valmere_embargo": {
+        "effective_day": 1979,
+        "duration": "permanent",
+        "imports": "all prohibited",
+        "exports": "all prohibited",
+        "indirect_trade": "prohibited",
+        "private_sector": true,
+        "imperial_anti_circumvention": "ordered",
+        "financial_impact": "pending",
+        "previous_treaty_compensation": 35000000,
+        "war_declared": false
       }
+    },
+    "day1980": {
+      "imperial_authentication": {
+        "status": "completed",
+        "findings": "Genuine Maximilian directive, 12M allocation, Veyr report authorship, royal authorisation, government payments, Harrow and Varess directives; dates after treaty; no forgery or alteration detected",
+        "king_involvement": "confirmed by authenticated royal authorisation",
+        "certified_copies": "Azra possession",
+        "imperial_support": "diplomatic reparations, not declaration of war"
+      },
+      "planned_valmere_visit": "alone, not commenced"
     }
   }
 }
