@@ -75,8 +75,8 @@
       "annual_litres": 25000000,
       "bottle_ml": 700,
       "only_bottle_size": true,
-      "wholesale_gold": 2,
-      "suggested_retail_gold": 3,
+      "wholesale_gold": 7,
+      "suggested_retail_gold": 10.5,
       "colour": "Deep golden amber",
       "ingredients": [
         "Royal malted barley",
@@ -241,14 +241,14 @@
         "annual_litres": 25000000,
         "bottle_ml": 700,
         "only_bottle_size": true,
-        "wholesale_gold": 2,
-        "suggested_retail_gold": 3
+        "wholesale_gold": 7,
+        "suggested_retail_gold": 10.5
       }
     ],
     "forecast": {
-      "annual_revenue_gold": 77421071,
+      "annual_revenue_gold": 255992500,
       "annual_operating_cost_target_gold": 5400000,
-      "annual_operating_profit_gold": 72021071,
+      "annual_operating_profit_gold": 250592500,
       "monthly_operating_cost_target_gold": 450000,
       "full_sales_assumption": true,
       "validated": false
@@ -319,7 +319,17 @@
       10,
       8,
       9
-    ]
+    ],
+    "accelerated_schedule": {
+      "authorised_day": 1947,
+      "foundations_target": 1952,
+      "buildings_target": 1965,
+      "machinery_target": 1977,
+      "commissioning_target": 1985,
+      "trials_target": 1986,
+      "additional_funding_gold": 0,
+      "provisional": true
+    }
   },
   "research_costs_gold": {
     "agriculture_biology": 18500,
@@ -334,5 +344,6 @@
     "commercial_production_litres": 0,
     "operating_cost_target_unvalidated": true
   },
-  "note": "Experimental results and simulated progress estimates; industrial costs, resource consumption and actual construction expenditure not yet verified."
+  "note": "Experimental results and simulated progress estimates; industrial costs, resource consumption and actual construction expenditure not yet verified.",
+  "price_updated_day": 1947
 }
