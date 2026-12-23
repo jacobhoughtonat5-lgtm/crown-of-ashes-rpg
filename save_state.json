@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1862,
+    "day": 1863,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "21:22",
+    "time": "00:15",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2686522,
+    "elapsed_minutes": 2686695,
     "date": "Day 1860 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1112,
-  "next_turn": 1113,
+  "completed_turn": 1120,
+  "next_turn": 1121,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1120,
-  "last_verified_github_turn": 1112,
+  "next_autosave_turn": 1128,
+  "last_verified_github_turn": 1120,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Royal Gardens — Lakeside Pavilion",
-  "current_scene": "Azra and Anastasia alone after private romantic dance, she remains close, affectionate and hopeful. Explicit love confession pending. Victoria knows Aurelia confession and planned Anastasia confession, maintains secrecy.",
+  "location": "Royal Keep — Private Royal Chambers",
+  "current_scene": "Azra retired to private chambers after bidding goodnight, sleep not explicitly initiated. Sisters privately discussed all three mutual confessions after mother departed, agreed confidentiality and future shared dates without scheduling. Azra unaware of discussion.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -6305,6 +6305,54 @@
         "day": 1862,
         "time": "21:22",
         "action": "Azra royally and charmingly offers dance, bows and kisses back of hand. Anastasia accepts, slow romantic dance20:58–21:20, rests head against chest, says prefers private dance to Winter Ball and would rather lifetime of moments than temporal extension. No temporal magic used, no explicit confession yet."
+      },
+      {
+        "turn": 1113,
+        "day": 1862,
+        "time": "21:26",
+        "action": "Azra explicitly tells Anastasia I love you; she reciprocates, says loved him since academy, embraces him and asks permission to kiss."
+      },
+      {
+        "turn": 1114,
+        "day": 1862,
+        "time": "21:32",
+        "action": "Azra pulls Anastasia close and kisses passionately, she reciprocates, first mutual romantic kiss Day1862. Azra teases darling nickname, she affectionately embraces nickname."
+      },
+      {
+        "turn": 1115,
+        "day": 1862,
+        "time": "21:38",
+        "action": "Azra jokes Grandmaster dancing dates romance kissing; Anastasia playfully examines kissing proficiency, no formal skill rank. Deduces sisters may have received confessions and asks."
+      },
+      {
+        "turn": 1116,
+        "day": 1862,
+        "time": "21:44",
+        "action": "Azra confirms Anastasia third confession and kisses her. She accepts love for all three, happy about individual evenings, asks about informing parents."
+      },
+      {
+        "turn": 1117,
+        "day": 1862,
+        "time": "21:50",
+        "action": "Azra prefers Lysandra continue investigating for amusement, jokes temporal magic to reduce kissing. Anastasia jokes temporal romance research, no magic or research initiated."
+      },
+      {
+        "turn": 1118,
+        "day": 1862,
+        "time": "21:56",
+        "action": "Azra suggests sisters secretly plan dates instead of attracting affection. Anastasia enthusiastic about shared and individual dates, jokes princess alliance, no schedule."
+      },
+      {
+        "turn": 1119,
+        "day": 1862,
+        "time": "23:59",
+        "action": "Azra spends until just before midnight with Anastasia, return keep precisely23:59. Sisters and Lysandra see her happiness, no explicit confirmation to parents."
+      },
+      {
+        "turn": 1120,
+        "day": 1863,
+        "time": "00:15",
+        "action": "Azra says daughters enjoyed his company and bids goodnight. Anastasia slips darling nickname, explains mother uses it. Azra departs private chambers. Private NPC interaction after Lysandra leaves at00:05 Day1863: all three sisters disclose individual mutual confessions to one another, happy and supportive, agree privacy from parents and respect future marriage timing, discuss shared dates without scheduling. Azra unaware of private discussion."
       }
     ],
     "plantation": {
@@ -19751,7 +19799,14 @@
         "Southreach with Aurelia08:30–12:00, commercial tour, proposals direct freight Westhaven, imperial merchant agreements, refrigerated storage, commodities exchange, no authorisation. Gardens affection, Aurelia suspects Victoria confession and supportive. Return lunch. Anastasia afternoon13:15–17:45 trade district, desserts, gardens, tea, promenade; reveals academy study excuses to spend time with Azra, research institute ambitions, no appointment/funding.",
         "Azra confirms evening with Anastasia. Return keep, dinner imperial family18:30, dessert19:20, Anastasia requests garden walk and dance. Sisters maintain confidentiality.",
         "Garden walk with Anastasia, private pavilion conversation19:45–20:50. Discuss academy, ambitions, fear identity reveal would end friendship, desire to remain Dravenhold, research institute for merit regardless status. Expresses deep attachment but no explicit love confession.",
-        "Azra royally and charmingly offers dance, bows and kisses back of hand. Anastasia accepts, slow romantic dance20:58–21:20, rests head against chest, says prefers private dance to Winter Ball and would rather lifetime of moments than temporal extension. No temporal magic used, no explicit confession yet."
+        "Azra royally and charmingly offers dance, bows and kisses back of hand. Anastasia accepts, slow romantic dance20:58–21:20, rests head against chest, says prefers private dance to Winter Ball and would rather lifetime of moments than temporal extension. No temporal magic used, no explicit confession yet.",
+        "Azra explicitly tells Anastasia I love you; she reciprocates, says loved him since academy, embraces him and asks permission to kiss.",
+        "Azra pulls Anastasia close and kisses passionately, she reciprocates, first mutual romantic kiss Day1862. Azra teases darling nickname, she affectionately embraces nickname.",
+        "Azra jokes Grandmaster dancing dates romance kissing; Anastasia playfully examines kissing proficiency, no formal skill rank. Deduces sisters may have received confessions and asks.",
+        "Azra confirms Anastasia third confession and kisses her. She accepts love for all three, happy about individual evenings, asks about informing parents.",
+        "Azra prefers Lysandra continue investigating for amusement, jokes temporal magic to reduce kissing. Anastasia jokes temporal romance research, no magic or research initiated.",
+        "Azra suggests sisters secretly plan dates instead of attracting affection. Anastasia enthusiastic about shared and individual dates, jokes princess alliance, no schedule.",
+        "Azra spends until just before midnight with Anastasia, return keep precisely23:59. Sisters and Lysandra see her happiness, no explicit confirmation to parents."
       ],
       "princesses_residence_day": 51,
       "aurelia_relationship": {
@@ -19768,8 +19823,8 @@
       },
       "anastasia_relationship": {
         "romantic_attachment": true,
-        "explicit_mutual_love": false,
-        "mutual_romantic_kiss": false,
+        "explicit_mutual_love": true,
+        "mutual_romantic_kiss": true,
         "private_dance": true,
         "ambitions": [
           "Magical research institute",
@@ -19777,10 +19832,31 @@
           "Magical infrastructure"
         ],
         "appointment": false,
-        "unaware_of_sisters_confessions": true
+        "unaware_of_sisters_confessions": false,
+        "first_mutual_romantic_kiss_day": 1862,
+        "knows_sisters_confessions": true,
+        "accepts_shared_romance": true,
+        "formal_courtship": false,
+        "engagement": false
       },
       "genesis_eye": "Dormant",
       "commercial_proposals_authorised": false
+    },
+    "day1863": {
+      "events": [
+        "Azra says daughters enjoyed his company and bids goodnight. Anastasia slips darling nickname, explains mother uses it. Azra departs private chambers. Private NPC interaction after Lysandra leaves at00:05 Day1863: all three sisters disclose individual mutual confessions to one another, happy and supportive, agree privacy from parents and respect future marriage timing, discuss shared dates without scheduling. Azra unaware of private discussion."
+      ],
+      "princesses_residence_day": 52,
+      "relationship_knowledge": {
+        "aurelia": "Knows all three mutual love confessions",
+        "victoria": "Knows all three mutual love confessions",
+        "anastasia": "Knows all three mutual love confessions",
+        "parents": "No explicit confirmation",
+        "azra": "Unaware of sisters' private discussion"
+      },
+      "shared_dates": "Discussed privately, not scheduled",
+      "formal_engagement": false,
+      "genesis_eye": "Dormant"
     }
   }
 }
