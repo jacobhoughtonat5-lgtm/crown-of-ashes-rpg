@@ -1,0 +1,338 @@
+{
+  "name": "Dravenhold Royal Alcohol Collection",
+  "creator": "King Azra Franks",
+  "ownership": "Crown of Dravenhold exclusively",
+  "completed_day": 1947,
+  "products": [
+    {
+      "name": "Royal Premium Lager",
+      "abv": 5,
+      "annual_litres": 300000000,
+      "bottle_ml": 350,
+      "wholesale_copper": 40,
+      "suggested_retail_copper": 60,
+      "keg_litres": 50,
+      "keg_wholesale_silver": 45,
+      "colour": "Clear golden amber",
+      "ingredients": [
+        "Royal malting barley",
+        "Royal Golden Hops",
+        "Purified mineral-balanced water",
+        "Royal Lager Yeast"
+      ],
+      "flavour": [
+        "Crisp refreshing smooth",
+        "Light malt sweetness",
+        "Floral herbal hops",
+        "Mild bitterness",
+        "Clean finish",
+        "Fine carbonation"
+      ],
+      "packaging": [
+        "Dark green glass",
+        "White and gold label",
+        "White crowned eagle",
+        "Gold cap",
+        "50L commercial keg"
+      ]
+    },
+    {
+      "name": "Royal Amber Lager",
+      "abv": 5.4,
+      "annual_litres": 175000000,
+      "bottle_ml": 350,
+      "wholesale_copper": 60,
+      "suggested_retail_copper": 90,
+      "keg_litres": 50,
+      "keg_wholesale_silver": 65,
+      "colour": "Rich copper amber",
+      "ingredients": [
+        "Royal malting barley",
+        "Roasted amber and caramel malts",
+        "Royal Amber Hops",
+        "Purified mineral-balanced water",
+        "Royal Lager Yeast"
+      ],
+      "flavour": [
+        "Rich smooth malt",
+        "Caramel toasted bread",
+        "Roasted grain",
+        "Balanced bitterness",
+        "Fuller body",
+        "Lingering malt finish"
+      ],
+      "packaging": [
+        "Dark amber glass",
+        "Obsidian black copper gold label",
+        "White crowned eagle",
+        "Copper gold cap",
+        "50L commercial keg"
+      ]
+    },
+    {
+      "name": "Royal Single Malt Whisky",
+      "abv": 43,
+      "annual_litres": 25000000,
+      "bottle_ml": 700,
+      "only_bottle_size": true,
+      "wholesale_gold": 2,
+      "suggested_retail_gold": 3,
+      "colour": "Deep golden amber",
+      "ingredients": [
+        "Royal malted barley",
+        "Purified mineral-balanced water",
+        "Royal Distillation Yeast",
+        "Royal hardwood maturation casks"
+      ],
+      "flavour": [
+        "Smooth complex malt",
+        "Vanilla caramel",
+        "Honey dried fruit",
+        "Toasted hardwood",
+        "Warming spice",
+        "Long smooth finish"
+      ],
+      "packaging": [
+        "Heavy clear crystalline glass",
+        "Rectangular rounded shoulders",
+        "Engraved crowned eagle",
+        "Obsidian black gold label",
+        "Gold accented hardwood stopper",
+        "Premium presentation box"
+      ]
+    }
+  ],
+  "ingredients": {
+    "barley": {
+      "yield_multiplier": 3.5,
+      "maturation_days": 45,
+      "starch_relative_increase_percent": 24,
+      "germination_percent": 99.4,
+      "disease_resistance": "Exceptional",
+      "malting_quality": "Exceptional",
+      "environmental_resistance": "Enhanced"
+    },
+    "hops": {
+      "varieties": [
+        "Royal Golden Hops",
+        "Royal Amber Hops"
+      ],
+      "flower_yield_multiplier": 3,
+      "aromatic_oils": "Enhanced",
+      "disease_resistance": "Enhanced"
+    },
+    "hardwood": {
+      "growth_multiplier": 8,
+      "harvestable_years": 5,
+      "density_increase_percent": 25,
+      "grain": "Consistent",
+      "tannins": "Balanced",
+      "aroma": "Vanilla caramel toasted wood",
+      "sustainable_replanting": true
+    },
+    "yeasts": [
+      "Royal Lager Yeast",
+      "Royal Distillation Yeast"
+    ],
+    "experimental_safety_passed": true
+  },
+  "technologies": [
+    "Automated malting",
+    "Precision malt roasting",
+    "Fermentation architecture",
+    "Cold maturation",
+    "Copper pot distillation",
+    "Temporal cask enchantment",
+    "Automated glass manufacturing",
+    "Bottling and kegging",
+    "Self-recharging industrial mana core",
+    "Beverage preservation",
+    "Quality-control array",
+    "Authenticity seal"
+  ],
+  "temporal_cask": {
+    "experimental_acceleration": 365,
+    "target_equivalent_years": 12,
+    "industrial_validation_pending": true,
+    "genuine_maturation": true
+  },
+  "quality_control": [
+    "ABV",
+    "Flavour aroma colour",
+    "Ingredient purity",
+    "Fermentation maturation",
+    "Contamination",
+    "Magical residues",
+    "Batch traceability",
+    "Container integrity",
+    "Authenticity"
+  ],
+  "branding": [
+    "Official name",
+    "ABV",
+    "Volume",
+    "White crowned eagle",
+    "Produced in the Kingdom of Dravenhold",
+    "Royal authenticity seal",
+    "Batch ID"
+  ],
+  "distribution": {
+    "domestic": "Licensed establishments throughout Dravenhold",
+    "international": "International Trade District, Westhaven harbour, Royal Arcane Railway",
+    "agreements": [],
+    "manufacturing_rights": "Crown only",
+    "net_profits": "Royal Treasury"
+  },
+  "facility": {
+    "status": "Authorised; planning and mobilisation",
+    "ownership": "Crown 100%",
+    "location": "Southreach Industrial District",
+    "regional_coordination": "House Dawnward",
+    "annual_litres": 500000000,
+    "future_capacity_litres": 1000000000,
+    "proposed_workforce": 5000,
+    "proposed_land_ha": 25000,
+    "proposed_expansion_reserve_ha": 25000,
+    "budget_reserved_gold": 25000000,
+    "additional_reserved_gold": 10000000,
+    "actual_spend_gold": "Unverified",
+    "facility_allocations_gold": {
+      "brewery": 6500000,
+      "distillery": 4000000,
+      "agriculture": 3000000,
+      "malting": 1200000,
+      "glass": 1800000,
+      "bottling_kegging": 2000000,
+      "keg_manufacturing": 900000,
+      "maturation": 2500000,
+      "rail": 1000000,
+      "research": 600000,
+      "operating_capital": 1500000
+    },
+    "currency_conversion_provisional": {
+      "copper_per_silver": 100,
+      "silver_per_gold": 100
+    },
+    "beer_bottled_fraction": 0.7,
+    "products": [
+      {
+        "name": "Royal Premium Lager",
+        "abv": 5,
+        "annual_litres": 300000000,
+        "bottle_ml": 350,
+        "wholesale_copper": 40,
+        "suggested_retail_copper": 60,
+        "keg_litres": 50,
+        "keg_wholesale_silver": 45
+      },
+      {
+        "name": "Royal Amber Lager",
+        "abv": 5.4,
+        "annual_litres": 175000000,
+        "bottle_ml": 350,
+        "wholesale_copper": 60,
+        "suggested_retail_copper": 90,
+        "keg_litres": 50,
+        "keg_wholesale_silver": 65
+      },
+      {
+        "name": "Royal Single Malt Whisky",
+        "abv": 43,
+        "annual_litres": 25000000,
+        "bottle_ml": 700,
+        "only_bottle_size": true,
+        "wholesale_gold": 2,
+        "suggested_retail_gold": 3
+      }
+    ],
+    "forecast": {
+      "annual_revenue_gold": 77421071,
+      "annual_operating_cost_target_gold": 5400000,
+      "annual_operating_profit_gold": 72021071,
+      "monthly_operating_cost_target_gold": 450000,
+      "full_sales_assumption": true,
+      "validated": false
+    },
+    "construction_schedule": {
+      "survey": [
+        1927,
+        1934
+      ],
+      "foundations": [
+        1935,
+        1955
+      ],
+      "manufacturing": [
+        1956,
+        1980
+      ],
+      "machinery": [
+        1981,
+        2005
+      ],
+      "commissioning": [
+        2006,
+        2020
+      ],
+      "trial_start_day": 2021
+    },
+    "research": {
+      "status": "Experimental development complete",
+      "progress_percent": 100,
+      "days": 20,
+      "spent_gold": 220000,
+      "budget_remaining_gold": 380000,
+      "industrial_validation_pending": true
+    },
+    "contracts": false,
+    "market_population_estimates_provisional": {
+      "Varkessian": 100000000,
+      "Astoria": 18000000,
+      "Valmere": 12000000,
+      "Elarith": 9000000,
+      "Solthar": 15000000,
+      "northern": 8000000,
+      "independent": 20000000
+    },
+    "name": "Dravenhold Royal Brewery and Distillery",
+    "operator": "Southreach Royal Brewing & Distilling Company",
+    "progress_percent_estimate": 19,
+    "commercial_production": false,
+    "progress_labels": [
+      "Survey",
+      "Agriculture",
+      "Foundations",
+      "Rail freight",
+      "Utilities",
+      "Brewery",
+      "Distillery",
+      "Glass",
+      "Maturation"
+    ],
+    "progress_percent": [
+      100,
+      34,
+      42,
+      25,
+      38,
+      12,
+      10,
+      8,
+      9
+    ]
+  },
+  "research_costs_gold": {
+    "agriculture_biology": 18500,
+    "brewing_distillation": 12000,
+    "hardwood_casks": 24500,
+    "mana_cores_enchantments": 65000,
+    "machinery": 82000,
+    "packaging_quality": 18000
+  },
+  "economic_simulation": {
+    "commercial_sales_gold": 0,
+    "commercial_production_litres": 0,
+    "operating_cost_target_unvalidated": true
+  },
+  "note": "Experimental results and simulated progress estimates; industrial costs, resource consumption and actual construction expenditure not yet verified."
+}
