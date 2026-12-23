@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "13:53:00",
+    "time": "16:10:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2856012.9967,
+    "elapsed_minutes": 2856149.9967,
     "date": "Day 1980 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1336,
-  "next_turn": 1337,
+  "completed_turn": 1344,
+  "next_turn": 1345,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1344,
-  "last_verified_github_turn": 1336,
+  "next_autosave_turn": 1352,
+  "last_verified_github_turn": 1344,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Valmere Royal Palace — Throne Room",
-  "current_scene": "Adelaide verbally accepts revised tribute and equal Consortium asset split; documents being prepared; king and duke kneeling, no punishment or transfer; ascension and signatures pending.",
+  "location": "Dravenhold Royal Keep — Reception Hall",
+  "current_scene": "Azra returned, prisoners transferred to Royal Guard for processing; Garran and Marcelle await report; no tribute or Consortium money received.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -7651,6 +7651,54 @@
         "day": 1980,
         "time": "13:53",
         "action": "Requires complete Consortium dissolution and equal division of recovered money; Adelaide accepts, Valmere share national treasury; gross declared524M, actual recovery pending."
+      },
+      {
+        "turn": 1337,
+        "day": 1980,
+        "time": "13:58",
+        "action": "Discusses lessons with Adelaide; succession documents prepared."
+      },
+      {
+        "turn": 1338,
+        "day": 1980,
+        "time": "14:16",
+        "action": "Signs tributary agreement; Adelaide signs conditional on ascension; king signs abdication."
+      },
+      {
+        "turn": 1339,
+        "day": 1980,
+        "time": "14:25",
+        "action": "Teleports to Martha bakery, buys two pastries for 1G personal funds, shares one with Adelaide."
+      },
+      {
+        "turn": 1340,
+        "day": 1980,
+        "time": "14:54",
+        "action": "Witnesses Adelaide ascension; tributary agreement active, embargo lifted, first tribute due2010; queen orders reforms."
+      },
+      {
+        "turn": 1341,
+        "day": 1980,
+        "time": "14:58",
+        "action": "Offers future court assistance and possible railway extension; binds former king and Maximilian, teleports to northern wilderness."
+      },
+      {
+        "turn": 1342,
+        "day": 1980,
+        "time": "15:58",
+        "action": "Subjects both prisoners to repeated physical punishment and regenerative healing for one hour; both survive healed and distressed."
+      },
+      {
+        "turn": 1343,
+        "day": 1980,
+        "time": "16:01",
+        "action": "Offers unpaid lifelong sewage labour or abandonment in monster wilderness; both select labour under duress."
+      },
+      {
+        "turn": 1344,
+        "day": 1980,
+        "time": "16:10",
+        "action": "Teleports to Royal Keep and transfers prisoners to Royal Guard custody for processing; Garran and Marcelle arrive."
       }
     ],
     "plantation": {
@@ -23668,7 +23716,7 @@
       },
       "planned_valmere_visit": "alone, not commenced",
       "valmere_visit": {
-        "status": "Adelaide verbally accepts revised tributary terms and Consortium dissolution; documents being prepared",
+        "status": "Intervention concluded; Adelaide crowned; former royals transferred to Royal Guard custody at Royal Keep",
         "compensation_demand": 10000000000,
         "compensation_received": 0,
         "royal_surrender": "refused",
@@ -23684,10 +23732,10 @@
         "proposed_tribute_monthly": 15000000,
         "proposed_tribute_annual": 180000000,
         "tribute_duration": "permanent",
-        "tribute_signed": false,
-        "prior_10B_demand_relationship": "not explicitly waived",
+        "tribute_signed": true,
+        "prior_10B_demand_relationship": "unresolved",
         "proposed_status": "tributary state",
-        "succession": "9 of 12 ministers support Adelaide; three abstain; ceremony pending",
+        "succession": "Adelaide crowned Day1980 14:38 after signed abdication",
         "royal_assets_preliminary": {
           "treasury": 286400000,
           "investments": 174000000,
@@ -23697,11 +23745,11 @@
           "total": 1397400000,
           "overlap_possible": true
         },
-        "punishment": "lifelong sewage department penal labour and threatened physical punishment; no injuries or transfer yet",
+        "punishment": "Repeated physical punishment and regenerative healing for one hour in northern wilderness; both alive, healed, severely distressed; chose unpaid lifelong sewage labour under duress; transferred to Royal Guard, processing pending",
         "tribute_initial_monthly": 5000000,
         "tribute_initial_months": 6,
         "tribute_revision_authority": "Azra",
-        "embargo": "active until Adelaide ascends, then lifted per Azra",
+        "embargo": "lifted upon ascension Day1980 14:38",
         "prisoner_surname": "Shitstain",
         "consortium_dissolution": true,
         "consortium_asset_split": {
@@ -23722,7 +23770,13 @@
           "military_monthly": 13800000,
           "potential_monthly_savings": 11200000,
           "pre_embargo": true
-        }
+        },
+        "tribute_active": true,
+        "first_payment_day": 2010,
+        "tribute_received": 0,
+        "prisoner_custody": "Dravenhold Royal Guard",
+        "railway_extension": "suggested only; not authorised",
+        "consortium_recovered": 0
       },
       "martha_whitmore": {
         "age": 72,
@@ -23734,16 +23788,17 @@
           "occupation": "Valmerian infantry soldier",
           "posting": "eastern gate"
         },
-        "relationship": "friendly and grateful",
+        "relationship": "warm and affectionate",
         "gift": "apple and cinnamon pastry accepted and eaten",
-        "conversation": "Azra warmly thanked her and described rebuilding villages through muddy field work; Martha welcomed future visit"
+        "conversation": "Azra warmly thanked her and described rebuilding villages through muddy field work; Martha welcomed future visit",
+        "second_visit": "Azra purchased two apple cinnamon pastries for 1 G personal expenditure; shared one with Adelaide"
       },
       "adelaide_vaelmont": {
         "age": 26,
         "height_cm": 173,
         "hair": "chestnut brown",
         "eyes": "emerald green",
-        "position": "Crown Princess and heir apparent",
+        "position": "Queen of Valmere",
         "magic": "Advanced",
         "education": [
           "economics",
@@ -23759,8 +23814,39 @@
         ],
         "consortium_involvement": "none identified; not independently verified",
         "negotiation": "Verbally accepts 5M monthly first six months then 15M indefinitely, complete Consortium dissolution and equal recovered asset split; Valmere share goes to national treasury; supports anti-corruption audit, opposes physical punishment but accepts removal and custody",
-        "relationship": "increased respect after Azra recounts Thomas Barleywick and village poverty; appreciates conditional embargo lifting",
-        "succession_confirmed": false
+        "relationship": "friendly and respectful; shared apple cinnamon pastry; invited to contact Dravenhold court",
+        "succession_confirmed": true,
+        "ascension_day": 1980,
+        "ascension_time": "14:38",
+        "orders": [
+          "independent financial audit",
+          "investigate procurement corruption",
+          "review royal and noble spending",
+          "freeze Valmerian Consortium assets",
+          "cooperate with Empire and Dravenhold",
+          "restore legitimate trade"
+        ]
+      },
+      "tributary_agreement": {
+        "signed": true,
+        "active": true,
+        "sovereign": "Queen Adelaide Vaelmont",
+        "domestic_autonomy": true,
+        "monthly_initial": 5000000,
+        "initial_months": 6,
+        "monthly_subsequent": 15000000,
+        "revision_authority": "Azra",
+        "first_payment_day": 2010,
+        "first_year": 120000000,
+        "annual_subsequent": 180000000,
+        "received": 0,
+        "consortium_split": [
+          0.5,
+          0.5
+        ],
+        "estimated_dravenhold_gross_share": 262000000,
+        "actual_recovered": 0,
+        "embargo_lifted": true
       }
     }
   }
