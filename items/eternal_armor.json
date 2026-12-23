@@ -1,0 +1,53 @@
+{
+  "name": "Eternal Armor",
+  "classification": "Primordial Royal Arcane Armour",
+  "creator": "King Azra Franks",
+  "exclusive_wearer": "King Azra Franks",
+  "material": "Thirty-Fold Primordial Astralium",
+  "secondary_material": "Enchanted dragon leather",
+  "configuration": "Half plate with full leg protection",
+  "physical_weight_kg": 38,
+  "effective_weight_kg": 2,
+  "appearance": "Fitted obsidian black breastplate with white crowned eagle, platinum edging, backplate, articulated abdomen and waist, vambraces and gauntlets, complete leg armour and sabatons; black full-body high-neck underlayer; shoulders and upper arms without plates; detachable full-length black cloak silver embroidered crowned eagle and platinum clasps; head face hair uncovered; no spikes, bulk, exposed cores or luminous lines.",
+  "components": [
+    "Eternal Cuirass",
+    "Eternal Gauntlets",
+    "Eternal Waist Armour",
+    "Eternal Leg Armour",
+    "Eternal Underlayer",
+    "Eternal Royal Cloak"
+  ],
+  "systems": {
+    "defense": [
+      "Absolute Physical Barrier",
+      "Adaptive Elemental Barrier",
+      "Arcane Resistance Barrier",
+      "Kinetic Dispersion Barrier",
+      "Spatial Anchoring Barrier",
+      "Temporal Stabilisation Barrier",
+      "Mental Protection Barrier",
+      "Environmental Barrier",
+      "Internal Protection Barrier"
+    ],
+    "coverage": "Transparent independent adaptive full body including head; no sensory or movement obstruction; limited by available mana and output.",
+    "gravity": "2kg effective weight, independent inertia reduction, weight distribution, impact and landing stabilisation, adjustable weight, traction, personal gravity synchronisation",
+    "mana_core": "Independent self-recharging ambient absorption refinement storage distribution circulation emergency reserves overload protection defensive prioritisation; optional personal mana reinforcement",
+    "regeneration": "Repairs scratches, plates, fractures, enchantments, mana pathways, articulation, underlayer and cloak; minor damage stored mana, severe damage requires mana and replacement materials; continuous monitoring",
+    "circulation": "Unrestricted projection, hands, spellcasting, all affinities, simultaneous casting, spatial temporal gravity and cultivation; efficiency and pathway stabilisation",
+    "spatial": "Instant equip/remove, component summon, independent underlayer and cloak, automatic alignment, command recall, secure storage, unauthorised summon prevention",
+    "environment": "Temperature humidity atmospheric purification toxins water pressure extreme heat cold cleaning sterilisation hostile ambient mana full body",
+    "ownership": "Biological and mana authentication, exclusive command, resistance to unauthorised activation modification analysis, conscious recall",
+    "underlayer": "Seamless dragon leather feet to upper neck, flexible, cutting puncture tear impact elemental magic resistance, temperature moisture control cleaning sterilisation regeneration unrestricted mana",
+    "cloak": "Dragon leather reinforced fabric, tear elemental environmental resistance, regeneration, detachable summonable"
+  },
+  "storage": "Sovereign Spatial Treasury — Infinite Dimensional Vault",
+  "astralium_used_kg": 32,
+  "astralium_remaining_kg": 167.7,
+  "manufacturing_loss_kg": 0,
+  "other_materials": "Dragon leather, fabric, platinum and core components quantities and costs unreconciled",
+  "validation": "Controlled combat tests successful, no quantified maximum defensive output; full-scale extreme combat untested",
+  "created_turn": 1270,
+  "day": 1966,
+  "internal_days": 5,
+  "ratio": 1000
+}
