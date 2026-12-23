@@ -4,27 +4,27 @@
   "campaign_title": "Crown of Ashes — The Broken Kingdom",
   "repository": "jacobhoughtonat5-lgtm/crown-of-ashes-rpg",
   "clock": {
-    "day": 1978,
+    "day": 1979,
     "year": 849,
     "month": "Snowwane",
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "12:48:00",
+    "time": "12:09:00",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2853067.9967,
-    "date": "Day 1978 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2854468.9967,
+    "date": "Day 1979 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1296,
-  "next_turn": 1297,
+  "completed_turn": 1304,
+  "next_turn": 1305,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1304,
-  "last_verified_github_turn": 1296,
+  "next_autosave_turn": 1312,
+  "last_verified_github_turn": 1304,
   "sync_status": "synced",
   "player_id": "azra_franks",
-  "location": "Royal Military Citadel",
-  "current_scene": "Counterintelligence operation authorised; Garran and Rowan coordinating; awaits player action.",
+  "location": "Golden Exchange — Cassandra's Private Office",
+  "current_scene": "Cassandra seated awaiting questioning; Garran and imperial magistrate present; premises secured, spatial barrier active.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -7411,6 +7411,54 @@
         "day": 1978,
         "time": "12:48",
         "action": "Orders apprehension of all nine suspects and immediate investigation of Veyr; operations underway."
+      },
+      {
+        "turn": 1297,
+        "day": 1978,
+        "time": "18:52",
+        "action": "Garran reports eight arrests, Silas Mercer escaped, ten total detained; Veyr Valmere noble; 126400G evidence and 1.84M funding."
+      },
+      {
+        "turn": 1298,
+        "day": 1979,
+        "time": "09:07",
+        "action": "Ten prisoners brought before throne; Hadrian and Lucan identified as senior sources."
+      },
+      {
+        "turn": 1299,
+        "day": 1979,
+        "time": "09:28",
+        "action": "Genesis Eye compels Hadrian disclosure of Golden Council, 12M budget and suspected Valmerian officials."
+      },
+      {
+        "turn": 1300,
+        "day": 1979,
+        "time": "10:22",
+        "action": "Compels Lucan disclosure, recovers 83 documents, both signed compelled statements witnessed; 150k government funding alleged; authentication pending."
+      },
+      {
+        "turn": 1301,
+        "day": 1979,
+        "time": "10:35",
+        "action": "Requests Golden Exchange location and prepares imperial dossier."
+      },
+      {
+        "turn": 1302,
+        "day": 1979,
+        "time": "11:17",
+        "action": "Equips Eternal Armor, teleports with Garran 20 Rangers 10 Heavy Spellknights to imperial palace, presents evidence."
+      },
+      {
+        "turn": 1303,
+        "day": 1979,
+        "time": "11:38",
+        "action": "Emperor grants warrant and imperial escort; compensation supported in principle."
+      },
+      {
+        "turn": 1304,
+        "day": 1979,
+        "time": "12:09",
+        "action": "Joint force arrives Golden Exchange; Azra spatial barrier, amplified warnings, kicks doors down, orders security; finds Cassandra seated in office; no injuries; vault search pending."
       }
     ],
     "plantation": {
@@ -23301,6 +23349,91 @@
           "orders": "Apprehend all nine suspects and investigate Veyr immediately; operation underway, no new arrests confirmed",
           "first_report": "expected evening Day1978"
         }
+      }
+    },
+    "day1979": {
+      "consortium": {
+        "detained": [
+          "Matthias Krell",
+          "Cedric Vane",
+          "Hadrian Velmont",
+          "Lucan Drey",
+          "Elric Soren",
+          "Helena Vossler",
+          "Corvin Ashfeld",
+          "Maren Vey",
+          "Dorian Falk",
+          "Selene Hartwick"
+        ],
+        "escaped": "Silas Mercer",
+        "confiscated_gold_evidence": 126400,
+        "initial_evidence": {
+          "crystals": 7,
+          "rings": 4,
+          "forged_documents": 38,
+          "reports": 64,
+          "ledgers": 3,
+          "diagrams": 17
+        },
+        "council": [
+          "Albrecht Veyr",
+          "Cassandra Morvain",
+          "Edmund Varess",
+          "Severin Draal",
+          "Golden Sovereign"
+        ],
+        "assets_estimated": [
+          400000000,
+          600000000
+        ],
+        "budget": 12000000,
+        "funding": {
+          "Veyr": 920000,
+          "Varess": 480000,
+          "central": 290000,
+          "valmere_intelligence": 150000
+        },
+        "implicated_officials": [
+          "Edmund Varess",
+          "Benedict Harrow"
+        ],
+        "monarch_involvement": "unconfirmed",
+        "signed_compelled_statements": [
+          "Hadrian Velmont",
+          "Lucan Drey"
+        ],
+        "additional_documents": 83,
+        "authentication": "pending",
+        "facilities": [
+          "Veyr Grand Estate",
+          "Aureate Research Institute",
+          "Golden Exchange"
+        ],
+        "agricultural_samples": "limited acquired per Hadrian; corroboration pending"
+      },
+      "golden_exchange": {
+        "location": "Imperial Capital Upper Commercial District",
+        "owner": "Cassandra Morvain",
+        "area_ha": 2.4,
+        "storeys": 4,
+        "employees_estimated": 85,
+        "guards_estimated": 30,
+        "warrant": "Imperial signed search, evidence seizure, questioning, temporary detention, asset preservation; permanent confiscation pending",
+        "escort": {
+          "azra": 1,
+          "garran": 1,
+          "rangers": 20,
+          "spellknights": 10,
+          "imperial_guards": 20,
+          "intelligence": 4,
+          "magistrate": 1
+        },
+        "status": "Spatial anchoring barrier active; entrance doors kicked down; premises secured; guards disarmed; Cassandra seated in fourth-floor office detained for questioning; vaults secured examination pending; no injuries or fatalities"
+      },
+      "player": {
+        "eternal_armor": "equipped",
+        "genesis_eye": "activated",
+        "mana_percent": 97.2
       }
     }
   }
