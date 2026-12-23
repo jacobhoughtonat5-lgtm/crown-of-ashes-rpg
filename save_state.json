@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "09:05",
+    "time": "12:06",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2777945,
+    "elapsed_minutes": 2778126,
     "date": "Day 1860 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1144,
-  "next_turn": 1145,
+  "completed_turn": 1152,
+  "next_turn": 1153,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1152,
-  "last_verified_github_turn": 1144,
+  "next_autosave_turn": 1160,
+  "last_verified_github_turn": 1152,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Royal Keep — Private Dining Room",
-  "current_scene": "Breakfast concluded with three princesses, Azra fully recovered, awaiting player action.",
+  "location": "Ancient Southern Forests — Tree branch",
+  "current_scene": "Azra crippled Behemoth left foremost limb and teleported to tree. Enemy preparing unidentified magical attack. Awaiting player action.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -6498,6 +6498,54 @@
         "day": 1926,
         "time": "09:05",
         "action": "Gets up08:05, washes changes, breakfast08:30 with princesses, fully recovered by09:05, mana full Genesis Eye dormant."
+      },
+      {
+        "turn": 1145,
+        "day": 1926,
+        "time": "09:09",
+        "action": "Jokes about buying monster parts to make baby toy; no purchase."
+      },
+      {
+        "turn": 1146,
+        "day": 1926,
+        "time": "09:13",
+        "action": "Ponders new artificial magical species, princesses discuss miniature dragon or spirit fox, no project."
+      },
+      {
+        "turn": 1147,
+        "day": 1926,
+        "time": "09:17",
+        "action": "No solid species idea, no research authorised."
+      },
+      {
+        "turn": 1148,
+        "day": 1926,
+        "time": "09:23",
+        "action": "Proposes hunt with Royal Rangers in unexplored southern region; Victoria asks to join. Preliminary geography Ancient Southern Forests, Obsidian Mountain Range, Verdant Abyss, Southern Great Marshlands, Uncharted Interior."
+      },
+      {
+        "turn": 1149,
+        "day": 1926,
+        "time": "11:48",
+        "action": "Takes Victoria and20 Royal Rangers, assemble10:00 spatial transport frontier10:20, walk forest, encounter undocumented Obsidian Forest Behemoth11:48, approx280m away unaware. Victoria High Expert Master progress95%."
+      },
+      {
+        "turn": 1150,
+        "day": 1926,
+        "time": "11:52",
+        "action": "Light flash blinds creature, illusory forest active. Observed Earth and Gravity affinities, Obsidian Eruption, Seismic Perception, Gravitational Attraction and Repulsion, Adaptive Ocular Protection, S+ threat assessment, 19m long6.5m shoulder45–60 tonnes estimated. No injuries."
+      },
+      {
+        "turn": 1151,
+        "day": 1926,
+        "time": "12:03",
+        "action": "Orders Rangers demonstrate combat. Four five-person detachments, arrows and lightning/wind strikes injure joints, earth restraint countered, repulsion injures3 (2 minor1 moderate), no deaths. Enemy82% estimated, foremost right limb injured, Obsidian Carapace Reinforcement discovered. Ranger average mana76%."
+      },
+      {
+        "turn": 1152,
+        "day": 1926,
+        "time": "12:06",
+        "action": "Heals all3 injured Rangers, orders withdrawal, recalls Aetherion and activates Genesis Eye. Arcane analysis and foresight, teleports beside foremost left limb, sword strike cripples joint, teleports to tree branch24m above ground before repulsion. Enemy64% estimated, five functional limbs including injured right, substantial mana, preparing unidentified magical attack around horns. Azra health100 mana97% estimated, Victoria and20 Rangers uninjured. Illusory forest active."
       }
     ],
     "plantation": {
@@ -20133,7 +20181,15 @@
         "Walk back with princesses, keep00:32, asleep sofa00:48, sisters provide blanket cushion remove boots and retire.",
         "Wake07:42 Aurelia cuddling, joined07:12, mild thirst, intoxication cleared.",
         "Azra jokes about future children with three princesses, Aurelia expresses desire for marriage first and family, sisters tease. No engagement.",
-        "Gets up08:05, washes changes, breakfast08:30 with princesses, fully recovered by09:05, mana full Genesis Eye dormant."
+        "Gets up08:05, washes changes, breakfast08:30 with princesses, fully recovered by09:05, mana full Genesis Eye dormant.",
+        "Jokes about buying monster parts to make baby toy; no purchase.",
+        "Ponders new artificial magical species, princesses discuss miniature dragon or spirit fox, no project.",
+        "No solid species idea, no research authorised.",
+        "Proposes hunt with Royal Rangers in unexplored southern region; Victoria asks to join. Preliminary geography Ancient Southern Forests, Obsidian Mountain Range, Verdant Abyss, Southern Great Marshlands, Uncharted Interior.",
+        "Takes Victoria and20 Royal Rangers, assemble10:00 spatial transport frontier10:20, walk forest, encounter undocumented Obsidian Forest Behemoth11:48, approx280m away unaware. Victoria High Expert Master progress95%.",
+        "Light flash blinds creature, illusory forest active. Observed Earth and Gravity affinities, Obsidian Eruption, Seismic Perception, Gravitational Attraction and Repulsion, Adaptive Ocular Protection, S+ threat assessment, 19m long6.5m shoulder45–60 tonnes estimated. No injuries.",
+        "Orders Rangers demonstrate combat. Four five-person detachments, arrows and lightning/wind strikes injure joints, earth restraint countered, repulsion injures3 (2 minor1 moderate), no deaths. Enemy82% estimated, foremost right limb injured, Obsidian Carapace Reinforcement discovered. Ranger average mana76%.",
+        "Heals all3 injured Rangers, orders withdrawal, recalls Aetherion and activates Genesis Eye. Arcane analysis and foresight, teleports beside foremost left limb, sword strike cripples joint, teleports to tree branch24m above ground before repulsion. Enemy64% estimated, five functional limbs including injured right, substantial mana, preparing unidentified magical attack around horns. Azra health100 mana97% estimated, Victoria and20 Rangers uninjured. Illusory forest active."
       ],
       "house_voss": {
         "pregnancy_confirmed": true,
@@ -20149,10 +20205,63 @@
         "pledge": "Lifelong protection and care"
       },
       "player_condition": "Fully recovered",
-      "mana": "Full",
-      "genesis_eye": "Dormant",
+      "mana": "Approximately97%",
+      "genesis_eye": "Activated",
       "formal_engagement": false,
-      "princesses_residence_day": 115
+      "princesses_residence_day": 115,
+      "expedition": {
+        "region": "Ancient Southern Forests",
+        "personnel": {
+          "azra": 1,
+          "victoria": 1,
+          "royal_rangers": 20
+        },
+        "rangers_health": "All healthy after healing",
+        "rangers_mana_average_approx": 76,
+        "victoria_health": "Uninjured",
+        "victoria_swordsmanship": "High Expert",
+        "victoria_master_progress_estimate": 95,
+        "enemy": {
+          "name": "Obsidian Forest Behemoth",
+          "rank": "S+",
+          "undocumented": true,
+          "length_m_approx": 19,
+          "shoulder_height_m_approx": 6.5,
+          "mass_tonnes_estimate": [
+            45,
+            60
+          ],
+          "affinities": [
+            "Earth",
+            "Gravity"
+          ],
+          "observed_abilities": [
+            "Obsidian Eruption",
+            "Seismic Perception",
+            "Gravitational Attraction",
+            "Gravitational Repulsion",
+            "Adaptive Ocular Protection",
+            "Obsidian Carapace Reinforcement"
+          ],
+          "health_percent_estimate": 64,
+          "injuries": [
+            "Foremost left limb crippled",
+            "Foremost right limb injured"
+          ],
+          "mana": "Substantial",
+          "next_action": "Preparing unidentified magical attack around horns"
+        },
+        "azra": {
+          "health": 100,
+          "mana_percent_estimate": 97,
+          "weapon": "Aetherion",
+          "genesis_eye": "Activated",
+          "position": "Tree branch 24m above ground"
+        },
+        "illusions_active": true,
+        "samples_collected": [],
+        "casualties": 0
+      }
     }
   }
 }
