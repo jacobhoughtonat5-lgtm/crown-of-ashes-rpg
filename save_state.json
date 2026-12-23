@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "12:06",
+    "time": "13:23",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2778126,
-    "date": "Day 1860 (calendar date pending reconciliation)",
+    "elapsed_minutes": 2778203,
+    "date": "Day 1926 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1152,
-  "next_turn": 1153,
+  "completed_turn": 1160,
+  "next_turn": 1161,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1160,
-  "last_verified_github_turn": 1152,
+  "next_autosave_turn": 1168,
+  "last_verified_github_turn": 1160,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Ancient Southern Forests — Tree branch",
-  "current_scene": "Azra crippled Behemoth left foremost limb and teleported to tree. Enemy preparing unidentified magical attack. Awaiting player action.",
+  "location": "Ancient Southern Forests — Eastern Cliffs",
+  "current_scene": "Celestial Storm Serpent grounded alive at23% health21% mana preparing final burst; Azra at120m health100 mana68%. Awaiting player action.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -6546,6 +6546,54 @@
         "day": 1926,
         "time": "12:06",
         "action": "Heals all3 injured Rangers, orders withdrawal, recalls Aetherion and activates Genesis Eye. Arcane analysis and foresight, teleports beside foremost left limb, sword strike cripples joint, teleports to tree branch24m above ground before repulsion. Enemy64% estimated, five functional limbs including injured right, substantial mana, preparing unidentified magical attack around horns. Azra health100 mana97% estimated, Victoria and20 Rangers uninjured. Illusory forest active."
+      },
+      {
+        "turn": 1153,
+        "day": 1926,
+        "time": "12:07",
+        "action": "Cancels horn gravity attack with lightning, suppresses crippled left limb with gravity, teleports and cripples right foremost limb, retreats to tree. Enemy43%, mana68%, Azra94%."
+      },
+      {
+        "turn": 1154,
+        "day": 1926,
+        "time": "12:08",
+        "action": "Rapid teleportation cripples middle left, middle right and rear left limbs in 2.8 seconds; five crippled, one functional. Enemy17% health61% mana, Azra91%. Enemy attempts levitation."
+      },
+      {
+        "turn": 1155,
+        "day": 1926,
+        "time": "12:11",
+        "action": "Synchronises gravity with enemy levitation, raises it15m, teleports above and cleanly severs cervical junction with Aetherion, kills S+ Behemoth, lowers carcass. Azra89% mana, all22 healthy. Potential harvest heart1 eyes2 neural8kg reproductive viable blood2400L scales9t marrow180kg horns4 connective650kg muscle22t, estimates only."
+      },
+      {
+        "turn": 1156,
+        "day": 1926,
+        "time": "12:16",
+        "action": "Stores whole Behemoth carcass in Dimensional Vault, jokes big handbag. No harvesting. Azra88% mana. Tracks and two signatures detected."
+      },
+      {
+        "turn": 1157,
+        "day": 1926,
+        "time": "13:08",
+        "action": "Follows tracks2.8km then discovers basin, lake, northern cavern, mature22m S+ Behemoth guarding three healthy85cm eggs Earth/Gravity, unknown28m four-winged serpent east, distances420m/610m. Azra95% mana. Expedition undetected."
+      },
+      {
+        "turn": 1158,
+        "day": 1926,
+        "time": "13:11",
+        "action": "Orders support only, recalls Aetherion, teleports40m before serpent, casts18m fireball. Serpent wind barrier, lightning acceleration and atmospheric lightning, Light regeneration. Provisional Celestial Storm Serpent upper S+, wingspan36m, flight450–650km/h estimated, health94% mana92%, Azra91%. Behemoth nest undisturbed."
+      },
+      {
+        "turn": 1159,
+        "day": 1926,
+        "time": "13:18",
+        "action": "Ranged magic engagement Fire Ice Lightning Gravity Barrier Spatial, damages lower right wing, discovers Celestial Storm Burst combined Wind Lightning Light. Enemy58% health54% mana, Azra82%, retreats east. All expedition healthy."
+      },
+      {
+        "turn": 1160,
+        "day": 1926,
+        "time": "13:23",
+        "action": "Chases serpent with large-scale gravity field, twelve10m fireballs, glacial barrage. Enemy crashes on eastern rocky plateau, health23% mana21%, lower right wing incapacitated upper left severe other wings moderate, flight lost barrier collapsed regeneration weakened. Preparing concentrated final Celestial Storm Burst. Azra100% health68% mana, Genesis Eye active Aetherion equipped unused against serpent, distance120m. Victoria and20 Rangers support safe. No finishing strike."
       }
     ],
     "plantation": {
@@ -20189,7 +20237,15 @@
         "Takes Victoria and20 Royal Rangers, assemble10:00 spatial transport frontier10:20, walk forest, encounter undocumented Obsidian Forest Behemoth11:48, approx280m away unaware. Victoria High Expert Master progress95%.",
         "Light flash blinds creature, illusory forest active. Observed Earth and Gravity affinities, Obsidian Eruption, Seismic Perception, Gravitational Attraction and Repulsion, Adaptive Ocular Protection, S+ threat assessment, 19m long6.5m shoulder45–60 tonnes estimated. No injuries.",
         "Orders Rangers demonstrate combat. Four five-person detachments, arrows and lightning/wind strikes injure joints, earth restraint countered, repulsion injures3 (2 minor1 moderate), no deaths. Enemy82% estimated, foremost right limb injured, Obsidian Carapace Reinforcement discovered. Ranger average mana76%.",
-        "Heals all3 injured Rangers, orders withdrawal, recalls Aetherion and activates Genesis Eye. Arcane analysis and foresight, teleports beside foremost left limb, sword strike cripples joint, teleports to tree branch24m above ground before repulsion. Enemy64% estimated, five functional limbs including injured right, substantial mana, preparing unidentified magical attack around horns. Azra health100 mana97% estimated, Victoria and20 Rangers uninjured. Illusory forest active."
+        "Heals all3 injured Rangers, orders withdrawal, recalls Aetherion and activates Genesis Eye. Arcane analysis and foresight, teleports beside foremost left limb, sword strike cripples joint, teleports to tree branch24m above ground before repulsion. Enemy64% estimated, five functional limbs including injured right, substantial mana, preparing unidentified magical attack around horns. Azra health100 mana97% estimated, Victoria and20 Rangers uninjured. Illusory forest active.",
+        "Turn 1153 12:07: Cancels horn gravity attack with lightning, suppresses crippled left limb with gravity, teleports and cripples right foremost limb, retreats to tree. Enemy43%, mana68%, Azra94%.",
+        "Turn 1154 12:08: Rapid teleportation cripples middle left, middle right and rear left limbs in 2.8 seconds; five crippled, one functional. Enemy17% health61% mana, Azra91%. Enemy attempts levitation.",
+        "Turn 1155 12:11: Synchronises gravity with enemy levitation, raises it15m, teleports above and cleanly severs cervical junction with Aetherion, kills S+ Behemoth, lowers carcass. Azra89% mana, all22 healthy. Potential harvest heart1 eyes2 neural8kg reproductive viable blood2400L scales9t marrow180kg horns4 connective650kg muscle22t, estimates only.",
+        "Turn 1156 12:16: Stores whole Behemoth carcass in Dimensional Vault, jokes big handbag. No harvesting. Azra88% mana. Tracks and two signatures detected.",
+        "Turn 1157 13:08: Follows tracks2.8km then discovers basin, lake, northern cavern, mature22m S+ Behemoth guarding three healthy85cm eggs Earth/Gravity, unknown28m four-winged serpent east, distances420m/610m. Azra95% mana. Expedition undetected.",
+        "Turn 1158 13:11: Orders support only, recalls Aetherion, teleports40m before serpent, casts18m fireball. Serpent wind barrier, lightning acceleration and atmospheric lightning, Light regeneration. Provisional Celestial Storm Serpent upper S+, wingspan36m, flight450–650km/h estimated, health94% mana92%, Azra91%. Behemoth nest undisturbed.",
+        "Turn 1159 13:18: Ranged magic engagement Fire Ice Lightning Gravity Barrier Spatial, damages lower right wing, discovers Celestial Storm Burst combined Wind Lightning Light. Enemy58% health54% mana, Azra82%, retreats east. All expedition healthy.",
+        "Turn 1160 13:23: Chases serpent with large-scale gravity field, twelve10m fireballs, glacial barrage. Enemy crashes on eastern rocky plateau, health23% mana21%, lower right wing incapacitated upper left severe other wings moderate, flight lost barrier collapsed regeneration weakened. Preparing concentrated final Celestial Storm Burst. Azra100% health68% mana, Genesis Eye active Aetherion equipped unused against serpent, distance120m. Victoria and20 Rangers support safe. No finishing strike."
       ],
       "house_voss": {
         "pregnancy_confirmed": true,
@@ -20205,7 +20261,9 @@
         "pledge": "Lifelong protection and care"
       },
       "player_condition": "Fully recovered",
-      "mana": "Approximately97%",
+      "mana": {
+        "current_percent_estimate": 68
+      },
       "genesis_eye": "Activated",
       "formal_engagement": false,
       "princesses_residence_day": 115,
@@ -20216,7 +20274,7 @@
           "victoria": 1,
           "royal_rangers": 20
         },
-        "rangers_health": "All healthy after healing",
+        "rangers_health": "All healthy; support formation",
         "rangers_mana_average_approx": 76,
         "victoria_health": "Uninjured",
         "victoria_swordsmanship": "High Expert",
@@ -20241,26 +20299,85 @@
             "Gravitational Attraction",
             "Gravitational Repulsion",
             "Adaptive Ocular Protection",
-            "Obsidian Carapace Reinforcement"
+            "Obsidian Carapace Reinforcement",
+            "Gravitational Devastation"
           ],
-          "health_percent_estimate": 64,
+          "health_percent_estimate": 0,
           "injuries": [
-            "Foremost left limb crippled",
-            "Foremost right limb injured"
+            "Five limbs crippled",
+            "Cervical junction severed"
           ],
-          "mana": "Substantial",
-          "next_action": "Preparing unidentified magical attack around horns"
+          "mana": 0,
+          "next_action": null,
+          "status": "Deceased; whole carcass in Dimensional Vault"
         },
         "azra": {
           "health": 100,
-          "mana_percent_estimate": 97,
+          "mana_percent_estimate": 68,
           "weapon": "Aetherion",
           "genesis_eye": "Activated",
-          "position": "Tree branch 24m above ground"
+          "position": "Eastern cliffs, approximately120m from serpent"
         },
-        "illusions_active": true,
+        "illusions_active": "Original Behemoth battlefield; current status unconfirmed",
         "samples_collected": [],
-        "casualties": 0
+        "casualties": 0,
+        "dimensional_vault_additions": [
+          {
+            "name": "Obsidian Forest Behemoth — Whole Carcass",
+            "quantity": 1,
+            "rank": "S+",
+            "mass_tonnes_estimate": [
+              45,
+              60
+            ],
+            "harvested": false
+          }
+        ],
+        "basin": {
+          "mature_behemoth": {
+            "rank_estimate": "S+",
+            "length_m": 22,
+            "status": "Guarding nest"
+          },
+          "eggs": {
+            "quantity": 3,
+            "height_cm_approx": 85,
+            "status": "Healthy, undisturbed",
+            "affinities": [
+              "Earth",
+              "Gravity"
+            ]
+          }
+        },
+        "serpent": {
+          "name": "Celestial Storm Serpent",
+          "designation": "Provisional",
+          "rank": "Upper S+",
+          "length_m_approx": 28,
+          "wingspan_m_approx": 36,
+          "affinities": [
+            "Wind",
+            "Lightning",
+            "Light"
+          ],
+          "observed_abilities": [
+            "Atmospheric Wind Barrier",
+            "Storm Acceleration",
+            "Atmospheric Lightning Dominion",
+            "Radiant Regeneration",
+            "Celestial Storm Burst"
+          ],
+          "health_percent_estimate": 23,
+          "mana_percent_estimate": 21,
+          "status": "Alive, grounded",
+          "injuries": [
+            "Lower right wing incapacitated",
+            "Upper left wing severely damaged",
+            "Other wings moderately damaged"
+          ],
+          "next_action": "Preparing concentrated final Celestial Storm Burst",
+          "distance_m_approx": 120
+        }
       }
     }
   }
