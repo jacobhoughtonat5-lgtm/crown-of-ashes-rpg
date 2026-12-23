@@ -10,21 +10,21 @@
     "month_name": "Snowwane",
     "day_of_month": 30,
     "season": "Winter",
-    "time": "09:39",
+    "time": "14:07",
     "calendar": "Continental Calendar",
-    "elapsed_minutes": 2811099,
+    "elapsed_minutes": 2811367,
     "date": "Day 1948 (calendar date pending reconciliation)",
     "calendar_note": "Day counter authoritative; displayed Day1110 was 30 Snowwane 849 CC, month/year rollover and original chronology unreconciled."
   },
-  "completed_turn": 1224,
-  "next_turn": 1225,
+  "completed_turn": 1232,
+  "next_turn": 1233,
   "autosave_interval_turns": 8,
-  "next_autosave_turn": 1232,
-  "last_verified_github_turn": 1224,
+  "next_autosave_turn": 1240,
+  "last_verified_github_turn": 1232,
   "sync_status": "saved",
   "player_id": "azra_franks",
-  "location": "Imperial Grand Arcane Academy — Headmaster's Office",
-  "current_scene": "Private meeting with Aldric; disclosed living dragon friendship and ancient archive; Aldric asks about disciplines and personal instruction. Awaiting Azra response.",
+  "location": "Valerius Estate Training Courtyard",
+  "current_scene": "Lucien offers practice longsword and asks whether sparring allows magical reinforcement; family observing; awaiting Azra response, combat not started.",
   "awaiting_player_action": true,
   "kingdom_summary": {
     "population": 1008460,
@@ -6978,6 +6978,54 @@
         "day": 1949,
         "time": "09:39",
         "action": "Tells Aldric Vaeltharion friendly, interested in eye, lent ocular and hereditary research, guards over5000 texts over3000 years old. Aldric excited asks disciplines and personal instruction. Sanctuary location, catalogue, confidentiality arrangements not disclosed."
+      },
+      {
+        "turn": 1225,
+        "day": 1949,
+        "time": "09:47",
+        "action": "Discloses dragon transfiguration instruction and mana heart collaboration offers to Aldric; theoretical supplementary organ discussed."
+      },
+      {
+        "turn": 1226,
+        "day": 1949,
+        "time": "09:56",
+        "action": "Describes dragon humanoid form, gifts Aldric four 700ml whisky bottles from experimental stock, mentions rounded merchant volume230M L; Aldric tastes and infers temporal maturation, technical details not disclosed."
+      },
+      {
+        "turn": 1227,
+        "day": 1949,
+        "time": "13:29",
+        "action": "Catches up and lunches with Aldric; discloses construction company and permission to court three princesses, teleports to Cassian estate; Aldric not explicitly told identities."
+      },
+      {
+        "turn": 1228,
+        "day": 1949,
+        "time": "13:38",
+        "action": "Greets Valerius family; mentions third city and preliminary alcohol deal; Cassian offers hospitality, Lucien offers spar."
+      },
+      {
+        "turn": 1229,
+        "day": 1949,
+        "time": "13:45",
+        "action": "Discusses princesses residing at castle, Astoria campaign, engineered crops,500M L planned production and Westhaven."
+      },
+      {
+        "turn": 1230,
+        "day": 1949,
+        "time": "13:51",
+        "action": "Discloses permission to court all three imperial princesses to Valerius family; congratulations."
+      },
+      {
+        "turn": 1231,
+        "day": 1949,
+        "time": "13:58",
+        "action": "Explains Emperor whisky conversation and Lysandra emotional response; Lucien renews spar invitation."
+      },
+      {
+        "turn": 1232,
+        "day": 1949,
+        "time": "14:07",
+        "action": "Recounts two S+ hunts before lunch, describes serpent as nearly70m four-winged three affinities and Astoria victory over15000+ with200 Rangers as spoken recollection, accepts spar. Family moves to courtyard, Lucien offers practice longsword, asks sword-only or magical reinforcement; no combat started."
       }
     ],
     "plantation": {
@@ -21678,10 +21726,54 @@
         "sanctuary_location_disclosed": false,
         "detailed_catalogue_disclosed": false,
         "access_granted": false,
-        "awaiting_response": "What research disciplines and personal instruction offered?"
+        "awaiting_response": "What research disciplines and personal instruction offered?",
+        "completed": true,
+        "dragon_transfiguration_offer_disclosed": true,
+        "mana_heart_collaboration_disclosed": true,
+        "humanoid_form_description_disclosed": true,
+        "whisky_gift_bottles": 4,
+        "whisky_inventory_reconciliation_pending": true,
+        "temporal_maturation_inferred": true,
+        "technical_details_disclosed": false,
+        "construction_company_disclosed": true,
+        "three_princesses_courtship_disclosed": true,
+        "princesses_identities_explicitly_disclosed": false
       },
       "cassian_visit_intended": true,
-      "dragon_visit_intended": true
+      "dragon_visit_intended": true,
+      "valerius_visit": {
+        "started": true,
+        "family_present": [
+          "Cassian",
+          "Lady Valerius",
+          "Evelyne",
+          "Lucien",
+          "Seraphina"
+        ],
+        "courtship_all_three_disclosed": true,
+        "parental_positive_reaction_disclosed": true,
+        "private_romantic_history_disclosed": false,
+        "alcohol_capacity_disclosed": 500000000,
+        "merchant_volume_rounded_spoken": 230000000,
+        "merchant_contract_signed": false,
+        "westhaven_near_completion_disclosed": true,
+        "spoken_hunt_and_battle_recollections": {
+          "serpent_length_m_approx": 70,
+          "wings": 4,
+          "affinities": 3,
+          "astoria_opposing_soldiers_over": 15000,
+          "royal_rangers": 200,
+          "does_not_override_prior_records": true
+        },
+        "spar": {
+          "accepted": true,
+          "started": false,
+          "location": "Valerius Estate Training Courtyard",
+          "lucien_swordsmanship": "Expert — provisional assessment",
+          "practice_longsword_offered": true,
+          "reinforcement_rules_pending": true
+        }
+      }
     }
   }
 }
