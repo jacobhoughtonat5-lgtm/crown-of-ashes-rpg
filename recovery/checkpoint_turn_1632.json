@@ -1,0 +1,95 @@
+{
+  "completed_turn": 1632,
+  "next_turn": 1633,
+  "next_autosave_turn": 1640,
+  "day": 2187,
+  "time": "16:25",
+  "location": "Royal Treasury Office",
+  "base": "recovery/checkpoint_turn_1624.json",
+  "treasury_estimated": 462836896,
+  "debt": 0,
+  "turns": [
+    {
+      "turn": 1625,
+      "summary": "Five conventional metal contracts proposed."
+    },
+    {
+      "turn": 1626,
+      "summary": "Returns castle and authorises five metal contracts."
+    },
+    {
+      "turn": 1627,
+      "summary": "Six mana crystal contracts proposed."
+    },
+    {
+      "turn": 1628,
+      "summary": "Six precious metal and five gemstone contracts proposed."
+    },
+    {
+      "turn": 1629,
+      "summary": "Authorises all seventeen outstanding contracts."
+    },
+    {
+      "turn": 1630,
+      "summary": "Incomplete population estimate 505350 issued; subsequently withdrawn."
+    },
+    {
+      "turn": 1631,
+      "summary": "User corrects national population exceeded one million last year; historical numbers presented but not independently verified."
+    },
+    {
+      "turn": 1632,
+      "summary": "New fictional national demographic estimate 1184720, not recovered census."
+    }
+  ],
+  "population": {
+    "estimate": 1184720,
+    "previous_estimate": 1008460,
+    "accession_estimate": 18400,
+    "provenance": "New RPG estimate; historical baseline figures from preceding turn unverified; user confirms prior population exceeded one million.",
+    "regions": {
+      "capital": 194680,
+      "brackenhold": 24850,
+      "central_rural": 86240,
+      "northern": 43280,
+      "westhaven": 68760,
+      "western_provinces": 218450,
+      "southreach": 86420,
+      "verdant_frontier": 184600,
+      "great_southern_riverlands": 198240,
+      "ashen_highlands": 79200
+    },
+    "withdrawn_estimate": 505350
+  },
+  "contracts": {
+    "status": "22 royally authorised; formal execution pending; no revenue credited",
+    "sectors": [
+      {
+        "name": "metals",
+        "count": 5,
+        "revenue": 111850000,
+        "cost": 16000000
+      },
+      {
+        "name": "mana crystals",
+        "count": 6,
+        "revenue": 177500000,
+        "cost": 10000000
+      },
+      {
+        "name": "precious metals",
+        "count": 6,
+        "revenue": 40400000,
+        "cost": 4000000
+      },
+      {
+        "name": "gemstones",
+        "count": 5,
+        "revenue": 20050000,
+        "cost": 2500000
+      }
+    ],
+    "annual_projected_profit": 317300000
+  },
+  "harbinger": "design pending, no spending authorised"
+}
