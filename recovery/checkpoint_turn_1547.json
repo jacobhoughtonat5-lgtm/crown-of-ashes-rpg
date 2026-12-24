@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "campaign": "Crown of Ashes",
+  "base_turn": 1352,
+  "recovery_through_turn": 1382,
+  "completed_turn": 1547,
+  "next_turn": 1548,
+  "day": 2117,
+  "time": "08:50",
+  "location": "Royal Castle — Royal Dining Room",
+  "scene": "Breakfast with Aurelia, Anastasia and Victoria; Marcelle dispatch on Valmerian railway final certification awaiting council.",
+  "status": "partial recovery checkpoint; not full reconciliation",
+  "treasury": {
+    "estimated_gold": 281315935,
+    "debt": 0,
+    "monthly_revenue_baseline": 80900800,
+    "monthly_expenditure_baseline": 15310220,
+    "monthly_surplus_baseline": 65590580,
+    "unverified_tribute_and_consortium_proceeds_excluded": true
+  },
+  "player": {
+    "name": "Azra Franks",
+    "health_percent": 100,
+    "mana_percent": 100,
+    "genesis_eye": "dormant",
+    "eternal_halberd": "items/eternal_halberd.json"
+  },
+  "developments": [
+    "Valmer financial reform: projected monthly surplus 39.55m before tribute; 5m monthly first six months then 15m indefinitely; equal recovered Consortium asset split.",
+    "Construction acceleration 5m approved; company expansion to 6000 staff, 24 brigades, 22.5m reserved, target Day2122; last reported 5300 staff Day2108.",
+    "Ashen Basin Royal Mining and Metalworks and Southern Forestry approved 99m; 250 square km mining reserve, 15 developed initially, 7000 target staff; royal exclusive magical minerals except mana crystals; eternal mineral renewal inscription not researched.",
+    "Southreach expansion 50k capacity approved 25m.",
+    "Four northern clans voluntarily joined Day2066: Ironpeak 6840, Winterfang 4720, Stormveil 5360, Whitehorn 3280; northern population 42616; 15m development reserved; Magnus Frostward guardian.",
+    "Hakon Skarvath surrendered in formal duel Day2097; permanently withdrew claims; no annexation or war.",
+    "Eternal Halberd created and mastered in Chronos Lab; item separately saved; material consumption unverified.",
+    "1000 internal days mana cultivation; numerical gains and elixir inventory unreconciled.",
+    "Primordial Astral Dragon defeated Day2099; entire carcass stored in spatial vault; 60m contract reward received; four other imperial contracts remain.",
+    "Valmer railway construction complete; joint inaugural ceremony Day2109; full commercial opening Day2117 pending final certification; proposed 3m commissioning and workforce 2800 not approved.",
+    "25m grant to Valmere approved Day2109, matched by Adelaide; six development programmes total 50m.",
+    "Imperial family visited Day2106–2112; princesses remain permanent castle residents.",
+    "Garran and Eleanor unborn son healthy; inherited Warseer Eyes and second Warseer Physiology, Lightning and Fire; due date unverified."
+  ],
+  "projects_last_report_day2108": {
+    "flagship_percent": 54,
+    "ashen_basin_percent": 47,
+    "southreach_percent": 68,
+    "southern_railway_percent": 89,
+    "forestry_percent": 65,
+    "valmer_railway_construction_percent": 100,
+    "northern_legion": 950,
+    "northern_vanguard": 600,
+    "phoenix_medics_training_days": 137,
+    "phoenix_medic_target_day": 2241
+  },
+  "relationships": {
+    "Aurelia": "Romantic partner; individual date Day2113 gardens, lunch, candlelit dinner, dancing; first overnight together; joined Azra again night Day2116/2117.",
+    "Anastasia": "Romantic partner; Day2114 gravity magic displays, lakeside picnic, suspended pavilion dinner, dancing, first overnight together.",
+    "Victoria": "Romantic partner; Day2115 sparring, horseback ride, picnic, shopping, sunset dinner, dancing, first overnight together; ongoing playful romantic amnesia joke.",
+    "Adelaide": "Close friendship, flirtatious teasing; Day2116 Westhaven shopping, beer, sunset dinner paid by Adelaide, harbour walk until after midnight; hand kiss and friendly embrace at farewell; explicitly non-romantic, respects princess relationships; future Valmere outing suggested, no date set."
+  },
+  "limitations": [
+    "Historical turn-by-turn entries 1353–1547 not fully reconstructed; this file is a supplemental checkpoint, not replacement for save_state.json.",
+    "No verified current population total, exact mana capacity, inventory consumption, recurring costs or tribute receipts.",
+    "No game time advanced for sync request."
+  ]
+}
