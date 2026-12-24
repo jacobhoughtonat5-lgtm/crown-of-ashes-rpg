@@ -1,0 +1,57 @@
+{
+  "completed_turn": 1592,
+  "next_turn": 1593,
+  "day": 2176,
+  "time": "15:20",
+  "location": "Westhaven waterfront restaurant private terrace",
+  "base": "recovery/checkpoint_turn_1584.json",
+  "next_autosave_turn": 1600,
+  "treasury_estimated": 415297888,
+  "debt": 0,
+  "turns": [
+    {
+      "turn": 1585,
+      "summary": "Wayfarer programme estimated94%, commissioning target2176, readiness2180, exact fleet count unknown"
+    },
+    {
+      "turn": 1586,
+      "summary": "Player declines further fleet expansion; advances14 days; all Wayfarers complete and commissioned; council and princesses attend unveiling"
+    },
+    {
+      "turn": 1587,
+      "summary": "Brief humorous speech and christening of every completed vessel"
+    },
+    {
+      "turn": 1588,
+      "summary": "Group tours frigate and takes ceremonial voyage"
+    },
+    {
+      "turn": 1589,
+      "summary": "Player requests speed demonstration; simulated peak70 knots, sustained60, cruise30, high cruise45, original specs unreconciled"
+    },
+    {
+      "turn": 1590,
+      "summary": "Player takes helm for45min; no damage"
+    },
+    {
+      "turn": 1591,
+      "summary": "Return Westhaven and late lunch with council and princesses"
+    },
+    {
+      "turn": 1592,
+      "summary": "Player states flagship faster; requests development report; no new approvals"
+    }
+  ],
+  "projects": {
+    "flagship": 94,
+    "mine": 95,
+    "brewery": 97,
+    "forestry_phase_II": 12,
+    "construction_workforce": 6950,
+    "construction_target": 10000,
+    "phoenix_training_days": 205,
+    "wayfarers": "all ordered vessels commissioned, exact count unknown, readiness Day2180",
+    "southern_railway": "construction complete, certification pending"
+  },
+  "notes": "Supplemental checkpoint. All estimates provisional. No new spending authorised; preserve original vessel specifications over simulated speeds if recovered."
+}
