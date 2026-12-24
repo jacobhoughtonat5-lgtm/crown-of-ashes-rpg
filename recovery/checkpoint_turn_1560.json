@@ -1,0 +1,23 @@
+{
+  "base_recovery": "recovery/checkpoint_turn_1552.json",
+  "completed_turn": 1560,
+  "next_turn": 1561,
+  "day": 2117,
+  "time": "18:20",
+  "location": "Royal Castle — Main Corridor",
+  "treasury_estimated": 281315935,
+  "debt": 0,
+  "monthly_forecast": {
+    "gross": 158236841,
+    "expenses": 28585000,
+    "surplus": 129651841,
+    "after_tribute_increase": 139651841
+  },
+  "events": [
+    "1553–1555 joking discussion of Great Azra Vault and diamond castle; no authorisation",
+    "1556 preliminary domestic supply chain savings estimates; frigate full-build 2182500 G, flagship 80000000 G; no budget reduction or new orders",
+    "1557–1559 council banter, meeting concludes 18:15; tomorrow available for design valuations",
+    "1560 tells princesses projected profit and future mining and forestry income; Aurelia asks what he plans to design tonight"
+  ],
+  "limitations": "Provisional forecast, not audited or credited; full campaign reconciliation pending."
+}
