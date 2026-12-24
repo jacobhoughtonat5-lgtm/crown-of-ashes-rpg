@@ -1,0 +1,58 @@
+{
+  "completed_turn": 1616,
+  "next_turn": 1617,
+  "day": 2187,
+  "time": "11:20",
+  "location": "Royal Treasury Office",
+  "base": "recovery/checkpoint_turn_1608.json",
+  "next_autosave_turn": 1624,
+  "treasury_estimated": 462836896,
+  "debt": 0,
+  "turns": [
+    {
+      "turn": 1609,
+      "summary": "Return voyage begins; Azra proposes second battleship concept."
+    },
+    {
+      "turn": 1610,
+      "summary": "Proposed 300m heavy battleship, narrower than flagship, fictional armament theme."
+    },
+    {
+      "turn": 1611,
+      "summary": "Names concept Harbinger."
+    },
+    {
+      "turn": 1612,
+      "summary": "Flagship returns Westhaven undamaged; dinner with imperial family; teleport imperial couple home then princesses and Azra to castle."
+    },
+    {
+      "turn": 1613,
+      "day": 2187,
+      "summary": "Harbinger preliminary personal estimate 50m G, not authorised. Visits Eleanor and Arthur, age38 days. Daily baseline revenue4321728 G."
+    },
+    {
+      "turn": 1614,
+      "summary": "Holds Arthur and talks with Eleanor for hour; returns castle."
+    },
+    {
+      "turn": 1615,
+      "summary": "Marcelle reports provisional construction workforce7650, allocated4400, available3250; forestry25%, Phoenix216/270. Allocation estimates forestry1500 northern750 capital/keep750 Westhaven500 mine500 naval250 railway150; no new reassignments."
+    },
+    {
+      "turn": 1616,
+      "summary": "Marcelle reports Ashen Basin construction complete, preliminary operations possible, full commissioning pending; production and staffing actuals unknown. No mine profits credited."
+    }
+  ],
+  "projects": {
+    "flagship_location": "Westhaven",
+    "flagship_condition": 100,
+    "harbinger": "concept only, 50m G preliminary estimate not authorised",
+    "forestry_phase_II": 25,
+    "construction_workforce_estimated": 7650,
+    "construction_available_estimated": 3250,
+    "phoenix_training_days": 216,
+    "mine": 100,
+    "mine_commissioning": "pending"
+  },
+  "notes": "Delayed autosave of completed turn1616 only; subsequent turn1617 not included. Estimates provisional; no new expenditure."
+}
