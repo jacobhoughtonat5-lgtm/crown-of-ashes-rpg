@@ -1,0 +1,61 @@
+{
+  "day": 2187,
+  "turn": 1637,
+  "authority": "Explicit player-directed fictional state update to latest authorised strength",
+  "source": "save_state.json session_checkpoint.day1971.military_expansion.targets",
+  "standing_army": 39800,
+  "expansion": {
+    "status": "complete",
+    "scheduled_completion_day": 2181,
+    "additional_personnel": 14200,
+    "budget_previously_reserved": 23500000
+  },
+  "formations": {
+    "royal": {
+      "total": 25000,
+      "guard": 200,
+      "infantry": 15000,
+      "archers": 5000,
+      "mounted_scouts": 2000,
+      "heavy_cavalry": 1000,
+      "engineers": 1500,
+      "heavy_spellknights": 300
+    },
+    "western": {
+      "total": 5000,
+      "heavy_cavalry": 2000,
+      "horse_archers": 2500,
+      "support": 500
+    },
+    "southern": {
+      "total": 8500,
+      "heavy_infantry": 3000,
+      "archers": 2000,
+      "scouts": 1200,
+      "cavalry": 1000,
+      "battlemages": 500,
+      "engineers": 500,
+      "support": 300
+    },
+    "northern": {
+      "total": 1000,
+      "vanguard": 650,
+      "other": 350
+    },
+    "royal_rangers": 300
+  },
+  "phoenix_medics": {
+    "target": 300,
+    "training_days": 216,
+    "total_days": 270,
+    "graduation_day": 2241,
+    "operational": 0
+  },
+  "navy": {
+    "crew_requirement": 2400,
+    "actual_crew_unverified": true
+  },
+  "treasury_estimate": 462836896,
+  "new_expenditure_authorised": 0,
+  "next_autosave": 1640
+}
