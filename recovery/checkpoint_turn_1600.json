@@ -1,0 +1,68 @@
+{
+  "completed_turn": 1600,
+  "next_turn": 1601,
+  "day": 2185,
+  "time": "21:20",
+  "location": "Royal Castle — Private Royal Lounge",
+  "base": "recovery/checkpoint_turn_1592.json",
+  "next_autosave_turn": 1608,
+  "treasury_estimated": 454193440,
+  "debt": 0,
+  "turns": [
+    {
+      "turn": 1593,
+      "day": 2180,
+      "summary": "Brewery Phase II completed and commissioned Day2179; production ramping, 1.25B L capacity, 650M L new signed contracts; Wayfarer readiness complete; mine98%, flagship97%, forestry17%, construction workforce7200, Phoenix training209d. Treasury432584800 G estimated."
+    },
+    {
+      "turn": 1594,
+      "day": 2185,
+      "summary": "Eternal Sovereign and Ashen Basin mine construction completed; formal commissioning pending; forestry23%, construction workforce7550, Phoenix training214d; treasury454193440 G estimated."
+    },
+    {
+      "turn": 1595,
+      "summary": "Azra brings council and princesses to Westhaven for early grand unveiling of flagship."
+    },
+    {
+      "turn": 1596,
+      "summary": "Azra gives humorous speech and christens flagship."
+    },
+    {
+      "turn": 1597,
+      "summary": "Royal party completes whole-vessel inspection."
+    },
+    {
+      "turn": 1598,
+      "summary": "Preliminary supervised royal sea trial; Azra takes helm for an hour and stops in open water; condition100%."
+    },
+    {
+      "turn": 1599,
+      "summary": "Preliminary fictional magical systems demonstration completed without injury or damage; full design preserved in navy/eternal_sovereign.json at verified commit 6e88af0a4a9b8067020008adac6aed63715c285e; exact trial measurements unverified."
+    },
+    {
+      "turn": 1600,
+      "summary": "Return flagship to Westhaven; dinner with Marcelle, Rowan, Garran and Aurelia, Anastasia, Victoria; teleport home; council departs, Azra relaxes with princesses."
+    }
+  ],
+  "projects": {
+    "flagship": 100,
+    "flagship_unveiled": true,
+    "flagship_christened": true,
+    "flagship_preliminary_trial_complete": true,
+    "flagship_formal_certification": "pending",
+    "flagship_home_port": "Westhaven",
+    "mine": 100,
+    "mine_commissioning": "pending",
+    "brewery": 100,
+    "brewery_commissioned": true,
+    "brewery_production": "ramping; additional profits not credited",
+    "forestry_phase_II": 23,
+    "construction_workforce": 7550,
+    "construction_target": 10000,
+    "phoenix_training_days": 214,
+    "wayfarers": "all commissioned and operational; original ordered count 20 in reconciled campaign, final inventory not separately verified",
+    "southern_railway": "construction complete; certification pending"
+  },
+  "scene": "Azra in castle private lounge with Aurelia, Anastasia and Victoria; council has left after dinner.",
+  "notes": "Supplemental checkpoint. No new capital expenditure authorised; meal and trial incidental costs not itemized; treasury estimate unchanged. No future mine, brewery or tribute profits credited. All new progress and scene times simulated."
+}
