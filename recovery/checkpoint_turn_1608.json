@@ -1,0 +1,63 @@
+{
+  "completed_turn": 1608,
+  "next_turn": 1609,
+  "day": 2186,
+  "time": "15:30",
+  "location": "Eternal Sovereign — Royal Observation Deck, open ocean",
+  "base": "recovery/checkpoint_turn_1600.json",
+  "next_autosave_turn": 1616,
+  "treasury_estimated": 458515168,
+  "debt": 0,
+  "health_percent": 100,
+  "mana_percent": 100,
+  "turns": [
+    {
+      "turn": 1601,
+      "summary": "Azra jokes about making a flying boat, then sleeps. Concept only."
+    },
+    {
+      "turn": 1602,
+      "day": 2186,
+      "summary": "Azra visits Emperor and Empress Lysandra, invites them to see navy; both accept. One day baseline revenue 4321728 G accrued."
+    },
+    {
+      "turn": 1603,
+      "summary": "Teleports imperial couple to castle to collect Aurelia, Anastasia and Victoria, then Westhaven. Flagship and several Wayfarers berthed."
+    },
+    {
+      "turn": 1604,
+      "summary": "Imperial family tours flagship, including bridge, engineering, carrier, medical, manufacturing, agriculture and royal residence."
+    },
+    {
+      "turn": 1605,
+      "summary": "Supervised fictional voyage reaches design maximum 120 knots in simulation; no damage; lunch aboard."
+    },
+    {
+      "turn": 1606,
+      "summary": "Azra discusses expedition prerequisites: Phoenix Medics, royal mine and military expansion."
+    },
+    {
+      "turn": 1607,
+      "summary": "Azra states intended standing army 50000, moderate specialist expansion and more cavalry; no recruitment or spending authorised."
+    },
+    {
+      "turn": 1608,
+      "summary": "Supervised fictional magical display against conjured targets; no injury or damage. Imperial family impressed; Lysandra suggests staying aboard until dinner."
+    }
+  ],
+  "projects": {
+    "flagship": 100,
+    "flagship_condition": 100,
+    "flagship_formal_certification": "pending",
+    "flagship_home_port": "Westhaven",
+    "flagship_location": "open ocean",
+    "phoenix_training_days": 215,
+    "mine": 100,
+    "mine_commissioning": "pending",
+    "eternal_mineral_renewal": "research pending",
+    "military_expansion": "intention only; no authorisation",
+    "flying_vessel": "concept only"
+  },
+  "scene": "Azra with Emperor, Empress Lysandra, Aurelia, Anastasia and Victoria aboard flagship; awaiting player response to suggestion of dinner.",
+  "notes": "Supplemental overlay; unchanged project values inherited from base. Scene time simulated; incidental costs not itemized. Treasury provisional, no new capital expenditure."
+}
