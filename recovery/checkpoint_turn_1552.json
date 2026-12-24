@@ -1,0 +1,31 @@
+{
+  "base_recovery": "recovery/checkpoint_turn_1547.json",
+  "completed_turn": 1552,
+  "next_turn": 1553,
+  "day": 2117,
+  "time": "17:40",
+  "location": "Royal Castle — Council Chamber",
+  "treasury_estimated": 281315935,
+  "debt": 0,
+  "events": [
+    "1548 Valmerian railway fully certified and commercial operation authorised",
+    "1549 construction reassignment approved: Ashen Basin400, flagship300, Southreach200, southern railway100",
+    "1550–1552 provisional financial reconstruction, not audited historical receipts"
+  ],
+  "monthly_forecast": {
+    "domestic_railway": 22500000,
+    "imperial_railway": 32000000,
+    "valmerian_railway": 13500000,
+    "railway_cost": 16800000,
+    "railway_profit": 51200000,
+    "products": 35712800,
+    "brewery": 22836041,
+    "commercial": 14930000,
+    "taxation": 11758000,
+    "tribute": 5000000,
+    "gross": 158236841,
+    "expenses": 28585000,
+    "surplus": 129651841
+  },
+  "limitations": "New simulated estimates; imperial revenue assumed additional, overlap with old baseline unverified; no forecast credited; full campaign reconciliation pending."
+}
