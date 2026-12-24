@@ -1,0 +1,42 @@
+{
+  "name": "Eternal Halberd",
+  "classification": "Primordial Royal Arcane Polearm",
+  "creator": "King Azra Franks",
+  "exclusive_wielder": "King Azra Franks",
+  "permanent": true,
+  "status": "completed and operational",
+  "material": "Thirty-Fold Primordial Astralium",
+  "magical_folds": 30,
+  "weapon_type": "Two-handed halberd",
+  "overall_length_cm": 225,
+  "axe_blade_width_cm": 45,
+  "blade_style": "Concave",
+  "construction": "Full metal; no secondary construction metals, wood or leather",
+  "appearance": "Obsidian black and metallic silver intrinsic Damascus flower pattern across axe blade, central spear point and swept rear spike; polished edges, straight black shaft, integrated metallic grip and pommel; seamless appearance; no exposed cores or illuminated lines.",
+  "engraving": "Sovereign Royal Scripture immediately beneath blade assembly: white crowned eagle of House Franks and Above All, Sovereign. Silver calligraphy; only decorative engraving.",
+  "physical_weight_kg": null,
+  "effective_weight": "Magically adjustable",
+  "material_properties": [
+    "Exceptional durability, deformation resistance, mana conductivity and enchantment capacity",
+    "Extreme temperature resistance, magical corrosion and hostile magical interference resistance",
+    "Long-term stability and compatibility with regenerative enchantments and simultaneous magical disciplines"
+  ],
+  "systems": {
+    "Eternal Indestructibility": "Autonomous structural preservation, resistance to deterioration, corrosion and hostile material manipulation; preserves enchantments, pattern and scripture; minor damage restoration and continuous integrity stabilisation.",
+    "Sovereign Gravity Architecture": "Adjustable effective weight, magical balance regulation, reduced gravitational strain, personal gravity synchronisation and unrestricted carrying movement.",
+    "Sovereign Arcane Conduit": "Arcane focus with enhanced mana transmission, efficiency, refinement, stability and pathway stabilisation; all elemental affinities and spatial, temporal and gravity magic; simultaneous compatible disciplines with reduced interference, unrestricted personal mana circulation and core integration.",
+    "Sovereign Mana Core": "Concealed high-capacity self-recharging core; ambient absorption, refinement, storage, independent enchantment supply, distribution, emergency reserves, overload protection and personal mana compatibility. Standard enchantments independent of personal reserves.",
+    "Sovereign Regenerative Architecture": "Autonomous restoration of surface damage, metallic components, enchantments, mana pathways, pattern and scripture; continuous monitoring. Severe damage requires sufficient mana and replacement Primordial Astralium.",
+    "Sovereign Spatial Architecture": "Instant summoning and dimensional storage, conscious recall, resistance to hostile displacement, unauthorised summoning prevention, biological and mana signature authentication, exclusive activation authority."
+  },
+  "storage": "Sovereign Spatial Treasury — Infinite Dimensional Vault",
+  "inventory_owner": "King Azra Franks",
+  "astralium_used_kg": null,
+  "material_consumption_status": "Consumed; quantity and remaining stock pending reconciliation",
+  "created_turn": 1426,
+  "day": 2097,
+  "internal_days": 2,
+  "ratio": 10000,
+  "external_seconds": 17.28,
+  "continuity": "Permanent personal equipment; preserve appearance, properties, ownership and magical abilities in future campaign events."
+}
