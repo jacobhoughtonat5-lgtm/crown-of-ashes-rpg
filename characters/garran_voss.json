@@ -14,7 +14,10 @@
   "family": {
     "dynasty": "house_voss",
     "relatives": [],
-    "spouse": "eleanor_ravenshield"
+    "spouse": "eleanor_ravenshield",
+    "children": [
+      "arthur_voss"
+    ]
   },
   "personality": "Blunt, disciplined, weary",
   "intelligence": "Competent within career; detailed assessment unknown",
@@ -66,7 +69,7 @@
     "Accession and public crown circumstances",
     "Role-specific information; does not know Azra’s hidden innate attributes."
   ],
-  "location": "blackstone_keep",
+  "location": "Voss Manor — Private Bedroom",
   "activity": "Request immediate attention to arrears.",
   "status": "Alive",
   "physical_condition": "Healthy, rejuvenated, permanently enhanced by Voss Warseer Physiology; Day1187 compatibility confirmed",
@@ -160,5 +163,11 @@
     "estate_offered": true,
     "estate_preference": "Comfortable spacious family home, garden and training courtyard",
     "speaker": "Azra Franks"
+  },
+  "latest_family_event": {
+    "day": 2149,
+    "child": "arthur_voss",
+    "godfather": "azra_franks",
+    "private_memory": "Azra is close friend, godfather to Arthur; confirmed visit and plans for exploration and subsequent family."
   }
 }

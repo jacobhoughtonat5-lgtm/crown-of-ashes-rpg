@@ -1,20 +1,20 @@
 {
   "currency": {
     "unit": "gold",
-    "smaller_units": "Not yet established"
+    "smaller_units": "100 copper = 1 silver; 100 silver = 1 gold"
   },
-  "treasury_gold": 1850,
-  "debt_gold": 28000,
+  "treasury_gold": 358611232,
+  "debt_gold": 0,
   "debt_accounts": [
     {
       "creditor": "Valmere banking consortium",
       "principal_gold": 21000,
-      "status": "Repayment demanded; terms to inspect"
+      "status": "Historical; repaid"
     },
     {
       "creditor": "Domestic and miscellaneous creditors",
       "principal_gold": 7000,
-      "status": "Terms to inspect"
+      "status": "Historical; repaid"
     }
   ],
   "ledger": [
@@ -73,8 +73,67 @@
     "rates": "Not yet audited"
   },
   "revenues": {
-    "actual": "Not yet audited",
-    "forecast": null
+    "actual": "Incomplete audited ledger; latest estimate only",
+    "forecast": {
+      "domestic_railway": 22500000,
+      "imperial_railway": 32000000,
+      "valmerian_railway": 13500000,
+      "railway_cost": 16800000,
+      "railway_profit": 51200000,
+      "products": 35712800,
+      "brewery": 22836041,
+      "commercial": 14930000,
+      "taxation": 11758000,
+      "tribute": 5000000,
+      "gross": 158236841,
+      "expenses": 28585000,
+      "surplus": 129651841,
+      "after_tribute_increase": 139651841,
+      "after_tribute_and_brewery": 177730841,
+      "railway": {
+        "domestic": {
+          "gross": 22500000,
+          "cost": 5400000,
+          "profit": 17100000
+        },
+        "imperial": {
+          "gross": 32000000,
+          "cost": 7200000,
+          "profit": 24800000
+        },
+        "valmerian": {
+          "gross": 13500000,
+          "cost": 4200000,
+          "profit": 9300000
+        }
+      },
+      "products_detail": {
+        "royal_panacea": 16872800,
+        "mana_recovery": 14400000,
+        "moonveil": 840000,
+        "agricultural_exports": 3600000
+      },
+      "brewery_detail": {
+        "premium_lager": 1067500,
+        "amber": 935208,
+        "whisky": 20833333
+      },
+      "commercial_detail": {
+        "trade_district": 6400000,
+        "industrial_district": 3800000,
+        "westhaven_harbour": 2800000,
+        "ironhollow": 680000,
+        "leases": 1250000
+      },
+      "tax_detail": {
+        "personal": 2400000,
+        "business": 3200000,
+        "agricultural": 1450000,
+        "land": 1100000,
+        "customs": 3000000,
+        "licences": 608000
+      }
+    }
   },
   "expenses": {
     "military_wage_arrears_months": 3,
@@ -97,9 +156,376 @@
   "construction_projects": [],
   "trade_agreements": [],
   "latest_reconciliation": {
-    "day": 1837,
-    "treasury_gold": null,
-    "status": "Pending; historical opening-balance fields not current",
-    "records": "save_state.json"
+    "as_of_day": 2149,
+    "available_treasury_estimate_G": 358611232,
+    "national_debt_G": 0,
+    "estimate_not_audited": true,
+    "known_receipts_already_reflected": {
+      "consortium_G": 156000000,
+      "first_tribute_G": 5000000,
+      "guild_advance_G": 902187.5,
+      "dragon_contract_G": 60000000
+    },
+    "consortium_estimated_outstanding_as_of_day2021_G": 106000000,
+    "later_receipts_unverified": true,
+    "monthly_forecast_G": {
+      "domestic_railway": 22500000,
+      "imperial_railway": 32000000,
+      "valmerian_railway": 13500000,
+      "railway_cost": 16800000,
+      "railway_profit": 51200000,
+      "products": 35712800,
+      "brewery": 22836041,
+      "commercial": 14930000,
+      "taxation": 11758000,
+      "tribute": 5000000,
+      "gross": 158236841,
+      "expenses": 28585000,
+      "surplus": 129651841,
+      "after_tribute_increase": 139651841,
+      "after_tribute_and_brewery": 177730841,
+      "railway": {
+        "domestic": {
+          "gross": 22500000,
+          "cost": 5400000,
+          "profit": 17100000
+        },
+        "imperial": {
+          "gross": 32000000,
+          "cost": 7200000,
+          "profit": 24800000
+        },
+        "valmerian": {
+          "gross": 13500000,
+          "cost": 4200000,
+          "profit": 9300000
+        }
+      },
+      "products_detail": {
+        "royal_panacea": 16872800,
+        "mana_recovery": 14400000,
+        "moonveil": 840000,
+        "agricultural_exports": 3600000
+      },
+      "brewery_detail": {
+        "premium_lager": 1067500,
+        "amber": 935208,
+        "whisky": 20833333
+      },
+      "commercial_detail": {
+        "trade_district": 6400000,
+        "industrial_district": 3800000,
+        "westhaven_harbour": 2800000,
+        "ironhollow": 680000,
+        "leases": 1250000
+      },
+      "tax_detail": {
+        "personal": 2400000,
+        "business": 3200000,
+        "agricultural": 1450000,
+        "land": 1100000,
+        "customs": 3000000,
+        "licences": 608000
+      }
+    },
+    "treasury_bridge": {
+      "day2117": 281315935,
+      "day2119": 233959391,
+      "day2149": 358611232,
+      "day2119_southreach_additional_commitment": 5000000,
+      "month_surplus_estimated": 129651841
+    },
+    "notes": [
+      "Treasury is a working available-funds estimate, not a fully audited cash ledger; no new cash credited during reconciliation.",
+      "Historical receipts already counted, not new credits. Subsequent tribute and recovered assets unverified.",
+      "Forecast versus historical actual production and operating costs unresolved. Brewery base forecast uses inconsistent historical revenue and capacity assumptions; retained as simulation forecast, not an audited receipt.",
+      "Tribute rises from 5M to 15M per month after initial six months, around Day2160; no new payment booked."
+    ]
+  },
+  "opening_balance_fields": {
+    "treasury_gold": 1850,
+    "debt_gold": 28000,
+    "debt_accounts": [
+      {
+        "creditor": "Valmere banking consortium",
+        "principal_gold": 21000,
+        "status": "Repayment demanded; terms to inspect"
+      },
+      {
+        "creditor": "Domestic and miscellaneous creditors",
+        "principal_gold": 7000,
+        "status": "Terms to inspect"
+      }
+    ]
+  },
+  "current_projects": {
+    "eternal_sovereign": {
+      "progress_percent": 79,
+      "target_day": 2205
+    },
+    "ashen_basin": {
+      "progress_percent": 76,
+      "budget_G": 99000000,
+      "budget_includes_forestry": true
+    },
+    "southern_forestry": {
+      "progress_percent": 94
+    },
+    "southreach_expansion": {
+      "progress_percent": 96,
+      "target_day": 2159,
+      "target_capacity": 150000,
+      "budget_G": 30000000,
+      "acceleration_G": 5000000
+    },
+    "southern_railway": {
+      "construction_percent": 100,
+      "certification": "pending"
+    },
+    "valmerian_railway": {
+      "construction_percent": 100,
+      "certification": "complete",
+      "commissioned_day": 2117,
+      "length_km": 4200,
+      "budget_G": 78000000,
+      "ceremony_day": 2109,
+      "proposed_additional_budget_G": 3000000,
+      "proposed_permanent_staff": 2800,
+      "proposals_approved": false
+    },
+    "brewery_phase_ii": {
+      "progress_percent": 48,
+      "target_day": 2179,
+      "budget_G": 56000000
+    },
+    "construction_company": {
+      "personnel": 6000,
+      "brigades": 24,
+      "status": "operational",
+      "proposed_expansion_to": 10000,
+      "proposed_budget_G": 30000000,
+      "approved": false
+    },
+    "wayfarer": {
+      "frigates": 20,
+      "status": "ongoing; latest percentage unverified"
+    },
+    "naval_academy": {
+      "status": "operational"
+    },
+    "westhaven": {
+      "status": "operational"
+    },
+    "brackenhold": {
+      "status": "completed Day1982"
+    },
+    "capital_residential": {
+      "status": "reported complete; capacity conflict pending"
+    },
+    "noble_district": {
+      "status": "reported complete"
+    },
+    "army_expansion": {
+      "status": "ongoing; latest total unverified",
+      "target": 39800,
+      "original_completion_day": 2181
+    },
+    "northern_legion": {
+      "personnel": 1000,
+      "target": 1000,
+      "vanguard": 650,
+      "vanguard_target": 650
+    },
+    "phoenix_medics": {
+      "training_days": 178,
+      "total_days": 270,
+      "target_day": 2241,
+      "target_personnel": 300
+    }
+  },
+  "brewery": {
+    "ownership": "Royal Crown 100%",
+    "contractor": "Royal Arcane Construction Company",
+    "budget": 56000000,
+    "land_hectares_planned": 500,
+    "current_capacity_l": 500000000,
+    "target_capacity_l": 1250000000,
+    "target_day": 2179,
+    "workforce_target": 1500,
+    "workforce_status": "mobilisation pending",
+    "future_capacity_provision_l": 5000000000,
+    "product_capacity_l": {
+      "premium_lager": 700000000,
+      "amber_lager": 450000000,
+      "single_malt_whisky": 100000000
+    },
+    "existing_contracted_l": 473000000,
+    "new_contracts": [
+      {
+        "customer": "Varkessian Imperial Merchants' Consortium",
+        "litres": 220000000,
+        "years": 10
+      },
+      {
+        "customer": "Valmerian Commercial Association",
+        "litres": 85000000,
+        "years": 10
+      },
+      {
+        "customer": "Eastern Kingdoms Trade Consortium",
+        "litres": 160000000,
+        "years": 7
+      },
+      {
+        "customer": "Southern Maritime Merchants' Guild",
+        "litres": 125000000,
+        "years": 5
+      },
+      {
+        "customer": "Imperial Hospitality and Luxury Association",
+        "litres": 60000000,
+        "years": 10
+      }
+    ],
+    "new_contract_status": "Five signed by Day2149; phased delivery, future revenue not credited",
+    "new_demand_l": {
+      "premium_lager": 350000000,
+      "amber_lager": 250000000,
+      "single_malt_whisky": 50000000
+    },
+    "annual_incremental_revenue": 507720000,
+    "annual_incremental_profit_estimate": 456948000,
+    "monthly_incremental_profit_estimate": 38079000,
+    "operating_cost_assumption": 0.1,
+    "as_of_day": 2149,
+    "annual_contracted_total_l": 1123000000,
+    "existing_product_contract_l": {
+      "premium_lager": 285000000,
+      "amber_lager": 165000000,
+      "single_malt_whisky": 23000000
+    },
+    "original_product_capacity_l": {
+      "premium_lager": 300000000,
+      "amber_lager": 175000000,
+      "single_malt_whisky": 25000000
+    },
+    "prices": {
+      "currency": "100 copper = 1 silver; 100 silver = 1 gold",
+      "premium_bottle_350ml_C": 40,
+      "amber_bottle_350ml_C": 60,
+      "premium_keg_50l_S": 45,
+      "amber_keg_50l_S": 65,
+      "whisky_bottle_700ml_G": 7,
+      "bottle_fraction": 0.7,
+      "keg_fraction": 0.3
+    },
+    "land_note": "500 ha planned reservation conflicts with historical 25000ha facility + 25000ha reserve references; do not treat as total or changed ownership without verification."
+  },
+  "ashen_basin": {
+    "name": "Ashen Basin Royal Mining and Metalworks",
+    "ownership": "Crown",
+    "site_selected_day": 2025,
+    "distance_from_southreach_km": 120,
+    "reserve_km2": 250,
+    "initial_developed_km2": 15,
+    "staff_target": 7000,
+    "settlement_type": "industrial worksite, not independent city",
+    "budget_with_forestry_G": 99000000,
+    "railway_from_southreach": true,
+    "standard_depth_limit_km": 4.4,
+    "restricted_royal_shaft_max_km": 6.5,
+    "commercial_exception": "Mana crystals may be sold; magical minerals restricted",
+    "mineral_deposits_estimates": {
+      "industrial_tonnes": {
+        "iron": 2400000000,
+        "copper": 420000000,
+        "titanium": 180000000,
+        "manganese": 160000000,
+        "zinc": 145000000,
+        "chromium": 120000000,
+        "nickel": 95000000,
+        "aluminium_bearing": 310000000,
+        "tin": 35000000,
+        "tungsten": 12000000,
+        "cobalt": 8000000,
+        "molybdenum": 6000000,
+        "lead": 25000000
+      },
+      "precious_contained_tonnes": {
+        "gold": 8400,
+        "silver": 62000,
+        "platinum": 1850,
+        "palladium": 1200
+      },
+      "gem_carats": {
+        "diamonds": 18000000,
+        "rubies": 4200000,
+        "sapphires": 6800000,
+        "emeralds": 3600000
+      },
+      "magical_tonnes": {
+        "aetherium": 18500,
+        "mana_crystals": 240000,
+        "unidentified_celestial": 6200,
+        "unidentified_high_density": 9800
+      }
+    },
+    "annual_target": {
+      "ore_tonnes": 5000000,
+      "steel_tonnes": 1500000,
+      "nonferrous_tonnes": 150000,
+      "alloys_tonnes": 100000
+    },
+    "status": "under construction; not producing",
+    "renewal_inscription": {
+      "status": "Concept only; not researched or installed",
+      "scope": "Single mine, crown secret",
+      "security": "Royal restricted chamber and magical protections planned"
+    },
+    "forestry": {
+      "name": "Royal Southern Forestry",
+      "staff_target": 2000,
+      "area_ha": 50000,
+      "annual_timber_m3": 500000,
+      "annual_lumber_m3": 350000
+    }
+  },
+  "trade_agreements_current": {
+    "valmere": {
+      "queen": "Adelaide Vaelmont",
+      "status": "Autonomous tribute state",
+      "tribute_initial_G": 5000000,
+      "initial_months": 6,
+      "tribute_permanent_G": 15000000,
+      "first_payment_day": 2010,
+      "first_payment_received_G": 5000000,
+      "consortium_split": [
+        0.5,
+        0.5
+      ],
+      "recovered_dravenhold_G": 156000000,
+      "estimated_outstanding_as_of_day2021_G": 106000000,
+      "monthly_surplus_before_tribute_projection_G": 39550000,
+      "development_grant_G": 25000000,
+      "matching_valmere_G": 25000000,
+      "grant_day": 2109,
+      "railway": "Fully operational Day2117",
+      "relationship": "Close friendship, flirtatious teasing; Day2116 Westhaven shopping, beer, sunset dinner paid by Adelaide, harbour walk until after midnight; hand kiss and friendly embrace at farewell; explicitly non-romantic, respects princess relationships; future Valmere outing suggested, no date set."
+    },
+    "north": {
+      "guardian": "Magnus Frostward",
+      "four_clans_voluntarily_joined_day": 2066,
+      "development_budget_G": 15000000,
+      "culture_and_ancestral_rights_protected": true,
+      "local_autonomy": true,
+      "confederation": "Hakon Skarvath withdrew claims after formal duel Day2097; no annexation or war."
+    },
+    "empire": {
+      "imperial_family_visit_day_range": [
+        2106,
+        2112
+      ],
+      "relations": "Friendly; existing defensive pact and approved courtship; no engagement yet"
+    }
   }
 }

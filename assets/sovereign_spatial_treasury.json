@@ -241,6 +241,34 @@
           "consumed": true
         }
       ]
+    },
+    {
+      "name": "Primordial Astral Behemoth",
+      "day": 1981,
+      "turn": 1353,
+      "quantity": 1,
+      "id": "primordial_astral_behemoth_day1981",
+      "compartment": "magical_beast_corpses",
+      "owner": "Azra Franks",
+      "temporal_stasis": true,
+      "harvested": false,
+      "research_materials_separately_counted": false
+    },
+    {
+      "name": "Primordial Astral Dragon",
+      "day": 2099,
+      "quantity": 1,
+      "length_m_estimated": 94,
+      "wingspan_m_estimated": 186,
+      "age_estimated": 11400,
+      "residual_mana_percent_estimated": 42,
+      "heart_intact": true,
+      "id": "primordial_astral_dragon_day2099",
+      "compartment": "magical_beast_corpses",
+      "owner": "Azra Franks",
+      "temporal_stasis": true,
+      "harvested": false,
+      "research_materials_separately_counted": false
     }
   ],
   "transactions": [
@@ -291,5 +319,27 @@
     "No duplication or disappearance",
     "Persist contents compartments permissions and expansions across sessions"
   ],
-  "validation": "Small object tests and successful complete 190-tonne estimated Behemoth corpse transfer."
+  "validation": "Small object tests and successful complete 190-tonne estimated Behemoth corpse transfer.",
+  "latest_equipment_index": [
+    {
+      "name": "Aetherion — Sovereign Longsword",
+      "record": "items/aetherion.json"
+    },
+    {
+      "name": "Eternal Sovereign Armor",
+      "record": "items/eternal_armor.json"
+    },
+    {
+      "name": "Eternal Halberd",
+      "record": "items/eternal_halberd.json",
+      "created_turn": 1426,
+      "created_day": 2097,
+      "creation_internal_days": 2,
+      "mastery_internal_days": 10,
+      "core": "Substantial personal mana stored; exact quantity unknown",
+      "condition": "Operational; tested against Primordial Astral Dragon",
+      "storage": "Sovereign Spatial Treasury"
+    }
+  ],
+  "inventory_reconciliation_note": "Partial inventory index, historical items remain; exact full inventory and materials consumption unverified."
 }

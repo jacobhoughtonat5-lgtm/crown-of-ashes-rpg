@@ -24,7 +24,10 @@
     "father": "Edmund59 retired infantry sergeant",
     "mother": "Helena56 healer",
     "brother": "Marcus34 blacksmith",
-    "sister": "Amelia24 restoration mage"
+    "sister": "Amelia24 restoration mage",
+    "children": [
+      "arthur_voss"
+    ]
   },
   "adventuring": {
     "years": 5,
@@ -247,5 +250,12 @@
     "estate_offered": true,
     "estate_preference": "Comfortable spacious family home, garden and training courtyard",
     "speaker": "Azra Franks"
-  }
+  },
+  "latest_family_event": {
+    "day": 2149,
+    "child": "arthur_voss",
+    "godfather": "azra_franks",
+    "private_memory": "Healthy mother of Arthur, knows intended journey and marriage plans; close trusted friend."
+  },
+  "location": "Voss Manor — Private Bedroom"
 }

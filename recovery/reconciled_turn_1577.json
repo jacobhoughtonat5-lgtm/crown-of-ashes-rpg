@@ -1,0 +1,611 @@
+{
+  "schema_version": 1,
+  "day": 2149,
+  "completed_turn": 1577,
+  "next_turn": 1578,
+  "next_autosave_turn": 1584,
+  "clock": {
+    "day": 2149,
+    "time": "11:35:00"
+  },
+  "location": "Voss Manor — Private Bedroom",
+  "scene": "Azra visiting newborn godson Arthur Voss with Garran and Eleanor. Arthur is healthy and has been returned to Eleanor. Azra plans approximately one year of world exploration before proposing to Aurelia, Anastasia and Victoria; he confirms he plans to take the princesses with him. No travel, military expansion, marriage or departure authorised yet. Await free-form player action.",
+  "awaiting_player_action": true,
+  "player": {
+    "name": "King Azra Franks",
+    "age_last_confirmed": 20,
+    "age_confirmed_day": 1926,
+    "current_age_unverified": true,
+    "health_percent": 100,
+    "mana_percent": 100,
+    "mana_capacity_exact": null,
+    "genesis_eye": "Dormant",
+    "chronos_lab_ratio": 10000,
+    "mana_cultivation": {
+      "internal_days": 1000,
+      "elixirs_approx": 142,
+      "inventory_and_exact_gains_unverified": true
+    },
+    "equipment": [
+      {
+        "name": "Aetherion — Sovereign Longsword",
+        "record": "items/aetherion.json"
+      },
+      {
+        "name": "Eternal Sovereign Armor",
+        "record": "items/eternal_armor.json"
+      },
+      {
+        "name": "Eternal Halberd",
+        "record": "items/eternal_halberd.json",
+        "created_turn": 1426,
+        "created_day": 2097,
+        "creation_internal_days": 2,
+        "mastery_internal_days": 10,
+        "core": "Substantial personal mana stored; exact quantity unknown",
+        "condition": "Operational; tested against Primordial Astral Dragon",
+        "storage": "Sovereign Spatial Treasury"
+      }
+    ],
+    "spatial_treasury": {
+      "record": "assets/sovereign_spatial_treasury.json",
+      "added_whole_unharvested_specimens": [
+        {
+          "name": "Primordial Astral Behemoth",
+          "day": 1981,
+          "turn": 1353,
+          "quantity": 1
+        },
+        {
+          "name": "Primordial Astral Dragon",
+          "day": 2099,
+          "quantity": 1,
+          "length_m_estimated": 94,
+          "wingspan_m_estimated": 186,
+          "age_estimated": 11400,
+          "residual_mana_percent_estimated": 42,
+          "heart_intact": true
+        }
+      ],
+      "note": "Earlier carcasses remain preserved; no materials counted separately."
+    },
+    "mercenary_contracts": {
+      "completed": "Primordial Astral Dragon",
+      "reward_G": 60000000,
+      "remaining_unaccepted": [
+        {
+          "name": "Abyssal Expedition",
+          "reward_G": 35000000
+        },
+        {
+          "name": "Forsaken Kingdom",
+          "reward_G": 45000000
+        },
+        {
+          "name": "Ashen Brotherhood",
+          "reward_G": 50000000
+        },
+        {
+          "name": "Celestial Rupture",
+          "reward_G": 80000000
+        }
+      ]
+    },
+    "intentions": {
+      "world_exploration": true,
+      "duration_approx_years": 1,
+      "princesses_accompany": true,
+      "periodic_returns_possible": true,
+      "marriage_proposals_after_exploration": true,
+      "future_family": true,
+      "expand_military_before_departure": true,
+      "orders_issued": false,
+      "departure_date": null
+    }
+  },
+  "arthur": {
+    "name": "Arthur Voss",
+    "birth_day": 2149,
+    "birth_time": "10:36",
+    "father": "Garran Voss",
+    "mother": "Eleanor Voss",
+    "godfather": "Azra Franks",
+    "health": "Healthy; non-invasive magical examination Day2149; no alterations",
+    "hereditary_eyes": "Warseer Eyes dormant",
+    "physiology": "Voss Warseer Physiology — Version II",
+    "affinities": [
+      "Lightning",
+      "Fire"
+    ],
+    "succession": "first heir House Voss",
+    "id": "arthur_voss",
+    "gender": "Male",
+    "mother_id": "eleanor_ravenshield",
+    "father_id": "garran_voss",
+    "godfather_id": "azra_franks",
+    "location": "Voss Manor — Private Bedroom"
+  },
+  "population": {
+    "as_of_day": 2119,
+    "capital": {
+      "population_estimated": 186420,
+      "capacity_reported": 220000,
+      "previous_capacity": 269600,
+      "capacity_conflict": true
+    },
+    "southreach": {
+      "population_estimated": 78450,
+      "capacity_before_expansion": 100000,
+      "target_capacity": 150000,
+      "earlier_day2021_estimate": 81840,
+      "conflict": "Reported Day2119 population is below Day2021 estimate; no census reconciliation."
+    },
+    "westhaven": {
+      "population_estimated": 62380,
+      "capacity": 100000
+    },
+    "three_cities_total_estimated": 327250,
+    "northern": {
+      "population": 42616,
+      "previous": 22416,
+      "added": 20200,
+      "clans": [
+        {
+          "name": "Ironpeak",
+          "population": 6840,
+          "leader": "Bjorn"
+        },
+        {
+          "name": "Winterfang",
+          "population": 4720,
+          "leader": "Astrid"
+        },
+        {
+          "name": "Stormveil",
+          "population": 5360,
+          "leader": "Eirik"
+        },
+        {
+          "name": "Whitehorn",
+          "population": 3280,
+          "leader": "Ragnvald"
+        }
+      ]
+    },
+    "national": {
+      "last_reported_estimate": 1008460,
+      "as_of_day": 1981,
+      "current_total": null,
+      "note": "No verified current census; do not mechanically add later populations and city estimates."
+    }
+  },
+  "projects": {
+    "eternal_sovereign": {
+      "progress_percent": 79,
+      "target_day": 2205
+    },
+    "ashen_basin": {
+      "progress_percent": 76,
+      "budget_G": 99000000,
+      "budget_includes_forestry": true
+    },
+    "southern_forestry": {
+      "progress_percent": 94
+    },
+    "southreach_expansion": {
+      "progress_percent": 96,
+      "target_day": 2159,
+      "target_capacity": 150000,
+      "budget_G": 30000000,
+      "acceleration_G": 5000000
+    },
+    "southern_railway": {
+      "construction_percent": 100,
+      "certification": "pending"
+    },
+    "valmerian_railway": {
+      "construction_percent": 100,
+      "certification": "complete",
+      "commissioned_day": 2117,
+      "length_km": 4200,
+      "budget_G": 78000000,
+      "ceremony_day": 2109,
+      "proposed_additional_budget_G": 3000000,
+      "proposed_permanent_staff": 2800,
+      "proposals_approved": false
+    },
+    "brewery_phase_ii": {
+      "progress_percent": 48,
+      "target_day": 2179,
+      "budget_G": 56000000
+    },
+    "construction_company": {
+      "personnel": 6000,
+      "brigades": 24,
+      "status": "operational",
+      "proposed_expansion_to": 10000,
+      "proposed_budget_G": 30000000,
+      "approved": false
+    },
+    "wayfarer": {
+      "frigates": 20,
+      "status": "ongoing; latest percentage unverified"
+    },
+    "naval_academy": {
+      "status": "operational"
+    },
+    "westhaven": {
+      "status": "operational"
+    },
+    "brackenhold": {
+      "status": "completed Day1982"
+    },
+    "capital_residential": {
+      "status": "reported complete; capacity conflict pending"
+    },
+    "noble_district": {
+      "status": "reported complete"
+    },
+    "army_expansion": {
+      "status": "ongoing; latest total unverified",
+      "target": 39800,
+      "original_completion_day": 2181
+    },
+    "northern_legion": {
+      "personnel": 1000,
+      "target": 1000,
+      "vanguard": 650,
+      "vanguard_target": 650
+    },
+    "phoenix_medics": {
+      "training_days": 178,
+      "total_days": 270,
+      "target_day": 2241,
+      "target_personnel": 300
+    }
+  },
+  "finance": {
+    "as_of_day": 2149,
+    "available_treasury_estimate_G": 358611232,
+    "national_debt_G": 0,
+    "estimate_not_audited": true,
+    "known_receipts_already_reflected": {
+      "consortium_G": 156000000,
+      "first_tribute_G": 5000000,
+      "guild_advance_G": 902187.5,
+      "dragon_contract_G": 60000000
+    },
+    "consortium_estimated_outstanding_as_of_day2021_G": 106000000,
+    "later_receipts_unverified": true,
+    "monthly_forecast_G": {
+      "domestic_railway": 22500000,
+      "imperial_railway": 32000000,
+      "valmerian_railway": 13500000,
+      "railway_cost": 16800000,
+      "railway_profit": 51200000,
+      "products": 35712800,
+      "brewery": 22836041,
+      "commercial": 14930000,
+      "taxation": 11758000,
+      "tribute": 5000000,
+      "gross": 158236841,
+      "expenses": 28585000,
+      "surplus": 129651841,
+      "after_tribute_increase": 139651841,
+      "after_tribute_and_brewery": 177730841,
+      "railway": {
+        "domestic": {
+          "gross": 22500000,
+          "cost": 5400000,
+          "profit": 17100000
+        },
+        "imperial": {
+          "gross": 32000000,
+          "cost": 7200000,
+          "profit": 24800000
+        },
+        "valmerian": {
+          "gross": 13500000,
+          "cost": 4200000,
+          "profit": 9300000
+        }
+      },
+      "products_detail": {
+        "royal_panacea": 16872800,
+        "mana_recovery": 14400000,
+        "moonveil": 840000,
+        "agricultural_exports": 3600000
+      },
+      "brewery_detail": {
+        "premium_lager": 1067500,
+        "amber": 935208,
+        "whisky": 20833333
+      },
+      "commercial_detail": {
+        "trade_district": 6400000,
+        "industrial_district": 3800000,
+        "westhaven_harbour": 2800000,
+        "ironhollow": 680000,
+        "leases": 1250000
+      },
+      "tax_detail": {
+        "personal": 2400000,
+        "business": 3200000,
+        "agricultural": 1450000,
+        "land": 1100000,
+        "customs": 3000000,
+        "licences": 608000
+      }
+    },
+    "treasury_bridge": {
+      "day2117": 281315935,
+      "day2119": 233959391,
+      "day2149": 358611232,
+      "day2119_southreach_additional_commitment": 5000000,
+      "month_surplus_estimated": 129651841
+    },
+    "notes": [
+      "Treasury is a working available-funds estimate, not a fully audited cash ledger; no new cash credited during reconciliation.",
+      "Historical receipts already counted, not new credits. Subsequent tribute and recovered assets unverified.",
+      "Forecast versus historical actual production and operating costs unresolved. Brewery base forecast uses inconsistent historical revenue and capacity assumptions; retained as simulation forecast, not an audited receipt.",
+      "Tribute rises from 5M to 15M per month after initial six months, around Day2160; no new payment booked."
+    ]
+  },
+  "brewery": {
+    "ownership": "Royal Crown 100%",
+    "contractor": "Royal Arcane Construction Company",
+    "budget": 56000000,
+    "land_hectares_planned": 500,
+    "current_capacity_l": 500000000,
+    "target_capacity_l": 1250000000,
+    "target_day": 2179,
+    "workforce_target": 1500,
+    "workforce_status": "mobilisation pending",
+    "future_capacity_provision_l": 5000000000,
+    "product_capacity_l": {
+      "premium_lager": 700000000,
+      "amber_lager": 450000000,
+      "single_malt_whisky": 100000000
+    },
+    "existing_contracted_l": 473000000,
+    "new_contracts": [
+      {
+        "customer": "Varkessian Imperial Merchants' Consortium",
+        "litres": 220000000,
+        "years": 10
+      },
+      {
+        "customer": "Valmerian Commercial Association",
+        "litres": 85000000,
+        "years": 10
+      },
+      {
+        "customer": "Eastern Kingdoms Trade Consortium",
+        "litres": 160000000,
+        "years": 7
+      },
+      {
+        "customer": "Southern Maritime Merchants' Guild",
+        "litres": 125000000,
+        "years": 5
+      },
+      {
+        "customer": "Imperial Hospitality and Luxury Association",
+        "litres": 60000000,
+        "years": 10
+      }
+    ],
+    "new_contract_status": "Five signed by Day2149; phased delivery, future revenue not credited",
+    "new_demand_l": {
+      "premium_lager": 350000000,
+      "amber_lager": 250000000,
+      "single_malt_whisky": 50000000
+    },
+    "annual_incremental_revenue": 507720000,
+    "annual_incremental_profit_estimate": 456948000,
+    "monthly_incremental_profit_estimate": 38079000,
+    "operating_cost_assumption": 0.1,
+    "as_of_day": 2149,
+    "annual_contracted_total_l": 1123000000,
+    "existing_product_contract_l": {
+      "premium_lager": 285000000,
+      "amber_lager": 165000000,
+      "single_malt_whisky": 23000000
+    },
+    "original_product_capacity_l": {
+      "premium_lager": 300000000,
+      "amber_lager": 175000000,
+      "single_malt_whisky": 25000000
+    },
+    "prices": {
+      "currency": "100 copper = 1 silver; 100 silver = 1 gold",
+      "premium_bottle_350ml_C": 40,
+      "amber_bottle_350ml_C": 60,
+      "premium_keg_50l_S": 45,
+      "amber_keg_50l_S": 65,
+      "whisky_bottle_700ml_G": 7,
+      "bottle_fraction": 0.7,
+      "keg_fraction": 0.3
+    },
+    "land_note": "500 ha planned reservation conflicts with historical 25000ha facility + 25000ha reserve references; do not treat as total or changed ownership without verification."
+  },
+  "diplomacy": {
+    "valmere": {
+      "queen": "Adelaide Vaelmont",
+      "status": "Autonomous tribute state",
+      "tribute_initial_G": 5000000,
+      "initial_months": 6,
+      "tribute_permanent_G": 15000000,
+      "first_payment_day": 2010,
+      "first_payment_received_G": 5000000,
+      "consortium_split": [
+        0.5,
+        0.5
+      ],
+      "recovered_dravenhold_G": 156000000,
+      "estimated_outstanding_as_of_day2021_G": 106000000,
+      "monthly_surplus_before_tribute_projection_G": 39550000,
+      "development_grant_G": 25000000,
+      "matching_valmere_G": 25000000,
+      "grant_day": 2109,
+      "railway": "Fully operational Day2117",
+      "relationship": "Close friendship, flirtatious teasing; Day2116 Westhaven shopping, beer, sunset dinner paid by Adelaide, harbour walk until after midnight; hand kiss and friendly embrace at farewell; explicitly non-romantic, respects princess relationships; future Valmere outing suggested, no date set."
+    },
+    "north": {
+      "guardian": "Magnus Frostward",
+      "four_clans_voluntarily_joined_day": 2066,
+      "development_budget_G": 15000000,
+      "culture_and_ancestral_rights_protected": true,
+      "local_autonomy": true,
+      "confederation": "Hakon Skarvath withdrew claims after formal duel Day2097; no annexation or war."
+    },
+    "empire": {
+      "imperial_family_visit_day_range": [
+        2106,
+        2112
+      ],
+      "relations": "Friendly; existing defensive pact and approved courtship; no engagement yet"
+    }
+  },
+  "mine": {
+    "name": "Ashen Basin Royal Mining and Metalworks",
+    "ownership": "Crown",
+    "site_selected_day": 2025,
+    "distance_from_southreach_km": 120,
+    "reserve_km2": 250,
+    "initial_developed_km2": 15,
+    "staff_target": 7000,
+    "settlement_type": "industrial worksite, not independent city",
+    "budget_with_forestry_G": 99000000,
+    "railway_from_southreach": true,
+    "standard_depth_limit_km": 4.4,
+    "restricted_royal_shaft_max_km": 6.5,
+    "commercial_exception": "Mana crystals may be sold; magical minerals restricted",
+    "mineral_deposits_estimates": {
+      "industrial_tonnes": {
+        "iron": 2400000000,
+        "copper": 420000000,
+        "titanium": 180000000,
+        "manganese": 160000000,
+        "zinc": 145000000,
+        "chromium": 120000000,
+        "nickel": 95000000,
+        "aluminium_bearing": 310000000,
+        "tin": 35000000,
+        "tungsten": 12000000,
+        "cobalt": 8000000,
+        "molybdenum": 6000000,
+        "lead": 25000000
+      },
+      "precious_contained_tonnes": {
+        "gold": 8400,
+        "silver": 62000,
+        "platinum": 1850,
+        "palladium": 1200
+      },
+      "gem_carats": {
+        "diamonds": 18000000,
+        "rubies": 4200000,
+        "sapphires": 6800000,
+        "emeralds": 3600000
+      },
+      "magical_tonnes": {
+        "aetherium": 18500,
+        "mana_crystals": 240000,
+        "unidentified_celestial": 6200,
+        "unidentified_high_density": 9800
+      }
+    },
+    "annual_target": {
+      "ore_tonnes": 5000000,
+      "steel_tonnes": 1500000,
+      "nonferrous_tonnes": 150000,
+      "alloys_tonnes": 100000
+    },
+    "status": "under construction; not producing",
+    "renewal_inscription": {
+      "status": "Concept only; not researched or installed",
+      "scope": "Single mine, crown secret",
+      "security": "Royal restricted chamber and magical protections planned"
+    },
+    "forestry": {
+      "name": "Royal Southern Forestry",
+      "staff_target": 2000,
+      "area_ha": 50000,
+      "annual_timber_m3": 500000,
+      "annual_lumber_m3": 350000
+    }
+  },
+  "relationships": {
+    "Aurelia": "Romantic partner; individual date Day2113 gardens, lunch, candlelit dinner, dancing; first overnight together; joined Azra again night Day2116/2117.; remains permanent castle resident, mutually in love; no engagement.",
+    "Anastasia": "Romantic partner; Day2114 gravity magic displays, lakeside picnic, suspended pavilion dinner, dancing, first overnight together.; remains permanent castle resident, mutually in love; no engagement.",
+    "Victoria": "Romantic partner; Day2115 sparring, horseback ride, picnic, shopping, sunset dinner, dancing, first overnight together; ongoing playful romantic amnesia joke.; remains permanent castle resident, mutually in love; no engagement.",
+    "Adelaide": "Close friendship, flirtatious teasing; Day2116 Westhaven shopping, beer, sunset dinner paid by Adelaide, harbour walk until after midnight; hand kiss and friendly embrace at farewell; explicitly non-romantic, respects princess relationships; future Valmere outing suggested, no date set.",
+    "Garran": "Azra is close friend, godfather to Arthur; confirmed visit and plans for exploration and subsequent family.",
+    "Eleanor": "Healthy mother of Arthur, knows intended journey and marriage plans; close trusted friend.",
+    "Dawnwards": "Alexander and Catherine; Edmund and Amelia treated as nephew and niece; Azra continued magical lessons during Day2119–2149.",
+    "Magnus": "Trusted Northern Guardian and friend; jointly witnessed resolution of Skarvath claims.",
+    "Marcelle": "Treasurer; knows new construction projects, financial projections and planned developments; no authority to approve new discretionary spending.",
+    "Rowan": "Diplomacy councillor; involved in northern integration."
+  },
+  "limitations": [
+    {
+      "range": "1383–1547",
+      "status": "Recovered through checkpoint summaries, user actions, permanent item records; not complete verbatim or exact turn-by-turn chronology."
+    },
+    {
+      "range": "1548–1576",
+      "status": "Checkpoint event summaries preserved, grouped entries retain original ranges."
+    },
+    {
+      "range": "Calendar",
+      "status": "Day counter authoritative; year/month/day-of-month and accumulated exact minutes not recalculated."
+    },
+    {
+      "range": "Financial ledger, population, military strength, inventory",
+      "status": "Current estimates preserved; unresolved conflicts and missing audited counts explicitly marked."
+    }
+  ],
+  "source_checkpoints": [
+    {
+      "turn": 1547,
+      "path": "recovery/checkpoint_turn_1547.json",
+      "sha": "7381d2ce9fe452bedf18b82d984c72ffccdfc446"
+    },
+    {
+      "turn": 1552,
+      "path": "recovery/checkpoint_turn_1552.json",
+      "sha": "dbb6b67e4e1b0f4d993ed8696bfc06f740a9808f"
+    },
+    {
+      "turn": 1560,
+      "path": "recovery/checkpoint_turn_1560.json",
+      "sha": "b34ed75cf7768076d02efddf6db615032b25406a"
+    },
+    {
+      "turn": 1568,
+      "path": "recovery/checkpoint_turn_1568.json",
+      "sha": "ba342a1e8f47972fa330fdaf82dab7bf6a2941c3"
+    },
+    {
+      "turn": 1576,
+      "path": "recovery/checkpoint_turn_1576.json",
+      "sha": "fb77de0a3a8be04e9d20d50fa23ba0b905259587"
+    },
+    {
+      "turn": 1382,
+      "path": "recovery/backup_turn_1382.md",
+      "source": "User's Library recovery backup"
+    }
+  ],
+  "original_save": {
+    "turn": 1352,
+    "blob": "289c452e9f7e2d05b3e6c0bc16c5c24371939b5d",
+    "path": "recovery/archive/save_state_turn_1352.json"
+  },
+  "unresolved_world_events": [
+    "Silas Mercer remains at large; three merchant vessels missing; no later resolution verified.",
+    "Eternal Mineral Renewal not implemented.",
+    "World expedition, potential military expansion, vault and oversized vessel concepts are not orders."
+  ]
+}

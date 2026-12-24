@@ -3,11 +3,14 @@
   "name": "House Voss",
   "head": "garran_voss",
   "members": [
-    "garran_voss"
+    "garran_voss",
+    "arthur_voss"
   ],
   "family_tree": {
     "known_members": [
-      "garran_voss"
+      "garran_voss",
+      "arthur_voss",
+      "eleanor_ravenshield"
     ],
     "relationships": [
       {
@@ -17,11 +20,22 @@
           "eleanor_ravenshield"
         ],
         "day": 838
+      },
+      {
+        "type": "parentage",
+        "parents": [
+          "garran_voss",
+          "eleanor_ravenshield"
+        ],
+        "child": "arthur_voss",
+        "day": 2149
       }
     ]
   },
   "notes": "Minor martial house; hereditary military nobility sworn to House Franks; Eleanor Ravenshield is founder's spouse and authorised physiology recipient, retains her independent noble house.",
-  "heirs": [],
+  "heirs": [
+    "arthur_voss"
+  ],
   "succession_law": "Hereditary custom; exact rules not yet codified",
   "cadet_branches": [],
   "claims": [],
@@ -50,7 +64,7 @@
         "eleanor_ravenshield"
       ],
       "lightning_affinity": "Permanent in inheritors",
-      "inheritance": "Complete upgraded physiology, Lightning and Fire affinities and elemental synchronisation hereditary; actual descendants not observed; eyes separate",
+      "inheritance": "Version II, Lightning and Fire confirmed in Arthur Voss; Warseer Eyes independently inherited and dormant. Future generations unverified.",
       "consent": true,
       "validation": {
         "neural": "Passed in both living recipients",
@@ -60,8 +74,8 @@
         "mana_circulation": "Passed, prior abilities and affinities preserved",
         "lightning_affinity": "Innate lightning affinity confirmed in both; proficiency still requires training",
         "warseer_compatibility": "Garran's existing Warseer Eyes synchronised successfully; Eleanor does not possess eyes",
-        "fertility": "Magical assessment indicates normal reproductive compatibility; no pregnancy or offspring confirmed",
-        "hereditary_stability": "Completed lineage architecture validated in descendant-cell models; actual multigenerational inheritance not yet observed",
+        "fertility": "First son Arthur born healthy Day2149",
+        "hereditary_stability": "First generation Arthur inherits Version II and both affinities; further generations not observed.",
         "appearance": "Normal human proportions and natural hereditary appearance preserved",
         "activation": "Permanent, passive, no upkeep"
       },
@@ -84,5 +98,27 @@
       },
       "fire_affinity": "Permanent in inheritors"
     }
+  },
+  "first_heir": {
+    "name": "Arthur Voss",
+    "birth_day": 2149,
+    "birth_time": "10:36",
+    "father": "Garran Voss",
+    "mother": "Eleanor Voss",
+    "godfather": "Azra Franks",
+    "health": "Healthy; non-invasive magical examination Day2149; no alterations",
+    "hereditary_eyes": "Warseer Eyes dormant",
+    "physiology": "Voss Warseer Physiology — Version II",
+    "affinities": [
+      "Lightning",
+      "Fire"
+    ],
+    "succession": "first heir House Voss",
+    "id": "arthur_voss",
+    "gender": "Male",
+    "mother_id": "eleanor_ravenshield",
+    "father_id": "garran_voss",
+    "godfather_id": "azra_franks",
+    "location": "Voss Manor — Private Bedroom"
   }
 }

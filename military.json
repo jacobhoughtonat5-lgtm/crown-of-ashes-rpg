@@ -1,5 +1,5 @@
 {
-  "personnel": 240,
+  "personnel": null,
   "wages_unpaid_months": 3,
   "morale": "Low",
   "readiness": "Poor",
@@ -45,5 +45,32 @@
   "casualty_log": [],
   "fortifications": [
     "blackstone_keep"
-  ]
+  ],
+  "opening_personnel": 240,
+  "last_reported_personnel": 25600,
+  "current_status": {
+    "day": 2149,
+    "standing_total": null,
+    "previous_reported": 25600,
+    "land_target": 39800,
+    "combined_target_including_medics": 40100,
+    "northern_legion": {
+      "personnel": 1000,
+      "target": 1000,
+      "vanguard": 650,
+      "vanguard_target": 650
+    },
+    "phoenix_medics": {
+      "training_days": 178,
+      "total_days": 270,
+      "target_day": 2241,
+      "target_personnel": 300
+    },
+    "expansion": {
+      "status": "ongoing; latest total unverified",
+      "target": 39800,
+      "original_completion_day": 2181
+    },
+    "note": "No new expansion approved; current total unverified."
+  }
 }

@@ -6,32 +6,239 @@
   "government": "Absolute hereditary monarchy",
   "milestone": "Broken Kingdom",
   "statistics": {
-    "population": 18400,
-    "territory_km2": 1250,
-    "treasury_gold": 1850,
-    "national_debt_gold": 28000,
-    "standing_military": 240,
-    "settlements": 14,
-    "food_reserve_days": 26,
-    "economic_strength": 12,
-    "military_strength": 8,
-    "infrastructure": 19,
-    "public_loyalty": 24,
-    "political_stability": 31,
-    "food_security": 27,
-    "international_influence": 4
+    "population": null,
+    "territory_km2": null,
+    "treasury_gold": 358611232,
+    "national_debt_gold": 0,
+    "standing_military": null,
+    "settlements": null,
+    "food_reserve_days": null,
+    "economic_strength": 96,
+    "military_strength": 72,
+    "infrastructure": 95,
+    "public_loyalty": 99,
+    "political_stability": 99,
+    "food_security": 99,
+    "international_influence": 42,
+    "committed_gold": null,
+    "uncommitted_gold": 358611232,
+    "day": 2149,
+    "debt_gold": 0,
+    "military": null,
+    "monthly_revenue": 158236841,
+    "monthly_expenditure": 28585000,
+    "monthly_surplus": 129651841,
+    "food_days": null,
+    "moonveil_kg": 22446.4,
+    "moonveil_monthly_kg": 1800,
+    "moonveil_capacity_kg": 100000,
+    "academy_students": 289,
+    "stats": {
+      "economy": 100,
+      "military": 96,
+      "infrastructure": 94,
+      "loyalty": 99,
+      "stability": 99,
+      "food": 100,
+      "influence": 96,
+      "commercial_prosperity": 98
+    },
+    "readiness": {
+      "combat": 97,
+      "conditioning": 98,
+      "discipline": 99,
+      "coordination": 98,
+      "equipment": 93,
+      "morale": 100,
+      "loyalty": 100
+    },
+    "report_note": "Current consolidated working estimates; historical fields not independently audited. Use session_checkpoint.reconciliation_1353_1577 for current values and unresolved conflicts.",
+    "construction_remaining": 400000,
+    "military_remaining": 0,
+    "immigration": {
+      "applications": 1964,
+      "settled": 632,
+      "awaiting": 1012,
+      "rejected_or_withdrawn": 320
+    },
+    "projects": {
+      "capital": 100,
+      "water": 100,
+      "hospital": 100,
+      "military_academy": 100,
+      "fortifications": 100,
+      "industry": 100,
+      "keep": 100,
+      "residential": 100,
+      "agricultural_export": 100,
+      "northern_mining": 100,
+      "lifebloom": 100,
+      "alchemical_facility": 100,
+      "trade_district": 100,
+      "trade_district_phase_ii": 100,
+      "northern_civilian_development": 100,
+      "frostwood_legion": 100,
+      "western_development": 100,
+      "northern_administrative_preparation": 100,
+      "western_legion": 100,
+      "western_royal_military_complex": 100,
+      "grand_residential_district": 78,
+      "royal_mana_fruit_tree_orchard": 58
+    },
+    "keep": {
+      "exterior": 100,
+      "government": 100,
+      "private": 100,
+      "research": 100,
+      "gardens": 100,
+      "utilities": 100,
+      "security": 100
+    },
+    "recruits": {
+      "accepted": 500,
+      "graduated": 500
+    },
+    "agricultural_land_ha": 112460,
+    "restored_agricultural_land_ha": 112460,
+    "annual_projected_agriculture_tonnes": null,
+    "treasury_estimated": true,
+    "capital_population": 186420,
+    "northern_territory": {
+      "official_name": "Northern Territory of Dravenhold",
+      "guardian": "Magnus Frostward",
+      "capital": null,
+      "hereditary_house": "House Frostward",
+      "automatic_hereditary_guardian_succession": null,
+      "population": 42616,
+      "clans_added": [
+        {
+          "name": "Ironpeak",
+          "population": 6840,
+          "leader": "Bjorn"
+        },
+        {
+          "name": "Winterfang",
+          "population": 4720,
+          "leader": "Astrid"
+        },
+        {
+          "name": "Stormveil",
+          "population": 5360,
+          "leader": "Eirik"
+        },
+        {
+          "name": "Whitehorn",
+          "population": 3280,
+          "leader": "Ragnvald"
+        }
+      ],
+      "development_budget_G": 15000000
+    },
+    "military_training": 10226,
+    "military_enrolled": null,
+    "population_note": "No verified current census; do not mechanically add later populations and city estimates.",
+    "military_active": null,
+    "military_in_training": null,
+    "current_project_progress_estimate_day1837": {
+      "westhaven": 10,
+      "southreach": 82,
+      "capital_residential_expansion": 24,
+      "noble_district": 16
+    },
+    "capital_capacity": null,
+    "naval_reserved_gold": 265000000,
+    "population_last_estimated": 1008460,
+    "territory_last_confirmed_estimate_km2": 1194310,
+    "military_last_reported": 25600,
+    "current_project_progress_estimate_day2149": {
+      "eternal_sovereign": {
+        "progress_percent": 79,
+        "target_day": 2205
+      },
+      "ashen_basin": {
+        "progress_percent": 76,
+        "budget_G": 99000000,
+        "budget_includes_forestry": true
+      },
+      "southern_forestry": {
+        "progress_percent": 94
+      },
+      "southreach_expansion": {
+        "progress_percent": 96,
+        "target_day": 2159,
+        "target_capacity": 150000,
+        "budget_G": 30000000,
+        "acceleration_G": 5000000
+      },
+      "southern_railway": {
+        "construction_percent": 100,
+        "certification": "pending"
+      },
+      "valmerian_railway": {
+        "construction_percent": 100,
+        "certification": "complete",
+        "commissioned_day": 2117,
+        "length_km": 4200,
+        "budget_G": 78000000,
+        "ceremony_day": 2109,
+        "proposed_additional_budget_G": 3000000,
+        "proposed_permanent_staff": 2800,
+        "proposals_approved": false
+      },
+      "brewery_phase_ii": {
+        "progress_percent": 48,
+        "target_day": 2179,
+        "budget_G": 56000000
+      },
+      "construction_company": {
+        "personnel": 6000,
+        "brigades": 24,
+        "status": "operational",
+        "proposed_expansion_to": 10000,
+        "proposed_budget_G": 30000000,
+        "approved": false
+      },
+      "wayfarer": {
+        "frigates": 20,
+        "status": "ongoing; latest percentage unverified"
+      },
+      "naval_academy": {
+        "status": "operational"
+      },
+      "westhaven": {
+        "status": "operational"
+      },
+      "brackenhold": {
+        "status": "completed Day1982"
+      },
+      "capital_residential": {
+        "status": "reported complete; capacity conflict pending"
+      },
+      "noble_district": {
+        "status": "reported complete"
+      },
+      "army_expansion": {
+        "status": "ongoing; latest total unverified",
+        "target": 39800,
+        "original_completion_day": 2181
+      },
+      "northern_legion": {
+        "personnel": 1000,
+        "target": 1000,
+        "vanguard": 650,
+        "vanguard_target": 650
+      },
+      "phoenix_medics": {
+        "training_days": 178,
+        "total_days": 270,
+        "target_day": 2241,
+        "target_personnel": 300
+      }
+    }
   },
   "conditions": [
-    "Severe debt",
-    "Poverty and unemployment",
-    "Declining agriculture",
-    "Deteriorating infrastructure",
-    "Underpaid soldiers",
-    "Corrupt officials",
-    "Tax-defiant aristocrats",
-    "Weak industry",
-    "Almost nonexistent magical infrastructure",
-    "No significant foreign allies"
+    "Debt-free; operating economy and continuing industrial development",
+    "Latest totals and finances pending verification"
   ],
   "settlement_ids": [
     "blackstone_keep",
@@ -74,61 +281,179 @@
     "royal_moonveil_plantation": "assets/royal_moonveil_plantation.json"
   },
   "latest_project_status": {
-    "day": 1837,
+    "day": 2149,
     "projects": {
+      "eternal_sovereign": {
+        "progress_percent": 79,
+        "target_day": 2205
+      },
+      "ashen_basin": {
+        "progress_percent": 76,
+        "budget_G": 99000000,
+        "budget_includes_forestry": true
+      },
+      "southern_forestry": {
+        "progress_percent": 94
+      },
+      "southreach_expansion": {
+        "progress_percent": 96,
+        "target_day": 2159,
+        "target_capacity": 150000,
+        "budget_G": 30000000,
+        "acceleration_G": 5000000
+      },
+      "southern_railway": {
+        "construction_percent": 100,
+        "certification": "pending"
+      },
+      "valmerian_railway": {
+        "construction_percent": 100,
+        "certification": "complete",
+        "commissioned_day": 2117,
+        "length_km": 4200,
+        "budget_G": 78000000,
+        "ceremony_day": 2109,
+        "proposed_additional_budget_G": 3000000,
+        "proposed_permanent_staff": 2800,
+        "proposals_approved": false
+      },
+      "brewery_phase_ii": {
+        "progress_percent": 48,
+        "target_day": 2179,
+        "budget_G": 56000000
+      },
+      "construction_company": {
+        "personnel": 6000,
+        "brigades": 24,
+        "status": "operational",
+        "proposed_expansion_to": 10000,
+        "proposed_budget_G": 30000000,
+        "approved": false
+      },
+      "wayfarer": {
+        "frigates": 20,
+        "status": "ongoing; latest percentage unverified"
+      },
+      "naval_academy": {
+        "status": "operational"
+      },
       "westhaven": {
-        "budget_gold": 122000000,
-        "completion_day": 2114,
-        "progress_estimate_percent": 10,
-        "prior_estimate_percent": 7,
-        "ship_construction_authorised": false,
-        "naval_recruitment_authorised": false
+        "status": "operational"
       },
-      "southreach": {
-        "budget_gold": 38000000,
-        "progress_estimate_percent": 82,
-        "prior_estimate_percent": 76
+      "brackenhold": {
+        "status": "completed Day1982"
       },
-      "capital_residential_expansion": {
-        "budget_gold": 7500000,
-        "additional_capacity": 70000,
-        "progress_estimate_percent": 24,
-        "prior_estimate_percent": 18,
-        "approved_day": 1822
+      "capital_residential": {
+        "status": "reported complete; capacity conflict pending"
       },
       "noble_district": {
-        "budget_gold": 25850000,
-        "approved_day": 1822,
-        "completion_day": 2032,
-        "progress_estimate_percent": 16,
-        "prior_estimate_percent": 12,
-        "developed_ha": 900,
-        "reserve_ha": 400,
-        "property_ha": 552,
-        "communal_ha": 348,
-        "capacity": 8000,
-        "properties": {
-          "grand_estates": 12,
-          "large_estates": 70,
-          "standard_residences": 200,
-          "luxury_townhouses": 600
-        },
-        "estate_area_ha": {
-          "grand": 10,
-          "large": 3,
-          "standard": 0.75,
-          "townhouse": 0.12
-        },
-        "founding_house_estates": [
-          "House Voss",
-          "House Frostward",
-          "House Dawnward"
-        ],
-        "crown_retained_grand_estates": 9
+        "status": "reported complete"
+      },
+      "army_expansion": {
+        "status": "ongoing; latest total unverified",
+        "target": 39800,
+        "original_completion_day": 2181
+      },
+      "northern_legion": {
+        "personnel": 1000,
+        "target": 1000,
+        "vanguard": 650,
+        "vanguard_target": 650
+      },
+      "phoenix_medics": {
+        "training_days": 178,
+        "total_days": 270,
+        "target_day": 2241,
+        "target_personnel": 300
       }
     },
-    "population_last_estimate": 1008460,
+    "population": {
+      "as_of_day": 2119,
+      "capital": {
+        "population_estimated": 186420,
+        "capacity_reported": 220000,
+        "previous_capacity": 269600,
+        "capacity_conflict": true
+      },
+      "southreach": {
+        "population_estimated": 78450,
+        "capacity_before_expansion": 100000,
+        "target_capacity": 150000,
+        "earlier_day2021_estimate": 81840,
+        "conflict": "Reported Day2119 population is below Day2021 estimate; no census reconciliation."
+      },
+      "westhaven": {
+        "population_estimated": 62380,
+        "capacity": 100000
+      },
+      "three_cities_total_estimated": 327250,
+      "northern": {
+        "population": 42616,
+        "previous": 22416,
+        "added": 20200,
+        "clans": [
+          {
+            "name": "Ironpeak",
+            "population": 6840,
+            "leader": "Bjorn"
+          },
+          {
+            "name": "Winterfang",
+            "population": 4720,
+            "leader": "Astrid"
+          },
+          {
+            "name": "Stormveil",
+            "population": 5360,
+            "leader": "Eirik"
+          },
+          {
+            "name": "Whitehorn",
+            "population": 3280,
+            "leader": "Ragnvald"
+          }
+        ]
+      },
+      "national": {
+        "last_reported_estimate": 1008460,
+        "as_of_day": 1981,
+        "current_total": null,
+        "note": "No verified current census; do not mechanically add later populations and city estimates."
+      }
+    },
     "census_pending": true,
     "records": "save_state.json"
-  }
+  },
+  "historical_opening_statistics": {
+    "population": 18400,
+    "territory_km2": 1250,
+    "treasury_gold": 1850,
+    "national_debt_gold": 28000,
+    "standing_military": 240,
+    "settlements": 14,
+    "food_reserve_days": 26,
+    "economic_strength": 12,
+    "military_strength": 8,
+    "infrastructure": 19,
+    "public_loyalty": 24,
+    "political_stability": 31,
+    "food_security": 27,
+    "international_influence": 4
+  },
+  "current_conditions": [
+    "Debt-free; operating economy and continuing industrial development",
+    "Latest totals and finances pending verification"
+  ],
+  "opening_conditions": [
+    "Severe debt",
+    "Poverty and unemployment",
+    "Declining agriculture",
+    "Deteriorating infrastructure",
+    "Underpaid soldiers",
+    "Corrupt officials",
+    "Tax-defiant aristocrats",
+    "Weak industry",
+    "Almost nonexistent magical infrastructure",
+    "No significant foreign allies"
+  ]
 }

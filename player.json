@@ -1,7 +1,7 @@
 {
   "id": "azra_franks",
   "name": "Azra Franks",
-  "age": 15,
+  "age": 20,
   "born": {
     "year": 832,
     "month": null,
@@ -11,9 +11,9 @@
   "race": "Human",
   "height_cm": 190.5,
   "appearance": "Extremely handsome; tall, athletic, naturally powerful and well-proportioned. Pure-white hair and natural right iris; left Genesis Eye appears naturally white while Dormant and Divine Empyrean while Activated.",
-  "title": "Sovereign Lord of Dravenhold",
+  "title": "King of Dravenhold",
   "dynasty_id": "house_franks",
-  "location": "blackstone_keep",
+  "location": "Voss Manor — Private Bedroom",
   "sovereign_authority": "Absolute; no regent",
   "innate_attributes": {
     "magical_aptitude": 100,
@@ -124,13 +124,120 @@
     "Inherited court attire",
     "Grand Cross of Astorian Liberation",
     "Genesis Eye (one; permanently implanted in left eye)",
-    "Original natural left eye (removed intact; privately arcane-preserved in laboratory)"
+    "Original natural left eye (removed intact; privately arcane-preserved in laboratory)",
+    "Aetherion — Sovereign Longsword",
+    "Eternal Sovereign Armor",
+    "Eternal Halberd"
   ],
-  "relationships": {},
+  "relationships": {
+    "Aurelia": "Romantic partner; individual date Day2113 gardens, lunch, candlelit dinner, dancing; first overnight together; joined Azra again night Day2116/2117.; remains permanent castle resident, mutually in love; no engagement.",
+    "Anastasia": "Romantic partner; Day2114 gravity magic displays, lakeside picnic, suspended pavilion dinner, dancing, first overnight together.; remains permanent castle resident, mutually in love; no engagement.",
+    "Victoria": "Romantic partner; Day2115 sparring, horseback ride, picnic, shopping, sunset dinner, dancing, first overnight together; ongoing playful romantic amnesia joke.; remains permanent castle resident, mutually in love; no engagement.",
+    "Adelaide": "Close friendship, flirtatious teasing; Day2116 Westhaven shopping, beer, sunset dinner paid by Adelaide, harbour walk until after midnight; hand kiss and friendly embrace at farewell; explicitly non-romantic, respects princess relationships; future Valmere outing suggested, no date set.",
+    "Garran": "Azra is close friend, godfather to Arthur; confirmed visit and plans for exploration and subsequent family.",
+    "Eleanor": "Healthy mother of Arthur, knows intended journey and marriage plans; close trusted friend.",
+    "Dawnwards": "Alexander and Catherine; Edmund and Amelia treated as nephew and niece; Azra continued magical lessons during Day2119–2149.",
+    "Magnus": "Trusted Northern Guardian and friend; jointly witnessed resolution of Skarvath claims.",
+    "Marcelle": "Treasurer; knows new construction projects, financial projections and planned developments; no authority to approve new discretionary spending.",
+    "Rowan": "Diplomacy councillor; involved in northern integration."
+  },
   "personality": "Player controlled",
   "morality": "Player controlled",
   "secrets": [
     "Innate potential not known by surviving council or foreign rulers."
   ],
-  "latest_checkpoint_reference": "save_state.json"
+  "latest_checkpoint_reference": "save_state.json",
+  "age_note": "Last confirmed Day1926; exact current age not verified.",
+  "current_state": {
+    "name": "King Azra Franks",
+    "age_last_confirmed": 20,
+    "age_confirmed_day": 1926,
+    "current_age_unverified": true,
+    "health_percent": 100,
+    "mana_percent": 100,
+    "mana_capacity_exact": null,
+    "genesis_eye": "Dormant",
+    "chronos_lab_ratio": 10000,
+    "mana_cultivation": {
+      "internal_days": 1000,
+      "elixirs_approx": 142,
+      "inventory_and_exact_gains_unverified": true
+    },
+    "equipment": [
+      {
+        "name": "Aetherion — Sovereign Longsword",
+        "record": "items/aetherion.json"
+      },
+      {
+        "name": "Eternal Sovereign Armor",
+        "record": "items/eternal_armor.json"
+      },
+      {
+        "name": "Eternal Halberd",
+        "record": "items/eternal_halberd.json",
+        "created_turn": 1426,
+        "created_day": 2097,
+        "creation_internal_days": 2,
+        "mastery_internal_days": 10,
+        "core": "Substantial personal mana stored; exact quantity unknown",
+        "condition": "Operational; tested against Primordial Astral Dragon",
+        "storage": "Sovereign Spatial Treasury"
+      }
+    ],
+    "spatial_treasury": {
+      "record": "assets/sovereign_spatial_treasury.json",
+      "added_whole_unharvested_specimens": [
+        {
+          "name": "Primordial Astral Behemoth",
+          "day": 1981,
+          "turn": 1353,
+          "quantity": 1
+        },
+        {
+          "name": "Primordial Astral Dragon",
+          "day": 2099,
+          "quantity": 1,
+          "length_m_estimated": 94,
+          "wingspan_m_estimated": 186,
+          "age_estimated": 11400,
+          "residual_mana_percent_estimated": 42,
+          "heart_intact": true
+        }
+      ],
+      "note": "Earlier carcasses remain preserved; no materials counted separately."
+    },
+    "mercenary_contracts": {
+      "completed": "Primordial Astral Dragon",
+      "reward_G": 60000000,
+      "remaining_unaccepted": [
+        {
+          "name": "Abyssal Expedition",
+          "reward_G": 35000000
+        },
+        {
+          "name": "Forsaken Kingdom",
+          "reward_G": 45000000
+        },
+        {
+          "name": "Ashen Brotherhood",
+          "reward_G": 50000000
+        },
+        {
+          "name": "Celestial Rupture",
+          "reward_G": 80000000
+        }
+      ]
+    },
+    "intentions": {
+      "world_exploration": true,
+      "duration_approx_years": 1,
+      "princesses_accompany": true,
+      "periodic_returns_possible": true,
+      "marriage_proposals_after_exploration": true,
+      "future_family": true,
+      "expand_military_before_departure": true,
+      "orders_issued": false,
+      "departure_date": null
+    }
+  }
 }

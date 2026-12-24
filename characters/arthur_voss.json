@@ -1,0 +1,22 @@
+{
+  "name": "Arthur Voss",
+  "birth_day": 2149,
+  "birth_time": "10:36",
+  "father": "Garran Voss",
+  "mother": "Eleanor Voss",
+  "godfather": "Azra Franks",
+  "health": "Healthy; non-invasive magical examination Day2149; no alterations",
+  "hereditary_eyes": "Warseer Eyes dormant",
+  "physiology": "Voss Warseer Physiology — Version II",
+  "affinities": [
+    "Lightning",
+    "Fire"
+  ],
+  "succession": "first heir House Voss",
+  "id": "arthur_voss",
+  "gender": "Male",
+  "mother_id": "eleanor_ravenshield",
+  "father_id": "garran_voss",
+  "godfather_id": "azra_franks",
+  "location": "Voss Manor — Private Bedroom"
+}
