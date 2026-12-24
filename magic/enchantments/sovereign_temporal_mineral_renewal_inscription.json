@@ -1,0 +1,213 @@
+{
+  "name": "Sovereign Temporal Mineral Renewal Inscription",
+  "creator": "King Azra Franks",
+  "owner": "Crown of Dravenhold",
+  "classification": "Primordial Large-Area Geological Enchantment",
+  "day": 2187,
+  "turn": 1622,
+  "research_status": "completed in fictional laboratory simulation",
+  "installation_status": "pending",
+  "active": false,
+  "location": "Royal Ashen Basin Mining and Metalworks",
+  "territory_km2": 250,
+  "surveyed_depth_km": 6.5,
+  "internal_research_days": 28,
+  "external_seconds": 241.92,
+  "temporal_ratio": 10000,
+  "annual_regeneration_fraction": 0.5,
+  "monthly_fraction": 0.041666666666666664,
+  "daily_fraction": 0.0013698630136986301,
+  "maximum_capacity_fraction": 1,
+  "deposits": [
+    {
+      "name": "Iron ore",
+      "unit": "tonnes",
+      "original_estimated_capacity": 2400000000,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 1200000000
+    },
+    {
+      "name": "Copper",
+      "unit": "tonnes",
+      "original_estimated_capacity": 420000000,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 210000000
+    },
+    {
+      "name": "Aluminium ore",
+      "unit": "tonnes",
+      "original_estimated_capacity": 310000000,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 155000000
+    },
+    {
+      "name": "Titanium",
+      "unit": "tonnes",
+      "original_estimated_capacity": 180000000,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 90000000
+    },
+    {
+      "name": "Manganese",
+      "unit": "tonnes",
+      "original_estimated_capacity": 160000000,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 80000000
+    },
+    {
+      "name": "Zinc",
+      "unit": "tonnes",
+      "original_estimated_capacity": 145000000,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 72500000
+    },
+    {
+      "name": "Chromium",
+      "unit": "tonnes",
+      "original_estimated_capacity": 120000000,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 60000000
+    },
+    {
+      "name": "Nickel",
+      "unit": "tonnes",
+      "original_estimated_capacity": 95000000,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 47500000
+    },
+    {
+      "name": "Tin",
+      "unit": "tonnes",
+      "original_estimated_capacity": 35000000,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 17500000
+    },
+    {
+      "name": "Lead",
+      "unit": "tonnes",
+      "original_estimated_capacity": 25000000,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 12500000
+    },
+    {
+      "name": "Tungsten",
+      "unit": "tonnes",
+      "original_estimated_capacity": 12000000,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 6000000
+    },
+    {
+      "name": "Cobalt",
+      "unit": "tonnes",
+      "original_estimated_capacity": 8000000,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 4000000
+    },
+    {
+      "name": "Molybdenum",
+      "unit": "tonnes",
+      "original_estimated_capacity": 6000000,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 3000000
+    },
+    {
+      "name": "Gold",
+      "unit": "tonnes",
+      "original_estimated_capacity": 8400,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 4200
+    },
+    {
+      "name": "Silver",
+      "unit": "tonnes",
+      "original_estimated_capacity": 62000,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 31000
+    },
+    {
+      "name": "Platinum",
+      "unit": "tonnes",
+      "original_estimated_capacity": 1850,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 925
+    },
+    {
+      "name": "Palladium",
+      "unit": "tonnes",
+      "original_estimated_capacity": 1200,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 600
+    },
+    {
+      "name": "Aetherium",
+      "unit": "tonnes",
+      "original_estimated_capacity": 18500,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 9250
+    },
+    {
+      "name": "Mana crystals",
+      "unit": "tonnes",
+      "original_estimated_capacity": 240000,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 120000
+    },
+    {
+      "name": "Celestium",
+      "unit": "tonnes",
+      "original_estimated_capacity": 6200,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 3100
+    },
+    {
+      "name": "Gravitanium",
+      "unit": "tonnes",
+      "original_estimated_capacity": 9800,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 4900
+    },
+    {
+      "name": "Diamonds",
+      "unit": "carats",
+      "original_estimated_capacity": 18000000,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 9000000
+    },
+    {
+      "name": "Rubies",
+      "unit": "carats",
+      "original_estimated_capacity": 4200000,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 2100000
+    },
+    {
+      "name": "Sapphires",
+      "unit": "carats",
+      "original_estimated_capacity": 6800000,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 3400000
+    },
+    {
+      "name": "Emeralds",
+      "unit": "carats",
+      "original_estimated_capacity": 3600000,
+      "current_reserves": null,
+      "annual_theoretical_regeneration": 1800000
+    }
+  ],
+  "architecture": [
+    "Selective inorganic temporal acceleration and isolation",
+    "Sovereign Mineral Blueprint preserving composition, purity, density, crystal structure, magical properties and distribution",
+    "Fictional mana-to-matter reconstruction creating new minerals",
+    "Independent deposit regulation and capacity caps",
+    "Geological stabilisation preserving tunnels, infrastructure and groundwater",
+    "Spatial containment and occupied area exclusion",
+    "Dedicated self-recharging mana reactors, refinement, storage, redundant supply, emergency reserves and overload protection",
+    "Royal Mineral Management System tracking extraction, regeneration, purity, stability, mana, consumption and distribution",
+    "Safety: no biological effects, no occupied area generation, no external temporal disturbance, suspension on instability or insufficient mana, emergency shutdown",
+    "Metalworks integration: refining, alloys and folding remain separate",
+    "Royal ownership, authentication, restricted modification, classified blueprints and anti-interference protection"
+  ],
+  "accounting": "After installation and verified commissioning only, regenerate each confirmed natural deposit up to original capacity at 50% per year subject to mana and safety; account for extraction, refining, consumption and sales separately. No unconfirmed minerals or artificial alloys. Actual current reserves, reactor sizing, costs, material consumption and maintenance remain unknown; no revenue or inventory credited.",
+  "source": "User supplied Royal Ashen Basin Mining and Metalworks — Renewable Mineral Enchantment design, turn 1622"
+}
