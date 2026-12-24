@@ -1,0 +1,51 @@
+{
+  "base_recovery": "recovery/checkpoint_turn_1568.json",
+  "completed_turn": 1576,
+  "next_turn": 1577,
+  "day": 2149,
+  "time": "11:35",
+  "location": "Voss Manor — Private Bedroom",
+  "treasury_estimated": 358611232,
+  "debt": 0,
+  "events": [
+    "1569 provisional city census capital186420 Southreach78450 Westhaven62380",
+    "1570 Southreach capacity target150000 using existing expansion, additional5m G reserved total30m target2159; company expansion to10000 proposed not approved",
+    "1571 project report",
+    "1572 thirty days relaxation with princesses and teaching Edmund and Amelia Dawnward; Arthur born Day2149 10:36",
+    "1573 visits and holds Arthur; godfather confirmed by parents",
+    "1574 non-invasive Genesis Eye medical examination healthy, no alterations",
+    "1575 intends world exploration before proposing to three princesses and starting family",
+    "1576 intends approximately one year exploration, military expansion before departure; no specific orders"
+  ],
+  "arthur": {
+    "name": "Arthur Voss",
+    "birth_day": 2149,
+    "birth_time": "10:36",
+    "father": "Garran Voss",
+    "mother": "Eleanor Voss",
+    "godfather": "Azra Franks",
+    "health": "healthy",
+    "hereditary_eyes": "Warseer Eyes dormant",
+    "physiology": "Voss Warseer Physiology",
+    "affinities": [
+      "Lightning",
+      "Fire"
+    ],
+    "succession": "first heir House Voss"
+  },
+  "projects": {
+    "flagship_percent": 79,
+    "mine_metalworks_percent": 76,
+    "forestry_percent": 94,
+    "southreach_percent": 96,
+    "southern_railway_percent": 100,
+    "southern_railway_certification": "pending",
+    "brewery_percent": 48,
+    "brewery_contracts": "five signed, phased deliveries",
+    "construction_company_personnel": 6000,
+    "northern_legion": 1000,
+    "northern_vanguard": 650,
+    "phoenix_medic_training_days": 178
+  },
+  "limitations": "Provisional simulated project and treasury estimates; full historical reconciliation pending. No new military or company expansion authorised."
+}
