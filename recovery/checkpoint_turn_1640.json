@@ -1,0 +1,75 @@
+{
+  "completed_turn": 1640,
+  "next_turn": 1641,
+  "next_autosave_turn": 1648,
+  "day": 2187,
+  "time": "Late afternoon; exact wall clock unreconciled",
+  "location": "Chronos Laboratory",
+  "base": "recovery/checkpoint_turn_1632.json",
+  "treasury_estimated": 462836896,
+  "debt": 0,
+  "turns": [
+    {
+      "turn": 1633,
+      "summary": "Reviewed current kingdom projects and Phoenix Medic training."
+    },
+    {
+      "turn": 1634,
+      "summary": "Council discussion of possible military expansion; no new recruitment authorised."
+    },
+    {
+      "turn": 1635,
+      "summary": "Reviewed military register; active totals initially unresolved."
+    },
+    {
+      "turn": 1636,
+      "summary": "Recovered latest authorised legion composition from historical save records."
+    },
+    {
+      "turn": 1637,
+      "summary": "Player explicitly updates army to authorised strength of 39,800. Phoenix Medics remain in training.",
+      "record": "recovery/military_reconciliation_turn_1637.json"
+    },
+    {
+      "turn": 1638,
+      "summary": "One internal day at 1:10000 experimenting with Sovereign Naval Alloy and Gravitanium; 8.64 external seconds."
+    },
+    {
+      "turn": 1639,
+      "summary": "Registers Sovereign Gravitan Alloy; experimental sample, no bulk production.",
+      "record": "materials/sovereign_gravitan_alloy.json"
+    },
+    {
+      "turn": 1640,
+      "summary": "Forty internal days at 1:10000 designing Royal Harbinger in the Chronos Laboratory; 345.6 external seconds. Entire player-supplied fictional concept document saved unchanged and verified; construction pending.",
+      "record": "navy/harbinger_class_design_turn_1640.md"
+    }
+  ],
+  "harbinger": {
+    "official_name": "Royal Harbinger",
+    "class": "Harbinger-Class Battleship",
+    "motto": "Let the Oceans Tremble",
+    "status": "Design complete; not built",
+    "design_record": "navy/harbinger_class_design_turn_1640.md",
+    "design_commit": "b93185339d37069e7565c8fa89829459ef44d2c5",
+    "research_internal_days": 40,
+    "temporal_ratio": 10000,
+    "research_external_seconds": 345.6,
+    "construction_authorised": false,
+    "construction_cost_g": null,
+    "construction_duration_days": null,
+    "material_consumption": null,
+    "crew_assigned": 0
+  },
+  "military": {
+    "standing_army": 39800,
+    "phoenix_medics": {
+      "training_days": 216,
+      "total_days": 270,
+      "target": 300,
+      "graduation_day": 2241
+    },
+    "naval_crew_requirement": 2400
+  },
+  "notes": "Existing estimates and approved budgets are preserved. No new construction expenditure, material consumption, fleet commissioning or income credited. Supplied design remains a fictional class concept; no real-world engineering validation claimed."
+}
