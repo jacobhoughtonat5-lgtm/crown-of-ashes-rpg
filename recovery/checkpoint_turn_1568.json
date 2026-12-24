@@ -1,0 +1,80 @@
+{
+  "base_recovery": "recovery/checkpoint_turn_1560.json",
+  "completed_turn": 1568,
+  "next_turn": 1569,
+  "day": 2119,
+  "time": "10:10",
+  "location": "Royal Castle — Treasury Office",
+  "treasury_estimated": 233959391,
+  "debt": 0,
+  "events": [
+    "1561 kilometre-long boat joke, no order",
+    "1562 Day2118 visits Garran and Eleanor, expected son birth Day2149",
+    "1563 spends day with Voss family, no gifts authorised",
+    "1564 Day2119 five new brewery contract proposals",
+    "1565 approves Phase II 50m G and future land reservation, Royal Arcane Construction Company",
+    "1566 authorises finalisation of five contracts",
+    "1567–1568 approves priority acceleration additional 6m G, 1500 workforce target"
+  ],
+  "brewery": {
+    "ownership": "Royal Crown 100%",
+    "contractor": "Royal Arcane Construction Company",
+    "budget": 56000000,
+    "land_hectares_planned": 500,
+    "current_capacity_l": 500000000,
+    "target_capacity_l": 1250000000,
+    "target_day": 2179,
+    "workforce_target": 1500,
+    "workforce_status": "mobilisation pending",
+    "future_capacity_provision_l": 5000000000,
+    "product_capacity_l": {
+      "premium_lager": 700000000,
+      "amber_lager": 450000000,
+      "single_malt_whisky": 100000000
+    },
+    "existing_contracted_l": 473000000,
+    "new_contracts": [
+      {
+        "customer": "Varkessian Imperial Merchants' Consortium",
+        "litres": 220000000,
+        "years": 10
+      },
+      {
+        "customer": "Valmerian Commercial Association",
+        "litres": 85000000,
+        "years": 10
+      },
+      {
+        "customer": "Eastern Kingdoms Trade Consortium",
+        "litres": 160000000,
+        "years": 7
+      },
+      {
+        "customer": "Southern Maritime Merchants' Guild",
+        "litres": 125000000,
+        "years": 5
+      },
+      {
+        "customer": "Imperial Hospitality and Luxury Association",
+        "litres": 60000000,
+        "years": 10
+      }
+    ],
+    "new_contract_status": "authorised for finalisation, unsigned",
+    "new_demand_l": {
+      "premium_lager": 350000000,
+      "amber_lager": 250000000,
+      "single_malt_whisky": 50000000
+    },
+    "annual_incremental_revenue": 507720000,
+    "annual_incremental_profit_estimate": 456948000,
+    "monthly_incremental_profit_estimate": 38079000,
+    "operating_cost_assumption": 0.1
+  },
+  "forecast": {
+    "monthly_surplus": 129651841,
+    "after_tribute": 139651841,
+    "after_tribute_and_brewery": 177730841
+  },
+  "limitations": "Provisional estimates, prior beer revenue and full campaign finances require reconciliation; no future income credited. Full campaign sync pending."
+}
