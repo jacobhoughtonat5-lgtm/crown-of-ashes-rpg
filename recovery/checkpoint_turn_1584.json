@@ -1,0 +1,97 @@
+{
+  "completed_turn": 1584,
+  "next_turn": 1585,
+  "day": 2162,
+  "time": "10:00",
+  "location": "Royal Council Chamber",
+  "base": "recovery/reconciled_turn_1577.json",
+  "autosave_interval": 8,
+  "next_autosave_turn": 1592,
+  "treasury_estimated": 354793696,
+  "debt": 0,
+  "monthly_profit_baseline": 129651841,
+  "monthly_profit_future": 179880841,
+  "turns": [
+    {
+      "turn": 1578,
+      "summary": "Week assisting settlements, Day2156, treasury388863328"
+    },
+    {
+      "turn": 1579,
+      "summary": "Advance Day2162, forestry phase I complete, treasury414793696, Southreach expansion complete, railway certification pending, flagship85%, mine84%, brewery70%"
+    },
+    {
+      "turn": 1580,
+      "summary": "Reassign released forestry construction staff 60% mine,25% flagship,15% brewery; five timber proposals"
+    },
+    {
+      "turn": 1581,
+      "summary": "Approve forestry area200000ha"
+    },
+    {
+      "turn": 1582,
+      "summary": "Approve construction company 10000 employees40 brigades, reserve30m G, target2222"
+    },
+    {
+      "turn": 1583,
+      "summary": "Reserve30m G forestry expansion, target2252, authorize five timber contracts, brewery report70% target2179"
+    },
+    {
+      "turn": 1584,
+      "summary": "Comprehensive development report; no new expenditure"
+    }
+  ],
+  "forestry": {
+    "area_current": 50000,
+    "area_target": 200000,
+    "workforce_target": 8000,
+    "annual_raw_target": 2000000,
+    "annual_lumber_target": 1400000,
+    "contracts_authorized": [
+      [
+        "Varkessian Imperial Construction Consortium",
+        80000,
+        24,
+        10
+      ],
+      [
+        "Valmerian Commercial Association",
+        50000,
+        22,
+        10
+      ],
+      [
+        "Southern Maritime Merchants Guild",
+        60000,
+        38,
+        10
+      ],
+      [
+        "Eastern Kingdoms Trade Consortium",
+        100000,
+        14,
+        7
+      ],
+      [
+        "Imperial Furniture and Luxury Crafts Association",
+        30000,
+        65,
+        5
+      ]
+    ],
+    "annual_revenue": 8650000,
+    "annual_profit_estimate": 6450000,
+    "expanded_profit_estimate": 25800000
+  },
+  "projects": {
+    "flagship": 85,
+    "mine": 84,
+    "brewery": 70,
+    "southreach": 100,
+    "southern_railway": 100,
+    "forestry_phase_I": 100,
+    "forestry_phase_II": 0,
+    "construction_expansion": 0
+  },
+  "notes": "Supplemental checkpoint; preserve base save. Estimates not audited; forestry signatures pending confirmation; future revenue not credited."
+}
