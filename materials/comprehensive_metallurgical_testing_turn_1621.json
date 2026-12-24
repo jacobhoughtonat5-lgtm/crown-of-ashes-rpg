@@ -1,0 +1,158 @@
+{
+  "title": "Comprehensive Metallurgical Testing",
+  "day": 2187,
+  "turn": 1621,
+  "location": "Chronos Laboratory",
+  "researcher": "Azra Franks",
+  "fictional_campaign": true,
+  "materials": [
+    {
+      "name": "Aetherium",
+      "density_g_cm3": 9.2,
+      "tensile_mpa": 4800,
+      "compressive_mpa": 8600,
+      "reinforced_tensile_mpa": 24000,
+      "reinforced_compressive_mpa": 43000,
+      "mage_reserves_per_kg": 120,
+      "amplification": [
+        3,
+        5
+      ],
+      "amplification_type": "general magic"
+    },
+    {
+      "name": "13-Fold Aetherium",
+      "density_g_cm3": 9.2,
+      "tensile_mpa": 7200,
+      "compressive_mpa": 12900,
+      "reinforced_tensile_mpa": 43200,
+      "reinforced_compressive_mpa": 77400,
+      "mage_reserves_per_kg": 240,
+      "amplification": [
+        5,
+        8
+      ],
+      "amplification_type": "general magic"
+    },
+    {
+      "name": "Nivalium",
+      "density_g_cm3": 10.4,
+      "tensile_mpa": 6400,
+      "compressive_mpa": 14200,
+      "reinforced_tensile_mpa": 32000,
+      "reinforced_compressive_mpa": 85200,
+      "mage_reserves_per_kg": 45,
+      "amplification": [
+        3,
+        4
+      ],
+      "amplification_type": "reinforcement"
+    },
+    {
+      "name": "Nivalsteel",
+      "density_g_cm3": 7.86,
+      "tensile_mpa": 4500,
+      "compressive_mpa": 9400,
+      "reinforced_tensile_mpa": 22500,
+      "reinforced_compressive_mpa": 56400,
+      "mage_reserves_per_kg": 12,
+      "amplification": [
+        2,
+        2.5
+      ],
+      "amplification_type": "reinforcement"
+    },
+    {
+      "name": "Primordial Astralium",
+      "density_g_cm3": 11.8,
+      "tensile_mpa": 18000,
+      "compressive_mpa": 36000,
+      "reinforced_tensile_mpa": 180000,
+      "reinforced_compressive_mpa": 360000,
+      "mage_reserves_per_kg": 600,
+      "amplification": [
+        10,
+        15
+      ],
+      "amplification_type": "general magic"
+    },
+    {
+      "name": "30-Fold Primordial Astralium",
+      "density_g_cm3": 11.8,
+      "tensile_mpa": 72000,
+      "compressive_mpa": 144000,
+      "reinforced_tensile_mpa": 1440000,
+      "reinforced_compressive_mpa": 2880000,
+      "mage_reserves_per_kg": 6600,
+      "amplification": [
+        30,
+        45
+      ],
+      "amplification_type": "general magic"
+    },
+    {
+      "name": "Celestium",
+      "density_g_cm3": 5.8,
+      "tensile_mpa": 5600,
+      "compressive_mpa": 10800,
+      "reinforced_tensile_mpa": 39200,
+      "reinforced_compressive_mpa": 75600,
+      "mage_reserves_per_kg": 420,
+      "amplification": [
+        6,
+        9
+      ],
+      "amplification_type": "general magic"
+    },
+    {
+      "name": "Gravitanium",
+      "density_g_cm3": 38.6,
+      "tensile_mpa": 14500,
+      "compressive_mpa": 48000,
+      "reinforced_tensile_mpa": 116000,
+      "reinforced_compressive_mpa": 480000,
+      "mage_reserves_per_kg": 180,
+      "amplification": [
+        4,
+        6
+      ],
+      "amplification_type": "general magic"
+    }
+  ],
+  "specialised_amplification": {
+    "Celestium": {
+      "spatial": [
+        12,
+        16
+      ],
+      "temporal": [
+        12,
+        16
+      ],
+      "gravity": [
+        10,
+        14
+      ]
+    },
+    "Gravitanium": {
+      "gravity": [
+        14,
+        18
+      ],
+      "structural_enchantments": [
+        10,
+        15
+      ]
+    }
+  },
+  "research": {
+    "testing_internal_days": 1,
+    "total_internal_days": 3,
+    "temporal_ratio": 10000,
+    "external_seconds": 25.92,
+    "health_percent": 100,
+    "mana_percent": 100
+  },
+  "provenance": "Turn 1621 fictional test results; Aetherium and thirteenfold Aetherium match prior verified records. Other values recorded as campaign test results, not independently verified historical material records.",
+  "notes": "Preserve existing individual material files. Celestium and Gravitanium remain unfolded. Manual research save does not advance gameplay or replace scheduled checkpoint."
+}
