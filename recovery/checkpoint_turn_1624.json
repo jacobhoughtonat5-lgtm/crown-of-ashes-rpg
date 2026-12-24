@@ -1,0 +1,85 @@
+{
+  "completed_turn": 1624,
+  "next_turn": 1625,
+  "day": 2187,
+  "time": "15:15",
+  "location": "Royal Ashen Basin Mining and Metalworks",
+  "base": "recovery/checkpoint_turn_1616.json",
+  "next_autosave_turn": 1632,
+  "treasury_estimated": 462836896,
+  "debt": 0,
+  "health_percent": 100,
+  "mana_percent": 100,
+  "turns": [
+    {
+      "turn": 1617,
+      "summary": "Azra and Alexander inspect completed Ashen Basin facilities; commissioning pending."
+    },
+    {
+      "turn": 1618,
+      "summary": "Review 25 mineral reserve estimates and renewal research objectives."
+    },
+    {
+      "turn": 1619,
+      "summary": "Two internal days in Chronos Laboratory at 1:10000; identifies Celestium and Gravitanium; 17.28 external seconds."
+    },
+    {
+      "turn": 1620,
+      "summary": "Comparative material assessment; Aetherium and thirteenfold records verified; other historical figures not independently verified."
+    },
+    {
+      "turn": 1621,
+      "summary": "One internal day comprehensive fictional metallurgical testing; results saved and verified separately.",
+      "record": "materials/comprehensive_metallurgical_testing_turn_1621.json"
+    },
+    {
+      "turn": 1622,
+      "summary": "28 internal days renewable mineral enchantment research, 241.92 external seconds; design complete.",
+      "record": "magic/enchantments/sovereign_temporal_mineral_renewal_inscription.json"
+    },
+    {
+      "turn": 1623,
+      "summary": "Returns and installs active fictional renewable mineral enchantment; controlled tests passed; actual installation costs and inventories unknown.",
+      "record": "magic/enchantments/sovereign_temporal_mineral_renewal_installation_turn_1623.json"
+    },
+    {
+      "turn": 1624,
+      "summary": "Official opening and operational clearance of Ashen Basin; commercial production begins ramping; 500 construction personnel released; no actual output or revenue yet credited."
+    }
+  ],
+  "mine": {
+    "status": "officially open, production ramping",
+    "construction_percent": 100,
+    "commercial_commissioning": "complete",
+    "renewal_active": true,
+    "annual_renewal_fraction": 0.5,
+    "confirmed_minerals": 25,
+    "actual_inventory": null,
+    "actual_output": null,
+    "actual_profit": null,
+    "installation_cost": null,
+    "target_workforce": 7000,
+    "actual_workforce": null,
+    "annual_design_capacity_tonnes": {
+      "raw_ore": 5000000,
+      "iron_steel": 1500000,
+      "nonferrous": 150000,
+      "alloys": 100000
+    }
+  },
+  "construction": {
+    "estimated_workforce": 7650,
+    "estimated_available": 3750,
+    "estimated_allocated": 3900,
+    "recruitment_remaining": 2350,
+    "target": 10000
+  },
+  "projects": {
+    "forestry_phase_II": 25,
+    "phoenix_training_days": 216,
+    "harbinger": "concept only; no construction authorised",
+    "flagship": "construction complete, certification pending",
+    "southern_railway": "construction complete, certification pending"
+  },
+  "notes": "No additional confirmed spending or mine income. All financial and staffing estimates provisional. Regeneration active prospectively, inventory credits require reconciled extraction and reserves. Opening time simulated."
+}
