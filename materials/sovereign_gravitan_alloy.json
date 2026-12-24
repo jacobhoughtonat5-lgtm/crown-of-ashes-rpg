@@ -1,0 +1,155 @@
+{
+  "name": "Sovereign Gravitan Alloy",
+  "creator": "King Azra Franks",
+  "day": 2187,
+  "turn": 1639,
+  "classification": "Legendary Royal Magical Alloy",
+  "base_materials": [
+    "Sovereign Naval Alloy",
+    "Gravitanium"
+  ],
+  "validated_composition": {
+    "constituents_confirmed_in_fiction": true,
+    "proportions": null
+  },
+  "affinities": {
+    "primary": "Gravity",
+    "secondary": "General Enchantment"
+  },
+  "manufacturing_location": "Royal Ashen Basin Mining and Metalworks",
+  "ownership": "Crown of Dravenhold",
+  "properties": {
+    "grade": "Legendary",
+    "natural_density": "Extremely High",
+    "effective_weight": "Adjustable",
+    "structural_integrity": "Exceptional",
+    "hardness": "Exceptional",
+    "flexibility": "High",
+    "corrosion_resistance": "Exceptional",
+    "temperature_resistance": "Exceptional",
+    "mana_conductivity": "Extremely High",
+    "mana_storage": "High",
+    "general_amplification": "Superior",
+    "gravity_amplification": "Exceptional",
+    "enchantment_capacity": "Extremely High",
+    "magical_interference_resistance": "Exceptional",
+    "enchantment_retention": "Exceptional",
+    "regenerative_compatibility": "Excellent",
+    "folding": "Compatible",
+    "lifespan": "Centuries with magical maintenance"
+  },
+  "appearance": [
+    "Deep graphite-black metallic coloration",
+    "Subtle flowing silver metallic grain",
+    "Smooth polished surface",
+    "Dark reflective metallic finish",
+    "Faint silver luminescence when channelled with gravity magic",
+    "No permanent magical illumination when inactive",
+    "Uniform appearance throughout"
+  ],
+  "intrinsic": {
+    "sovereign_gravitational_affinity": [
+      "Exceptional natural gravity affinity",
+      "Enhanced gravitational enchantment compatibility",
+      "Adjustable effective weight through applied gravity magic",
+      "Efficient interaction with magical gravitational fields",
+      "Stable properties within altered gravitational environments"
+    ],
+    "sovereign_mana_architecture": [
+      "Extremely high conductivity",
+      "Efficient transmission and distribution",
+      "High storage",
+      "Reduced energy loss",
+      "Stable simultaneous enchantment operation",
+      "Resistance to magical interference",
+      "Exceptional self-recharging mana core compatibility"
+    ],
+    "sovereign_material_stability": [
+      "Exceptional deterioration resistance",
+      "High magical deformation resistance",
+      "Long-term stability",
+      "Extreme environmental resistance",
+      "Preservation of intrinsic properties",
+      "Resistance to magical contamination"
+    ],
+    "sovereign_enchantment_retention": [
+      "Extremely high permanent capacity",
+      "Exceptional long-term stability",
+      "Interconnected inscription networks",
+      "Reduced degradation",
+      "Simultaneous disciplines",
+      "Large-scale autonomous infrastructure compatibility"
+    ],
+    "sovereign_regenerative_compatibility": [
+      "Autonomous material restoration enchantments",
+      "Preservation of original composition",
+      "Restoration of damaged inscriptions",
+      "Preservation of intrinsic properties and appearance",
+      "External magical maintenance compatibility"
+    ],
+    "sovereign_environmental_resistance": [
+      "Exceptional saltwater corrosion resistance",
+      "Atmospheric deterioration resistance",
+      "Extreme temperature resistance",
+      "Environmental magical contamination resistance",
+      "Marine and subterranean stability"
+    ]
+  },
+  "compatibility": {
+    "gravity": "Exceptional",
+    "structural": "Exceptional",
+    "regenerative": "Exceptional",
+    "general": "Exceptional",
+    "barrier": "Excellent",
+    "water": "Excellent",
+    "spatial": "High",
+    "temporal": "High",
+    "earth": "High",
+    "elemental": "High"
+  },
+  "applications": [
+    "Royal naval construction",
+    "Royal Arcane Railway infrastructure",
+    "Large-scale magical construction",
+    "Gravity-regulated industrial machinery",
+    "Arcane transportation infrastructure",
+    "Deep-sea research facilities",
+    "Magical bridges and architectural structures",
+    "High-capacity mana infrastructure",
+    "Spatially expanded facilities",
+    "Advanced royal engineering projects"
+  ],
+  "manufacturing": {
+    "exclusive_crown": true,
+    "proprietary_magical_metallurgy": true,
+    "renewable_gravitanium_source": true,
+    "standardised_quality_required": true,
+    "permanent_magical_composition_stability": true,
+    "future_folding_compatible": true,
+    "restricted_manufacturing_and_distribution": true,
+    "classified_knowledge": true,
+    "external_distribution_requires_royal_authorisation": true,
+    "production_status": "Registered; bulk production not commenced",
+    "requirements": "Royal Metalworks and constituent materials; detailed fictional process unestablished",
+    "production_cost_G": null
+  },
+  "measurements": {
+    "density_g_cm3": null,
+    "mana_conductivity_numeric": null,
+    "mana_storage_per_kg": null,
+    "general_amplification_numeric": null,
+    "gravity_amplification_numeric": null
+  },
+  "inventory": {
+    "experimental_sample_created": true,
+    "mass_kg": null,
+    "bulk_stock_kg": 0
+  },
+  "integration": {
+    "material_database": "registered",
+    "industrial_production": "designated exclusive site",
+    "resource_inventory": "experimental sample only; quantity unknown",
+    "future_engineering": "available for consideration"
+  },
+  "note": "User-defined fictional properties; quantitative values and proportions not established. No new expenditure or bulk production authorised."
+}
