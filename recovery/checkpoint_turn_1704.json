@@ -1,0 +1,69 @@
+{
+  "turn": 1704,
+  "day": 2253,
+  "time": "11:24",
+  "base_checkpoint": "recovery/checkpoint_turn_1696.json",
+  "location": "Eternal Sovereign observation deck, Wandering Isle",
+  "expedition_day": 58,
+  "treasury_gold_estimated": 653070944,
+  "debt": 0,
+  "health_percent": 100,
+  "mana_percent": 100,
+  "ship_condition_percent": 100,
+  "turns": [
+    {
+      "turn": 1697,
+      "event": "Azra explains Harbinger name, self-developed gravitational alloy and renewable mine; no new research authorised."
+    },
+    {
+      "turn": 1698,
+      "event": "Describes affordable Royal Arcane Railway across Dravenhold, Valmere and allied Empire; conversational Harbinger completion estimate two months does not alter scheduled Day2277."
+    },
+    {
+      "turn": 1699,
+      "event": "Describes specialised formations, engineered cavalry breeds and industrial panacea; retrieves Royal Panacea and restoration potion for inspection, neither consumed."
+    },
+    {
+      "turn": 1700,
+      "event": "Explains engineered medicinal plant and industrial production; Anastasia identifies Royal Moonveil; both potions returned intact."
+    },
+    {
+      "turn": 1701,
+      "event": "Azra recounts starting reign with approximately 18000 starving population, 240 unpaid soldiers and debt; personally worked on agriculture and villages, discreet early Royal Moonveil sales. Historical figures recorded as player account."
+    },
+    {
+      "turn": 1702,
+      "event": "Azra states goal is home, health and prosperity for citizens, travelling because kingdom is where desired, hopes to marry and have children soon. Vaelthar expresses wish to attend wedding."
+    },
+    {
+      "turn": 1703,
+      "event": "Discusses possible two wedding ceremonies, Empire and Dravenhold. No formal engagement or dates."
+    },
+    {
+      "turn": 1704,
+      "event": "Azra proposes Royal Keep ceremony, capital procession and possible illusion projections above capital and cities. Aethron suggests audiovisual magical broadcast, Anastasia receptive, Vaelthar amused. Proposed city celebrations only, no implementation or expenditure."
+    }
+  ],
+  "relationships": {
+    "Aurelia": "Mutual love, future marriage discussed",
+    "Anastasia": "Mutual love, present during conversation, receptive to wedding concepts",
+    "Victoria": "Mutual love, future marriage discussed",
+    "Vaelthar": "Friend, interested in visiting Dravenhold and attending future wedding",
+    "Aethron": "Friendly scholar, interested in documenting Dravenhold"
+  },
+  "wedding": {
+    "status": "Discussion only; no formal engagement, date, budget or arrangements authorised",
+    "proposed_ceremonies": [
+      "Empire",
+      "Dravenhold Royal Keep"
+    ],
+    "proposed_public_celebration": "Capital procession and possible illusion broadcast across cities"
+  },
+  "kingdom": {
+    "daily_surplus_estimated": 4321728,
+    "army_active": 39800,
+    "population_estimated": 1184720,
+    "harbinger_target_day": 2277
+  },
+  "next_autosave": 1712
+}
