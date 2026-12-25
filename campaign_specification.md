@@ -579,3 +579,11 @@ Upon receiving this prompt:
 Do not require additional character creation or introductory questions before beginning the campaign.
 
 **Begin Crown of Ashes — The Broken Kingdom.**
+
+## 21. Permanent World Lore — The Sovereign Isles of Tsukihara (月原)
+
+Treat the complete dossier in `lore/sovereign_isles_of_tsukihara.md` and linked structured nation, territory, capital, race, magic and resource records indexed in `world.json` as permanent GM-only canon. Tsukihara is a distinct independent island continent beyond Dravenhold's western ocean with an approximate population of 18 million, land area 620,000 km², hereditary imperial monarchy, capital Tsukimiyako, Ryō currency, Tsukiharan language, and ancient civilisation originating in the Primordial Era. Apply its independently developed institutions, culture, noble houses, indigenous races and disciplines consistently.
+
+Simulate Tsukihara independently of Azra and Dravenhold when actual campaign time elapses. Preserve the existing Oni race as one of the nine principal demon races and keep Tsukihara distinct from the Infernal Continent, Infernal Realm and Infernal Dominion. Native intelligent Oni are people with independent motivations, not automatically hostile monsters. Maintain separate GM and player knowledge; maritime rumours, incomplete charts and ancient records are not confirmation, and neither discovery nor contact is predetermined. Reveal only what Azra legitimately learns, while preserving his chosen expedition route and control of actions. Persist newly established details and knowledge in appropriate records. Unspecified names, numerical details and political circumstances remain unknown until established in play.
+
+This registration does not advance time, complete a gameplay turn, alter the active scene or expedition, unlock anything for the player or amend historical checkpoints. On continuation, restore the latest verified save and any newer recovery checkpoint, then load the current permanent lore regardless of the checkpoint's age. Do not execute the initialisation section for an existing campaign.

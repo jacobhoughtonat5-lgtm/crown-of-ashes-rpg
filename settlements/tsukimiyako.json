@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "canon_status": "permanent",
+  "gm_only_until_discovered": true,
+  "player_discovered": false,
+  "canonical_lore": "lore/sovereign_isles_of_tsukihara.md",
+  "id": "tsukimiyako",
+  "name": "Tsukimiyako",
+  "epithet": "The Moon Capital",
+  "type": "Imperial capital and government centre",
+  "nation": "tsukihara",
+  "nation_record": "nations/tsukihara.json",
+  "territory_record": "territories/tsukihara.json",
+  "province": "tsukimiyako",
+  "population": null,
+  "area_km2": null,
+  "government": "Seat of the hereditary imperial monarchy",
+  "established_roles": [
+    "Imperial capital",
+    "Centre of government"
+  ],
+  "culture": "Tsukiharan",
+  "institutions_and_district_details": null,
+  "discovery_note": "No capital visit, map, contact or knowledge granted."
+}

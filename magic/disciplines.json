@@ -112,6 +112,12 @@
       "lore": "lore/demon_race_and_civilisation.md",
       "hereditary": "magic/hereditary/demonic_bloodlines.json",
       "does_not_grant_player_knowledge_affinities_or_mastery": true
+    },
+    "tsukiharan_disciplines": {
+      "record": "magic/tsukiharan_disciplines.json",
+      "lore": "lore/sovereign_isles_of_tsukihara.md",
+      "nation": "nations/tsukihara.json",
+      "does_not_grant_player_knowledge_affinities_or_mastery": true
     }
   }
 }

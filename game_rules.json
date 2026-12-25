@@ -15,7 +15,10 @@
     "No significant time skip without player authorization.",
     "Dark institutions are fictional and have lasting social, economic and political consequences.",
     "Permanent demonic world lore: read lore/demon_race_and_civilisation.md and races/demon.json. Nine demon races exist independently; the information is GM-only until legitimately discovered. No automatic player knowledge, encounters, powers, acquisitions, or time advancement from registration.",
-    "Apply demon race, classification, and hereditary rules as documented; no predetermined named demonic bloodlines, automatic scaling, or race-determined individual morality."
+    "Apply demon race, classification, and hereditary rules as documented; no predetermined named demonic bloodlines, automatic scaling, or race-determined individual morality.",
+    "Permanent Tsukiharan world lore: load lore/sovereign_isles_of_tsukihara.md and the linked nation, territory, capital, race, magic and resource records from world.json. The Sovereign Isles of Tsukihara exist independently of Azra and Dravenhold; the complete dossier is GM-only until legitimate in-world discovery.",
+    "Preserve Tsukiharan Oni as an indigenous population of the established Oni race; maintain separate Infernal Continent, Infernal Realm and Infernal Dominion canon. Do not turn civilised demons into hostile monsters or infer individual morality from race.",
+    "Tsukihara lore registration is non-gameplay: no time, turn count, route, location, stats, player knowledge, contact, trade, or skills change. Do not force an encounter or identify earlier rumours retroactively. Distinguish sightings, hearsay, verified facts and political contact; retain source-specific knowledge."
   ],
   "simulation": {
     "method": "GM-mediated, event-driven narrative simulation; no background real-time execution",
@@ -58,7 +61,9 @@
       "Track actual versus estimated quantities and scheduled dues, not double-counted forecasts.",
       "Only roll or resolve uncertainty when events require it; record outcomes.",
       "Time advances during actual activity, not during questions or reports.",
-      "No automatic admiration or obedience; respect independent motivations and available information."
+      "No automatic admiration or obedience; respect independent motivations and available information.",
+      "Maintain independent Tsukiharan population, economic, institutional, dynastic, provincial, social, cultural, magical and diplomatic developments as actual campaign time elapses. Record meaningful events in later persistent records; unprovided numerical values and names remain unknown until established.",
+      "For discoveries of Tsukihara, reveal only what is legitimately learned; record contacts, observations, knowledge, and new NPC, house, technique, material and location records when established. No automatic acquisition."
     ]
   },
   "persistence": {
@@ -71,7 +76,7 @@
     "memory": "Append dated subjective memory entries to each participating NPC; preserve pre-existing entries and privacy.",
     "commit": "Read remote save and head; reconcile without overwriting unknown or newer canon. Write changed records and missing logs, then checkpoint manifest and save_state.json in same atomic commit where available. Verify latest remote turn and files before claiming success.",
     "when_unavailable": "Keep unsynced changes in current session and export a checkpoint; report last verified turn.",
-    "new_chat": "Load save_state.json, game_rules.json, campaign_specification.md, chronology, and referenced records; resume without resetting. Load permanent world-lore references in world.json, including the demonic species lore, for consistent GM-only simulation. Prefer the latest verified recovery checkpoint if newer than save_state.json.",
+    "new_chat": "Load save_state.json, game_rules.json, campaign_specification.md, chronology, and referenced records; resume without resetting. Load permanent world-lore references in world.json, including the demonic species lore, for consistent GM-only simulation. Prefer the latest verified recovery checkpoint if newer than save_state.json. Also load the complete GM-only Tsukihara registry from world.json and its linked records. Permanent lore supplements the latest verified gameplay checkpoint and must not overwrite later valid campaign progress.",
     "never_overwrite_existing_campaign": true
   },
   "permanent_world_lore": {
@@ -80,6 +85,17 @@
       "race_registry": "races/demon.json",
       "world_index": "world.json",
       "gm_only_until_discovered": true
+    },
+    "tsukihara": {
+      "lore": "lore/sovereign_isles_of_tsukihara.md",
+      "nation": "nations/tsukihara.json",
+      "territory": "territories/tsukihara.json",
+      "capital": "settlements/tsukimiyako.json",
+      "native_races": "races/tsukiharan_races.json",
+      "indigenous_magic": "magic/tsukiharan_disciplines.json",
+      "resources": "materials/tsukiharan_resources.json",
+      "gm_only_until_discovered": true,
+      "player_discovered": false
     }
   }
 }

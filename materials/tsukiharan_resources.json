@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "canon_status": "permanent",
+  "gm_only_until_discovered": true,
+  "player_discovered": false,
+  "canonical_lore": "lore/sovereign_isles_of_tsukihara.md",
+  "id": "tsukiharan_resources",
+  "nation_record": "nations/tsukihara.json",
+  "territory_record": "territories/tsukihara.json",
+  "resources": [
+    {
+      "id": "spiritwood",
+      "name": "Spiritwood",
+      "local_quantity": null,
+      "exact_properties": null,
+      "market_price_ryo": null,
+      "player_acquired": false
+    },
+    {
+      "id": "moonstone",
+      "name": "Moonstone",
+      "local_quantity": null,
+      "exact_properties": null,
+      "market_price_ryo": null,
+      "player_acquired": false
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "local_quantity": null,
+      "exact_properties": null,
+      "market_price_ryo": null,
+      "player_acquired": false
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "local_quantity": null,
+      "exact_properties": null,
+      "market_price_ryo": null,
+      "player_acquired": false
+    },
+    {
+      "id": "rare_magical_ores",
+      "name": "Rare magical ores",
+      "local_quantity": null,
+      "exact_properties": null,
+      "market_price_ryo": null,
+      "player_acquired": false
+    },
+    {
+      "id": "enchanted_silk",
+      "name": "Enchanted silk",
+      "local_quantity": null,
+      "exact_properties": null,
+      "market_price_ryo": null,
+      "player_acquired": false
+    },
+    {
+      "id": "spiritual_medicinal_herbs",
+      "name": "Spiritual medicinal herbs",
+      "local_quantity": null,
+      "exact_properties": null,
+      "market_price_ryo": null,
+      "player_acquired": false
+    },
+    {
+      "id": "indigenous_magical_flora_fauna",
+      "name": "Indigenous magical flora and fauna",
+      "local_quantity": null,
+      "exact_properties": null,
+      "market_price_ryo": null,
+      "player_acquired": false
+    }
+  ],
+  "notes": "Resource existence is canon; individual deposits, biological properties, production, ownership, access, scarcity, valuation, specimens and trade remain unestablished. No inventory, commercial access or automatic research breakthroughs."
+}

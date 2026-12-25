@@ -99,7 +99,14 @@
         "Exceptional compatibility with reinforcement magic.",
         "Superior stamina and metabolic efficiency."
       ],
-      "notes": "Oni frequently establish societies with strong traditions of martial excellence, craftsmanship and personal honour."
+      "notes": "Oni frequently establish societies with strong traditions of martial excellence, craftsmanship and personal honour.",
+      "indigenous_tsukiharan_population": {
+        "nation_record": "nations/tsukihara.json",
+        "local_races_record": "races/tsukiharan_races.json",
+        "canonical_lore": "lore/sovereign_isles_of_tsukihara.md",
+        "description": "Ancient Oni native to Tsukihara, descended from primordial demonic bloodlines. They maintain their own noble houses, settlements, ancestral territories and hereditary clan traits, and can coexist with humans and other intelligent races. Same established Oni race, not a tenth principal demonic race; individual ancestry, character and affiliation vary.",
+        "player_discovered": false
+      }
     },
     {
       "id": "abyssal_demon",
@@ -554,6 +561,7 @@
   "references": {
     "resources": "materials/demonic_resources.json",
     "biological_materials": "materials/demonic_biological_materials.json",
-    "major_empire": "nations/infernal_dominion.json"
+    "major_empire": "nations/infernal_dominion.json",
+    "tsukiharan_oni": "races/tsukiharan_races.json"
   }
 }

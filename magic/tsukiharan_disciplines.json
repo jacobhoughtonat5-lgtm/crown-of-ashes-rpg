@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "canon_status": "permanent",
+  "gm_only_until_discovered": true,
+  "player_discovered": false,
+  "canonical_lore": "lore/sovereign_isles_of_tsukihara.md",
+  "id": "tsukiharan_disciplines",
+  "nation_record": "nations/tsukihara.json",
+  "mana_system": "Same fundamental mana system as Vareth; independently developed cultural traditions.",
+  "disciplines": [
+    {
+      "id": "onmyodo",
+      "name": "Onmyōdō",
+      "description": "Spiritual magic, divination and purification",
+      "practitioners": "Onmyōji",
+      "player_mastery": "Not acquired through registration",
+      "knowledge_status": "Undiscovered",
+      "specific_techniques": null
+    },
+    {
+      "id": "fuinjutsu",
+      "name": "Fūinjutsu",
+      "description": "Magical inscriptions, seals and barriers",
+      "player_mastery": "Not acquired through registration",
+      "knowledge_status": "Undiscovered",
+      "specific_techniques": null
+    },
+    {
+      "id": "kenjutsu",
+      "name": "Kenjutsu",
+      "description": "Mana-enhanced swordsmanship",
+      "player_mastery": "Not acquired through registration",
+      "knowledge_status": "Undiscovered",
+      "specific_techniques": null
+    },
+    {
+      "id": "shikigami",
+      "name": "Shikigami",
+      "description": "Spiritual familiars and summoned entities",
+      "player_mastery": "Not acquired through registration",
+      "knowledge_status": "Undiscovered",
+      "specific_techniques": null
+    },
+    {
+      "id": "senjutsu",
+      "name": "Senjutsu",
+      "description": "Natural mana absorption and cultivation",
+      "player_mastery": "Not acquired through registration",
+      "knowledge_status": "Undiscovered",
+      "specific_techniques": null
+    },
+    {
+      "id": "kotodama",
+      "name": "Kotodama",
+      "description": "Magic influenced by spoken words and spiritual intent",
+      "player_mastery": "Not acquired through registration",
+      "knowledge_status": "Undiscovered",
+      "specific_techniques": null
+    }
+  ],
+  "hereditary": "Individual noble houses may possess exclusive hereditary magical techniques and biological characteristics.",
+  "progression_rules": "Existing mana, aptitude, knowledge, material, facility, training, research and complexity constraints apply. No automatic player learning, affinity, spell acquisition or mastery; past player mastery of related disciplines remains unchanged."
+}

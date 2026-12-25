@@ -172,6 +172,7 @@
     "demonic_resources": "materials/demonic_resources.json",
     "demonic_biological_materials": "materials/demonic_biological_materials.json",
     "gm_only": true,
-    "not_owned_or_discovered": true
+    "not_owned_or_discovered": true,
+    "tsukiharan_resources": "materials/tsukiharan_resources.json"
   }
 }

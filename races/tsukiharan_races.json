@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "canon_status": "permanent",
+  "gm_only_until_discovered": true,
+  "player_discovered": false,
+  "canonical_lore": "lore/sovereign_isles_of_tsukihara.md",
+  "id": "tsukiharan_races",
+  "nation_record": "nations/tsukihara.json",
+  "territory_record": "territories/tsukihara.json",
+  "demographic_breakdown": null,
+  "races": [
+    {
+      "id": "human",
+      "name": "Humans",
+      "classification": "Human",
+      "prevalence": "Predominant",
+      "description": "Occupy positions throughout Tsukiharan society."
+    },
+    {
+      "id": "oni",
+      "name": "Oni",
+      "classification": "Intelligent demon race; indigenous Tsukiharan population of the established Oni",
+      "race_registry": "races/demon.json",
+      "race_id": "oni",
+      "origin": "Ancient indigenous race descended from primordial demonic bloodlines",
+      "traits": [
+        "Natural horns",
+        "Significant physical strength",
+        "Exceptional endurance, longevity and mana capacity",
+        "Human-like complexions, red, blue and darker shades",
+        "Hereditary physical and magical clan characteristics"
+      ],
+      "society": [
+        "Own noble houses",
+        "Settlements",
+        "Ancestral territories",
+        "Fully capable of coexistence with humans and other intelligent races"
+      ],
+      "morality": "Demonic ancestry does not inherently confer hostility or evil; intelligent demons are distinct from mindless demonic monsters. Existing Oni physiology and affinities remain canonical."
+    },
+    {
+      "id": "kitsune",
+      "name": "Kitsune",
+      "classification": "Fox-eared humanoids",
+      "traits": [
+        "Supernatural longevity",
+        "Spiritual sensitivity",
+        "Exceptional illusion magic",
+        "Ancient bloodlines may possess multiple tails"
+      ]
+    },
+    {
+      "id": "tengu",
+      "name": "Tengu",
+      "classification": "Avian humanoids",
+      "traits": [
+        "Associated with mountainous regions",
+        "Wind magic",
+        "Spiritual cultivation"
+      ]
+    },
+    {
+      "id": "ryujin",
+      "name": "Ryūjin",
+      "classification": "Draconic humanoids",
+      "rarity": "Rare",
+      "origin": "Descended from ancient eastern dragons",
+      "traits": [
+        "Powerful hereditary magical affinities"
+      ]
+    },
+    {
+      "id": "yokai",
+      "name": "Yōkai",
+      "classification": "Umbrella classification, not a single species",
+      "includes": [
+        "Supernatural creatures",
+        "Spiritual entities",
+        "Intelligent magical races"
+      ],
+      "note": "Evaluate sapience and individual characteristics; no blanket hostility or uniform biological traits."
+    }
+  ],
+  "other_possible_demonic_bloodlines": "Other demon bloodlines may exist, including exceptionally rare descendants of primordial demon lineages; not individually established.",
+  "hereditary_rules_record": "magic/hereditary/demonic_bloodlines.json",
+  "hereditary_families": "Ancient hereditary lineages and clan-specific physical and magical traits exist. Named bloodlines and specific traits are not predefined beyond supplied canon.",
+  "rules": "Preserve nine principal demon races; no tenth race classification, deterministic morality, exact lifespan, numerical mana/strength, specific family genetics or racial census inferred. Register individual profiles and actual lineage details when established."
+}

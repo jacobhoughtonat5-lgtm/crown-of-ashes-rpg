@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "canon_status": "permanent",
+  "gm_only_until_discovered": true,
+  "player_discovered": false,
+  "canonical_lore": "lore/sovereign_isles_of_tsukihara.md",
+  "id": "tsukihara",
+  "name": "The Sovereign Isles of Tsukihara",
+  "native_name": "月原",
+  "epithet": "Land of the Moonlit Plains",
+  "world": "Vareth",
+  "type": "Ancient independent island-continent civilisation",
+  "sovereign": true,
+  "relative_geography": "Far beyond the western ocean of Dravenhold",
+  "territory_record": "territories/tsukihara.json",
+  "land_area_km2": 620000,
+  "population": 18000000,
+  "population_is_approximate": true,
+  "capital": "Tsukimiyako — The Moon Capital",
+  "capital_record": "settlements/tsukimiyako.json",
+  "currency": "Ryō",
+  "language": "Tsukiharan",
+  "civilisation_origin": "Primordial Era",
+  "development": "Relative isolation since the Primordial Era; feudal Japan-inspired culture and distinct magical disciplines and hereditary lineages",
+  "government": "Hereditary imperial monarchy",
+  "social_structure": [
+    {
+      "title": "Tennō",
+      "role": "Sovereign emperor"
+    },
+    {
+      "title": "Shōgun",
+      "role": "Supreme military commander appointed by the emperor"
+    },
+    {
+      "title": "Daimyō",
+      "role": "Hereditary provincial lords"
+    },
+    {
+      "title": "Samurai",
+      "role": "Noble warrior class"
+    },
+    {
+      "title": "Onmyōji",
+      "role": "Scholars and practitioners of spiritual magic"
+    },
+    {
+      "title": "Miko",
+      "role": "Shrine priestesses and spiritual guardians"
+    },
+    {
+      "title": "Merchants, artisans and common citizens",
+      "role": "Civilian social and economic life"
+    }
+  ],
+  "imperial_dynasty": {
+    "established": true,
+    "name": null,
+    "incumbent": null,
+    "succession_details": null
+  },
+  "noble_houses": {
+    "established": true,
+    "characteristics": [
+      "Distinctive family crests",
+      "Hereditary magical disciplines",
+      "Ancestral estates",
+      "Political traditions"
+    ],
+    "named_houses": null
+  },
+  "culture": {
+    "values": [
+      "Honour",
+      "Ancestry",
+      "Hospitality",
+      "Discipline",
+      "Craftsmanship",
+      "Respect for nature"
+    ],
+    "traditions": [
+      "Kimono, hakama and haori clothing",
+      "Tea ceremonies and seasonal festivals",
+      "Traditional Japanese-inspired architecture",
+      "Ancestral shrines and spiritual temples",
+      "Elaborate gardens and cherry blossom celebrations",
+      "Calligraphy, poetry and traditional music",
+      "Master swordsmithing and magical craftsmanship",
+      "Rice cultivation, sake brewing and seafood cuisine"
+    ]
+  },
+  "native_races_record": "races/tsukiharan_races.json",
+  "indigenous_magic_record": "magic/tsukiharan_disciplines.json",
+  "resources_record": "materials/tsukiharan_resources.json",
+  "economy": {
+    "currency": "Ryō",
+    "established_activities": [
+      "Rice cultivation",
+      "Agriculture",
+      "Fishing and seafood",
+      "Sake brewing",
+      "Maritime trade",
+      "Mining",
+      "Master swordsmithing and smithing settlements",
+      "Magical craftsmanship",
+      "Enchanted silk and spiritual resources"
+    ],
+    "trade_centre": "Minatohara",
+    "treasury_ryo": null,
+    "revenues_ryo": null,
+    "expenditures_ryo": null,
+    "exchange_rate_to_gold": null,
+    "trade_partners": null,
+    "trade_with_dravenhold": "No new trade established by lore registration"
+  },
+  "military": {
+    "organisations": [
+      "Imperial Samurai Guard",
+      "Provincial Samurai Regiments",
+      "Imperial Maritime Fleet",
+      "Spiritual Guardian Orders",
+      "Onmyōji Corps"
+    ],
+    "equipment_and_armour": "Distinctive eastern traditions and magical craftsmanship",
+    "strengths_and_composition": null,
+    "commanders": null
+  },
+  "primordial_history": {
+    "established_sites": [
+      "Ancient ruins",
+      "Sealed sanctuaries",
+      "Forgotten temples"
+    ],
+    "hereditary_lineages": "Date back to Primordial Era",
+    "potential_historical_records": [
+      "Ancient demons",
+      "Eastern dragons",
+      "Primordial civilisations",
+      "Historical separation of the world's continents"
+    ],
+    "specific_revelations": null
+  },
+  "stance_toward_dravenhold": "Unknown; no automatic friendship, hostility or submission",
+  "current_diplomacy": "No established contact as a consequence of lore registration",
+  "alliances": null,
+  "wars": null,
+  "active_developments": null,
+  "independent_simulation": {
+    "mode": "GM-mediated, event-driven; no real-time background processing",
+    "independent_of": [
+      "Azra Franks",
+      "Dravenhold"
+    ],
+    "review": "When meaningful campaign time elapses, consistent with game_rules.json daily review; do not advance time solely for registration.",
+    "systems": [
+      "Population and demographics",
+      "Imperial government and succession",
+      "Provincial lords and noble houses",
+      "Local institutions",
+      "Economy, agriculture, crafts and trade",
+      "Military and maritime institutions",
+      "Magical and hereditary research",
+      "Internal politics and diplomacy",
+      "Cultural events and spiritual institutions"
+    ],
+    "rules": [
+      "Independent actors and motivations; no automatic player-driven scaling",
+      "Persist meaningful changes with dates and causes as they are established",
+      "Do not invent precise unsupplied current values or retrospective events merely to fill gaps"
+    ],
+    "last_resolved_at": null
+  },
+  "discovery": {
+    "status": "Undiscovered",
+    "player_discovered": false,
+    "verified_player_knowledge": [],
+    "confirmed_contact": false,
+    "possible_sources": [
+      "Maritime rumours",
+      "Ancient records",
+      "Incomplete navigation charts",
+      "Natural overseas exploration and legitimate contact"
+    ],
+    "rules": "Do not force arrival, retroactively identify prior rumours, change navigation, reveal GM-only facts, or grant knowledge and assets merely because this dossier exists. Maintain separate knowledge by character and source."
+  }
+}

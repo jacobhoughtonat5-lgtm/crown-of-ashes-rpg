@@ -70,6 +70,16 @@
       "lore": "lore/demon_race_and_civilisation.md",
       "player_discovered": false,
       "recognised_races": 9
+    },
+    "tsukiharan_native_races": {
+      "record": "races/tsukiharan_races.json",
+      "lore": "lore/sovereign_isles_of_tsukihara.md",
+      "player_discovered": false,
+      "gm_only_until_discovered": true,
+      "oni_reference": {
+        "record": "races/demon.json",
+        "race_id": "oni"
+      }
     }
   },
   "undiscovered_world_lore": {
@@ -84,6 +94,21 @@
       "biological_materials": "materials/demonic_biological_materials.json",
       "discovery_rules": "Azra must not automatically acquire knowledge of demonic races, nations, biological capabilities, geographical locations or natural resources. All knowledge must be obtained through legitimate in-world discoveries. The establishment of demonic world lore must not automatically trigger an invasion, hostile encounter or conflict.",
       "independent_simulation_rules": "All nine demonic races and their civilisations exist independently of Azra Franks and Dravenhold. Their development must occur naturally as campaign time advances. Demonic individuals and civilisations must not automatically scale their strength, capabilities or technology to match Azra or Dravenhold."
+    },
+    "tsukihara": {
+      "lore": "lore/sovereign_isles_of_tsukihara.md",
+      "nation": "nations/tsukihara.json",
+      "territory": "territories/tsukihara.json",
+      "capital": "settlements/tsukimiyako.json",
+      "native_races": "races/tsukiharan_races.json",
+      "indigenous_magic": "magic/tsukiharan_disciplines.json",
+      "resources": "materials/tsukiharan_resources.json",
+      "gm_only_until_discovered": true,
+      "player_discovered": false,
+      "world_truth": "Ancient independent island continent far beyond the western ocean of Dravenhold; 620,000 km² and approximately 18 million inhabitants; Primordial Era origin. Not a known foreign nation until legitimately discovered.",
+      "discovery_rules": "May be referenced only via appropriately uncertain maritime rumours, ancient records and incomplete charts before discovery. Reveal only supported observations and verified contacts; no forced discovery or automatic association with prior rumours or changes to expedition route.",
+      "independent_simulation_rules": "Use established GM-mediated independent world simulation for government, inhabitants, noble houses, population, economy, institutions, diplomacy, cultural and magical development. No automatic scaling to Azra or Dravenhold.",
+      "demon_compatibility": "Tsukiharan Oni belong to the existing Oni race. Tsukihara is distinct from the established Infernal Continent, Infernal Realm and Infernal Dominion; none are retconned."
     }
   }
 }

@@ -20,3 +20,4 @@ Unspecified names, geography, calendar conventions and initial administrative de
 
 ## Permanent world lore
 - [Demon Race and Civilisation](lore/demon_race_and_civilisation.md) — nine principal demonic races and independent civilisations; see `races/demon.json` and linked records. GM-only until legitimately discovered. This lore registration is not a gameplay turn and does not advance or reset the campaign.
+- [The Sovereign Isles of Tsukihara (月原)](lore/sovereign_isles_of_tsukihara.md) — ancient independent island civilisation, eight major provinces, races, culture, institutions, magic and resources. Load the linked structured records from `world.json` on restoration as GM-only canon; do not advance time, force discovery, or expose knowledge to Azra solely because the lore was registered.

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "canon_status": "permanent",
+  "gm_only_until_discovered": true,
+  "player_discovered": false,
+  "canonical_lore": "lore/sovereign_isles_of_tsukihara.md",
+  "id": "tsukihara",
+  "name": "The Sovereign Isles of Tsukihara",
+  "native_name": "月原",
+  "epithet": "Land of the Moonlit Plains",
+  "type": "Independent physical island continent",
+  "world": "Vareth",
+  "nation_record": "nations/tsukihara.json",
+  "relative_geography": "Far beyond the western ocean of Dravenhold",
+  "exact_coordinates": null,
+  "distance_from_dravenhold_km": null,
+  "navigation_routes": null,
+  "land_area_km2": 620000,
+  "landmass": "One large primary landmass surrounded by smaller islands",
+  "environments": [
+    "Enormous mountain ranges",
+    "Fertile agricultural plains",
+    "Volcanic regions",
+    "Bamboo forests",
+    "Ancient spiritual woodlands",
+    "Rivers",
+    "Lakes",
+    "Cherry blossom valleys"
+  ],
+  "climate": {
+    "north": "Heavy snowfall",
+    "south": "Subtropical southern islands"
+  },
+  "major_provinces": [
+    {
+      "id": "tsukimiyako",
+      "name": "Tsukimiyako",
+      "description": "Imperial capital and centre of government",
+      "capital_record": "settlements/tsukimiyako.json"
+    },
+    {
+      "id": "yukigahara",
+      "name": "Yukigahara",
+      "description": "Northern mountains and snow-covered settlements"
+    },
+    {
+      "id": "sakurano",
+      "name": "Sakurano",
+      "description": "Fertile agricultural plains and cherry blossom forests"
+    },
+    {
+      "id": "kurogane",
+      "name": "Kurogane",
+      "description": "Mineral-rich mountains and prestigious smithing settlements"
+    },
+    {
+      "id": "aokawa",
+      "name": "Aokawa",
+      "description": "Rivers, lakes and agricultural communities"
+    },
+    {
+      "id": "shinrin",
+      "name": "Shinrin",
+      "description": "Ancient forests inhabited by spiritual beings"
+    },
+    {
+      "id": "minatohara",
+      "name": "Minatohara",
+      "description": "Western coastal province and maritime trade centre"
+    },
+    {
+      "id": "homurajima",
+      "name": "Homurajima",
+      "description": "Southern volcanic islands"
+    }
+  ],
+  "province_details_unestablished": [
+    "Exact boundaries",
+    "Areas",
+    "Populations",
+    "Provincial lord identities",
+    "Additional named settlements"
+  ],
+  "natural_resources_record": "materials/tsukiharan_resources.json",
+  "primordial_sites": [
+    "Ancient ruins",
+    "Sealed sanctuaries",
+    "Forgotten temples"
+  ],
+  "separate_from": [
+    "territories/infernal_continent.json",
+    "territories/infernal_realm.json"
+  ],
+  "discovery_note": "Do not equate with earlier unverified maritime rumours, change the expedition's course, or reveal exact position without legitimate in-world discovery."
+}
