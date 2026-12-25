@@ -1,0 +1,100 @@
+{
+  "base_checkpoint": "recovery/checkpoint_turn_1640.json",
+  "completed_turn": 1648,
+  "next_turn": 1649,
+  "next_autosave_turn": 1656,
+  "day": 2195,
+  "location": "Royal Council Chamber",
+  "treasury_estimate": 447410720,
+  "debt": 0,
+  "health_percent": 100,
+  "mana_percent": 100,
+  "standing_army": 39800,
+  "turns": [
+    {
+      "turn": 1641,
+      "event": "Harbinger preliminary estimate 110m G, superseded."
+    },
+    {
+      "turn": 1642,
+      "event": "Revised domestic production estimate 50m G."
+    },
+    {
+      "turn": 1643,
+      "event": "Proposed 3000 construction employees, no personal assistance."
+    },
+    {
+      "turn": 1644,
+      "event": "Player authorised immediate Harbinger commencement, 50m reserved, 90-day target Day2277, 3000 assigned."
+    },
+    {
+      "turn": 1645,
+      "event": "Conversation with Garran and Marcelle about Harbinger."
+    },
+    {
+      "turn": 1646,
+      "event": "Seven days with Aurelia, Anastasia and Victoria in capital, Day2194, treasury443088992."
+    },
+    {
+      "turn": 1647,
+      "event": "Day2195 council directive to expand capital capacity by100000 and Westhaven by50000. Initial combined estimate67.5m superseded."
+    },
+    {
+      "turn": 1648,
+      "event": "Player directs domestic mine and forestry material sourcing. Revised combined proposal45m, funding pending."
+    }
+  ],
+  "projects": {
+    "harbinger": {
+      "status": "authorised, mobilisation commenced",
+      "budget_reserved": 50000000,
+      "personnel": 3000,
+      "start_day": 2187,
+      "target_day": 2277,
+      "design": "navy/harbinger_class_design_turn_1640.md",
+      "progress": "estimated 8% Day2194; actual unverified"
+    },
+    "capital_residential_phase_II": {
+      "capacity_add": 100000,
+      "final_capacity": 320000,
+      "proposed_budget": 30000000,
+      "proposed_personnel": 1500,
+      "proposed_duration_days": 120,
+      "status": "funding pending",
+      "area_km2": 40,
+      "schools": 20,
+      "hospitals": 4,
+      "clinics": 12
+    },
+    "westhaven_residential": {
+      "capacity_add": 50000,
+      "final_capacity": 150000,
+      "proposed_budget": 15000000,
+      "proposed_personnel": 1000,
+      "proposed_duration_days": 100,
+      "status": "funding pending",
+      "area_km2": 20,
+      "schools": 10,
+      "hospitals": 2,
+      "clinics": 6
+    },
+    "phoenix": {
+      "recruits": 300,
+      "training_days": 224,
+      "total_days": 270,
+      "target_day": 2241
+    },
+    "construction_company": {
+      "last_estimated_workforce": 8117,
+      "estimate_day": 2194,
+      "target": 10000,
+      "target_day": 2222
+    },
+    "forestry": {
+      "target_day": 2252,
+      "last_estimated_progress_percent": 33.33,
+      "estimate_day": 2194
+    }
+  },
+  "notes": "Domestic material sourcing authorised for residential proposals; no residential budget deducted. Exact material costs and availability unconfirmed. Daily baseline income 4321728; expanded brewery and mineral profits not credited. Other prior state retained from base checkpoint."
+}
