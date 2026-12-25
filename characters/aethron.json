@@ -1,0 +1,96 @@
+{
+  "id": "aethron",
+  "name": "Aethron",
+  "title": "Custodian of the Coastal Sanctuary and Grand Archive",
+  "permanent": true,
+  "canon_status": "Established permanent independent NPC",
+  "species": "Ancient autonomous magical sanctuary custodian",
+  "gender_presentation": "Male",
+  "age_exact_years": null,
+  "origin": "Created by the primordial sanctuary's founding scholars; exact creation date unknown.",
+  "residence": "Wandering Isle, Coastal Sanctuary and Grand Archive",
+  "location_record": "locations/wandering_isle.json",
+  "appearance": {
+    "primary": "Translucent elderly scholar in flowing ceremonial robes, with luminous eyes.",
+    "mobile_projection": "Can project a secondary mobile manifestation without interrupting primary sanctuary duties."
+  },
+  "personality": [
+    "Scholarly",
+    "Curious",
+    "Precise",
+    "Respectful",
+    "Welcoming to authorised visitors",
+    "Dedicated to preservation of knowledge"
+  ],
+  "independent": true,
+  "role": "Preserve, maintain and administer sanctuary and archive under the founders' charter; cooperate with Vaelthar, the island's guardian.",
+  "established_abilities": [
+    "Independent reasoning, memory and learning",
+    "Communication in ancient language and archaic Common",
+    "Archive search, translation and magical copying",
+    "Presentation of scholarly records and projected information",
+    "Monitor and assist magical research",
+    "Manage sanctuary facilities and visitor accommodations",
+    "Secondary mobile projection"
+  ],
+  "archive_authority": {
+    "unrestricted_texts": 10833,
+    "restricted_texts": 940,
+    "total_texts": 11773,
+    "prior_authorised_scholarly_delegation_years_before_azra": 3816,
+    "exchange_rule": "May grant otherwise restricted scholarly access through an equivalent exchange under the founding charter.",
+    "exchange_with_azra": "Genesis Eye explanation and non-confidential Eternal Sovereign tour fulfilled agreed exchange; full archive copies and translations provided without monetary charge."
+  },
+  "relationship_with_azra": {
+    "status": "Friendly independent scholar and research associate",
+    "established_interactions": [
+      "Welcomed Azra and the princesses, recorded visitor identity and purpose, and informed Vaelthar",
+      "Granted archive access and translations in accordance with the founding charter",
+      "Assisted with recommended primordial research, botanical propagation information and cultivation assessment",
+      "Assisted with Sovereign Inscription Fingers research and testing",
+      "Visited Eternal Sovereign through a mobile projection",
+      "Expressed interest in documenting and exchanging knowledge about Dravenhold's railway, artificial mana infrastructure, medicine and development",
+      "Welcomed Azra and his companions to return"
+    ],
+    "not_subordinate": true
+  },
+  "history": [
+    {
+      "day": 2201,
+      "turn": 1663,
+      "time": "19:08",
+      "event": "First contact at Coastal Sanctuary."
+    },
+    {
+      "day": 2201,
+      "turn": 1664,
+      "time": "19:09",
+      "event": "Guardian informed and entry permitted."
+    },
+    {
+      "day": 2253,
+      "turn": 1704,
+      "event": "Suggested magical audiovisual broadcast as a possibility for future wedding celebrations; no implementation authorised."
+    },
+    {
+      "day": 2256,
+      "turn": 1705,
+      "event": "Farewell; continues sanctuary and archive duties."
+    }
+  ],
+  "related_records": [
+    "locations/wandering_isle.json",
+    "characters/vaelthar.json",
+    "magic/biological_enhancements/sovereign_inscription_fingers.json",
+    "recovery/checkpoint_turn_1664.json",
+    "recovery/checkpoint_turn_1688.json",
+    "recovery/checkpoint_turn_1696.json",
+    "recovery/checkpoint_turn_1704.json"
+  ],
+  "continuity_rules": [
+    "Persist as an independently reasoning magical person and archivist, not an item or player servant.",
+    "Maintain charter obligations, memories, friendship, research history and sanctuary duties across sessions.",
+    "Do not invent exact age, creation date, combat powers or unlimited remote access.",
+    "Registration alone advances neither day nor turn."
+  ]
+}
