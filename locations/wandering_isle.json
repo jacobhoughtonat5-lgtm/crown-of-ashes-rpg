@@ -1,0 +1,156 @@
+{
+  "id": "wandering_isle",
+  "name": "Wandering Isle",
+  "permanent": true,
+  "canon_status": "Established and player-discovered permanent location",
+  "classification": "Concealed primordial dimensional island and scholarly sanctuary",
+  "sovereignty": {
+    "status": "Independent sanctuary",
+    "dravenhold_territory": false,
+    "guardian_id": "vaelthar",
+    "custodian_id": "aethron"
+  },
+  "discovery": {
+    "day": 2201,
+    "turn": 1660,
+    "initial_observation": "Persistent offshore anomaly detected with the Genesis Eye after five days of northeast sailing",
+    "relative_position": "Approximately 910 km east-southeast of Eternal Sovereign at discovery",
+    "arrival": {
+      "turn": 1661,
+      "time": "18:26"
+    },
+    "entry": {
+      "turn": 1662,
+      "time": "18:52",
+      "method": "Temporary Genesis Eye passage through the barrier; barrier left intact"
+    },
+    "current_external_coordinates": null,
+    "notes": "Potentially associated with Captain Ashford's wandering-island account; identification remains unconfirmed. Actual movement or recurrence has not been established."
+  },
+  "geography": {
+    "area_km2_estimated": 456,
+    "length_km": 34.2,
+    "maximum_width_km": 19.1,
+    "central_mountain_elevation_m": 1487,
+    "ambient_mana_relative_to_dravenhold_average": 12,
+    "temporal_rate": "Approximately 1:1",
+    "environment": "Independent sunlight and weather, breathable air, freshwater lakes, forests, crystalline deposits and indigenous wildlife",
+    "sites": [
+      {
+        "id": "coastal_sanctuary",
+        "name": "Coastal Sanctuary",
+        "features": "White-stone temple with silver roof, courtyard of twelve inscription pillars, self-maintaining garden, regenerative fountain and subterranean chamber about 35 m below; relief depicting a dragon and twelve humanoids."
+      },
+      {
+        "id": "grand_archive",
+        "name": "Grand Archive",
+        "features": "Primordial magical knowledge repository; unrestricted collection of 10,833 texts and restricted collection of 940 texts. Includes underground repository and scholar facilities."
+      },
+      {
+        "id": "central_mountain",
+        "name": "Central Mountain",
+        "features": "Vaelthar's domain and powerful mana signature."
+      },
+      {
+        "id": "ancient_ruined_settlement",
+        "name": "Ancient Ruined Settlement",
+        "features": "Ancient stone streets, buildings and inscriptions."
+      },
+      {
+        "id": "crystalline_lake",
+        "name": "Crystalline Lake",
+        "features": "Mana-bearing freshwater and submerged crystals."
+      },
+      {
+        "id": "primordial_forest",
+        "name": "Primordial Forest",
+        "features": "Ancient trees and native magical flora."
+      },
+      {
+        "id": "primordial_botanical_sanctuary",
+        "name": "Primordial Botanical Sanctuary",
+        "features": "Secluded valley of the central mountain; ambient mana approximately 28 times Dravenhold average. Eight documented botanical specimens including the Dimensional Worldtree (186 m tall, approximately 14,600 years old, natural spatial and dimensional pockets).",
+        "species": [
+          "Primordial Dragonheart Tree",
+          "Astral Lotus",
+          "Eternal Silverleaf",
+          "Void Orchid",
+          "Chronos Blossom",
+          "Celestial Mana Vine",
+          "Primordial Moonroot",
+          "Dimensional Worldtree"
+        ],
+        "sample_record": "inventory/wandering_isle_samples_turn_1681.json"
+      }
+    ]
+  },
+  "dimensional_barrier": {
+    "external_diameter_km_estimated": 48,
+    "status": "Stable, active and artificial",
+    "observed_effects": "High mana, minor temporal distortion and moderate gravitational distortion",
+    "maintenance": "Sustained by Vaelthar's living mana in conjunction with primordial inscriptions",
+    "access": "No automatic public access; entry requires the sanctuary's permission or appropriate magical ability. Azra and the princesses are welcome to return; no independent permanent access credential or anchor was established."
+  },
+  "facilities": [
+    "Grand Archive",
+    "Dimensional laboratory",
+    "Biological laboratory",
+    "Inscription workshop",
+    "Cultivation chambers",
+    "Scholar residences",
+    "Underground repository"
+  ],
+  "residents": [
+    {
+      "id": "vaelthar",
+      "record": "characters/vaelthar.json",
+      "role": "Guardian of the island and its dimension"
+    },
+    {
+      "id": "aethron",
+      "record": "characters/aethron.json",
+      "role": "Autonomous custodian and archivist"
+    }
+  ],
+  "azra_expedition": {
+    "arrival_day": 2201,
+    "latest_day": 2256,
+    "latest_turn": 1705,
+    "latest_time": "09:45",
+    "elapsed_days_between_arrival_and_farewell": 55,
+    "companions": [
+      "Aurelia",
+      "Anastasia",
+      "Victoria"
+    ],
+    "vessel": "Eternal Sovereign",
+    "status": "Farewells completed; vessel still at island and ready to depart. Next destination not selected.",
+    "archive_access": "All 11,773 texts copied with translations through a completed scholarly exchange, including 940 restricted texts; no payment required.",
+    "research": [
+      "Primordial texts",
+      "Ancient Draconic Cultivation",
+      "Botanical specimens and draconic tissue donations",
+      "Sovereign Inscription Fingers"
+    ],
+    "future_access": "Invited to return; respect sanctuary independence and access rules."
+  },
+  "related_records": [
+    "characters/vaelthar.json",
+    "characters/aethron.json",
+    "inventory/wandering_isle_samples_turn_1681.json",
+    "magic/biological_enhancements/sovereign_inscription_fingers.json",
+    "recovery/checkpoint_turn_1664.json",
+    "recovery/checkpoint_turn_1672.json",
+    "recovery/checkpoint_turn_1680.json",
+    "recovery/checkpoint_turn_1688.json",
+    "recovery/checkpoint_turn_1696.json",
+    "recovery/checkpoint_turn_1704.json"
+  ],
+  "continuity_rules": [
+    "Persist across campaigns and chat sessions as established canon.",
+    "Preserve the island's independence, inhabitants, ecology, facilities, archive and barrier.",
+    "Do not equate the island with earlier maritime rumors without confirmation.",
+    "Do not invent exact external coordinates, ownership, unrestricted public access, or an automatic teleportation anchor.",
+    "Registration alone advances neither clock nor turn."
+  ]
+}
