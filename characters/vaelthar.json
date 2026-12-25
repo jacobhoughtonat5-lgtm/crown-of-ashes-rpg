@@ -1,0 +1,131 @@
+{
+  "id": "vaelthar",
+  "name": "Vaelthar",
+  "title": "Guardian of the Wandering Isle",
+  "permanent": true,
+  "canon_status": "Established permanent independent NPC",
+  "species": "Primordial Dimensional Dragon",
+  "gender": "Male",
+  "age_at_introduction_years_estimated": 18400,
+  "age_source": "Aethron's account",
+  "residence": "Wandering Isle, Central Mountain and primordial sanctuary",
+  "location_record": "locations/wandering_isle.json",
+  "appearance": {
+    "dragon": {
+      "length_m_estimated": 168,
+      "wingspan_m_estimated": 286,
+      "wings": 4,
+      "scales": "Midnight-blue with silver markings that shimmer as surrounding space distorts",
+      "eyes": "Silver"
+    },
+    "humanoid": {
+      "height_cm": 198,
+      "description": "Distinguished mature athletic man with long midnight-blue hair streaked silver, luminous silver eyes with vertical pupils, two swept-back dark horns, subtle scales at the temples and midnight-blue robes with silver embroidery."
+    }
+  },
+  "magical_affinities": [
+    "Spatial",
+    "Dimensional",
+    "Gravity",
+    "Regeneration"
+  ],
+  "established_abilities": [
+    "True Draconic Transfiguration rather than illusion",
+    "Mana signature suppression without reducing reserves",
+    "Maintenance of the concealed island dimension in conjunction with primordial inscriptions",
+    "Ancient Draconic Cultivation mastery"
+  ],
+  "mana_reserve_exact": null,
+  "personality": [
+    "Sapient",
+    "Ancient and scholarly",
+    "Curious",
+    "Protective and conservation-minded",
+    "Peaceful toward respectful visitors",
+    "Friendly and humorous"
+  ],
+  "independent": true,
+  "role": "Guardian of the island, sanctuary and its natural resources; maintains dimensional concealment. Not a familiar, servant or subject of Azra.",
+  "relationship_with_azra": {
+    "status": "Trusted friend, mentor and scholarly collaborator",
+    "established_interactions": [
+      "Examined Azra's Royal Mana Cultivation Elixir and engineered ingredients",
+      "Taught the five stages of Ancient Draconic Cultivation: Draconic Circulation, Primordial Core Refinement, Sovereign Mana Assimilation, Primordial Resonance and Eternal Cultivation",
+      "Guided one internal week of cultivation at 1:100 with one elixir and a further 100 internal days with fourteen elixirs",
+      "Voluntarily gifted small, renewable biological specimens and botanical samples",
+      "Collaborated in development of Sovereign Inscription Fingers",
+      "Toured Eternal Sovereign and discussed Dravenhold, magical research and Azra's future family plans",
+      "Expressed interest in visiting Dravenhold, meeting Vaeltharion and attending Azra's future wedding"
+    ],
+    "gifts_from_azra": {
+      "whisky_bottles_700ml": 100,
+      "beer_kegs_50l": "100 of each of the two beer varieties",
+      "total_litres": 10070,
+      "preferences": "Enjoys whisky and Royal Amber Lager"
+    },
+    "standing_invitation": "Welcome to use Azra's Chronos Laboratory with Azra's permission; no independent access credential recorded.",
+    "donations": {
+      "blood_ml": 500,
+      "ocular_tissue_g": 5,
+      "renewable_mana_bearing_tissue_g": 25,
+      "botanical_species_count": 8,
+      "voluntary": true,
+      "inventory_record": "inventory/wandering_isle_samples_turn_1681.json"
+    }
+  },
+  "history": [
+    {
+      "day": 2222,
+      "turn": 1671,
+      "event": "Awakened from dormancy."
+    },
+    {
+      "day": 2222,
+      "turn": 1672,
+      "time": "16:26",
+      "event": "First direct meeting and greeting with Azra."
+    },
+    {
+      "turn": 1681,
+      "event": "Voluntary botanical and draconic tissue gifts permanently stored."
+    },
+    {
+      "turn": 1682,
+      "event": "Received Azra's gift of whisky and beer; offered future laboratory hospitality."
+    },
+    {
+      "day": 2252,
+      "turn": 1693,
+      "event": "Sovereign Inscription Fingers collaborative enhancement completed."
+    },
+    {
+      "day": 2253,
+      "turn": 1702,
+      "event": "Expressed wish to attend Azra's future wedding."
+    },
+    {
+      "day": 2256,
+      "turn": 1705,
+      "event": "Farewell to Azra and the princesses; remains guardian of Wandering Isle."
+    }
+  ],
+  "related_records": [
+    "locations/wandering_isle.json",
+    "characters/aethron.json",
+    "characters/vaeltharion.json",
+    "inventory/wandering_isle_samples_turn_1681.json",
+    "magic/biological_enhancements/sovereign_inscription_fingers.json",
+    "recovery/checkpoint_turn_1672.json",
+    "recovery/checkpoint_turn_1680.json",
+    "recovery/checkpoint_turn_1688.json",
+    "recovery/checkpoint_turn_1696.json",
+    "recovery/checkpoint_turn_1704.json"
+  ],
+  "continuity_rules": [
+    "Vaelthar and Vaeltharion are distinct dragons and permanent characters.",
+    "Preserve established appearance, species, independence, personality, affinities, gifts and relationship.",
+    "Do not invent exact mana capacity, rank, new powers or automatic allegiance.",
+    "No wedding date or formal engagement established; future visits are intentions rather than scheduled actions.",
+    "Registration does not advance campaign time."
+  ]
+}
