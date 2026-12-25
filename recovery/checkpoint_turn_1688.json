@@ -1,0 +1,83 @@
+{
+  "base_checkpoint": 1680,
+  "completed_turn": 1688,
+  "next_turn": 1689,
+  "next_autosave_turn": 1696,
+  "day": 2224,
+  "time": "11:15",
+  "location": "Wandering Isle Grand Archive Restricted Primordial Section",
+  "health_percent": 100,
+  "mana_percent": 100,
+  "treasury_gold_estimate": 527740832,
+  "debt": 0,
+  "inventory_reference": "inventory/wandering_isle_samples_turn_1681.json",
+  "turns": [
+    {
+      "turn": 1681,
+      "event": "Vaelthar voluntarily gives 500ml blood,5g ocular tissue,25g renewable mana-bearing tissue. Preserved in Sovereign Spatial Treasury. Permanent inventory file created and verified including all eight botanical species."
+    },
+    {
+      "turn": 1682,
+      "event": "Azra extends standing invitation to temporal lab, mentions Vaeltharion visits. No independent access credentials created. Gifts Vaelthar 100x700ml whisky,100x50L premium lager,100x50L amber lager,10070L total. Deduct from personal supplies, exact remaining unknown. Commercial value810G, no treasury expense. Vaelthar interested in Dravenhold visit, no date."
+    },
+    {
+      "turn": 1683,
+      "event": "Azra sleeps23:00, Aurelia joins23:30, Anastasia joins00:00 Day2224."
+    },
+    {
+      "turn": 1684,
+      "event": "Azra wakes07:15 remains still, Aurelia wakes07:46. Daily income4321728G, treasury527740832, Phoenix253/270."
+    },
+    {
+      "turn": 1685,
+      "event": "Affectionate morning conversation with Aurelia and Anastasia."
+    },
+    {
+      "turn": 1686,
+      "event": "Victoria joins08:40, all relax together."
+    },
+    {
+      "turn": 1687,
+      "event": "Azra jokes about commissioning larger royal bed, no authorisation. Aethron announces breakfast."
+    },
+    {
+      "turn": 1688,
+      "event": "After breakfast Azra visits restricted primordial archive and requests interesting texts. Aethron recommends twenty existing collection manuscripts; no additional copies or mastery credited."
+    }
+  ],
+  "archive_recommendations": [
+    "The Architecture of the Primordial Mana Heart",
+    "The Sovereign Genome",
+    "Beyond Mortal Physiology",
+    "The Living Mana Network",
+    "The Inheritance of Eternity",
+    "The Evolution of Primordial Eyes",
+    "The Infinite Mana Hypothesis",
+    "The Crystallisation of Pure Mana",
+    "The Sovereign Cultivation Domain",
+    "The Ascension of the Mana Core",
+    "The Genesis of Independent Worlds",
+    "The Architecture of Eternity",
+    "The Infinite Spatial Treasury",
+    "The Living Dimensional Boundary",
+    "The Cartography of Other Realms",
+    "The Creation of Arcane Consciousness",
+    "The Transmutation of Primordial Matter",
+    "The Eternal Botanical Garden",
+    "The Language of Creation",
+    "The Art of Living Inscriptions"
+  ],
+  "recommended_indices": [
+    1,
+    2,
+    10,
+    11,
+    20
+  ],
+  "archive_access_cost_gold": 0,
+  "archive_total_records_previously_copied": 11773,
+  "notes": "New manuscript titles simulated within existing archive collection, not additional records. No research performed. Inherit prior checkpoint cultivation and kingdom data; no measurable passive cultivation gains credited. Main save unchanged.",
+  "expedition_day": 29,
+  "phoenix_training_days": 253,
+  "active_army": 39800
+}
