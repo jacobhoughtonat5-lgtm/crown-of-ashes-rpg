@@ -1,0 +1,87 @@
+{
+  "id": "vaeltharion",
+  "name": "Vaeltharion",
+  "title": "Sovereign of the Eternal Horizon",
+  "permanent": true,
+  "canon_status": "Recovered established gameplay; permanent NPC",
+  "species": "Ancient Sovereign Dragon",
+  "gender": "Male",
+  "age_at_introduction_years": 4863,
+  "age_source": "Self-reported",
+  "estimated_rank": "SS",
+  "residence": "Ancient Southern Forests sanctuary",
+  "appearance": {
+    "dragon": {
+      "length_m": 64,
+      "wingspan_m": 110,
+      "wings": 6,
+      "horns": 6,
+      "horn_colour": "Platinum",
+      "scales": "Obsidian-black with silver crystalline veins",
+      "eyes": "Luminous violet",
+      "dimensions_approximate": true
+    },
+    "humanoid": {
+      "description": "Tall elegant silver-haired man with violet eyes, black robes and two small platinum horns"
+    }
+  },
+  "magical_affinities": [
+    "Spatial",
+    "Gravity",
+    "Darkness",
+    "Temporal"
+  ],
+  "personality": [
+    "Highly sapient",
+    "Curious",
+    "Scholarly",
+    "Friendly toward Azra"
+  ],
+  "independent": true,
+  "relationship_with_azra": {
+    "status": "Trusted friend and scholarly partner",
+    "progression": [
+      "Newly acquainted",
+      "Friendly and intellectually intrigued",
+      "Trusted friend and scholarly partner"
+    ],
+    "not_familiar_or_subordinate": true,
+    "established_interactions": [
+      "Mutual magical knowledge exchange",
+      "Ancient archive access",
+      "Transfiguration instruction",
+      "Collaborative artificial mana-heart research",
+      "Whisky gifts",
+      "Permanent independent Sanctum access following oath of respect and confidentiality"
+    ]
+  },
+  "history": [
+    {
+      "day": 1926,
+      "time": "16:25",
+      "event": "First contact with Azra"
+    },
+    {
+      "day": 1926,
+      "time": "16:52–17:05",
+      "event": "Research and archive agreement"
+    },
+    {
+      "day": 1926,
+      "time": "17:24",
+      "event": "Permanent sanctuary marker"
+    },
+    {
+      "day": 1957,
+      "time": "22:15",
+      "event": "Chronos Sanctum collaboration and access; exact end time not recovered"
+    }
+  ],
+  "prior_human_contact": "Reported last involvement with humanity approximately 700 years before introduction",
+  "provenance": "Recovered prior gameplay conversation dated 2026-12-23; not a verbatim transcript. Unrecovered details remain unspecified.",
+  "continuity_rules": [
+    "Preserve established identity, appearance, affinities, independence and relationship across sessions.",
+    "Do not automatically scale power to Azra.",
+    "Do not advance campaign time or initiate new events through registration."
+  ]
+}
