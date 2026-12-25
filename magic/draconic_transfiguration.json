@@ -1,0 +1,30 @@
+{
+  "name": "Draconic Transfiguration",
+  "classification": "Advanced Biological-Spatial Transformation Magic",
+  "mastery": "Master",
+  "acquired": {
+    "day": 2324,
+    "turn": 1775
+  },
+  "instructor": "Vaeltharion",
+  "training": {
+    "internal_hours": 12,
+    "temporal_ratio": 10000,
+    "external_seconds": 4.32,
+    "cost_gold": 0
+  },
+  "abilities": [
+    "Genuine Physical Transfiguration",
+    "Dimensional Mass Accommodation",
+    "Biological Identity Preservation",
+    "Mana Network Preservation",
+    "Sustained Transformation",
+    "Original Form Restoration",
+    "Transfiguration Adaptation"
+  ],
+  "compatibility": [
+    "Genesis Eye",
+    "Sovereign Inscription Fingers"
+  ],
+  "limitations": "Different magical species and innate abilities require further research. Nytharion adaptation not yet achieved."
+}
