@@ -167,5 +167,11 @@
       "storage": "Incorporated into Genesis Eye",
       "used_in": "items/genesis_eye.json"
     }
-  ]
+  ],
+  "undiscovered_world_lore": {
+    "demonic_resources": "materials/demonic_resources.json",
+    "demonic_biological_materials": "materials/demonic_biological_materials.json",
+    "gm_only": true,
+    "not_owned_or_discovered": true
+  }
 }

@@ -13,7 +13,9 @@
     "Innate potential is distinct from learned abilities.",
     "Costs, time, labor, prerequisites, uncertainty and independent pressures apply.",
     "No significant time skip without player authorization.",
-    "Dark institutions are fictional and have lasting social, economic and political consequences."
+    "Dark institutions are fictional and have lasting social, economic and political consequences.",
+    "Permanent demonic world lore: read lore/demon_race_and_civilisation.md and races/demon.json. Nine demon races exist independently; the information is GM-only until legitimately discovered. No automatic player knowledge, encounters, powers, acquisitions, or time advancement from registration.",
+    "Apply demon race, classification, and hereditary rules as documented; no predetermined named demonic bloodlines, automatic scaling, or race-determined individual morality."
   ],
   "simulation": {
     "method": "GM-mediated, event-driven narrative simulation; no background real-time execution",
@@ -69,7 +71,15 @@
     "memory": "Append dated subjective memory entries to each participating NPC; preserve pre-existing entries and privacy.",
     "commit": "Read remote save and head; reconcile without overwriting unknown or newer canon. Write changed records and missing logs, then checkpoint manifest and save_state.json in same atomic commit where available. Verify latest remote turn and files before claiming success.",
     "when_unavailable": "Keep unsynced changes in current session and export a checkpoint; report last verified turn.",
-    "new_chat": "Load save_state.json, game_rules.json, campaign_specification.md, chronology, and referenced records; resume without resetting.",
+    "new_chat": "Load save_state.json, game_rules.json, campaign_specification.md, chronology, and referenced records; resume without resetting. Load permanent world-lore references in world.json, including the demonic species lore, for consistent GM-only simulation. Prefer the latest verified recovery checkpoint if newer than save_state.json.",
     "never_overwrite_existing_campaign": true
+  },
+  "permanent_world_lore": {
+    "demonic_species": {
+      "lore": "lore/demon_race_and_civilisation.md",
+      "race_registry": "races/demon.json",
+      "world_index": "world.json",
+      "gm_only_until_discovered": true
+    }
   }
 }

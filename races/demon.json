@@ -1,0 +1,559 @@
+{
+  "schema_version": 1,
+  "id": "demon",
+  "name": "Demon",
+  "classification": "Ancient Magical Humanoid Species",
+  "origin": "Primordial Era",
+  "primary_homeland": "territories/infernal_continent.json",
+  "secondary_homeland": "territories/infernal_realm.json",
+  "canonical_lore": "lore/demon_race_and_civilisation.md",
+  "canon_status": "permanent",
+  "player_discovered": false,
+  "recognised_races": 9,
+  "general_disposition": "Territorial, hierarchical and frequently expansionist",
+  "origins": "Demons are an ancient, naturally occurring magical humanoid species that has existed since the Primordial Era. They are living biological beings possessing souls, natural reproductive capabilities, hereditary genetic characteristics and sophisticated magical architectures. Demons are not undead creatures, magical constructs, corrupted humans or summoned entities. Demonic civilisation developed independently from human civilisation, establishing its own kingdoms, empires, noble houses, cultures, religions, languages, magical disciplines and technological advancements. Although many demonic civilisations are aggressive and expansionist, individual demons possess independent personalities, ambitions, beliefs and moral values.",
+  "typical_height_cm": {
+    "min": 150,
+    "max": 195
+  },
+  "general_appearance": [
+    "Generally human-like heights, typically between 150 and 195 cm.",
+    "Natural humanoid facial features and anatomical proportions.",
+    "Naturally occurring horns of varying shapes, sizes and colours.",
+    "Variable hair and eye colours.",
+    "Human-like, crimson, grey, violet, blue or obsidian skin tones.",
+    "Occasionally pronounced canine teeth.",
+    "Certain races or hereditary families may possess wings, tails, scales, claws or natural arcane markings."
+  ],
+  "appearance_rules": "Physical appearance is determined by race, ancestry, hereditary bloodline and individual genetics. Physical size does not determine demonic classification, magical strength or political authority.",
+  "general_physiology": [
+    "Enhanced muscular and skeletal architecture.",
+    "Superior natural cellular vitality.",
+    "Enhanced regenerative capabilities.",
+    "Increased resistance to disease, toxins and infections.",
+    "Superior natural mana reserves.",
+    "Efficient mana transportation and circulation.",
+    "Enhanced physical endurance.",
+    "Extended natural lifespans.",
+    "Natural magical adaptation.",
+    "Hereditary biological and magical characteristics.",
+    "Natural reproductive capabilities."
+  ],
+  "physiology_rules": "The degree of enhancement varies between individuals, demonic races, hereditary bloodlines and biological classifications.",
+  "races": [
+    {
+      "id": "infernal_demon",
+      "name": "Infernal Demons",
+      "natural_magical_affinities": [
+        "Fire",
+        "Darkness"
+      ],
+      "specialisation": "Balanced physical and magical physiology",
+      "population_rarity": "Common",
+      "description": "Infernal Demons are among the most widespread and historically influential demonic races.",
+      "physical_appearance": [
+        "Human-like anatomy and proportions.",
+        "Naturally occurring horns.",
+        "Human-like, crimson, grey or dark skin tones.",
+        "Variable hair colours.",
+        "Frequently crimson, amber, golden or violet eyes.",
+        "Slightly pronounced canine teeth."
+      ],
+      "natural_characteristics": [
+        "Exceptional resistance to fire and extreme temperatures.",
+        "Enhanced physical strength and endurance.",
+        "Powerful natural mana cores.",
+        "Efficient mana circulation.",
+        "Enhanced regeneration.",
+        "Exceptional fire and darkness magic compatibility.",
+        "Excellent adaptability to multiple magical disciplines."
+      ],
+      "notes": "Infernal Demons have established numerous kingdoms, empires and hereditary noble dynasties."
+    },
+    {
+      "id": "oni",
+      "name": "Oni",
+      "natural_magical_affinities": [
+        "Earth",
+        "Physical Reinforcement"
+      ],
+      "specialisation": "Superior physical physiology",
+      "population_rarity": "Common",
+      "description": "Oni are physically specialised demons possessing exceptionally powerful humanoid biological structures.",
+      "physical_appearance": [
+        "Natural human-like heights.",
+        "Athletic or muscular physiques.",
+        "One or two prominent horns.",
+        "Human-like, crimson, blue, grey or dark skin tones.",
+        "Pronounced canine teeth.",
+        "Variable hereditary hair and eye colours."
+      ],
+      "natural_characteristics": [
+        "Exceptional muscular strength.",
+        "Enhanced muscle fibre density.",
+        "Reinforced skeletal architecture.",
+        "Exceptionally durable connective tissues.",
+        "Superior physical endurance.",
+        "Enhanced natural regeneration.",
+        "Increased resistance to physical trauma.",
+        "Exceptional compatibility with reinforcement magic.",
+        "Superior stamina and metabolic efficiency."
+      ],
+      "notes": "Oni frequently establish societies with strong traditions of martial excellence, craftsmanship and personal honour."
+    },
+    {
+      "id": "abyssal_demon",
+      "name": "Abyssal Demons",
+      "natural_magical_affinities": [
+        "Darkness",
+        "Void"
+      ],
+      "specialisation": "Superior magical reserves and dark magical architecture",
+      "population_rarity": "Uncommon",
+      "description": "Abyssal Demons are naturally adapted to regions possessing exceptionally dense and unusual magical energy.",
+      "physical_appearance": [
+        "Refined humanoid facial features.",
+        "Human-like, pale, grey, violet or obsidian skin tones.",
+        "Naturally occurring horns.",
+        "Black, silver, white or violet hair.",
+        "Violet, black, crimson or silver eyes.",
+        "Occasional naturally occurring arcane markings."
+      ],
+      "natural_characteristics": [
+        "Exceptionally deep mana reserves.",
+        "Superior magical energy control.",
+        "Advanced mana perception.",
+        "Enhanced darkness and void magic compatibility.",
+        "Superior resistance to magical corruption.",
+        "Natural adaptation to mana-dense environments.",
+        "Increased resistance to magical interference.",
+        "Extended natural longevity."
+      ],
+      "notes": "Abyssal Demons frequently establish ancient magical dynasties, scholarly institutions and powerful magical civilisations."
+    },
+    {
+      "id": "celestial_demon",
+      "name": "Celestial Demons",
+      "natural_magical_affinities": [
+        "Light",
+        "Darkness"
+      ],
+      "specialisation": "Refined magical control and dual-affinity compatibility",
+      "population_rarity": "Rare",
+      "description": "Celestial Demons possess highly refined magical physiology capable of naturally accommodating both light and darkness magic.",
+      "physical_appearance": [
+        "Elegant humanoid facial features.",
+        "Refined and symmetrical physical proportions.",
+        "Human-like, pale or subtly pearlescent skin tones.",
+        "White, silver, golden, black or other hereditary hair colours.",
+        "Golden, silver, violet or white eyes.",
+        "Refined horns.",
+        "Certain hereditary families may possess natural wings."
+      ],
+      "natural_characteristics": [
+        "Exceptional magical precision.",
+        "Highly efficient mana utilisation.",
+        "Natural compatibility with light and darkness magic.",
+        "Superior magical perception.",
+        "Enhanced regenerative magic compatibility.",
+        "Increased resistance to magical interference.",
+        "Exceptional natural mana control.",
+        "Advanced compatibility with complex magical disciplines."
+      ],
+      "notes": "Celestial Demons are an independent natural demonic race rather than angels, divine entities or fallen celestial beings."
+    },
+    {
+      "id": "draconic_demon",
+      "name": "Draconic Demons",
+      "natural_magical_affinities": [
+        "Variable elemental affinities"
+      ],
+      "specialisation": "Superior draconic physical and magical physiology",
+      "population_rarity": "Rare",
+      "description": "Draconic Demons possess naturally occurring draconic biological characteristics within a predominantly humanoid anatomy.",
+      "physical_appearance": [
+        "Human-like heights and proportions.",
+        "Naturally athletic physiques.",
+        "Draconic horns.",
+        "Human-like or slit-pupilled eyes.",
+        "Occasional natural scale formations.",
+        "Certain hereditary families may possess wings or tails.",
+        "Variable skin, hair and eye colours."
+      ],
+      "natural_characteristics": [
+        "Exceptionally powerful mana cores.",
+        "Superior physical strength.",
+        "Enhanced cellular regeneration.",
+        "Reinforced skeletal and muscular architecture.",
+        "Exceptional natural vitality.",
+        "Increased elemental resistance.",
+        "Enhanced elemental mana efficiency.",
+        "Extended natural lifespans.",
+        "Exceptional potential for hereditary elemental specialisation."
+      ],
+      "notes": "Different Draconic Demon families may possess entirely different elemental affinities and biological characteristics. Draconic Demons are a naturally occurring race rather than artificially engineered dragon hybrids."
+    },
+    {
+      "id": "astral_demon",
+      "name": "Astral Demons",
+      "natural_magical_affinities": [
+        "Spatial",
+        "Gravity"
+      ],
+      "specialisation": "Spatial perception and dimensional magic",
+      "population_rarity": "Extremely Rare",
+      "description": "Astral Demons possess naturally occurring magical structures attuned to the spatial architecture of reality.",
+      "physical_appearance": [
+        "Natural humanoid anatomy and proportions.",
+        "Human-like, pale, silver-grey or violet skin tones.",
+        "Refined horns.",
+        "Silver, white, black or violet hair.",
+        "Silver, violet or dark blue eyes.",
+        "Occasional naturally occurring celestial markings."
+      ],
+      "natural_characteristics": [
+        "Enhanced spatial perception.",
+        "Natural dimensional awareness.",
+        "Exceptional spatial magic compatibility.",
+        "Natural gravity magic affinity.",
+        "Increased sensitivity to spatial distortions.",
+        "Superior mana precision.",
+        "Exceptional three-dimensional awareness.",
+        "Increased resistance to spatial magical interference.",
+        "Natural adaptation to dimensionally unstable environments."
+      ],
+      "notes": "Advanced spatial and gravitational abilities remain dependent on individual knowledge, magical proficiency and available mana."
+    },
+    {
+      "id": "blood_demon",
+      "name": "Blood Demons",
+      "natural_magical_affinities": [
+        "Blood",
+        "Regeneration"
+      ],
+      "specialisation": "Exceptional biological vitality and regenerative physiology",
+      "population_rarity": "Uncommon",
+      "description": "Blood Demons possess exceptionally refined circulatory systems and naturally advanced regenerative architectures.",
+      "physical_appearance": [
+        "Human-like heights and anatomy.",
+        "Human-like, pale or crimson skin tones.",
+        "Frequently crimson, black, silver or white hair.",
+        "Crimson, burgundy, violet or dark eyes.",
+        "Naturally occurring horns.",
+        "Slightly pronounced canine teeth."
+      ],
+      "natural_characteristics": [
+        "Exceptional cellular vitality.",
+        "Accelerated natural wound healing.",
+        "Superior cardiovascular performance.",
+        "Highly efficient blood circulation.",
+        "Increased resistance to toxins, disease and infection.",
+        "Exceptional regenerative magic compatibility.",
+        "Accelerated recovery from physical and magical exhaustion.",
+        "Superior mana transportation.",
+        "Extended natural lifespan.",
+        "Enhanced compatibility with biological magic."
+      ],
+      "notes": "Blood Demons possess normal biological nutritional requirements and do not require blood consumption to survive."
+    },
+    {
+      "id": "night_demon",
+      "name": "Night Demons",
+      "natural_magical_affinities": [
+        "Darkness",
+        "Illusion"
+      ],
+      "specialisation": "Superior sensory physiology and illusion magic",
+      "population_rarity": "Uncommon",
+      "description": "Night Demons possess naturally enhanced sensory and neurological systems adapted to low-light environments.",
+      "physical_appearance": [
+        "Human-like heights and proportions.",
+        "Generally lean or athletic physiques.",
+        "Human-like, pale, grey or dark skin tones.",
+        "Naturally occurring horns.",
+        "Black, silver, violet or dark blue hair.",
+        "Silver, violet, crimson or dark eyes."
+      ],
+      "natural_characteristics": [
+        "Exceptional low-light vision.",
+        "Enhanced hearing and sensory perception.",
+        "Superior balance and coordination.",
+        "Advanced visual processing.",
+        "Exceptional darkness magic compatibility.",
+        "Natural illusion magic affinity.",
+        "Increased resistance to sensory interference.",
+        "Enhanced detection of magical illusions.",
+        "Exceptional mana concealment compatibility.",
+        "Superior neurological processing."
+      ],
+      "notes": "Night Demons can function normally during daylight and possess no inherent vulnerability to sunlight."
+    },
+    {
+      "id": "succubus_incubus",
+      "name": "Succubi and Incubi",
+      "natural_magical_affinities": [
+        "Illusion",
+        "Mental"
+      ],
+      "specialisation": "Emotional perception, sensory refinement and mental magic",
+      "population_rarity": "Uncommon",
+      "description": "Succubi and Incubi constitute a single demonic race. Succubi are female members of the race, while Incubi are male members. They possess naturally refined neurological, sensory and magical architectures.",
+      "physical_appearance": [
+        "Natural human-like heights and anatomical proportions.",
+        "Frequently attractive and refined facial features.",
+        "Variable hereditary physiques.",
+        "Human-like, pale, crimson or violet skin tones.",
+        "Naturally occurring horns.",
+        "Variable hair and eye colours.",
+        "Certain individuals or hereditary families may possess wings and slender demonic tails."
+      ],
+      "natural_characteristics": [
+        "Exceptionally refined emotional perception.",
+        "Enhanced neurological processing.",
+        "Superior awareness of social and emotional cues.",
+        "Natural illusion magic compatibility.",
+        "Exceptional mental magic affinity.",
+        "Advanced sensory manipulation capabilities through magic.",
+        "Enhanced detection of foreign illusions.",
+        "Increased resistance to hostile mental magic.",
+        "Highly efficient mana control.",
+        "Exceptional natural charisma.",
+        "Extended natural lifespans."
+      ],
+      "notes": "Succubi and Incubi possess independent personalities, professions, cultures, relationships, ambitions and moral values.",
+      "natural_energy_absorption": {
+        "description": "Succubi and Incubi possess a specialised biological and magical capability allowing them to benefit from sexual intimacy between consenting adults, emotional energy and the consumption of life force. Their natural magical architecture allows absorbed energy to be converted into usable mana and biological vitality.",
+        "sources": [
+          "Consensual adult sexual intimacy",
+          "Emotional energy",
+          "Life force"
+        ],
+        "potential_benefits": [
+          "Accelerated mana recovery.",
+          "Increased biological vitality.",
+          "Enhanced natural regeneration.",
+          "Recovery from physical and magical exhaustion.",
+          "Temporary enhancement of magical output.",
+          "Support for long-term mana cultivation.",
+          "Natural mana core development."
+        ],
+        "scaling": "The effectiveness of energy absorption varies according to individual genetics, hereditary bloodline, biological classification and magical proficiency.",
+        "nutrition": "Succubi and Incubi possess normal biological nutritional requirements and do not depend on sexual intimacy, emotional energy or the consumption of life force to survive. These are supplementary sources of magical and biological energy.",
+        "rates_and_numeric_values": null
+      }
+    }
+  ],
+  "mana_core": {
+    "name": "Demonic Mana Core",
+    "functions": [
+      "Natural mana generation.",
+      "Ambient mana absorption.",
+      "Mana storage and refinement.",
+      "Mana recovery.",
+      "Mana circulation throughout the body.",
+      "Supporting innate magical affinities.",
+      "Sustaining naturally occurring magical biological characteristics.",
+      "Supporting physical and magical development."
+    ],
+    "rules": "The quality, capacity and efficiency of a Demonic Mana Core vary according to race, individual genetics, hereditary bloodline and biological classification. Demonic Mana Cores can develop naturally through cultivation, magical training and biological maturation."
+  },
+  "affinities": {
+    "common_and_specialised": [
+      "Fire",
+      "Water",
+      "Earth",
+      "Wind",
+      "Lightning",
+      "Ice",
+      "Light",
+      "Darkness",
+      "Blood",
+      "Regeneration",
+      "Physical Reinforcement",
+      "Illusion",
+      "Mental"
+    ],
+    "rare_and_advanced": [
+      "Spatial",
+      "Gravity",
+      "Temporal",
+      "Void",
+      "Soul",
+      "Dimensional"
+    ],
+    "rules": "Individual magical affinities are determined by race, ancestry, hereditary bloodline and natural magical aptitude. Racial affinities do not prevent individuals from inheriting or developing additional affinities."
+  },
+  "classifications": [
+    {
+      "classification": "Lesser Demon",
+      "typical_natural_lifespan": "150–300 years",
+      "general_magical_potential": "Moderate",
+      "general_potential_threat_rating": "D–C Rank"
+    },
+    {
+      "classification": "Common Demon",
+      "typical_natural_lifespan": "300–600 years",
+      "general_magical_potential": "High",
+      "general_potential_threat_rating": "C–B Rank"
+    },
+    {
+      "classification": "Greater Demon",
+      "typical_natural_lifespan": "600–1,200 years",
+      "general_magical_potential": "Exceptional",
+      "general_potential_threat_rating": "B–A Rank"
+    },
+    {
+      "classification": "High Demon",
+      "typical_natural_lifespan": "1,200–2,500 years",
+      "general_magical_potential": "Extraordinary",
+      "general_potential_threat_rating": "A–S Rank"
+    },
+    {
+      "classification": "Archdemon",
+      "typical_natural_lifespan": "2,500–5,000 years",
+      "general_magical_potential": "Sovereign",
+      "general_potential_threat_rating": "S–S+ Rank"
+    },
+    {
+      "classification": "Ancient Demon",
+      "typical_natural_lifespan": "5,000–10,000 years",
+      "general_magical_potential": "Ancient",
+      "general_potential_threat_rating": "S+ Rank or Higher"
+    },
+    {
+      "classification": "Primordial Demon",
+      "typical_natural_lifespan": "10,000+ years",
+      "general_magical_potential": "Primordial",
+      "general_potential_threat_rating": "Beyond Conventional Classifications"
+    },
+    {
+      "classification": "Origin Demon",
+      "typical_natural_lifespan": "Unknown",
+      "general_magical_potential": "Unknown",
+      "general_potential_threat_rating": "Unknown"
+    }
+  ],
+  "classification_rules": "These classifications represent biological and magical potential rather than separate races. Every demonic race is potentially capable of producing individuals belonging to any classification. Classification does not automatically determine physical appearance, political authority, magical mastery or individual strength.",
+  "threat_rules": "These classifications represent general potential rather than guaranteed individual combat capabilities. Actual threat assessments depend upon individual magical proficiency, intelligence, experience, abilities, equipment and circumstances.",
+  "evolution": {
+    "factors": [
+      "Natural hereditary potential.",
+      "Mana core development.",
+      "Magical cultivation.",
+      "Long-term magical refinement.",
+      "Biological maturation.",
+      "Exposure to exceptional magical environments.",
+      "Rare evolutionary phenomena.",
+      "Individual magical breakthroughs."
+    ],
+    "rules": "Evolution is neither guaranteed nor automatically achieved through age. Demonic evolution preserves the individual's fundamental race, identity and hereditary characteristics."
+  },
+  "hereditary_rules": "magic/hereditary/demonic_bloodlines.json",
+  "civilisation": {
+    "types": [
+      "Empires",
+      "Kingdoms",
+      "Principalities",
+      "Independent city-states",
+      "Aristocratic territories",
+      "Tribal confederations",
+      "Merchant republics",
+      "Magical enclaves",
+      "Ancient dynastic territories"
+    ],
+    "rules": "Demonic civilisations possess developed social institutions, economic systems, agriculture, trade, education, infrastructure, architecture, magical research and political organisations. Individual nations may contain multiple demonic races or predominantly consist of one race."
+  },
+  "nobility": {
+    "titles": [
+      "Demon Emperor",
+      "Demon King",
+      "Archduke",
+      "Duke",
+      "Marquis",
+      "Count",
+      "Viscount",
+      "Baron",
+      "Knight"
+    ],
+    "rules": "Demonic noble houses may possess hereditary bloodlines, family crests, historical estates, political alliances, economic interests and established dynastic traditions. Political titles remain independent of biological classification. A Demon Emperor is not necessarily a Primordial Demon, and a Primordial Demon does not automatically possess political authority."
+  },
+  "technology": {
+    "disciplines": [
+      "Advanced elemental magic",
+      "Magical inscriptions",
+      "Enchantments",
+      "Magical metallurgy",
+      "Alchemy",
+      "Biological magic",
+      "Spatial magic",
+      "Magical transportation",
+      "Magical construction",
+      "Agricultural magic",
+      "Magical communication",
+      "Arcane engineering",
+      "Mana crystal refinement",
+      "Advanced magical infrastructure"
+    ],
+    "rules": "Technological and magical capabilities vary between demonic nations. No demonic civilisation automatically possesses knowledge of Azra's inventions, research or engineered magical systems."
+  },
+  "historical_development": {
+    "possible_events": [
+      "The establishment of ancient demonic civilisations.",
+      "The emergence of hereditary noble dynasties.",
+      "The founding and collapse of kingdoms.",
+      "Ancient magical discoveries.",
+      "Interracial migrations.",
+      "Diplomatic agreements.",
+      "Territorial disputes.",
+      "Historical wars.",
+      "Economic and cultural developments.",
+      "Dimensional exploration.",
+      "The disappearance of ancient civilisations.",
+      "Encounters with other intelligent species."
+    ],
+    "rules": "Demonic history must remain consistent with established world lore and must not contradict existing campaign events."
+  },
+  "independent_simulation": {
+    "domains": [
+      "Population demographics",
+      "Political leadership",
+      "Dynastic succession",
+      "Noble families",
+      "Economic systems",
+      "Territorial borders",
+      "Diplomatic relationships",
+      "Magical research",
+      "Industrial development",
+      "Trade networks",
+      "Internal political developments",
+      "Military institutions",
+      "Historical events"
+    ],
+    "rules": "All nine demonic races and their civilisations exist independently of Azra Franks and Dravenhold. Their development must occur naturally as campaign time advances. Demonic individuals and civilisations must not automatically scale their strength, capabilities or technology to match Azra or Dravenhold."
+  },
+  "character_generation": {
+    "rules": "Use race, ancestry, classification, individual aptitude, learned abilities, and established family history independently. Natural affinity is not mastery. Select individual traits and knowledge only as introduced; do not assign uniform morality or political loyalty by race.",
+    "population_distribution": null,
+    "predefined_individuals": [],
+    "predefined_bloodlines": []
+  },
+  "discovery": {
+    "methods": [
+      "Maritime exploration",
+      "Continental expeditions",
+      "Ancient historical archives",
+      "Foreign diplomatic encounters",
+      "Archaeological discoveries",
+      "Merchant accounts",
+      "Dimensional exploration",
+      "Magical research",
+      "Encounters with demonic individuals"
+    ],
+    "rules": "Azra must not automatically acquire knowledge of demonic races, nations, biological capabilities, geographical locations or natural resources. All knowledge must be obtained through legitimate in-world discoveries. The establishment of demonic world lore must not automatically trigger an invasion, hostile encounter or conflict."
+  },
+  "references": {
+    "resources": "materials/demonic_resources.json",
+    "biological_materials": "materials/demonic_biological_materials.json",
+    "major_empire": "nations/infernal_dominion.json"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "infernal_realm",
+  "name": "Infernal Realm",
+  "type": "Independent magical dimension",
+  "description": "An independently existing magical dimension containing its own physical environments and established demonic civilisations. It is not an afterlife, spiritual punishment realm or religious concept.",
+  "features": [
+    "Independent natural ecosystems",
+    "Physical geographical environments",
+    "Ancient demonic cities",
+    "Unique magical resources",
+    "Exceptionally mana-dense regions",
+    "Indigenous magical creatures",
+    "Independent kingdoms and empires",
+    "Ancient dimensional gateways",
+    "Unique environmental magical phenomena"
+  ],
+  "travel": "Travel between the Infernal Realm and the physical world is possible through established dimensional gateways or sufficiently advanced dimensional magic.",
+  "gateway_locations": null,
+  "population": null,
+  "political_borders": null,
+  "player_discovered": false,
+  "canonical_lore": "lore/demon_race_and_civilisation.md"
+}

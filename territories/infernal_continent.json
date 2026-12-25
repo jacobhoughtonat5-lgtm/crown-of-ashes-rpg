@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "infernal_continent",
+  "name": "Infernal Continent",
+  "type": "Physical world continent",
+  "description": "A naturally existing geographical landmass within the physical world containing numerous demonic nations, independent territories and unique indigenous magical creatures.",
+  "environments": [
+    "Volcanic mountain ranges",
+    "Ancient forests",
+    "Extensive agricultural territories",
+    "Mountainous regions",
+    "Grasslands",
+    "Mana-rich wilderness",
+    "Vast mineral deposits",
+    "Rivers and lakes",
+    "Coastal regions",
+    "Major settlements and cities",
+    "Ancient ruins"
+  ],
+  "geographical_location": null,
+  "dimensions": null,
+  "population": null,
+  "political_borders": null,
+  "resource_quantities": null,
+  "player_discovered": false,
+  "canon": "established; precise details undiscovered",
+  "canonical_lore": "lore/demon_race_and_civilisation.md"
+}

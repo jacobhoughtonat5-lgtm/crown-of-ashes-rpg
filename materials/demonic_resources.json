@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "canonical_lore": "lore/demon_race_and_civilisation.md",
+  "gm_only_until_discovered": true,
+  "interpretation": "Potential resources of demonic territories. Precise properties, material grades, availability, commercial value and potential applications require legitimate discovery and research. Not inventory, material availability, or a trade offer.",
+  "resources": [
+    {
+      "id": "infernium",
+      "name": "Infernium",
+      "classification": "Magical Metal",
+      "general_properties": "Natural fire affinity and heat resistance.",
+      "player_discovered": false,
+      "grade": null,
+      "availability": null,
+      "commercial_value": null,
+      "precise_properties": null,
+      "applications": null
+    },
+    {
+      "id": "abyssium",
+      "name": "Abyssium",
+      "classification": "Rare Magical Metal",
+      "general_properties": "Darkness and void magic compatibility.",
+      "player_discovered": false,
+      "grade": null,
+      "availability": null,
+      "commercial_value": null,
+      "precise_properties": null,
+      "applications": null
+    },
+    {
+      "id": "demonsteel",
+      "name": "Demonsteel",
+      "classification": "Magical Metal",
+      "general_properties": "Exceptional structural durability.",
+      "player_discovered": false,
+      "grade": null,
+      "availability": null,
+      "commercial_value": null,
+      "precise_properties": null,
+      "applications": null
+    },
+    {
+      "id": "netherium",
+      "name": "Netherium",
+      "classification": "Rare Magical Mineral",
+      "general_properties": "Spatial and dimensional compatibility.",
+      "player_discovered": false,
+      "grade": null,
+      "availability": null,
+      "commercial_value": null,
+      "precise_properties": null,
+      "applications": null
+    },
+    {
+      "id": "hellfire_crystal",
+      "name": "Hellfire Crystal",
+      "classification": "Magical Crystal",
+      "general_properties": "Naturally concentrated fire mana.",
+      "player_discovered": false,
+      "grade": null,
+      "availability": null,
+      "commercial_value": null,
+      "precise_properties": null,
+      "applications": null
+    },
+    {
+      "id": "abyssal_mana_crystal",
+      "name": "Abyssal Mana Crystal",
+      "classification": "Mana Crystal",
+      "general_properties": "Dense darkness-attuned mana.",
+      "player_discovered": false,
+      "grade": null,
+      "availability": null,
+      "commercial_value": null,
+      "precise_properties": null,
+      "applications": null
+    },
+    {
+      "id": "infernal_heartstone",
+      "name": "Infernal Heartstone",
+      "classification": "Rare Magical Mineral",
+      "general_properties": "High natural mana concentrations.",
+      "player_discovered": false,
+      "grade": null,
+      "availability": null,
+      "commercial_value": null,
+      "precise_properties": null,
+      "applications": null
+    },
+    {
+      "id": "primordial_demonstone",
+      "name": "Primordial Demonstone",
+      "classification": "Ancient Magical Mineral",
+      "general_properties": "Exceptionally rare primordial magical properties.",
+      "player_discovered": false,
+      "grade": null,
+      "availability": null,
+      "commercial_value": null,
+      "precise_properties": null,
+      "applications": null
+    },
+    {
+      "id": "crimson_moonstone",
+      "name": "Crimson Moonstone",
+      "classification": "Magical Gemstone",
+      "general_properties": "Unique magical energy characteristics.",
+      "player_discovered": false,
+      "grade": null,
+      "availability": null,
+      "commercial_value": null,
+      "precise_properties": null,
+      "applications": null
+    },
+    {
+      "id": "netherwood",
+      "name": "Netherwood",
+      "classification": "Magical Hardwood",
+      "general_properties": "Naturally mana-infused organic material.",
+      "player_discovered": false,
+      "grade": null,
+      "availability": null,
+      "commercial_value": null,
+      "precise_properties": null,
+      "applications": null
+    }
+  ]
+}

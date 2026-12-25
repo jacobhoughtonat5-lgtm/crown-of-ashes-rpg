@@ -105,5 +105,13 @@
     "Time",
     "Complexity"
   ],
-  "player_innate_aptitude": 100
+  "player_innate_aptitude": 100,
+  "undiscovered_world_lore": {
+    "demonic_affinities_and_mana_core": {
+      "record": "races/demon.json",
+      "lore": "lore/demon_race_and_civilisation.md",
+      "hereditary": "magic/hereditary/demonic_bloodlines.json",
+      "does_not_grant_player_knowledge_affinities_or_mastery": true
+    }
+  }
 }

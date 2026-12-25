@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "infernal_dominion",
+  "name": "Infernal Dominion",
+  "classification": "Major Demonic Empire",
+  "government": "Imperial Monarchy",
+  "leader_title": "Demon Emperor",
+  "leader_identity": null,
+  "disposition": "Extremely Hostile and Expansionist",
+  "population_composition": "Multiple Demonic Races",
+  "population": null,
+  "capital": null,
+  "territorial_borders": null,
+  "political_ideology": "Imperial expansion, demonic supremacy and the establishment of authority over foreign territories.",
+  "features": [
+    "A powerful imperial dynasty",
+    "Numerous hereditary noble houses",
+    "Established cities and provinces",
+    "Advanced magical institutions",
+    "Extensive industrial and economic infrastructure",
+    "Highly developed military institutions",
+    "Significant natural and magical resources",
+    "Powerful demonic individuals"
+  ],
+  "notes": "One of the most powerful demonic empires. The Infernal Dominion does not represent every demonic civilisation. Other demonic nations may remain neutral, isolationist, diplomatically cooperative or openly opposed to the Dominion.",
+  "player_discovered": false,
+  "relation_to_dravenhold": "Unestablished; no automatic contact, war, invasion or diplomatic relationship.",
+  "canonical_lore": "lore/demon_race_and_civilisation.md"
+}

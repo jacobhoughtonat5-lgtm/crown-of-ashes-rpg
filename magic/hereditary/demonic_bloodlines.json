@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "demonic_bloodlines",
+  "species": "demon",
+  "race_registry": "races/demon.json",
+  "canonical_lore": "lore/demon_race_and_civilisation.md",
+  "player_discovered": false,
+  "possible_hereditary_traits": [
+    "Unique magical affinities.",
+    "Specialised hereditary abilities.",
+    "Hereditary ocular organs.",
+    "Exceptional mana cores.",
+    "Advanced neurological structures.",
+    "Unique magical biological organs.",
+    "Superior physical physiology.",
+    "Enhanced regenerative capabilities.",
+    "Specialised sensory systems.",
+    "Exceptional magical aptitude.",
+    "Extended longevity.",
+    "Rare hereditary physical characteristics."
+  ],
+  "inheritance_rules": "No predetermined named demonic bloodlines are established. Each hereditary bloodline must be independently established according to its ancestral history, genetic inheritance, biological characteristics and associated family or noble house. Compatible demonic races may produce descendants possessing inherited characteristics from both parental races, subject to established hereditary inheritance mechanics. All established hereditary bloodlines must be permanently recorded.",
+  "predefined_named_bloodlines": [],
+  "established_bloodlines": [],
+  "inheritance_probabilities": null
+}

@@ -17,3 +17,6 @@ At every eight completed turns (8, 16, 24, ...), or on manual “save” / “sy
 5. If remote save fails, maintain local state and export an updated checkpoint for later reconciliation.
 
 Unspecified names, geography, calendar conventions and initial administrative details are new GM-created canon. Unknown valuations, exact dates of birth and detailed census/ledger data remain unknown until established.
+
+## Permanent world lore
+- [Demon Race and Civilisation](lore/demon_race_and_civilisation.md) — nine principal demonic races and independent civilisations; see `races/demon.json` and linked records. GM-only until legitimately discovered. This lore registration is not a gameplay turn and does not advance or reset the campaign.

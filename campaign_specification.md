@@ -86,6 +86,7 @@ There is no universal system of justice or morality.
 ### World Features
 
 - Humans, elves, dwarves, beastkin and other uncommon fantasy races.
+- Demons are permanent, ancient magical humanoid species; their nine races and independent civilisations are defined in [Demon Race and Civilisation — Permanent World Lore](lore/demon_race_and_civilisation.md) and `races/demon.json`. Preserve GM-only knowledge until legitimate discovery; no automatic events, player powers or time advancement.
 - Medieval feudal societies.
 - Powerful aristocratic families and royal dynasties.
 - Rare magic users and hereditary magical bloodlines.

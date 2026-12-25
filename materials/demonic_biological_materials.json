@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "canonical_lore": "lore/demon_race_and_civilisation.md",
+  "gm_only_until_discovered": true,
+  "species": "demon",
+  "source_registry": "races/demon.json",
+  "types": [
+    "Blood",
+    "Genetic samples",
+    "Reproductive cell samples",
+    "Neural tissue",
+    "Ocular tissue",
+    "Mana cores",
+    "Bone tissue",
+    "Muscular tissue",
+    "Regenerative tissue",
+    "Magical biological organs",
+    "Naturally occurring horns, scales or other biological structures"
+  ],
+  "example_names": [
+    "Primordial Astral Demon Ocular Tissue",
+    "Primordial Draconic Demon Reproductive Cell Sample",
+    "Ancient Blood Demon Blood",
+    "Ancient Abyssal Demon Neural Tissue",
+    "Primordial Celestial Demon Mana Core",
+    "Archdemon Oni Genetic Sample",
+    "Ancient Infernal Demon Blood",
+    "Primordial Night Demon Ocular Tissue",
+    "Primordial Succubus Neural Tissue",
+    "Ancient Incubus Genetic Sample"
+  ],
+  "rules": "Biological materials must be classified according to their originating race and demonic classification. The capabilities and compatibility of acquired biological materials must be established through research. Possessing demonic biological material does not automatically grant the biological or magical abilities of its original owner.",
+  "example_names_are_not_acquired_specimens": true,
+  "acquired_specimens": [],
+  "properties_and_compatibility": null
+}
