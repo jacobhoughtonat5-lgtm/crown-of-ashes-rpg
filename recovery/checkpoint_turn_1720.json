@@ -1,0 +1,57 @@
+{
+  "turn": 1720,
+  "day": 2313,
+  "time": "11:15",
+  "base_checkpoint": "recovery/checkpoint_turn_1712.json",
+  "location": "Harbinger, Westhaven offshore demonstration area",
+  "treasury_gold_estimated": 912374624,
+  "debt": 0,
+  "health_percent": 100,
+  "mana_percent": 100,
+  "turns": [
+    {
+      "turn": 1713,
+      "event": "Introduced Azra Franks, Aurelia, Anastasia and Victoria from Dravenhold to Elder Maelor."
+    },
+    {
+      "turn": 1714,
+      "event": "Introduced self as explorer and researcher, toured Avaroa, market, lunch, festivities and overnight. Kairath northern crystal island, Thalora eastern ruins named. Local Water Earth Light magic, shell-shaped silver/copper currency, ancestral/ocean reverence. No purchases, agreements or samples recorded. Day2264 08:00."
+    },
+    {
+      "turn": 1715,
+      "event": "30-day exploratory voyage with occasional island stops, no samples or research. Day2294 10:30 detects continental landmass NW684km, inhabited island W312km, floating islands SW476km, underwater mana N218km, volcanic archipelago NE592km. Harbinger construction complete2277 pending commissioning; Westhaven99%, capital83% projected. Treasury830261792."
+    },
+    {
+      "turn": 1716,
+      "event": "Returned Westhaven after estimated18 days, Day2312 14:20, expedition117 days, Eternal Sovereign100%. Westhaven expansion complete2295, capital98%, RACC10000, forestry complete, Phoenix300 trained awaiting graduation. Treasury908052896."
+    },
+    {
+      "turn": 1717,
+      "event": "Teleported four to Royal Keep, unpacked and relaxed. Princesses discuss future weddings; no formal arrangements."
+    },
+    {
+      "turn": 1718,
+      "event": "Promised weddings soon, greeted Marcelle Rowan Garran. Arthur163 days old, healthy per Garran. Council reports stable kingdom, Adelaide and imperial household anticipating return."
+    },
+    {
+      "turn": 1719,
+      "event": "Told council about Vaelthar, constant cultivation, inscription fingers and rare botanical/biological samples, without exact properties or research plans."
+    },
+    {
+      "turn": 1720,
+      "event": "Proposed Harbinger inspection and demonstration next day. Day2313 09:00 teleported with princesses and three councillors to Westhaven, toured completed ship, preliminary controlled fictional artillery demonstration successful, no observed structural damage. Awaiting formal acceptance; no commissioning yet."
+    }
+  ],
+  "kingdom": {
+    "army_active": 39800,
+    "population_estimated": 1184720,
+    "daily_surplus_estimated": 4321728,
+    "westhaven_capacity": 150000,
+    "capital_target_capacity": 320000,
+    "capital_completion_target_day": 2315,
+    "harbinger": "Construction complete; preliminary demonstration complete; commissioning pending",
+    "phoenix": "300 trained, graduation pending"
+  },
+  "notes": "Treasury provisional, demonstration consumables not quantified or deducted. Exact return coordinates unknown. No main save overwrite. All prior abilities and records retained by reference.",
+  "next_autosave": 1728
+}
