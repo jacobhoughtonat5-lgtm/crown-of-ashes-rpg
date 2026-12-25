@@ -1,0 +1,78 @@
+{
+  "turn": 1712,
+  "day": 2263,
+  "time": "09:30",
+  "base_checkpoint": "recovery/checkpoint_turn_1704.json",
+  "expedition_day": 68,
+  "location": "Avaroa coastal settlement, Seventeen Isles",
+  "treasury_gold_estimated": 696288224,
+  "debt": 0,
+  "health_percent": 100,
+  "mana_percent": 100,
+  "ship_condition_percent": 100,
+  "turns": [
+    {
+      "turn": 1705,
+      "event": "Three further days on Wandering Isle; forest exploration, scholarly discussions, dinners, farewells Day2256 09:45. 55-day stay. Permanent island and NPC records subsequently registered in world.json and player.json."
+    },
+    {
+      "turn": 1706,
+      "event": "Departed northeast five days; Genesis Eye detects landmass NE786km, archipelago E438km, submerged structure SE192km at 1800m depth, intermittent dimensional anomaly N624km 4km across. Day2261 09:45."
+    },
+    {
+      "turn": 1707,
+      "event": "Reached eastern archipelago 13:25. 17 islands estimated 638km²; central284km² population3400, northern crystalline67, eastern ruins42, southern91, western18, remaining136."
+    },
+    {
+      "turn": 1708,
+      "event": "Western island White Sand Bay, swimming and relaxing with three princesses until17:20."
+    },
+    {
+      "turn": 1709,
+      "event": "Complimented princesses' swimwear; they confirm mother helped choose; dinner and moonlight swim proposed."
+    },
+    {
+      "turn": 1710,
+      "event": "Kissed all three, beach dinner, bioluminescent moonlight swim, slept together in royal suite. Day2262 00:05."
+    },
+    {
+      "turn": 1711,
+      "event": "Southern island waterfall approximately85m, picnic, swimming and forest exploration; no research or samples. Returned ship18:15."
+    },
+    {
+      "turn": 1712,
+      "event": "Day2263 visited inhabited central island with princesses; ship anchored offshore. Elder Maelor, council representative, welcomes visitors in accented Common, names Avaroa and Seventeen Isles, asks names and origin. Await player response."
+    }
+  ],
+  "discoveries": {
+    "archipelago": "Seventeen Isles",
+    "central_island": "Avaroa",
+    "government": "Council of island elders",
+    "population_estimated": 3400,
+    "industries": [
+      "fishing",
+      "agriculture",
+      "weaving",
+      "crystal craftsmanship"
+    ],
+    "magic": "Unknown",
+    "inhabitants": "Predominantly human appearance; some pointed ears and luminous eyes, species unconfirmed",
+    "elder": "Maelor",
+    "other_anomalies": "Not investigated"
+  },
+  "kingdom": {
+    "daily_surplus_estimated": 4321728,
+    "army_active": 39800,
+    "population_estimated": 1184720,
+    "harbinger_target_day": 2277,
+    "harbinger_progress_last_displayed_percent": 84,
+    "phoenix_training": "Complete, graduation pending"
+  },
+  "permanent_records": [
+    "locations/wandering_isle.json",
+    "characters/vaelthar.json",
+    "characters/aethron.json"
+  ],
+  "next_autosave": 1720,
+  "notes": "Treasury carries provisional baseline, unquantified tavern and hospitality expenses not deducted. No main save overwrite. New island names and elder introduced by GM."
+}
