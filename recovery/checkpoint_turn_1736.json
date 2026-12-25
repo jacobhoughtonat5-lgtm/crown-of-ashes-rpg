@@ -1,0 +1,57 @@
+{
+  "turn": 1736,
+  "day": 2316,
+  "time": "11:45",
+  "location": "Valmerian Royal Treasury Chamber",
+  "base_checkpoint": "recovery/checkpoint_turn_1728.json",
+  "treasury_gold_estimated": 925339808,
+  "debt": 0,
+  "turns": [
+    {
+      "turn": 1729,
+      "event": "Royal Phoenix Corps 300 graduated and operational, army40100, permanent assignments pending."
+    },
+    {
+      "turn": 1730,
+      "event": "Dinner Voss estate, Day2315 capital expansion opened capacity320000, budget previously reserved. RACC5500 released from three completed projects, allocation review pending."
+    },
+    {
+      "turn": 1731,
+      "event": "Visited imperial parents with princesses, requested wedding plans kept private until formal approach."
+    },
+    {
+      "turn": 1732,
+      "event": "Recounted expedition, spent afternoon and dinner imperial family, returned Royal Keep22:30."
+    },
+    {
+      "turn": 1733,
+      "event": "Day2316 visited Adelaide in Valmere."
+    },
+    {
+      "turn": 1734,
+      "event": "Recounted expedition, Adelaide proposed innocent maritime excursion, no arrangement."
+    },
+    {
+      "turn": 1735,
+      "event": "Flirtatious response, reviewed Valmere finances. Dedicated nation file stale."
+    },
+    {
+      "turn": 1736,
+      "event": "Recovered historical Valmere financial projections and permanent tribute terms from reconciled_turn_1577 and backup_turn_1382. No new itemised figures verified."
+    }
+  ],
+  "valmere": {
+    "queen": "Adelaide Vaelmont",
+    "historical_monthly_surplus_before_tribute_projection": 39550000,
+    "initial_tribute": 5000000,
+    "initial_months": 6,
+    "permanent_tribute": 15000000,
+    "monthly_retained_projection": 24550000,
+    "military_before": 9200000,
+    "military_after_projection": 6500000,
+    "civilian_savings_projection": 6050000,
+    "actual_receipts_and_current_treasury": "Unverified",
+    "note": "Previous Dravenhold baseline includes only 5m tribute; do not retroactively credit additional 10m without reconciliation. No terms changed."
+  },
+  "next_autosave": 1744
+}
