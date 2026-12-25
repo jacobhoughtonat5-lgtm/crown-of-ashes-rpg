@@ -1,0 +1,123 @@
+{
+  "base_checkpoint": 1648,
+  "completed_turn": 1656,
+  "next_turn": 1657,
+  "next_autosave_turn": 1664,
+  "day": 2195,
+  "time": "14:00",
+  "location": "Wandering Mariner, Westhaven",
+  "treasury_gold": 402410720,
+  "treasury_note": "Two rounds of drinks purchased; bill not yet quantified or deducted.",
+  "debt": 0,
+  "health_percent": 100,
+  "mana_percent": 100,
+  "turns": [
+    {
+      "turn": 1649,
+      "event": "Approved capital residential expansion 100000 capacity, 30m G, 1500 personnel, 120 days; Westhaven 50000 capacity, 15m G, 1000 personnel, 100 days. Domestic mine and forestry materials. 45m reserved. Announced voyage."
+    },
+    {
+      "turn": 1650,
+      "event": "Council entrusted routine administration, Marcelle economy, Garran military, Rowan diplomacy, governors local affairs. No extraordinary powers specified. Departure Day2196, anticipated return Day2376, flexible."
+    },
+    {
+      "turn": 1651,
+      "event": "Aurelia, Anastasia, Victoria accepted invitation."
+    },
+    {
+      "turn": 1652,
+      "event": "Teleported to imperial palace, both parents granted blessing, requested regular communications."
+    },
+    {
+      "turn": 1653,
+      "event": "Imperial rumours of Eastern Continent, Southern Archipelago, Western Lands, Frozen Continent, Shattered Isles."
+    },
+    {
+      "turn": 1654,
+      "event": "Reviewed archives, lunch with imperial family, received copies of charts and journals.",
+      "rumours": [
+        [
+          "Azhentara",
+          "east",
+          8000,
+          11000
+        ],
+        [
+          "Azure Isles",
+          "south-southwest",
+          3500,
+          5000
+        ],
+        [
+          "Uncharted Dominion",
+          "west",
+          12000,
+          16000
+        ],
+        [
+          "Norrath",
+          "north",
+          6000,
+          9000
+        ],
+        [
+          "Shattered Isles",
+          "southwest",
+          7000,
+          10000
+        ]
+      ],
+      "note": "All unverified historical accounts."
+    },
+    {
+      "turn": 1655,
+      "event": "Princesses teleported home to pack; Azra visited Wandering Mariner in Westhaven.",
+      "patrons": [
+        "Captain Elias Blackwater",
+        "Captain Mira Stormwell",
+        "Old Cedric",
+        "Darian Saltwind",
+        "Professor Alistair Fenwick",
+        "Captain Roderick Ashford"
+      ]
+    },
+    {
+      "turn": 1656,
+      "event": "Bought everyone two rounds, asked Cedric about demons and primordial continent. Cedric claims Silver Gull voyage 37 years ago, seven weeks sailing, volcanic mountains, forests, humanoid horned inhabitants, ships, settlements, dense mana. Fenwick cites fragmentary primordial manuscripts naming Infernal Continent and multiple sovereigns. Blackwater estimates 14000–18000 km west. Cedric offers chart copy and navigator briefing. All unverified; no destination selected."
+    }
+  ],
+  "projects": {
+    "construction_company": {
+      "target": 10000,
+      "target_day": 2222,
+      "last_estimate": 8117
+    },
+    "phoenix": {
+      "training_days": 224,
+      "total": 270,
+      "target_day": 2241
+    },
+    "forestry": {
+      "target_hectares": 200000,
+      "target_day": 2252
+    },
+    "harbinger": {
+      "budget": 50000000,
+      "personnel": 3000,
+      "target_day": 2277
+    },
+    "capital_residential": {
+      "budget": 30000000,
+      "additional_capacity": 100000,
+      "target_day": 2315,
+      "personnel_target": 1500
+    },
+    "westhaven_residential": {
+      "budget": 15000000,
+      "additional_capacity": 50000,
+      "target_day": 2295,
+      "personnel_target": 1000
+    }
+  },
+  "notes": "Residential dates provisional, staffing staged; previous checkpoint retained for all other state. Demonic geography and political identity not verified; no automatic encounter. Expedition companions confirmed, no departure yet."
+}
