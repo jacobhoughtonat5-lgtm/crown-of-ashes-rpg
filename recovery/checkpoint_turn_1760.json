@@ -1,0 +1,63 @@
+{
+  "turn": 1760,
+  "day": 2317,
+  "time": "12:17",
+  "location": "Shattered Vale Primordial Serpent basin",
+  "base_checkpoint": "recovery/checkpoint_turn_1752.json",
+  "treasury_gold_estimated": 929661536,
+  "debt": 0,
+  "health_percent": 100,
+  "mana_percent": 100,
+  "genesis_eye": "active",
+  "turns": [
+    {
+      "turn": 1753,
+      "event": "Dismissed mana output and barrier, received S-rank Edric Turnwell credentials, ate meal and drank ale; new guild NPCs and unverified rumors."
+    },
+    {
+      "turn": 1754,
+      "event": "Observed humans elves dwarves beastkin orcs and individual appearances; newly generated encounter details."
+    },
+    {
+      "turn": 1755,
+      "event": "Second meal and ale, observed wolfkin catkin foxkin rabbitkin bearkin lynxkin; northern expedition huntress interested. Meal expenses unitemised."
+    },
+    {
+      "turn": 1756,
+      "event": "Reviewed ten newly generated restricted contracts; none accepted at this turn."
+    },
+    {
+      "turn": 1757,
+      "event": "Accepted solo Primordial Void Serpent contract75m G, no deadline, evidence of defeat required, recovered materials remain player property. Last reported Shattered Vale780km NE Imperial capital. No reward credited."
+    },
+    {
+      "turn": 1758,
+      "event": "Spatial travel to Shattered Vale, estimated64x23km, spatial anomalies."
+    },
+    {
+      "turn": 1759,
+      "event": "Genesis Eye located serpent28km into valley; preliminary estimates age13600 years length218m diameter11.4m mass19500t, Void Spatial Darkness affinities, obsidian scales violet markings, healthy resting. Observed void mana heart, dimensional circulatory network, ocular spatial perception, spatial assimilation; preliminary not verified."
+    },
+    {
+      "turn": 1760,
+      "event": "Approached to about50m, serpent communicated telepathically, genuine intelligence confirmed, recognized dragon cultivation resonance, asked identity and purpose. No hostile action or combat."
+    }
+  ],
+  "adventurer": {
+    "alias": "Edric Turnwell",
+    "rank": "S",
+    "credentials": "received",
+    "identity_confidential": true
+  },
+  "contract": {
+    "name": "Primordial Void Serpent",
+    "reward_gold": 75000000,
+    "status": "active incomplete",
+    "reward_credited": 0,
+    "deadline": null,
+    "disposition": "alert curious nonhostile",
+    "target_name": "unknown",
+    "combat_started": false
+  },
+  "next_autosave": 1768
+}
