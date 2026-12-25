@@ -1,0 +1,144 @@
+{
+  "base_checkpoint": 1672,
+  "completed_turn": 1680,
+  "next_turn": 1681,
+  "next_autosave_turn": 1688,
+  "day": 2223,
+  "time": "21:44",
+  "location": "Wandering Isle Coastal Sanctuary",
+  "health_percent": 100,
+  "mana_percent": 100,
+  "treasury_gold_estimate": 523419104,
+  "debt": 0,
+  "turns": [
+    {
+      "turn": 1673,
+      "event": "Azra describes 1000 days prior cultivation with weekly royal elixir and recent seven days ancient draconic cultivation. Vaelthar offers instruction in five stages."
+    },
+    {
+      "turn": 1674,
+      "event": "Elixir retrieved, inspected and returned unconsumed. GitHub original item verified: Legendary 50ml, 5 royal mana fruit, 5g royal moonveil extract, 25ml mana infused water, 10ml neutral essence, seven-day interval, 24h absorption. Original prototype status stale; exact current inventory unknown."
+    },
+    {
+      "turn": 1675,
+      "event": "Azra confirms engineered Royal Moonveil and Royal Mana Fruit, thousands of elixirs, no sale. Vaelthar offers eight botanical species."
+    },
+    {
+      "turn": 1676,
+      "event": "Vaelthar demonstrates genuine draconic transfiguration, humanoid 198cm midnight blue silver hair, silver eyes, horns, robes. Tours botanical sanctuary with party, ambient mana28x Dravenhold."
+    },
+    {
+      "turn": 1677,
+      "event": "Azra accepts botanical samples and cultivation records, thanks Vaelthar. Seven internal days instruction at 1:100, one elixir consumed, external 1h40m48s. All five stages taught."
+    },
+    {
+      "turn": 1678,
+      "event": "Dinner then 100 internal days cultivation at 1:100, 24h external, 14 elixirs consumed. All five stages mastered, continuous passive cultivation active. Total programme 114 days, 15 elixirs consumed during last107 internal days."
+    },
+    {
+      "turn": 1679,
+      "event": "Azra jokes about matching dragon mana. Vaelthar explains natural dragon core differences and supplementary biological reservoirs."
+    },
+    {
+      "turn": 1680,
+      "event": "Azra intends research second mana heart with Vaeltharion and unique hereditary bloodline. Vaelthar offers renewable biological samples as gift, not yet collected. No research implemented."
+    }
+  ],
+  "botanical_samples": [
+    {
+      "name": "Primordial Dragonheart Tree",
+      "samples": "2 fruits,5 seeds,2 cuttings"
+    },
+    {
+      "name": "Astral Lotus",
+      "samples": "2 flowers,5 seeds,2 rhizomes"
+    },
+    {
+      "name": "Eternal Silverleaf",
+      "samples": "2 living specimens,5 seeds"
+    },
+    {
+      "name": "Void Orchid",
+      "samples": "2 living specimens,5 seeds"
+    },
+    {
+      "name": "Chronos Blossom",
+      "samples": "2 flowers,5 seeds,2 root samples"
+    },
+    {
+      "name": "Celestial Mana Vine",
+      "samples": "5 berries,5 seeds,2 cuttings"
+    },
+    {
+      "name": "Primordial Moonroot",
+      "samples": "2 living specimens,2 root samples,5 seeds"
+    },
+    {
+      "name": "Dimensional Worldtree",
+      "samples": "5 seeds,2 cuttings,leaves,50ml sap"
+    }
+  ],
+  "botanical_cost_gold": 0,
+  "cultivation": {
+    "stages": [
+      "Draconic Circulation",
+      "Primordial Core Refinement",
+      "Sovereign Mana Assimilation",
+      "Primordial Resonance",
+      "Eternal Cultivation"
+    ],
+    "mastery_percent": [
+      100,
+      100,
+      100,
+      100,
+      100
+    ],
+    "total_training_days": 114,
+    "additional_internal_age_days_since_1672": 107,
+    "elixirs_consumed": 15,
+    "remaining_inventory": "Thousands before consumption, exact count unknown",
+    "combined_improvement_percent": {
+      "maximum_mana": 105.82,
+      "natural_recovery": 99.58,
+      "refinement": 131.28,
+      "circulation": 69.07,
+      "passive_absorption": 216.25,
+      "stability": 53.16
+    },
+    "note": "Preserve previously displayed simulated values; exact absolute mana unknown. Passive future growth unquantified. No new affinities or genetic modifications."
+  },
+  "kingdom": {
+    "active_army": 39800,
+    "phoenix_training_days": 252,
+    "construction_workforce_estimate": 10000,
+    "forestry_progress_estimate": 75,
+    "harbinger_progress_estimate": 40,
+    "westhaven_residential_progress_estimate": 28,
+    "capital_residential_progress_estimate": 24
+  },
+  "expedition": {
+    "day": 28,
+    "ship": "Eternal Sovereign",
+    "condition_percent": 100
+  },
+  "research_intentions": [
+    "Secondary Mana Heart",
+    "Dual-Core Synchronisation",
+    "Distributed Mana Reservoirs",
+    "Hereditary Mana Architecture",
+    "Adaptive Mana Physiology",
+    "Sovereign Bloodline Integration"
+  ],
+  "vaelthar_sample_offer": {
+    "materials": [
+      "blood",
+      "shed scales",
+      "ocular tissue",
+      "renewable mana-bearing tissue"
+    ],
+    "accepted": false,
+    "collected": false
+  },
+  "notes": "Inherit prior checkpoints; no main save overwrite. Vaelthar and Vaeltharion distinct. New NPC dialogue and research concepts simulated. Kingdom estimates provisional."
+}
