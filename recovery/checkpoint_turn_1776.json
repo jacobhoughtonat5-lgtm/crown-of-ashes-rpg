@@ -1,0 +1,66 @@
+{
+  "turn": 1776,
+  "day": 2324,
+  "time": "15:48",
+  "location": "Shattered Vale — Nytharion domain",
+  "base_checkpoint": "recovery/checkpoint_turn_1768.json",
+  "treasury_gold_estimated": 959913632,
+  "debt": 0,
+  "health_percent": 100,
+  "mana_percent": 100,
+  "turns": [
+    {
+      "turn": 1769,
+      "event": "Discussed Draconic Transfiguration with Nytharion, familiar in theory but not mastered; interested in adaptation and visiting Dravenhold."
+    },
+    {
+      "turn": 1770,
+      "event": "Invited Nytharion to relocate to Dravenhold, she will consider. Farewell and guild report of sapience and nonhostility."
+    },
+    {
+      "turn": 1771,
+      "event": "Guild bounty withdrawn, 75m reward declined, nonhostile sapient Primordial classification and provisional habitat protection. Teleported to Vaeltharion."
+    },
+    {
+      "turn": 1772,
+      "event": "Told Vaeltharion of Vaelthar and mastered cultivation; Vaeltharion knows historical accounts but has not met him."
+    },
+    {
+      "turn": 1773,
+      "event": "Recounted expedition and prior recorded gains, no new gains."
+    },
+    {
+      "turn": 1774,
+      "event": "Requested Draconic Transfiguration training; Vaeltharion offered 12h free."
+    },
+    {
+      "turn": 1775,
+      "event": "Completed training in secret temporal laboratory 1:10000, 12 internal hours, 4.32 external seconds. Mastered Draconic Transfiguration. Vaeltharion interested in meeting Nytharion."
+    },
+    {
+      "turn": 1776,
+      "event": "Teleported to Nytharion and demonstrated genuine physical appearance transformation and reversal. Nytharion requests instruction and adaptation; no training commenced."
+    }
+  ],
+  "ability_record": "magic/draconic_transfiguration.json",
+  "ability_verified": true,
+  "contract": {
+    "name": "Primordial Void Serpent",
+    "status": "withdrawn",
+    "reward_declined_gold": 75000000,
+    "reward_credited": 0,
+    "classification": "Nonhostile Sapient Primordial Entity",
+    "habitat_protection": "provisional"
+  },
+  "nytharion": {
+    "relationship": "trusted friend and research associate",
+    "relocation": "invited to Dravenhold, considering, not arranged",
+    "transfiguration": "not acquired, requests instruction"
+  },
+  "vaeltharion": {
+    "relationship": "trusted friend and research associate",
+    "location": "not updated beyond last training encounter",
+    "meeting_nytharion": "interested, not arranged"
+  },
+  "next_autosave": 1784
+}
