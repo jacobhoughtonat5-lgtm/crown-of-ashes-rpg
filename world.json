@@ -62,6 +62,17 @@
       "record": "locations/royal_moonveil_plantation.json",
       "parent_location": "blackstone_keep",
       "confidential": true
+    },
+    "wandering_isle": {
+      "name": "Wandering Isle",
+      "record": "locations/wandering_isle.json",
+      "permanent": true,
+      "discovered": true,
+      "independent": true,
+      "guardian": "characters/vaelthar.json",
+      "custodian": "characters/aethron.json",
+      "discovered_day": 2201,
+      "latest_reference_turn": 1705
     }
   },
   "species_registry": {
@@ -109,6 +120,22 @@
       "discovery_rules": "May be referenced only via appropriately uncertain maritime rumours, ancient records and incomplete charts before discovery. Reveal only supported observations and verified contacts; no forced discovery or automatic association with prior rumours or changes to expedition route.",
       "independent_simulation_rules": "Use established GM-mediated independent world simulation for government, inhabitants, noble houses, population, economy, institutions, diplomacy, cultural and magical development. No automatic scaling to Azra or Dravenhold.",
       "demon_compatibility": "Tsukiharan Oni belong to the existing Oni race. Tsukihara is distinct from the established Infernal Continent, Infernal Realm and Infernal Dominion; none are retconned."
+    }
+  },
+  "permanent_characters": {
+    "vaelthar": {
+      "name": "Vaelthar",
+      "record": "characters/vaelthar.json",
+      "location": "wandering_isle",
+      "permanent": true,
+      "independent": true
+    },
+    "aethron": {
+      "name": "Aethron",
+      "record": "characters/aethron.json",
+      "location": "wandering_isle",
+      "permanent": true,
+      "independent": true
     }
   }
 }
