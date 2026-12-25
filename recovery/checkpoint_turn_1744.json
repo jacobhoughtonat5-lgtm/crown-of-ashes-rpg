@@ -1,0 +1,61 @@
+{
+  "turn": 1744,
+  "day": 2316,
+  "time": "22:25",
+  "location": "Royal Keep private residence",
+  "base_checkpoint": "recovery/checkpoint_turn_1736.json",
+  "treasury_gold_estimated": 925339808,
+  "debt": 0,
+  "health_percent": 100,
+  "mana_percent": 100,
+  "turns": [
+    {
+      "turn": 1737,
+      "event": "Provisional Valmere accounts generated, not recovered historical ledger. Current revenue90m, operating costs35.3m, tribute15m, retained39.7m monthly. Historical comparison revenue70m costs39.2m provisional; established post-reform projection39.55m before tribute."
+    },
+    {
+      "turn": 1738,
+      "event": "Discussed reduced tribute burden."
+    },
+    {
+      "turn": 1739,
+      "event": "Playful negotiation teasing."
+    },
+    {
+      "turn": 1740,
+      "event": "Adelaide accepts non-romantic outing; no other commitments."
+    },
+    {
+      "turn": 1741,
+      "event": "Lunch, shopping, gardens, sunset dinner, riverside walk; affection increased, close friendship unchanged. Hospitality unitemised."
+    },
+    {
+      "turn": 1742,
+      "event": "Azra jokingly proposes20m monthly tribute and date. Adelaide considers financial proposal conditional on development partnership, separates dates from tribute. No amendment."
+    },
+    {
+      "turn": 1743,
+      "event": "Azra withdraws proposed increase, wants Valmere to develop. Farewell and return Royal Keep22:00. Princesses playfully interrogate him."
+    },
+    {
+      "turn": 1744,
+      "event": "Azra recounts entire day to Aurelia Anastasia Victoria; playful teasing and support. No new arrangements."
+    }
+  ],
+  "valmere": {
+    "monthly_revenue_provisional": 90000000,
+    "monthly_operating_costs_provisional": 35300000,
+    "monthly_tribute_contractual": 15000000,
+    "monthly_retained_provisional": 39700000,
+    "actual_treasury": "unverified",
+    "tribute_increase": "withdrawn; no change",
+    "maritime_excursion": "suggested, no date or formal commitment"
+  },
+  "dravenhold": {
+    "baseline_monthly_net": 129651841,
+    "expanded_monthly_net_projected": 196322508,
+    "additional_tribute_receipts": "unverified; baseline still includes5m only",
+    "new_receipts_credited": 0
+  },
+  "next_autosave": 1752
+}
