@@ -1,0 +1,76 @@
+{
+  "base_checkpoint": 1656,
+  "completed_turn": 1664,
+  "next_turn": 1665,
+  "next_autosave_turn": 1672,
+  "day": 2201,
+  "time": "19:09",
+  "location": "Wandering Isle, Coastal Sanctuary courtyard",
+  "treasury_gold": 428341088,
+  "treasury_note": "Estimated baseline accrual; outstanding tavern bill unquantified.",
+  "debt": 0,
+  "health_percent": 100,
+  "mana_percent": 100,
+  "party": [
+    "Azra Franks",
+    "Aurelia",
+    "Anastasia",
+    "Victoria"
+  ],
+  "turns": [
+    {
+      "turn": 1657,
+      "event": "Acquired Cedric charts; Stormwell described Emerald Archipelago 2400km WSW, Sapphire Isles 4100km W, Titan's Rest 5800km WNW, Silvermist 6700km WSW, Shattered Isles 8500km SW, Obsidian Archipelago 11200km W, Isle of Eternal Spring 9400km WSW. Firsthand testimony Emerald, Sapphire, Silvermist only."
+    },
+    {
+      "turn": 1658,
+      "event": "Ashford reported disappearing island visited 12 years ago, 32x18km estimated420km2, last sighting9200km west; offered unidentified stone for examination, not acquired."
+    },
+    {
+      "turn": 1659,
+      "event": "Day2196 farewell council, Garran Eleanor Arthur; departed Westhaven Eternal Sovereign with three princesses, 09:30, treasury406732448 before tavern bill."
+    },
+    {
+      "turn": 1660,
+      "event": "Five days northeast at60 knots, approx13334km. Genesis Eye detected landmass780km NE, islands540km NW, anomaly910km ESE. Day2201 treasury428341088."
+    },
+    {
+      "turn": 1661,
+      "event": "Sailed toward anomaly, arrived18:26, detected 48km stable artificial spatial boundary and concealed island."
+    },
+    {
+      "turn": 1662,
+      "event": "Genesis Eye bypassed boundary temporarily without damaging enchantment, ship entered concealed dimension, passage closed. Island34.2x19.1km,456km2, mountain1487m, ambient mana12x Dravenhold, time1:1, independent daylight. Points central mountain, ruined settlement, crystalline lake, coastal sanctuary, primordial forest."
+    },
+    {
+      "turn": 1663,
+      "event": "Teleported party to coastal sanctuary, temple,12 pillars, garden, regenerative fountain, underground chamber35m deep, 13 magical signatures, dragon relief, custodian manifested."
+    },
+    {
+      "turn": 1664,
+      "event": "Azra introduced himself visitor/researcher and asked if dragon threat. Custodian Aethron identified guardian Vaelthar, Primordial Dimensional Dragon, approx18400 years old, Spatial Dimensional Gravity Regeneration, sapient dormant territorial not inherently hostile, sustains island dimensional architecture. No authorised scholarly delegation for3816 years. Granted party sanctuary entry; asks about Azra ocular organ and ancient spatial disciplines. Claims from custodian not independently verified."
+    }
+  ],
+  "expedition": {
+    "departure_day": 2196,
+    "anticipated_return_day": 2376,
+    "ship": "Eternal Sovereign",
+    "condition_percent": 100,
+    "location": "Inside concealed island dimension",
+    "party_uninjured": true
+  },
+  "kingdom": {
+    "active_army": 39800,
+    "population_estimate": 1184720,
+    "phoenix_training_days": 230,
+    "phoenix_target_day": 2241,
+    "construction_workforce_estimate": 8600,
+    "construction_target_day": 2222,
+    "forestry_progress_estimate_percent": 41,
+    "forestry_target_day": 2252,
+    "harbinger_progress_estimate_percent": 16,
+    "harbinger_target_day": 2277,
+    "residential_projects": "Authorised and underway; progress unverified."
+  },
+  "notes": "New island lore generated through exploration. Identity as Wandering Isle probable not confirmed; custodian statements unverified. Prior state inherited from checkpoint1656. No new acquisitions or expenditures beyond unquantified tavern bill."
+}
