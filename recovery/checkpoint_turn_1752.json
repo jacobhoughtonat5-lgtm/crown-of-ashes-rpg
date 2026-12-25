@@ -1,0 +1,72 @@
+{
+  "turn": 1752,
+  "day": 2317,
+  "time": "10:10",
+  "location": "Imperial Adventurers' Guild restricted appraisal courtyard",
+  "base_checkpoint": "recovery/checkpoint_turn_1744.json",
+  "treasury_gold_estimated": 929661536,
+  "debt": 0,
+  "health_percent": 100,
+  "mana_reserve_percent": 100,
+  "active_mana_output_percent": 30,
+  "barrier": "active stable",
+  "turns": [
+    {
+      "turn": 1745,
+      "event": "Affectionate conversation with princesses; kissed Aurelia; marriage visit suggested, no arrangements."
+    },
+    {
+      "turn": 1746,
+      "event": "Playful discussion of charm after marriage."
+    },
+    {
+      "turn": 1747,
+      "event": "Next morning traveled to imperial guild as Edric Turnwell, requested A to S promotion. One baseline daily income credited."
+    },
+    {
+      "turn": 1748,
+      "event": "Guildmaster knows true identity confidentially. Listed Ancient Highland Behemoth S+, Primordial Astral Behemoth and Primordial Astral Dragon; exact letter ranks of primordial specimens unverified."
+    },
+    {
+      "turn": 1749,
+      "event": "Retrieved dragon corpse in restricted courtyard for non-invasive appraisal. No harvesting or ownership change."
+    },
+    {
+      "turn": 1750,
+      "event": "Returned dragon to spatial treasury; created protective barrier and demonstrated 30% mana output, exceeded instruments. No reserve consumption quantified."
+    },
+    {
+      "turn": 1751,
+      "event": "Disclosed years of temporal cultivation, personal elixir existence, mastered Draconic cultivation taught by Vaelthar aged over18000. No formulas or lab specifications disclosed."
+    },
+    {
+      "turn": 1752,
+      "event": "Stated adventuring for fun, gravity training, Grandmaster with every weapon and Astoria war experience. Guildmaster waived remaining exams and formally approved S rank under Edric alias. Credentials being prepared; no contract accepted."
+    }
+  ],
+  "adventurer": {
+    "alias": "Edric Turnwell",
+    "previous_rank": "A",
+    "rank": "S",
+    "promotion_day": 2317,
+    "identity_confidential": true,
+    "credentials": "being prepared",
+    "assessment": {
+      "mana_capacity": "exceeds S threshold",
+      "mana_control": "passed",
+      "advanced_magic": "passed",
+      "practical": "passed via specimen appraisal",
+      "physical_combat": "waived",
+      "final": "approved"
+    },
+    "privileges": [
+      "restricted S contracts",
+      "restricted intelligence and expedition records",
+      "priority rare material procurement",
+      "S expedition leadership eligibility",
+      "specialised guild facilities"
+    ]
+  },
+  "dragon": "returned to spatial treasury intact unharvested",
+  "next_autosave": 1760
+}
