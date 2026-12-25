@@ -1,0 +1,70 @@
+{
+  "turn": 1768,
+  "day": 2324,
+  "time": "13:45",
+  "location": "Shattered Vale Nytharion domain",
+  "base_checkpoint": "recovery/checkpoint_turn_1760.json",
+  "treasury_gold_estimated": 959913632,
+  "debt": 0,
+  "health_percent": 100,
+  "mana_percent": 100,
+  "turns": [
+    {
+      "turn": 1761,
+      "event": "Introduced true identity, decided to disregard hunt due to sapience and nonhostility. Nytharion name established, residence about4000 years. Contract cancellation pending."
+    },
+    {
+      "turn": 1762,
+      "event": "Discussed Vaelthar and Genesis Eye; Nytharion met Vaelthar about6000 years ago."
+    },
+    {
+      "turn": 1763,
+      "event": "Discussed preserving human identity and nonviolent pursuit of knowledge; exchange offered."
+    },
+    {
+      "turn": 1764,
+      "event": "Accepted scholarly exchange, discussed possible gathering with Vaelthar and Vaeltharion, no arrangements."
+    },
+    {
+      "turn": 1765,
+      "event": "Shared three50L kegs each premium and amber lager,300L personal stock, remaining inventory unknown. Nytharion prefers amber."
+    },
+    {
+      "turn": 1766,
+      "event": "Seven external days scholarly exchange; theoretical instruction completed in Void theory, Void cultivation principles, dimensional physiology, perception, Spatial-Void integration, dimensional mana heart architecture. No new affinity or applied enhancements. Baseline income30252096 G credited."
+    },
+    {
+      "turn": 1767,
+      "event": "Discussed conceptual Primordial Sovereign Mana Core supplementary hereditary organ, dual cultivation, dimensional storage; no implementation. Nytharion female pronouns established by player prior turn."
+    },
+    {
+      "turn": 1768,
+      "event": "Accepted voluntarily gifted samples conditional on no harm; fictional regenerative separation no lasting injury observed; preserved in vault."
+    }
+  ],
+  "samples_record": "inventory/nytharion_samples_turn_1768.json",
+  "samples_verified": true,
+  "nytharion": {
+    "name": "Nytharion",
+    "species": "Primordial Void Serpent",
+    "gender": "female",
+    "age_estimated": 13600,
+    "relationship": "trusted friend and research associate",
+    "location": "Shattered Vale",
+    "disposition": "friendly",
+    "relocation": "not arranged"
+  },
+  "contract": {
+    "name": "Primordial Void Serpent",
+    "status": "player intends abandonment, formal cancellation pending",
+    "reward_gold": 75000000,
+    "reward_credited": 0
+  },
+  "research": {
+    "name": "Primordial Sovereign Mana Core",
+    "status": "concept only",
+    "void_affinity_acquired": false,
+    "samples_consumed": false
+  },
+  "next_autosave": 1776
+}
