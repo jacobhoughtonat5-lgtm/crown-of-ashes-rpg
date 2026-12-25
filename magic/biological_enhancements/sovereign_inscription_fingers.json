@@ -1,0 +1,161 @@
+{
+  "id": "sovereign_inscription_fingers",
+  "name": "Sovereign Inscription Fingers",
+  "classification": "Primordial Biological Arcane Enhancement",
+  "creator": "Azra Franks",
+  "bearer": "Azra Franks",
+  "enhancement_type": "Permanent Biological and Magical Integration",
+  "status": "Operational",
+  "completed_day": 2252,
+  "completed_turn": 1693,
+  "research": {
+    "duration_days": 7,
+    "facility": "Chronos Laboratory",
+    "assistant": "Vaelthar",
+    "samples_consumed": [],
+    "temporal_ratio": "Not specified"
+  },
+  "overview": "All ten fingers become exceptionally precise magical inscription instruments, integrating mana channels, inscription architecture and neurological enhancements; create, engrave, modify and manipulate inscriptions without conventional tools or medium restrictions.",
+  "biological_architecture": [
+    "Specialised high-capacity mana channels",
+    "Exceptional mana conductivity",
+    "Microscopic mana emission control",
+    "Enhanced neurological precision",
+    "Increased tactile and magical sensitivity",
+    "Independent mana regulation within each finger",
+    "Resistance to magical feedback",
+    "Self-regenerating inscription architecture"
+  ],
+  "abilities": [
+    {
+      "name": "Direct Arcane Inscription",
+      "description": "Create visible, invisible, temporary or permanent magical inscriptions directly upon any material, substance, entity or magical medium without conventional tools, ink or physical surface. Automatically adapts to medium; no inherent medium incompatibility. Effectiveness and stability depend on knowledge, mastery and mana.",
+      "mediums": [
+        "Natural and artificial materials",
+        "Metals, alloys, minerals, gemstones, mana crystals",
+        "Solids, liquids, gases, plasma",
+        "Living and non-living biological matter",
+        "Mana, magical energy, elemental manifestations",
+        "Magical barriers, constructs, active spells",
+        "Spiritual and ethereal entities",
+        "Space, time, dimensional structures",
+        "Empty air and physical voids"
+      ],
+      "non_damage": "No physical damage or alteration by default."
+    },
+    {
+      "name": "Sovereign Mana Engraving",
+      "features": [
+        "Surface and internal inscriptions",
+        "Microscopic patterns",
+        "Multilayered architecture",
+        "Concealed inscriptions",
+        "Three-dimensional networks",
+        "Adjustable engraving depth"
+      ]
+    },
+    {
+      "name": "Tenfold Parallel Inscription",
+      "features": [
+        "Ten independent instruments",
+        "Up to ten simultaneous separate patterns",
+        "Coordinated interconnected inscriptions",
+        "All ten fingers may construct one complex architecture"
+      ]
+    },
+    {
+      "name": "Spatial Inscription",
+      "features": [
+        "Remote creation",
+        "Space-suspended inscriptions",
+        "Internal inscriptions without external damage",
+        "Three-dimensional spatial networks",
+        "Placement in spatially expanded structures"
+      ]
+    },
+    {
+      "name": "Temporal Inscription",
+      "features": [
+        "Localised creation acceleration",
+        "Temporal stabilisation",
+        "Preservation against deterioration",
+        "Precise synchronisation",
+        "Controlled temporal activation"
+      ]
+    },
+    {
+      "name": "Sovereign Inscription Analysis",
+      "features": [
+        "Contact or magical perception",
+        "Identify structures and functions",
+        "Detect imperfections",
+        "Analyse mana circulation",
+        "Identify damaged pathways",
+        "Determine enchantment compatibility"
+      ]
+    },
+    {
+      "name": "Sovereign Inscription Reconstruction",
+      "features": [
+        "Repair, modify, expand or remove",
+        "Restore networks",
+        "Improve mana efficiency",
+        "Replace outdated architecture",
+        "Integrate additional functions",
+        "Correct instability",
+        "Remove without damaging medium"
+      ]
+    },
+    {
+      "name": "Sovereign Biological Inscription",
+      "features": [
+        "Artificial mana organs",
+        "Hereditary biological enhancements",
+        "Artificial ocular structures",
+        "Biological mana networks",
+        "Regenerative magical architecture",
+        "Permanent biological enchantments"
+      ],
+      "limitations": "Biological stability, intended functionality and hereditary integration require appropriate magical research."
+    },
+    {
+      "name": "Sovereign Inscription Memory",
+      "features": [
+        "Permanent mastered pattern retention",
+        "Precise reproduction",
+        "Simultaneous recall",
+        "Adaptation",
+        "Compatible architecture combination"
+      ],
+      "limitations": "Unknown inscriptions require analysis, research and understanding."
+    }
+  ],
+  "genesis_eye_synchronisation": [
+    "Microscopic magical perception",
+    "Spatially precise placement",
+    "Real-time mana circulation analysis",
+    "Temporal synchronisation",
+    "Immediate detection of imperfections",
+    "Ten-finger coordination",
+    "Visualisation of complex three-dimensional networks"
+  ],
+  "appearance": {
+    "inactive": "Completely natural human appearance, no visible markings or physical alterations; flexibility and functionality preserved.",
+    "active": "Extremely fine platinum-white magical inscription patterns from knuckles towards fingertips; concentrated platinum-white fingertip glow during creation; independent activation."
+  },
+  "permanent_characteristics": [
+    "All ten fingers",
+    "Natural inactive appearance",
+    "Universal medium compatibility",
+    "No physical surface required",
+    "No external tools or ink",
+    "Independent activation",
+    "Self-regenerating biological architecture",
+    "Compatible with all Azra's magical affinities",
+    "Genesis Eye synchronisation",
+    "Exclusive biological and magical signature authentication",
+    "No passive mana consumption when inactive"
+  ],
+  "limitations": "Does not grant knowledge of undiscovered magical disciplines. No numerical efficiency, range or mana cost established. Fictional magical enhancement.",
+  "test_status": "Successful simulated controlled assessments; all nine abilities operational."
+}
