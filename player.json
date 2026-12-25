@@ -113,6 +113,15 @@
         "side": "left",
         "implementation_day": 1837,
         "implementation_turn": 1029
+      },
+      {
+        "id": "sovereign_inscription_fingers",
+        "name": "Sovereign Inscription Fingers",
+        "record": "magic/biological_enhancements/sovereign_inscription_fingers.json",
+        "status": "Operational",
+        "permanent": true,
+        "completed_turn": 1693,
+        "completed_day": 2252
       }
     ]
   },
