@@ -1,0 +1,71 @@
+{
+  "turn": 1696,
+  "day": 2253,
+  "time": "10:47",
+  "base_checkpoint": "recovery/checkpoint_turn_1688.json",
+  "location": "Eternal Sovereign, Wandering Isle",
+  "expedition_day": 58,
+  "treasury_gold_estimated": 653070944,
+  "debt": 0,
+  "health_percent": 100,
+  "mana_percent": 100,
+  "ship_condition_percent": 100,
+  "turns": [
+    {
+      "turn": 1689,
+      "day": 2238,
+      "event": "Fourteen external days studying manuscripts 1–6 and 9–15; theoretical mana heart, genome, physiology, mana network, longevity, eyes, cultivation domain, core ascension, independent worlds, temporal architecture, spatial treasury, dimensional boundary and realm cartography. No implementation or samples consumed."
+    },
+    {
+      "turn": 1690,
+      "day": 2245,
+      "event": "Seven external days studying manuscripts 16–20: arcane consciousness, matter transmutation, botanical engineering, language of creation, living inscriptions. 18/20 studied; 7 and 8 unread."
+    },
+    {
+      "turn": 1691,
+      "event": "Aethron explains bodily living inscriptions, unified biological architecture; theoretical only."
+    },
+    {
+      "turn": 1692,
+      "event": "Discusses universal ten-finger inscription enhancement with Aethron and Vaelthar."
+    },
+    {
+      "turn": 1693,
+      "day": 2252,
+      "event": "Seven-day development with Vaelthar in Chronos Laboratory, Sovereign Inscription Fingers permanently integrated, nine abilities operational, no samples consumed. Exact temporal ratio unspecified; treated as external days.",
+      "record": "magic/biological_enhancements/sovereign_inscription_fingers.json",
+      "profile": "player.json",
+      "verified_commits": [
+        "592cb0874854056989162855f2b8465909756cf9",
+        "00e27f931d9a6c48569c2e24d80327383b122c94"
+      ]
+    },
+    {
+      "turn": 1694,
+      "event": "Two-hour controlled tests of universal media, parallel patterns, spatial and temporal inscription, analysis, reconstruction, protective barriers, combined environmental inscriptions. All successful; no quantified multipliers."
+    },
+    {
+      "turn": 1695,
+      "day": 2253,
+      "event": "Tours Eternal Sovereign armament classifications with Vaelthar and Aethron; original navy/eternal_sovereign.json fetched and verified. Non-destructive magical demonstration, no ammunition expended."
+    },
+    {
+      "turn": 1696,
+      "event": "Azra describes standard Wayfarer and Harbinger physical-projectile battleship and dense gravitational alloy to Vaelthar and Aethron. Vaelthar asks vessel name and alloy origin. No design changes authorised. Wayfarer length stated conversationally as 150m; prior design record not overwritten."
+    }
+  ],
+  "kingdom": {
+    "daily_surplus_estimated": 4321728,
+    "army_active": 39800,
+    "population_estimated": 1184720,
+    "construction_personnel_estimated": 10000,
+    "phoenix_training": "Scheduled complete Day2241, graduation pending",
+    "forestry": "Scheduled complete Day2252, confirmation pending",
+    "harbinger": "Under construction, target2277",
+    "westhaven": "Target2295",
+    "capital": "Target2315"
+  },
+  "samples": "All preserved; no consumption",
+  "research": "18/20 manuscripts studied; passive cultivation gains unquantified",
+  "next_autosave": 1704
+}
