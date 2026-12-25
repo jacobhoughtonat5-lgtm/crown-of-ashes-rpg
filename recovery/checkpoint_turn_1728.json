@@ -1,0 +1,80 @@
+{
+  "turn": 1728,
+  "day": 2314,
+  "time": "11:50",
+  "base_checkpoint": "recovery/checkpoint_turn_1720.json",
+  "location": "Royal Keep council chamber",
+  "treasury_gold_estimated": 916696352,
+  "debt": 0,
+  "turns": [
+    {
+      "turn": 1721,
+      "event": "Harbinger sea trials and fictional primary artillery demonstration completed, condition100%, commissioning pending."
+    },
+    {
+      "turn": 1722,
+      "event": "Secondary and smaller turret demonstrations completed; returned Westhaven13:45, condition100%."
+    },
+    {
+      "turn": 1723,
+      "event": "Baptised Harbinger with one personal whisky bottle, interpreted as formal commissioning Day2313. Lunch with council and princesses, expenses unquantified. Navy22 vessels."
+    },
+    {
+      "turn": 1724,
+      "event": "Explained two weddings imperial and Dravenhold, returned castle. No dates or budgets authorised."
+    },
+    {
+      "turn": 1725,
+      "event": "Day2314 council meeting, treasury916696352, capital99% target2315, Phoenix300 awaiting graduation, permanent Harbinger crew pending."
+    },
+    {
+      "turn": 1726,
+      "event": "Authorised forestry contracts and requested reconciliation. Preliminary arithmetic error and annual/monthly ambiguity subsequently corrected."
+    },
+    {
+      "turn": 1727,
+      "event": "Reconciled recorded treasury916696352, baseline gross158236841 monthly expenses28585000 net129651841. Additional contracts projected only. Historical unitemised costs unresolved."
+    },
+    {
+      "turn": 1728,
+      "event": "Explicitly approved all mining, forestry and brewery contracts, Marcelle and Rowan authorised execution. No retroactive receipts or immediate treasury credit."
+    }
+  ],
+  "commercial": {
+    "status": "All authorised for execution; receipts pending verification",
+    "mining": {
+      "contracts": 22,
+      "annual_gross": 349800000,
+      "annual_cost": 32500000,
+      "annual_net": 317300000
+    },
+    "forestry": {
+      "contracts": 5,
+      "annual_gross": 34600000,
+      "annual_cost": 8800000,
+      "annual_net": 25800000
+    },
+    "brewery": {
+      "annual_gross": 507720000,
+      "annual_cost": 50772000,
+      "annual_net": 456948000
+    },
+    "additional_annual_net": 800048000,
+    "additional_monthly_net": 66670666.66666667,
+    "baseline_monthly_net": 129651841,
+    "projected_monthly_net": 196322507.66666666,
+    "projected_annual_net": 2355870092,
+    "projected_daily_net": 6544083.588888889,
+    "restricted_magical_materials_policy": "Unchanged"
+  },
+  "kingdom": {
+    "army_active": 39800,
+    "population_estimated": 1184720,
+    "harbinger": "Commissioned Day2313, permanent crew assignments pending",
+    "navy_vessels": 22,
+    "phoenix": "300 trained awaiting graduation",
+    "capital_expansion_target": 2315
+  },
+  "notes": "Treasury provisional; no new receipts credited, unquantified hospitality and trial costs unresolved. Annual contract values used. No main save overwrite.",
+  "next_autosave": 1736
+}
