@@ -1,0 +1,34 @@
+{
+  "owner": "Azra Franks",
+  "source": "Nytharion",
+  "day": 2324,
+  "turn": 1768,
+  "consent": "voluntary",
+  "condition": "no observed lasting harm",
+  "storage": "Sovereign Spatial Treasury",
+  "samples": [
+    {
+      "name": "Primordial Void Serpent Blood",
+      "quantity": 500,
+      "unit": "ml"
+    },
+    {
+      "name": "Primordial Void Serpent Ocular Tissue",
+      "quantity": 5,
+      "unit": "g"
+    },
+    {
+      "name": "Primordial Void Serpent Mana-Bearing Tissue",
+      "quantity": 25,
+      "unit": "g"
+    },
+    {
+      "name": "Primordial Void Serpent Mana Heart Tissue",
+      "quantity": 10,
+      "unit": "g"
+    }
+  ],
+  "consumed": false,
+  "cost_gold": 0,
+  "properties": "Preliminary fictional research properties; no implemented enhancements"
+}
