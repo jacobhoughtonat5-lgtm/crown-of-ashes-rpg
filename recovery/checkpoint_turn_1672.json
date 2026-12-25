@@ -1,0 +1,117 @@
+{
+  "base_checkpoint": 1664,
+  "completed_turn": 1672,
+  "next_turn": 1673,
+  "next_autosave_turn": 1680,
+  "day": 2222,
+  "time": "16:26",
+  "location": "Wandering Isle Coastal Sanctuary courtyard",
+  "treasury_gold": 519097376,
+  "treasury_note": "Estimated baseline accrual, outstanding tavern bill and unconfirmed new revenue excluded",
+  "debt": 0,
+  "health_percent": 100,
+  "mana_percent": 100,
+  "party": [
+    "Azra Franks",
+    "Aurelia",
+    "Anastasia",
+    "Victoria"
+  ],
+  "turns": [
+    {
+      "turn": 1665,
+      "event": "Azra describes modern/spatial practice and friendship with Ancient Sovereign Dragon Vaeltharion, intends study his library. Aethron offers unrestricted archives 10833 records and facilities."
+    },
+    {
+      "turn": 1666,
+      "event": "Azra describes civilian mana generation, independent storage dimension, 1:10000 temporal lab. Aethron reports historical sanctuary temporal ratios 1:500–1:2000."
+    },
+    {
+      "turn": 1667,
+      "event": "Azra offers vessel tour and Genesis Eye explanation in exchange for restricted texts. Aethron offers 940 restricted records, copies, translations and facilities under exceptional scholarly charter."
+    },
+    {
+      "turn": 1668,
+      "event": "Azra accepts and explains Genesis Eye existing eleven materials and three affinities. Access authorised."
+    },
+    {
+      "turn": 1669,
+      "event": "Azra tours Eternal Sovereign with Aethron secondary projection; princesses stay sanctuary. Exchange fulfilled, confidential military/security systems not disclosed, four adjoining suites arranged."
+    },
+    {
+      "turn": 1670,
+      "event": "Fourteen days research Day2202–2215, acquired 11773 records in portable knowledge crystals original and translated. Eight theoretical project opportunities, none implemented. Vaelthar stirring."
+    },
+    {
+      "turn": 1671,
+      "event": "Seven days Day2216–2222 Ancient Draconic Cultivation, foundational mastery100%, advanced18%, permanent relative bonuses maximum mana3.5%, natural recovery8%, refinement12%, circulation6%, passive absorption15%, stability5%. Continuous absorption/refinement/progressive core cultivation/biological synchronisation. Vaelthar awakens and communicates."
+    },
+    {
+      "turn": 1672,
+      "event": "Azra greets Vaelthar and apologises for disturbing sleep. Dragon accepts, awakening natural, acknowledges respectful conduct. Emerges four wings midnight blue silver markings, estimated body168m wingspan286m, peaceful curious, lands clearing, asks about Azra cultivation history."
+    }
+  ],
+  "archives": {
+    "unrestricted": 10833,
+    "restricted": 940,
+    "total": 11773,
+    "acquired": true,
+    "cost_gold": 0,
+    "unrestricted_catalogue": {
+      "Ancient Spatial Magic": 1842,
+      "Dimensional Architecture": 967,
+      "Temporal Magic": 486,
+      "Primordial Inscription Theory": 2314,
+      "Mana Cultivation": 728,
+      "Magical Biology": 1206,
+      "Draconic Physiology": 394,
+      "Magical Materials and Metallurgy": 816,
+      "Environmental Enchantments": 642,
+      "Ancient History and Geography": 1438
+    },
+    "restricted_catalogue": {
+      "Primordial Dimensional Theory": 126,
+      "Advanced Temporal Architecture": 94,
+      "Primordial Mana Core Biology": 78,
+      "Hereditary Magical Evolution": 112,
+      "Ancient Ocular Magic": 63,
+      "Primordial Material Transmutation": 87,
+      "Autonomous Magical Consciousness": 46,
+      "Permanent Dimensional Ecosystems": 58,
+      "Ancient Draconic Cultivation": 104,
+      "Primordial World History": 172
+    },
+    "research_projects_unimplemented": [
+      "Sovereign Genesis Dimension",
+      "Primordial Sovereign Mana Organ",
+      "Genesis Eye Evolution",
+      "Sovereign Arcane Intelligence",
+      "Primordial Material Refinement Inscription",
+      "Perfected Hereditary Architecture",
+      "Sovereign Draconic Cultivation",
+      "Sovereign Temporal Architecture"
+    ]
+  },
+  "expedition": {
+    "departure_day": 2196,
+    "expedition_day": 27,
+    "anticipated_return_day": 2376,
+    "ship": "Eternal Sovereign",
+    "condition_percent": 100
+  },
+  "kingdom": {
+    "active_army": 39800,
+    "population_estimate": 1184720,
+    "phoenix_training_days": 251,
+    "phoenix_target_day": 2241,
+    "construction_workforce_estimate": 10000,
+    "construction_completion_pending_council_confirmation": true,
+    "forestry_progress_estimate_percent": 73,
+    "forestry_target_day": 2252,
+    "harbinger_progress_estimate_percent": 39,
+    "harbinger_target_day": 2277,
+    "westhaven_residential_progress_estimate_percent": 27,
+    "capital_residential_progress_estimate_percent": 23
+  },
+  "notes": "Inherit checkpoint1664 and earlier state. Vaelthar distinct from Azra's friend Vaeltharion. New lore and relative cultivation bonuses simulated; kingdom progress estimated."
+}
