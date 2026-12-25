@@ -148,7 +148,9 @@
     "Dawnwards": "Alexander and Catherine; Edmund and Amelia treated as nephew and niece; Azra continued magical lessons during Day2119–2149.",
     "Magnus": "Trusted Northern Guardian and friend; jointly witnessed resolution of Skarvath claims.",
     "Marcelle": "Treasurer; knows new construction projects, financial projections and planned developments; no authority to approve new discretionary spending.",
-    "Rowan": "Diplomacy councillor; involved in northern integration."
+    "Rowan": "Diplomacy councillor; involved in northern integration.",
+    "Vaelthar": "Trusted independent friend, Ancient Draconic Cultivation mentor and scholarly collaborator; guardian of Wandering Isle; exchanged voluntary specimens and gifts, collaborated on Sovereign Inscription Fingers; interested in visiting Dravenhold and attending a future wedding. Distinct from Vaeltharion. Record: characters/vaelthar.json. Established through Turn 1705, Day 2256.",
+    "Aethron": "Friendly independent primordial custodian and scholarly associate; administers Coastal Sanctuary and Grand Archive; completed reciprocal knowledge exchange, assisted research, and welcomed return visits. Record: characters/aethron.json. Established through Turn 1705, Day 2256."
   },
   "personality": "Player controlled",
   "morality": "Player controlled",
