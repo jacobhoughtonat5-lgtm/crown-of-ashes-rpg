@@ -1,0 +1,104 @@
+{
+  "acquired_day": 2223,
+  "recorded_turn": 1681,
+  "owner": "Azra Franks",
+  "storage": "Sovereign Spatial Treasury",
+  "status": "Permanent inventory acquisition record",
+  "cost_gold": 0,
+  "source": "Voluntary gifts from Vaelthar, Primordial Dimensional Dragon, Wandering Isle",
+  "botanical_acquisition_turn": 1677,
+  "botanical_samples": [
+    {
+      "name": "Primordial Dragonheart Tree",
+      "fruits": 2,
+      "seeds": 5,
+      "cuttings": 2
+    },
+    {
+      "name": "Astral Lotus",
+      "flowers": 2,
+      "seeds": 5,
+      "rhizomes": 2
+    },
+    {
+      "name": "Eternal Silverleaf",
+      "living_specimens": 2,
+      "seeds": 5
+    },
+    {
+      "name": "Void Orchid",
+      "living_specimens": 2,
+      "seeds": 5
+    },
+    {
+      "name": "Chronos Blossom",
+      "flowers": 2,
+      "seeds": 5,
+      "root_samples": 2
+    },
+    {
+      "name": "Celestial Mana Vine",
+      "berries": 5,
+      "seeds": 5,
+      "cuttings": 2
+    },
+    {
+      "name": "Primordial Moonroot",
+      "living_specimens": 2,
+      "root_samples": 2,
+      "seeds": 5
+    },
+    {
+      "name": "Dimensional Worldtree",
+      "seeds": 5,
+      "cuttings": 2,
+      "leaves": "quantity unspecified",
+      "sap_ml": 50
+    }
+  ],
+  "botanical_records": "Complete cultivation records supplied by Aethron; preserved alongside samples",
+  "biological_acquisition_turn": 1681,
+  "biological_samples": [
+    {
+      "name": "Primordial Dimensional Dragon Blood",
+      "quantity": 500,
+      "unit": "ml",
+      "rank": "Primordial",
+      "preliminary_properties": [
+        "Spatial and dimensional affinity",
+        "Exceptional natural mana concentration",
+        "Advanced regeneration",
+        "Potential hereditary affinity integration"
+      ]
+    },
+    {
+      "name": "Primordial Dimensional Dragon Ocular Tissue",
+      "quantity": 5,
+      "unit": "g",
+      "rank": "Primordial",
+      "preliminary_properties": [
+        "Dimensional perception",
+        "Overlapping spatial environment recognition",
+        "Exceptional spatial awareness",
+        "Potential Genesis Eye research compatibility"
+      ]
+    },
+    {
+      "name": "Primordial Dimensional Dragon Mana-Bearing Tissue",
+      "quantity": 25,
+      "unit": "g",
+      "rank": "Primordial",
+      "preliminary_properties": [
+        "Mana absorption and refinement",
+        "Biological mana storage",
+        "Adaptive mana circulation",
+        "Potential supplementary mana heart research"
+      ]
+    }
+  ],
+  "preservation": "Enchanted preservation containers",
+  "consumed_samples": [],
+  "research_status": "Unmodified; preliminary properties not experimentally verified",
+  "checkpoint_reference": "recovery/checkpoint_turn_1680.json",
+  "persistence_note": "Permanent supplemental inventory record; inherit in future saves without double counting botanical acquisitions already recorded in checkpoint 1680. No alcohol transferred."
+}
