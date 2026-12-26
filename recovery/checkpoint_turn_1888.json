@@ -1,0 +1,49 @@
+{
+  "turn": 1888,
+  "day": 2337,
+  "time": "08:00",
+  "location": "Royal Dining Hall, Dravenhold Castle",
+  "base_checkpoint": "recovery/checkpoint_turn_1880.json",
+  "next_turn": 1889,
+  "next_autosave": 1896,
+  "events": {
+    "1881": "Azra authorized Lythorian tournament visit first, then Queen Isolde visit. Council to send non-courtship acceptance correspondence; tournament announcement to reach imperial princesses normally.",
+    "1882": "Day2336 08:30 Westhaven quay farewell with Seraphina.",
+    "1883": "Azra warmly hugged Seraphina, thanked her, requested no scandalous account to father, saw delegation depart. Friendly personal invitation to Aurelmont remains undated.",
+    "1884": "Teleported Marcelle Rowan Elin and self to castle; met princesses, agreed training.",
+    "1885": "Told sisters about Seraphina date and implied kiss.",
+    "1886": "Playfully falsely reenacted with passionate kiss to Victoria.",
+    "1887": "Accurately reenacted finger on lips, whispered try harder, walked away; sisters amused.",
+    "1888": "Spent Day2336 training Anastasia and Victoria; improved mana control casting efficiency precision sustained casting, Victoria significant precision improvement, no rank changes or quantified gains. Day2337 breakfast sisters received tournament announcement, Anastasia independently wants to participate and Victoria wants to join; Aurelia amused. Awaiting Azra response."
+  },
+  "travel": {
+    "lythoria": {
+      "authorized": true,
+      "days": [
+        2356,
+        2360
+      ],
+      "azra_competition_entry": false,
+      "anastasia": "expressed intention to participate, registration pending",
+      "victoria": "expressed intention to join, registration pending"
+    },
+    "everwinter": {
+      "authorized": true,
+      "date": "after tournament, pending"
+    },
+    "correspondence": "prepared for dispatch, actual delivery not confirmed"
+  },
+  "finance": {
+    "previous_treasury_estimate_G": 816452640,
+    "days_elapsed": 2,
+    "baseline_daily_net_G": 4321728,
+    "baseline_accrual_G": 8643456,
+    "treasury_estimate_G": 825096096,
+    "debt_G": 0,
+    "new_contract_receipts_G": 0,
+    "railway_capital_disbursed_G": 0,
+    "railway_incremental_estimate_G": 88000000,
+    "unpriced_date_expenses": "ice cream dinner drinks not booked"
+  },
+  "continuity": "All previous checkpoint state retained unless changed. No new romantic commitments. Training gains qualitative only. Tournament starts in 19 days."
+}
