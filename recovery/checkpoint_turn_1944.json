@@ -1,0 +1,42 @@
+{
+  "turn": 1944,
+  "base_checkpoint": "recovery/checkpoint_turn_1936.json",
+  "base_commit": "bafbe39cb6560b02c3385ef73b99671b50dd2510",
+  "day": 2360,
+  "time": "15:50",
+  "location": "Lythorian Royal Grand Arena royal viewing enclosure",
+  "treasury": {
+    "gold": 924495840,
+    "debt": 0,
+    "estimated": true,
+    "daily_net": 4321728
+  },
+  "events": {
+    "1937": "Azra praised and hugged Anastasia, privately teased about grand declaration and cute contrast to composed attitude; she promised ceremony surprise.",
+    "1938": "Awards ceremony: Arabella quarterfinalist medallion, Victoria golden semifinalist medallion and creativity certificate, Helena silver trophy, Anastasia golden championship trophy and medallion. Anastasia publicly declared love for Azra and dedicated victory to him before 48000 spectators and 24 nations.",
+    "1939": "Azra publicly reciprocated love and lifelong intentions, sat laughing; Anastasia embraced and kissed him publicly. No formal proposal or engagement. Aurelia and Victoria relationships remain publicly unconfirmed.",
+    "1940": "Royal palace lunch. Arabella requested educational exhibition restrictions.",
+    "1941": "Arabella proposed Fire Lightning Wind only for Azra, both eyes dormant, mana output capped at her maximum, no weapons, physical combat permitted, unrestricted casting within affinities, surrender/ring-out/referee stoppage, 30 minute cap, nonlethal safety, live instruction.",
+    "1942": "Azra accepted all conditions and live teaching; intended tonight teleport to Anastasia bed and sleep with her, pending evening and welcome; not yet executed.",
+    "1943": "15:00–15:30 full 30 minute educational exhibition, Azra continuously taught and challenged Arabella to her limits, all restrictions maintained, no serious injury or arena damage, time-limit conclusion no competitive victor. Arabella observed moderate mana regulation and efficiency improvement, significant simultaneous casting, elemental coordination and adaptive spellcraft improvement, independent spell development understanding improved, endurance limits identified. Requires consolidation; remains Master, no new affinities. Scholars requested recording.",
+    "1944": "Azra permitted academic use of recording and praised Arabella. Recording contains only permitted three affinities, no active eyes or confidential research. Arabella requested further lessons over one or two weeks during future Dravenhold visit, awaiting reply."
+  },
+  "relationships": {
+    "Anastasia": "Mutual public declaration of love; no formal engagement; champion 8–0 Master pending assessment",
+    "Aurelia": "Existing private relationship publicly unconfirmed",
+    "Victoria": "Existing private relationship publicly unconfirmed; semifinalist 6–1",
+    "Arabella": "Master quarterfinalist 5–1; increased admiration; future visit and lessons requested, not scheduled"
+  },
+  "player": {
+    "eyes": "Both dormant natural white; Arabella has not seen activated eyes",
+    "changes": "None"
+  },
+  "schedule": {
+    "17:00": "Closing ceremony",
+    "19:00": "Grand banquet",
+    "night": "User intends sleep beside Anastasia, pending welcome and execution"
+  },
+  "next_turn": 1945,
+  "next_autosave": 1952,
+  "persistence": "Supplemental overlay; prior canon retained; main save not overwritten"
+}
