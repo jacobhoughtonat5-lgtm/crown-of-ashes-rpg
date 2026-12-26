@@ -1,0 +1,74 @@
+{
+  "turn": 1784,
+  "day": 2326,
+  "time": "15:30",
+  "location": "Dravenhold Capital Grand Terminal",
+  "base_checkpoint": "recovery/checkpoint_turn_1776.json",
+  "treasury_gold_estimated": 968557088,
+  "debt": 0,
+  "health_percent": 100,
+  "mana_percent": 100,
+  "turns": [
+    {
+      "turn": 1777,
+      "event": "24h external teaching Nytharion, mastered Primordial Serpentine Transfiguration. Day2325 income4321728. Humanoid form186cm apparent28 adult, elegant hourglass, obsidian hair violet highlights, violet serpentine eyes, pale ivory complexion, black robes violet silver embroidery. Original form and mana/affinities preserved."
+    },
+    {
+      "turn": 1778,
+      "event": "Playful compliments; Nytharion requests castle visit."
+    },
+    {
+      "turn": 1779,
+      "event": "Invited guest and capital tour trade district railway residential noble districts academy, arrival Royal Keep; playful teasing princesses."
+    },
+    {
+      "turn": 1780,
+      "event": "Continued playful teasing; princesses curious."
+    },
+    {
+      "turn": 1781,
+      "event": "Explained Nytharion true identity, all princesses welcoming."
+    },
+    {
+      "turn": 1782,
+      "event": "Dinner drinks and conversation, Nytharion royal guest suite, Azra and three princesses affectionate bedtime."
+    },
+    {
+      "turn": 1783,
+      "event": "Day2326 breakfast and Southreach city/brewery tour, tasting three beverages, income4321728. Nytharion high interest relocation."
+    },
+    {
+      "turn": 1784,
+      "event": "Ashen Basin mine and metalworks tour, discussed theoretical mineral renewal, Southreach railway journey to capital in private royal carriage. Nytharion interested secluded southern mountains or forest, no site selected."
+    }
+  ],
+  "nytharion": {
+    "relationship": "trusted friend and research associate",
+    "current_form": "humanoid",
+    "ability": {
+      "name": "Primordial Serpentine Transfiguration",
+      "mastery": "Master",
+      "acquired_turn": 1777,
+      "abilities": [
+        "genuine humanoid form",
+        "voluntary reversal",
+        "preserve mana capacity and affinities",
+        "preserve identity and longevity",
+        "dimensional mass accommodation",
+        "indefinitely sustainable form"
+      ]
+    },
+    "humanoid_appearance": {
+      "height_cm": 186,
+      "apparent_age": 28,
+      "physique": "elegant feminine hourglass",
+      "hair": "long obsidian black with violet highlights",
+      "eyes": "violet serpentine vertical pupils",
+      "complexion": "pale ivory",
+      "attire": "black robes violet and silver embroidery"
+    },
+    "residence": "royal guest suite temporarily; permanent relocation undecided"
+  },
+  "finance_note": "Two baseline daily incomes credited; hospitality and rail costs not separately quantified; no new contract receipts.",
+  "next_autosave": 1792
+}
