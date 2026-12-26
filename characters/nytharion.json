@@ -1,0 +1,226 @@
+{
+  "id": "nytharion",
+  "name": "Nytharion",
+  "permanent": true,
+  "canon_status": "Established permanent independent NPC",
+  "species": "Primordial Void Serpent",
+  "gender": "Female",
+  "age_at_introduction_years_estimated": 13600,
+  "age_source": "Genesis Eye preliminary estimate; exact age unverified",
+  "residence": "Astral Serpent Sanctuary, Unexplored Southern Lands",
+  "location_record": "locations/astral_serpent_sanctuary.json",
+  "former_residence": "Shattered Vale, approximately 780 km northeast of the Imperial Capital; inhabited for approximately 4000 years",
+  "appearance": {
+    "serpent": {
+      "length_m_estimated": 218,
+      "maximum_diameter_m_estimated": 11.4,
+      "mass_tonnes_estimated": 19500,
+      "scales": "Midnight obsidian-black with luminous violet markings",
+      "eyes": "Violet serpentine eyes with vertical pupils"
+    },
+    "humanoid": {
+      "height_cm": 186,
+      "apparent_age_years": 28,
+      "physique": "Elegant, mature feminine hourglass figure",
+      "hair": "Long obsidian-black with violet highlights",
+      "eyes": "Violet serpentine eyes with vertical pupils, retaining her natural eyes",
+      "complexion": "Pale ivory",
+      "voice": "Smooth",
+      "demeanour": "Graceful and mature",
+      "original_attire": "Black robes with violet and silver embroidery",
+      "additional_attire": "Black silk dress with silver embroidery and amethyst necklace acquired during shopping with the imperial princesses"
+    }
+  },
+  "magical_affinities": [
+    "Void",
+    "Spatial",
+    "Darkness"
+  ],
+  "established_abilities": [
+    "Telepathic communication",
+    "Dimensional perception",
+    "Void mana heart and dimensional circulation",
+    "Spatial mana assimilation and refinement",
+    "Void cultivation",
+    "Regenerative recovery observed following voluntary tissue donation"
+  ],
+  "physiology_note": "Internal anatomy and dimensions are based on Genesis Eye observation and subsequent scholarly exchange; exact limits unverified.",
+  "mana_reserve_exact": null,
+  "transfiguration": {
+    "name": "Primordial Serpentine Transfiguration",
+    "mastery": "Master",
+    "instructor": "Azra Franks",
+    "acquired_day": 2325,
+    "acquired_turn": 1777,
+    "training_external_hours": 24,
+    "properties": [
+      "Genuine physical humanoid form",
+      "Voluntary reversal to original serpent form",
+      "Dimensional mass accommodation",
+      "Preserves identity, longevity, mana capacity, and magical affinities",
+      "Indefinitely sustainable without loss of original form"
+    ],
+    "last_confirmed_form": "Humanoid during Dravenhold visit; current form at sanctuary not fixed",
+    "underlying_technique_record": "magic/draconic_transfiguration.json"
+  },
+  "personality": [
+    "Sapient, contemplative and scholarly",
+    "Curious about other civilizations and magical research",
+    "Peaceful and nonhostile toward respectful visitors",
+    "Independent",
+    "Playful and good-humoured"
+  ],
+  "preferences": [
+    "Secluded natural habitats with rich mana and sufficient room for original form",
+    "Intelligent conversation and research",
+    "Royal Amber Lager, whisky, chocolates, ice cream and varied Dravenhold foods"
+  ],
+  "independent": true,
+  "role": "Independent sapient Primordial entity and scholarly friend; resident of Astral Serpent Sanctuary, not a familiar, subject, servant, romantic partner or military asset.",
+  "relationship_with_azra": {
+    "status": "Trusted friend and research associate",
+    "standing_invitation": "Mutually welcome to visit; Nytharion may visit Dravenhold cities provided she respects local laws. Azra invited to visit sanctuary. No obligation or automatic allegiance.",
+    "knowledge_exchange": {
+      "duration_external_days": 7,
+      "topics": [
+        "Void magic theory",
+        "Void cultivation principles",
+        "Dimensional physiology and perception",
+        "Spatial-Void integration",
+        "Dimensional mana-heart architecture"
+      ],
+      "outcome": "Theoretical instruction completed; no acquired innate Void affinity or implemented supplementary mana organ for Azra. Primordial Sovereign Mana Core is conceptual only."
+    },
+    "voluntary_donations": {
+      "blood_ml": 500,
+      "ocular_tissue_g": 5,
+      "mana_bearing_tissue_g": 25,
+      "mana_heart_tissue_g": 10,
+      "consent": true,
+      "no_observed_lasting_harm": true,
+      "inventory_record": "inventory/nytharion_samples_turn_1768.json",
+      "storage": "Sovereign Spatial Treasury",
+      "consumed": false
+    },
+    "gifts_and_hospitality": [
+      "Shared three 50 L kegs each of two royal beer varieties (300 L total personal stock)",
+      "Hosted in Royal Keep guest suite, guided tours of Dravenhold capital, Southreach brewery, Ashen Basin mine, railway and Westhaven",
+      "Recreational voyages and tours of Eternal Sovereign and Harbinger"
+    ]
+  },
+  "other_relationships": {
+    "vaelthar": {
+      "record": "characters/vaelthar.json",
+      "status": "Acquainted approximately 6000 years ago; interested in reunion"
+    },
+    "vaeltharion": {
+      "record": "characters/vaeltharion.json",
+      "status": "Friendly independent neighbour; first meeting Day 2329; helped survey prospective residence"
+    },
+    "imperial_princesses": {
+      "names": [
+        "Aurelia",
+        "Anastasia",
+        "Victoria"
+      ],
+      "status": "Friendly; socialized, shopped and dined together in Dravenhold"
+    }
+  },
+  "guild_record": {
+    "classification": "Nonhostile Sapient Primordial Entity",
+    "original_contract_reward_gold": 75000000,
+    "status": "Permanently withdrawn",
+    "reward_declined": true,
+    "reward_gold_credited": 0,
+    "habitat_protection": "Guild advises expedition leaders not to disturb sanctuary; unauthorized hunt contracts prohibited",
+    "location_disclosure": "Precise sanctuary coordinates restricted; guildmaster privately informed of relocation on Day 2329, Turn 1804"
+  },
+  "history": [
+    {
+      "day": 2317,
+      "turn": 1760,
+      "event": "First direct contact in Shattered Vale; Azra confirms sapience and nonhostility."
+    },
+    {
+      "day": 2317,
+      "turn": 1761,
+      "event": "Azra introduces himself; abandons intention to hunt; name Nytharion established."
+    },
+    {
+      "day": 2324,
+      "turn": 1766,
+      "event": "Seven-day scholarly exchange completed."
+    },
+    {
+      "day": 2324,
+      "turn": 1768,
+      "event": "Voluntary biological sample gifts preserved."
+    },
+    {
+      "day": 2324,
+      "turn": 1771,
+      "event": "Guild bounty withdrawn; Azra declines reward."
+    },
+    {
+      "day": 2325,
+      "turn": 1777,
+      "event": "Mastered Primordial Serpentine Transfiguration after a day of instruction from Azra."
+    },
+    {
+      "day": 2325,
+      "turn": 1779,
+      "event": "Visited Dravenhold capital; welcomed as royal guest."
+    },
+    {
+      "day": 2326,
+      "turn": 1784,
+      "event": "Southreach, brewery, Ashen Basin mine and railway tours."
+    },
+    {
+      "day": 2327,
+      "turn": 1793,
+      "event": "Shopping and social outing with the imperial princesses."
+    },
+    {
+      "day": 2328,
+      "turn": 1800,
+      "event": "Westhaven and naval voyage; discussed moving near Vaeltharion."
+    },
+    {
+      "day": 2329,
+      "turn": 1801,
+      "event": "Met Vaeltharion; began survey of potential residences."
+    },
+    {
+      "day": 2329,
+      "turn": 1803,
+      "event": "Chose Astral Serpent Sanctuary independently as permanent residence outside Dravenhold."
+    },
+    {
+      "day": 2329,
+      "turn": 1804,
+      "event": "Mutual invitations exchanged; Azra informed imperial guildmaster of relocation and peaceful status."
+    }
+  ],
+  "related_records": [
+    "locations/astral_serpent_sanctuary.json",
+    "characters/vaelthar.json",
+    "characters/vaeltharion.json",
+    "inventory/nytharion_samples_turn_1768.json",
+    "magic/draconic_transfiguration.json",
+    "recovery/checkpoint_turn_1760.json",
+    "recovery/checkpoint_turn_1768.json",
+    "recovery/checkpoint_turn_1776.json",
+    "recovery/checkpoint_turn_1784.json",
+    "recovery/checkpoint_turn_1792.json",
+    "recovery/checkpoint_turn_1800.json"
+  ],
+  "continuity_rules": [
+    "Preserve identity, appearance, female gender, independence, established knowledge and relationships across sessions.",
+    "Do not assume responsibility for Dravenhold or allegiance to Azra; neither is granted.",
+    "Do not infer exact mana reserves, new abilities or research implementation.",
+    "Residence selected voluntarily outside Dravenhold; no annexation, land grant or construction completed.",
+    "Future visits and research are intentions only; no automatically scheduled events.",
+    "Registration itself advances neither time nor turn."
+  ]
+}
