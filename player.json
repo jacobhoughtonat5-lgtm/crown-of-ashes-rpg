@@ -214,6 +214,22 @@
           "age_estimated": 11400,
           "residual_mana_percent_estimated": 42,
           "heart_intact": true
+        },
+        {
+          "id": "primordial_celestial_ravager_day2329",
+          "name": "Primordial Celestial Ravager",
+          "day": 2329,
+          "turn": 1814,
+          "quantity": 1,
+          "age_estimated": 17800,
+          "height_m_estimated": 134,
+          "wingspan_m_estimated": 286,
+          "mass_tonnes_estimated": 28400,
+          "residual_mana_percent_estimated": 38,
+          "structural_integrity_percent": 100,
+          "heart_intact": true,
+          "temporal_stasis": true,
+          "record": "inventory/primordial_celestial_ravager.json"
         }
       ],
       "note": "Earlier carcasses remain preserved; no materials counted separately."
