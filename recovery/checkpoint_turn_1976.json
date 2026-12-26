@@ -1,0 +1,48 @@
+{
+  "turn": 1976,
+  "day": 2362,
+  "time": "15:45",
+  "location": "Sapphire Heights, Winterspire, Everwinter",
+  "base_checkpoint": "recovery/checkpoint_turn_1968.json",
+  "next_turn": 1977,
+  "next_autosave": 1984,
+  "events": {
+    "1969": "Azra described unconventional kingship and left interpretation of visit to Isolde; she offered personal city tour.",
+    "1970": "Azra complimented Isolde and said her heart already warm; she explained Ice Queen reputation and asked about personal interests.",
+    "1971": "Azra described friends, villagers, teasing financial advisor, magic research, godson and teaching children. Isolde rescheduled duties for personal day.",
+    "1972": "Azra joked about scandalous headlines after Anastasia declaration. Isolde expressed respect for Anastasia and desire for honesty; offered arm, departed with two discreet guards.",
+    "1973": "Azra joked about railway and naval trade and charming her into giving half of Everwinter. Toured enchanted winter gardens; Isolde expressed interest in railway and maritime commerce, no negotiations or territorial agreement.",
+    "1974": "Azra said she received special treatment; toured commercial district and arrived Silver Swan for lunch12:20.",
+    "1975": "Azra offered to pay everything today; warm lunch conversation. Lunch8G40S personal, total day10G including drinks. Departed13:35.",
+    "1976": "Azra complimented Isolde and let her lead tour. Royal Academy14:00, Royal Harbour14:50, Sapphire Heights15:45. Isolde expressed interest in personal visit to Dravenhold and appreciation of his company."
+  },
+  "finance": {
+    "available_estimated_G": 770139296,
+    "debt_G": 0,
+    "personal_expense_G_today": 10,
+    "new_receipts_verified_G": 0
+  },
+  "player": {
+    "eyes": "Dormant",
+    "condition": "Healthy"
+  },
+  "everwinter": {
+    "relationship": "Warm mutual flirtation and personal acquaintance; no formal relationship, engagement or commercial agreement. Isolde aware of public Anastasia declaration and explicitly values honesty.",
+    "visit": "Personal day, two discreet royal guards",
+    "commercial_interest": [
+      "Railway",
+      "Maritime trade",
+      "Agricultural productivity"
+    ],
+    "new_fictional_locations": [
+      "Enchanted Winter Gardens",
+      "Grand Commercial District",
+      "The Silver Swan",
+      "Royal Academy of Everwinter",
+      "Winterspire Royal Harbour",
+      "Sapphire Heights"
+    ],
+    "location_details": "Narrative introductions; no quantitative infrastructure specifications established."
+  },
+  "continuity": "Supplemental overlay only; previous projects, inventory, relationships and financial baseline retained."
+}
