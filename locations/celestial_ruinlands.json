@@ -1,0 +1,160 @@
+{
+  "id": "celestial_ruinlands",
+  "name": "Celestial Ruinlands",
+  "permanent": true,
+  "canon_status": "Established permanent campaign location",
+  "day": 2329,
+  "latest_reference_turn": 1824,
+  "aliases": [
+    "Aethyrium",
+    "Surviving capital of the Celestial Sovereignty of Aethyrium"
+  ],
+  "classification": "Primordial abandoned capital and surviving arcane infrastructure",
+  "historical_civilisation": {
+    "name": "Celestial Sovereignty of Aethyrium",
+    "civilisation_age_years_estimated_range": [
+      20000,
+      30000
+    ],
+    "historic_major_cities_reported": 27,
+    "other_cities_count": 26,
+    "other_cities_location": "Unknown; survival not confirmed",
+    "former_capital_population_reported": 2800000,
+    "interests": [
+      "Magical and biological research",
+      "Dimensional exploration",
+      "Preservation of life",
+      "Regional mana infrastructure"
+    ],
+    "collapse": "Unknown cause; Caelthar's account has not been independently verified"
+  },
+  "discovery": {
+    "day": 2329,
+    "arrival_turn": 1807,
+    "regional_survey_turn": 1815,
+    "original_location": "Vareth, approximately 2,850 km east of imperial capital",
+    "absolute_coordinates": null
+  },
+  "geography": {
+    "area_km2_estimated": 840,
+    "ambient_mana_relative_to_dravenhold_capital": 48,
+    "dominant_affinities": [
+      "Astral",
+      "Light",
+      "Spatial"
+    ],
+    "architectural_material": "Unidentified celestial crystalline alloy (celestial crystalline material theory subsequently studied, exact physical composition not measured)",
+    "structural_features": "Platinum-white towers, golden inscriptions, suspended architectural fragments, numerous spatial anomalies",
+    "known_living_permanent_residents": "None detected; living botanical specimens and unidentified magical species present",
+    "reported_major_districts": 18,
+    "reported_research_complexes": 7,
+    "floating_platforms": 23,
+    "primary_nexus_count": 1,
+    "secondary_distribution_stations": 36,
+    "secondary_stations_active": 23,
+    "secondary_stations_inactive": 13,
+    "unmapped_districts": "Names, exact boundaries and layouts not yet recovered"
+  },
+  "current_location": "Vareth — Celestial Ruinlands (approximately 2,850 km east of imperial capital)",
+  "current_parent_location": null,
+  "planned_destination": "locations/sovereign_celestial_dimension_aethyrium.json",
+  "relocation_status": "Not commenced; no relocation performed as of Turn 1824",
+  "sovereignty": {
+    "historic_authority": "Celestial Sovereignty of Aethyrium",
+    "current_administrator": "Caelthar",
+    "custodian_record": "characters/caelthar.json",
+    "dravenhold_annexation": false,
+    "access_authority": "Azra exclusive authorised external visitor; may authorise others; no unrestricted public access"
+  },
+  "agreement": {
+    "accepted_day": 2329,
+    "accepted_turn": 1823,
+    "parties": [
+      "Azra Franks",
+      "Caelthar"
+    ],
+    "status": "Active; Azra's unique mana signature registered by Caelthar",
+    "terms": {
+      "exclusive_access": "Azra is sole authorised external scholar and visitor to surviving capital under Caelthar's administration, with authority to permit additional visitors.",
+      "knowledge_access": "Unrestricted access to surviving scholarly, imperial and restricted repositories within Caelthar's authority; permission to copy, translate, study, adapt and implement preserved knowledge.",
+      "research_facilities": "Access to surviving laboratories, cultivation chambers and magical infrastructure.",
+      "restoration": "Permission to restore damaged structures and magical systems.",
+      "dimensional_preservation": "Permission to relocate the surviving capital to independent stable dimension, contingent on preserving integrity; actual relocation remains pending.",
+      "knowledge_exchange": "Azra shares his own magical discoveries and acquired draconic knowledge at his discretion; exact transfer not yet recorded.",
+      "historical_preservation": "Preserve Aethyrium's identity, history, knowledge and scholarly achievements.",
+      "custodian": "Caelthar retains independent consciousness and role as Imperial Custodian; no automatic subordination or political annexation."
+    },
+    "scope": "Surviving capital and holdings under Caelthar's administration only; other 26 historic cities not located and not included by default."
+  },
+  "discovered_locations": [
+    {
+      "id": "celestial_grand_citadel",
+      "name": "Celestial Grand Citadel",
+      "record": "locations/celestial_grand_citadel.json",
+      "permanent": true
+    },
+    {
+      "id": "grand_celestial_archive",
+      "name": "Grand Celestial Archive",
+      "record": "locations/grand_celestial_archive.json",
+      "permanent": true
+    },
+    {
+      "id": "celestial_mana_nexus",
+      "name": "Celestial Mana Nexus",
+      "record": "locations/celestial_mana_nexus.json",
+      "permanent": true
+    },
+    {
+      "id": "primordial_celestial_gardens",
+      "name": "Primordial Celestial Gardens",
+      "record": "locations/primordial_celestial_gardens.json",
+      "permanent": true
+    },
+    {
+      "id": "celestial_dimensional_observatory",
+      "name": "Celestial Dimensional Observatory",
+      "record": "locations/celestial_dimensional_observatory.json",
+      "permanent": true
+    },
+    {
+      "id": "celestial_research_complex",
+      "name": "Celestial Research Complex",
+      "record": "locations/celestial_research_complex.json",
+      "permanent": true
+    },
+    {
+      "id": "celestial_imperial_vault",
+      "name": "Celestial Imperial Vault",
+      "record": "locations/celestial_imperial_vault.json",
+      "permanent": true
+    },
+    {
+      "id": "floating_celestial_district",
+      "name": "Floating Celestial District",
+      "record": "locations/floating_celestial_district.json",
+      "permanent": true
+    }
+  ],
+  "prior_guardian": {
+    "name": "Primordial Celestial Ravager",
+    "former_title_reported": "Celestial Guardian of Aethyrium",
+    "status": "Defeated Day 2329; restored structurally and stored deceased in Azra's vault; no continuing presence",
+    "specimen_record": "inventory/primordial_celestial_ravager.json",
+    "historical_origin": "Caelthar reports artificial primordial biological guardian whose governing consciousness deteriorated; communication lost roughly 11000 years before encounter. Unverified historically."
+  },
+  "related_records": [
+    "locations/sovereign_celestial_world_aethyrium.json",
+    "locations/sovereign_celestial_dimension_aethyrium.json",
+    "characters/caelthar.json",
+    "recovery/checkpoint_turn_1816.json",
+    "recovery/checkpoint_turn_1824.json"
+  ],
+  "continuity_rules": [
+    "Preserve surviving capital and all major sites, sublocations, flora, historical records, mana systems and all known counts.",
+    "Keep original geographic location until explicit relocation event; do not conflate entire historical civilisation with this capital.",
+    "The 18 districts and seven complexes are reported total counts, not invented names or surveyed layouts.",
+    "Unexamined holdings and restricted knowledge remain uncollected and unstudied unless explicitly recorded.",
+    "No new population, ownership of other cities, restoration, transfers, expenditure or time progression by registration."
+  ]
+}
