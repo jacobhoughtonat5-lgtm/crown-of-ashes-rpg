@@ -1,0 +1,58 @@
+{
+  "turn": 1912,
+  "day": 2356,
+  "time": "10:30",
+  "location": "Lythorian Royal Grand Arena, royal viewing enclosure",
+  "base_checkpoint": "recovery/checkpoint_turn_1904.json",
+  "next_turn": 1913,
+  "next_autosave": 1920,
+  "events": {
+    "1905": "Recounted dual Winter Ball invitations as Edric and King, first formal attire Obsidian Sovereign, fashionable late reveal.",
+    "1906": "Innocently questioned beyond friendship; sisters maintained discretion.",
+    "1907": "Redirected lunch to Lythorian economy, education, manufacturing, trade, agriculture and infrastructure; no agreements.",
+    "1908": "Visited arena with Arabella and sisters. Arena 310x250x52m, 48000 seats, 5 tiers, central 150x100m, 32 suites, 84 shops, 12 halls, 4yr construction. Reported annual gross29.2m expenses8.4m net20.8m estimates.",
+    "1909": "Inspected commercial architecture and magical infrastructure. Considered >=100000 seats and international advertising. Preliminary 120000 seat concept 480x390x85m 7 tiers central220x150m 100 suites 300 shops 30 halls crown ownership RACC dedicated rail station. No approval.",
+    "1910": "Returned for royal dinner. User UI scenario 150000 seats 80 event days 85% occupancy 4G ticket, 10.2m admissions 40.8m annual gross ticket estimate only.",
+    "1911": "Private goodnight kisses to each sister; next morning breakfast and registration Anastasia Victoria Arabella. Opening ceremony 09:30 Day2356. Attendance48000,1280 competitors,24 nations,46 Masters,4 Grandmasters newly narrated. Exhibition Day2360 provisional.",
+    "1912": "User corrected Anastasia affinities Gravity Spatial Earth Wind; Victoria Light Wind Fire. Watched assessments beside Aurelia. Anastasia 94/95/98/97/99/96 total579/600 advanced Master approaching Grandmaster; Victoria90/92/98/96/95/94 total565/600 Master-level performance not formal rank change; Arabella95/98/94/93/95/97 total572/600 advanced Master. Criteria capacity/output/precision/efficiency/simultaneous casting/mastery. Remaining assessments ongoing."
+  },
+  "treasury": {
+    "gold": 907208928,
+    "debt": 0,
+    "previous": 902887200,
+    "baseline_daily_net": 4321728,
+    "days_elapsed": 1,
+    "estimated": true,
+    "new_project_spending": 0
+  },
+  "player": {
+    "genesis_eye": "deactivated",
+    "nexus_eye": "deactivated",
+    "natural_eye_colour": "white"
+  },
+  "affinity_corrections": {
+    "Anastasia": [
+      "Gravity",
+      "Spatial",
+      "Earth",
+      "Wind"
+    ],
+    "Victoria": [
+      "Light",
+      "Wind",
+      "Fire"
+    ],
+    "Arabella": [
+      "Fire",
+      "Lightning",
+      "Wind"
+    ]
+  },
+  "pending": [
+    "Remaining assessments and preliminary competitions",
+    "Exhibition conditions",
+    "Arena design not authorised",
+    "Prior financial reconciliation unchanged"
+  ],
+  "inheritance": "All unchanged state inherited from base checkpoint and canonical records."
+}
