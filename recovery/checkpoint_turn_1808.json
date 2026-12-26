@@ -1,0 +1,60 @@
+{
+  "turn": 1808,
+  "day": 2329,
+  "time": "16:06",
+  "location": "Celestial Ruinlands",
+  "base_checkpoint": "recovery/checkpoint_turn_1800.json",
+  "treasury_gold_estimated": 981522272,
+  "debt": 0,
+  "health_percent": 100,
+  "mana_percent": null,
+  "mana_note": "Large expenditure, exact remaining reserve unquantified",
+  "turns": [
+    {
+      "turn": 1801,
+      "event": "Breakfast, visited Vaeltharion with Nytharion; friendly meeting; daily income 4321728 G."
+    },
+    {
+      "turn": 1802,
+      "event": "Five-hour survey of five prospective residences outside kingdom; Silvermist Valley, Obsidian Hollow, Primordial Evergreen Basin, Celestial Fjord, Astral Serpent Sanctuary."
+    },
+    {
+      "turn": 1803,
+      "event": "Nytharion independently selects Astral Serpent Sanctuary; no annexation or construction."
+    },
+    {
+      "turn": 1804,
+      "event": "Mutual invitations, guildmaster notified of relocation; permanent character and location records created and indexed in world.json and player.json."
+    },
+    {
+      "turn": 1805,
+      "event": "Reviewed ten restricted exploration and monster contracts; none accepted."
+    },
+    {
+      "turn": 1806,
+      "event": "Reviewed ten confirmed hostile combat contracts; none accepted."
+    },
+    {
+      "turn": 1807,
+      "event": "Accepted solo SS+ Primordial Celestial Ravager contract 175000000 G, no deadline, materials retained. Travelled to Celestial Ruinlands 2850 km east of imperial capital. Genesis Eye observation from 38 km: estimated age 17800 years, height 134m, wingspan 286m, mass 28400 tonnes, Astral Light Spatial Gravity affinities, six wings, platinum crystalline body, four golden eyes, celestial halo, mana heart and distributed mana network, autonomous astral assimilation. Ruinlands estimated 840 km2 ambient mana 48x capital; intelligence unknown."
+    },
+    {
+      "turn": 1808,
+      "event": "Equipped Eternal Sovereign Armor and Eternal Halberd, charged with large mana quantity, used fictional Spatial Severance; Ravager lower limbs severely damaged, levitation and wings operational, barrier active, regeneration detected, heart intact. Combat ongoing, no reward or materials acquired."
+    }
+  ],
+  "permanent_records": [
+    "characters/nytharion.json",
+    "locations/astral_serpent_sanctuary.json"
+  ],
+  "contract": {
+    "name": "Primordial Celestial Ravager",
+    "rank": "SS+",
+    "reward_gold": 175000000,
+    "reward_credited": 0,
+    "status": "active combat"
+  },
+  "equipment_condition": "Intact",
+  "genesis_eye": "active",
+  "next_autosave": 1816
+}
