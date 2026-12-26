@@ -1,0 +1,168 @@
+{
+  "turn": 1832,
+  "day": 2329,
+  "base_checkpoint": "recovery/checkpoint_turn_1824.json",
+  "player": {
+    "name": "Azra Franks",
+    "location": "Grand Celestial Archive, Sovereign Celestial Dimension — Aethyrium",
+    "health_percent": 100,
+    "genesis_eye": "active",
+    "mana": "unmeasured",
+    "languages": {
+      "Common Tongue": "spoken",
+      "Elvish": "fluent"
+    },
+    "treasury_estimated_G": 981522272,
+    "debt_G": 0
+  },
+  "events": [
+    {
+      "turn": 1825,
+      "event": "Entire Celestial Ruinlands 840 km² relocated into Aethyrium dimension nested in miniature world; all 8 major sites,18 districts,7 complexes,23 platforms,36 stations and Nexus restored to 100%; Caelthar preserved; 9160 km² remaining; no population resurrected."
+    },
+    {
+      "turn": 1826,
+      "event": "Caelthar describes Imperial Vault, 24 levels, 1800m depth, ten repositories."
+    },
+    {
+      "turn": 1827,
+      "event": "All ten vault repositories inspected; inventory recorded in permanent vault file."
+    },
+    {
+      "turn": 1828,
+      "event": "Four hours study of Primordial Sovereign Mana Core; theory understood, compatibility estimate85%, improved design40%, no implantation or materials consumed."
+    },
+    {
+      "turn": 1829,
+      "event": "Azra wants all affinities and original cultivation system; inspected Celestial Sovereign's Crown, authentication unchanged."
+    },
+    {
+      "turn": 1830,
+      "event": "Azra states owns no crown; returns to vault main halls; permanent vault update verified commit d1569eeacd96953c0f20cb6c1a39594491f70571."
+    },
+    {
+      "turn": 1831,
+      "event": "Grand Celestial Archive inspected; catalogue below; no copying or mastery."
+    },
+    {
+      "turn": 1832,
+      "event": "Azra asks about ancient languages; confirms Common and fluent Elvish; Caelthar offers personal tuition Ancient High Celestial; no language learned yet."
+    }
+  ],
+  "archive": {
+    "height_m": 280,
+    "width_m": 460,
+    "floors": 40,
+    "underground_levels": 12,
+    "spatial_expansion": 20,
+    "condition_percent": 100,
+    "ambient_mana_relative": 65,
+    "reported_total": 252600,
+    "collections": {
+      "Elemental Magic": 24800,
+      "Advanced Magical Disciplines": 18400,
+      "Spatial and Dimensional Magic": 12600,
+      "Temporal Magic": 8400,
+      "Primordial Magical Theory": 9200,
+      "Magical Affinity Research": 7800,
+      "Mana Cultivation": 14600,
+      "Mana Generation and Refinement": 8200,
+      "Biological Engineering": 16400,
+      "Hereditary Magical Architecture": 9800,
+      "Artificial Ocular Architecture": 6400,
+      "Living Inscription Architecture": 18600,
+      "Magical Material Engineering": 12800,
+      "Alchemy and Magical Medicine": 14200,
+      "Botanical Engineering": 8600,
+      "Magical Beast Biology": 11400,
+      "Magical Consciousness Research": 6800,
+      "Arcane Architecture and Infrastructure": 12400,
+      "Independent World Creation": 4800,
+      "Extradimensional Research": 5600,
+      "Celestial History and Civilisation": 18200,
+      "Economics, Governance and Agriculture": 9600
+    },
+    "facilities": [
+      "Grand Scholarly Hall",
+      "Celestial Translation Chamber",
+      "Imperial Research Galleries",
+      "Temporal Study Chambers",
+      "Knowledge Duplication Chamber",
+      "Arcane Simulation Chambers",
+      "Dimensional Cartography Hall",
+      "Autonomous Scholarly Constructs"
+    ],
+    "languages": [
+      [
+        "Ancient High Celestial",
+        28000,
+        "Extreme",
+        "magical scholarship"
+      ],
+      [
+        "Primordial Draconic",
+        50000,
+        "Extreme",
+        "draconic cultivation; age lower bound"
+      ],
+      [
+        "Aethyrian Imperial",
+        24000,
+        "High",
+        "administration"
+      ],
+      [
+        "Primordial Elvish",
+        32000,
+        "High",
+        "nature and spiritual magic"
+      ],
+      [
+        "Ancient Astral",
+        null,
+        "Extreme",
+        "multidimensional concepts"
+      ],
+      [
+        "Ancient Runic",
+        36000,
+        "Very high",
+        "inscriptions"
+      ],
+      [
+        "Primordial Void Tongue",
+        null,
+        "Extreme",
+        "dimensional absence"
+      ],
+      [
+        "Ancient Spirit Tongue",
+        40000,
+        "Very high",
+        "spiritual communication; age lower bound"
+      ],
+      [
+        "Ancient Titan Tongue",
+        42000,
+        "High",
+        "earth and gravity"
+      ],
+      [
+        "Elysian",
+        26000,
+        "Moderate",
+        "literature"
+      ]
+    ],
+    "language_resources": "Dictionaries, grammar and pronunciation recordings for all ten.",
+    "itemised_total": 259600
+  },
+  "continuity": {
+    "exact_time": "Unresolved; four hours study after previous evening, other durations unspecified; retain day label pending reconciliation",
+    "reward_pending_G": 175000000,
+    "materials_removed": 0,
+    "expenditure_G": 0,
+    "other_location_records": "Pre-relocation records may remain; archive expanded catalogue not separately updated",
+    "next_autosave": 1840
+  }
+}
