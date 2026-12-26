@@ -1,0 +1,52 @@
+{
+  "turn": 1968,
+  "day": 2362,
+  "time": "10:46",
+  "location": "Everwinter Royal Palace, private reception salon",
+  "base_checkpoint": "recovery/checkpoint_turn_1960.json",
+  "next_turn": 1969,
+  "next_autosave": 1976,
+  "events": {
+    "1961": "Told three princesses tomorrow visit, industrial and railway spending, commercial intentions and joking dowry remark.",
+    "1962": "Explained unannounced casual date approach and Ice Queen heart melting joke; sisters amused.",
+    "1963": "Spent day and evening with three princesses; next morning travelled alone by spatial magic to Winterspire, arrived09:00, eyes dormant by narrative assumption.",
+    "1964": "Charmed locals and gathered preliminary commercial and queen-related information; local gossip unverified.",
+    "1965": "Joked about attractive appearance, asked hot chocolate recommendations; Winter Crown recommended.",
+    "1966": "Thanked shopkeeper charmingly, bought two Winter Sovereign hot chocolates for 1G60S personal expenditure, applied temperature-maintaining magic, arrived palace10:35 and casually stated date purpose.",
+    "1967": "Identified himself as Azra Franks; reception verified invitation instructions, escorted to private salon. Isolde arrived, amused by informal entrance, asked whether one drink intended for her.",
+    "1968": "Azra jokingly said only able to finish one, offered other to Isolde without repayment. Isolde accepted with amused gratitude; no commercial or romantic commitment."
+  },
+  "finance": {
+    "available_estimated_G": 770139296,
+    "prior_G": 765817568,
+    "baseline_daily_net_G": 4321728,
+    "days_credited": 1,
+    "debt_G": 0,
+    "personal_expense": "1 G 60 S, two hot chocolates; not deducted from royal treasury",
+    "new_receipts_verified_G": 0
+  },
+  "player": {
+    "eyes": "Dormant",
+    "condition": "Healthy",
+    "companions": []
+  },
+  "everwinter": {
+    "queen": "Isolde Everwinter",
+    "age": 28,
+    "height_cm": 180,
+    "rank": "Grandmaster",
+    "affinities": [
+      "Ice",
+      "Water",
+      "Wind",
+      "Gravity"
+    ],
+    "reign_years": 7,
+    "marital_status": "Unmarried",
+    "appearance": "Long silver-blonde hair, icy blue eyes",
+    "visit": "Informal personal guest, first meeting",
+    "relationship": "Initial acquaintance; playful conversation, no commitment",
+    "local_information": "Preliminary local accounts only; no verified commercial capacity or private preferences"
+  },
+  "continuity": "Prior industrial and railway authorisations retained; no new expenditures from treasury, no treaty or engagement. Supplemental overlay only."
+}
