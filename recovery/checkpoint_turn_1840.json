@@ -1,0 +1,165 @@
+{
+  "turn": 1840,
+  "day": 2329,
+  "base_checkpoint": "recovery/checkpoint_turn_1832.json",
+  "player": {
+    "location": "Imperial Capital Hunters' Guild restricted showroom",
+    "health_percent": 100,
+    "genesis_eye": "active",
+    "mana": "unmeasured",
+    "treasury_estimated_G": 790522272,
+    "debt_G": 0,
+    "languages": {
+      "Common Tongue": "Fluent",
+      "Elvish": "Fluent",
+      "Ancient Spirit Tongue": "Fluent",
+      "Primordial Elvish": "Fluent",
+      "Ancient High Celestial": "Fluent",
+      "Primordial Draconic": "Fluent"
+    }
+  },
+  "events": [
+    {
+      "turn": 1833,
+      "event": "30 internal days Primordial Draconic at 1:10000."
+    },
+    {
+      "turn": 1834,
+      "event": "90 internal days, 30 each Ancient Spirit Tongue, Primordial Elvish, Ancient High Celestial."
+    },
+    {
+      "turn": 1835,
+      "event": "60 internal days, 15 each four ancient languages; all Fluent, total180 internal days1555.2 external seconds; player.json verified commit e5f1e012508dd090278b57ae350601972f9dfc66."
+    },
+    {
+      "turn": 1836,
+      "event": "Farewell Caelthar, teleport to Vaeltharion, greet in Primordial Draconic."
+    },
+    {
+      "turn": 1837,
+      "event": "Tell Vaeltharion about Ravager and Aethyrium; he requests visit."
+    },
+    {
+      "turn": 1838,
+      "event": "Grant Vaeltharion future visit permission, no independent access configured; teleport Adventurers Guild, Ravager SS+ bounty verified and paid175m G, specimen retained, rank S unchanged, identity confidential."
+    },
+    {
+      "turn": 1839,
+      "event": "Hunters Guild restricted inventory viewed."
+    },
+    {
+      "turn": 1840,
+      "event": "Purchase one Origin Dragon Mana Heart and one of each six eyes for366m G; ownership transferred in individual preservation containers, no storage transfer or consumption specified."
+    }
+  ],
+  "purchase": {
+    "currency": "G",
+    "items": [
+      [
+        "Primordial Origin Dragon Mana Heart",
+        1,
+        150000000
+      ],
+      [
+        "Primordial Origin Dragon Eye",
+        1,
+        42000000
+      ],
+      [
+        "Primordial Chaos Dragon Eye",
+        1,
+        35000000
+      ],
+      [
+        "Primordial World Dragon Eye",
+        1,
+        38000000
+      ],
+      [
+        "Primordial Spirit Dragon Eye",
+        1,
+        28000000
+      ],
+      [
+        "Primordial Fate Serpent Eye",
+        1,
+        55000000
+      ],
+      [
+        "Primordial Eclipse Phoenix Eye",
+        1,
+        18000000
+      ]
+    ],
+    "total": 366000000,
+    "remaining_purchased_stock": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "condition": "Preserved; individual properties untested",
+    "affinities": {
+      "Origin": [
+        "Fire",
+        "Water",
+        "Earth",
+        "Wind",
+        "Lightning",
+        "Light",
+        "Darkness",
+        "Spatial",
+        "Temporal"
+      ],
+      "Chaos": [
+        "Chaos",
+        "Fire",
+        "Lightning",
+        "Void",
+        "Spatial"
+      ],
+      "World": [
+        "Earth",
+        "Nature",
+        "Gravity",
+        "Spatial",
+        "Dimensional"
+      ],
+      "Spirit": [
+        "Spiritual",
+        "Light",
+        "Darkness",
+        "Illusion"
+      ],
+      "Fate": [
+        "Fate",
+        "Temporal",
+        "Illusion",
+        "Spiritual"
+      ],
+      "Eclipse": [
+        "Fire",
+        "Light",
+        "Darkness",
+        "Astral"
+      ]
+    }
+  },
+  "finance": {
+    "opening": 981522272,
+    "bounty": 175000000,
+    "purchases": 366000000,
+    "closing": 790522272
+  },
+  "continuity": {
+    "next_autosave": 1848,
+    "exact_time": "Unresolved; retain campaign day label pending reconciliation",
+    "ravager_reward": "Paid; dedicated specimen and contract records not yet updated",
+    "new_specimens": "Recorded in checkpoint; no separate inventory file yet",
+    "archive_catalogue": "Reported252600 vs itemised259600 unresolved",
+    "other_records": "Aethyrium relocation updates still pending except vault."
+  }
+}
