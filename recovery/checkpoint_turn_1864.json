@@ -1,0 +1,80 @@
+{
+  "turn": 1864,
+  "day": 2335,
+  "base": "recovery/checkpoint_turn_1856.json",
+  "next_turn": 1865,
+  "next_autosave": 1872,
+  "location": "Westhaven Royal Maritime Administrative Palace",
+  "treasury_gold_estimated": 816452640,
+  "debt_gold": 0,
+  "eyes": {
+    "genesis": "last explicitly activated",
+    "nexus": "last explicitly activated"
+  },
+  "turns": [
+    {
+      "turn": 1857,
+      "event": "Explained Nexus Eye to three imperial princesses; promised future Aethyrium visit."
+    },
+    {
+      "turn": 1858,
+      "event": "Affectionate jokes and kisses, dinner together."
+    },
+    {
+      "turn": 1859,
+      "event": "Spent remaining six days with princesses; teleported to Westhaven with Marcelle Rowan Elin Day2335 08:30. Estimated baseline net income 25930368 G credited once."
+    },
+    {
+      "turn": 1860,
+      "event": "Reviewed negotiation positions until 10:00, casual clothes. Aurelmont delegation arrived. Seraphina golden blonde hair sapphire eyes ivory gown navy embroidery gold jewellery."
+    },
+    {
+      "turn": 1861,
+      "event": "Charming greeting; delegation seated; Seraphina interested in broader relations, railway ownership discussed."
+    },
+    {
+      "turn": 1862,
+      "event": "Azra insists full Dravenhold ownership, revenues, operational authority, proprietary secrecy, citing Valmere and Varkessian Empire precedent. Aurelmont accepts in principle."
+    },
+    {
+      "turn": 1863,
+      "event": "Azra commits full Dravenhold financing, maintenance, domestic-equivalent pricing. Aurelmont grants access in principle. Elin preliminary 190m G construction, 18 months, 4.8m monthly operating expenses, gross 18–26m monthly, net 13.2–21.2m."
+    },
+    {
+      "turn": 1864,
+      "event": "Azra approves 20-year commodity terms and openness to future increases subject to mutual agreement and capacity. Seraphina accepts; treaty presented for signatures, not yet signed. She requests personal Westhaven tour."
+    }
+  ],
+  "aurelmont": {
+    "prior_details": "See checkpoint_turn_1856.json",
+    "status": "Terms approved in principle, awaiting signatures",
+    "commodity_annual_gross": 215000000,
+    "commodity_20yr_gross": 4300000000,
+    "railway_km": 3800,
+    "railway_construction_estimate_gold": 190000000,
+    "railway_construction_months_estimate": 18,
+    "railway_monthly_gross_range": [
+      18000000,
+      26000000
+    ],
+    "railway_monthly_operating_cost_estimate": 4800000,
+    "railway_monthly_net_range": [
+      13200000,
+      21200000
+    ],
+    "combined_annual_gross_range": [
+      431000000,
+      527000000
+    ],
+    "ownership": "100% Dravenhold",
+    "financing": "100% Dravenhold",
+    "revenue": "100% Dravenhold",
+    "maintenance": "Dravenhold",
+    "pricing": "Same as Dravenhold",
+    "technology": "Exclusive Dravenhold",
+    "land_access": "Aurelmont",
+    "capital_deducted": 0,
+    "new_revenue_credited": 0
+  },
+  "continuity": "No signed treaty or construction commencement yet. Commodity quantities/prices as proposed 1856; verify capacity and pricing against existing contracts before fulfilment. Exact current clock after 10:00 not established. No other new transactions."
+}
