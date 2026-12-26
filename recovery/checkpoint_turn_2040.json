@@ -1,0 +1,56 @@
+{
+  "turn": 2040,
+  "day": 2369,
+  "time": "09:05",
+  "location": "Royal Castle dining room",
+  "base_checkpoint": "recovery/checkpoint_turn_2032.json",
+  "next_turn": 2041,
+  "next_autosave": 2048,
+  "events": {
+    "2033": "Overnight aboard Eternal Sovereign authorised; drinks, separate suites, sleep23:30.",
+    "2034": "Day2368 breakfast, princesses teleported castle09:00, Azra and Isolde Frostward estate09:05. Treasury599569664 estimated.",
+    "2035": "Magnus hosted morning tour and lunch; warm friendship with Isolde; established blunt affectionate profane speech.",
+    "2036": "Northern villages and integrated clan settlements toured; Northern Legion HQ15:45. Established1000 personnel including650 Vanguard and350 other; actual attendance unverified.",
+    "2037": "Friendly controlled spar with Aetherion against60 Vanguard veterans16:30–17:00, both eyes dormant, no serious injuries or promotions.",
+    "2038": "Frostward feast from18:45, off-duty veterans and clan representatives, friendly drinks and music. Hosted by Frostward, no additional Crown allocation.",
+    "2039": "Farewell00:40 Day2369, teleported castle00:50, Isolde retired guest suite00:55; extension undecided.",
+    "2040": "Morning financial cycle Day2369, breakfast08:30 with three princesses and Isolde. Isolde requested three additional nights09:05, awaiting Azra response."
+  },
+  "finance": {
+    "available_estimated_G": 603891392,
+    "debt_G": 0,
+    "daily_net_estimated_G": 4321728,
+    "prior_checkpoint_G": 595247936,
+    "days_credited": [
+      2368,
+      2369
+    ],
+    "new_major_allocations_G": 0,
+    "new_treaty_receipts_G": 0
+  },
+  "player": {
+    "health": "Excellent",
+    "genesis_eye": "Dormant",
+    "nexus_eye": "Dormant",
+    "aetherion": "Recalled for friendly spar; subsequent storage not explicitly stated"
+  },
+  "isolde": {
+    "original_visit": "Five nights completed",
+    "extension_requested_nights": 3,
+    "extension_approved": false,
+    "relationship": "Mutual affection; no engagement or marriage",
+    "magnus_relationship": "Warm friendship"
+  },
+  "military": {
+    "northern_legion_established": 1000,
+    "northern_vanguard_established": 650,
+    "other": 350,
+    "spar_participants": 60,
+    "rank_changes": false
+  },
+  "navy": {
+    "eternal_sovereign": "Under naval command after royal excursion; return to harbour unconfirmed",
+    "harbinger": "Last known docked Westhaven"
+  },
+  "continuity": "Supplemental checkpoint; preserve prior canonical records; no additional time advancement."
+}
