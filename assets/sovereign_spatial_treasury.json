@@ -93,12 +93,21 @@
       "isolated": true
     },
     "biological_research_specimens": {
-      "contents": [],
+      "contents": [
+        "primordial_origin_dragon_eye_day2329_turn1840",
+        "primordial_chaos_dragon_eye_day2329_turn1840",
+        "primordial_world_dragon_eye_day2329_turn1840",
+        "primordial_spirit_dragon_eye_day2329_turn1840",
+        "primordial_fate_serpent_eye_day2329_turn1840",
+        "primordial_eclipse_phoenix_eye_day2329_turn1840"
+      ],
       "stasis": true,
       "isolated": true
     },
     "mana_cores_and_magical_organs": {
-      "contents": [],
+      "contents": [
+        "primordial_origin_dragon_mana_heart_day2329_turn1840"
+      ],
       "stasis": true,
       "isolated": true
     },
@@ -303,6 +312,193 @@
       "consumed": false,
       "research_materials_separately_counted": false,
       "record": "inventory/primordial_celestial_ravager.json"
+    },
+    {
+      "id": "primordial_origin_dragon_mana_heart_day2329_turn1840",
+      "name": "Primordial Origin Dragon Mana Heart",
+      "quantity_acquired": 1,
+      "unit": "heart",
+      "cost_gold": 150000000,
+      "source_affinities": [
+        "Fire",
+        "Water",
+        "Earth",
+        "Wind",
+        "Lightning",
+        "Light",
+        "Darkness",
+        "Spatial",
+        "Temporal"
+      ],
+      "whole_specimens_consumed": 0,
+      "quantity_remaining": 1,
+      "tissue_consumed_g": 0,
+      "remaining_mass_g": null,
+      "condition": "Whole, unmodified and preserved",
+      "current_storage": "Sovereign Spatial Treasury",
+      "compartment": "mana_cores_and_magical_organs",
+      "consumption_record": null,
+      "quantity": 1,
+      "owner": "Azra Franks",
+      "temporal_stasis": true,
+      "record": "inventory/hunters_guild_purchase_turn_1840.json"
+    },
+    {
+      "id": "primordial_origin_dragon_eye_day2329_turn1840",
+      "name": "Primordial Origin Dragon Eye",
+      "quantity_acquired": 1,
+      "unit": "eye",
+      "cost_gold": 42000000,
+      "source_affinities": [
+        "Fire",
+        "Water",
+        "Earth",
+        "Wind",
+        "Lightning",
+        "Light",
+        "Darkness",
+        "Spatial",
+        "Temporal"
+      ],
+      "whole_specimens_consumed": 0,
+      "quantity_remaining": 1,
+      "tissue_consumed_g": 1,
+      "remaining_mass_g": null,
+      "condition": "Partially sampled; remainder preserved; not a pristine whole ocular specimen",
+      "current_storage": "Sovereign Spatial Treasury",
+      "compartment": "biological_research_specimens",
+      "consumption_record": "items/nexus_eye.json",
+      "quantity": 1,
+      "owner": "Azra Franks",
+      "temporal_stasis": true,
+      "record": "inventory/hunters_guild_purchase_turn_1840.json"
+    },
+    {
+      "id": "primordial_chaos_dragon_eye_day2329_turn1840",
+      "name": "Primordial Chaos Dragon Eye",
+      "quantity_acquired": 1,
+      "unit": "eye",
+      "cost_gold": 35000000,
+      "source_affinities": [
+        "Chaos",
+        "Fire",
+        "Lightning",
+        "Void",
+        "Spatial"
+      ],
+      "whole_specimens_consumed": 0,
+      "quantity_remaining": 1,
+      "tissue_consumed_g": 1,
+      "remaining_mass_g": null,
+      "condition": "Partially sampled; remainder preserved; not a pristine whole ocular specimen",
+      "current_storage": "Sovereign Spatial Treasury",
+      "compartment": "biological_research_specimens",
+      "consumption_record": "items/nexus_eye.json",
+      "quantity": 1,
+      "owner": "Azra Franks",
+      "temporal_stasis": true,
+      "record": "inventory/hunters_guild_purchase_turn_1840.json"
+    },
+    {
+      "id": "primordial_world_dragon_eye_day2329_turn1840",
+      "name": "Primordial World Dragon Eye",
+      "quantity_acquired": 1,
+      "unit": "eye",
+      "cost_gold": 38000000,
+      "source_affinities": [
+        "Earth",
+        "Nature",
+        "Gravity",
+        "Spatial",
+        "Dimensional"
+      ],
+      "whole_specimens_consumed": 0,
+      "quantity_remaining": 1,
+      "tissue_consumed_g": 1,
+      "remaining_mass_g": null,
+      "condition": "Partially sampled; remainder preserved; not a pristine whole ocular specimen",
+      "current_storage": "Sovereign Spatial Treasury",
+      "compartment": "biological_research_specimens",
+      "consumption_record": "items/nexus_eye.json",
+      "quantity": 1,
+      "owner": "Azra Franks",
+      "temporal_stasis": true,
+      "record": "inventory/hunters_guild_purchase_turn_1840.json"
+    },
+    {
+      "id": "primordial_spirit_dragon_eye_day2329_turn1840",
+      "name": "Primordial Spirit Dragon Eye",
+      "quantity_acquired": 1,
+      "unit": "eye",
+      "cost_gold": 28000000,
+      "source_affinities": [
+        "Spiritual",
+        "Light",
+        "Darkness",
+        "Illusion"
+      ],
+      "whole_specimens_consumed": 0,
+      "quantity_remaining": 1,
+      "tissue_consumed_g": 1,
+      "remaining_mass_g": null,
+      "condition": "Partially sampled; remainder preserved; not a pristine whole ocular specimen",
+      "current_storage": "Sovereign Spatial Treasury",
+      "compartment": "biological_research_specimens",
+      "consumption_record": "items/nexus_eye.json",
+      "quantity": 1,
+      "owner": "Azra Franks",
+      "temporal_stasis": true,
+      "record": "inventory/hunters_guild_purchase_turn_1840.json"
+    },
+    {
+      "id": "primordial_fate_serpent_eye_day2329_turn1840",
+      "name": "Primordial Fate Serpent Eye",
+      "quantity_acquired": 1,
+      "unit": "eye",
+      "cost_gold": 55000000,
+      "source_affinities": [
+        "Fate",
+        "Temporal",
+        "Illusion",
+        "Spiritual"
+      ],
+      "whole_specimens_consumed": 0,
+      "quantity_remaining": 1,
+      "tissue_consumed_g": 1,
+      "remaining_mass_g": null,
+      "condition": "Partially sampled; remainder preserved; not a pristine whole ocular specimen",
+      "current_storage": "Sovereign Spatial Treasury",
+      "compartment": "biological_research_specimens",
+      "consumption_record": "items/nexus_eye.json",
+      "quantity": 1,
+      "owner": "Azra Franks",
+      "temporal_stasis": true,
+      "record": "inventory/hunters_guild_purchase_turn_1840.json"
+    },
+    {
+      "id": "primordial_eclipse_phoenix_eye_day2329_turn1840",
+      "name": "Primordial Eclipse Phoenix Eye",
+      "quantity_acquired": 1,
+      "unit": "eye",
+      "cost_gold": 18000000,
+      "source_affinities": [
+        "Fire",
+        "Light",
+        "Darkness",
+        "Astral"
+      ],
+      "whole_specimens_consumed": 0,
+      "quantity_remaining": 1,
+      "tissue_consumed_g": 1,
+      "remaining_mass_g": null,
+      "condition": "Partially sampled; remainder preserved; not a pristine whole ocular specimen",
+      "current_storage": "Sovereign Spatial Treasury",
+      "compartment": "biological_research_specimens",
+      "consumption_record": "items/nexus_eye.json",
+      "quantity": 1,
+      "owner": "Azra Franks",
+      "temporal_stasis": true,
+      "record": "inventory/hunters_guild_purchase_turn_1840.json"
     }
   ],
   "transactions": [
@@ -357,6 +553,144 @@
       "time": "17:40",
       "turn": 1814,
       "record": "inventory/primordial_celestial_ravager.json"
+    },
+    {
+      "id": "deposit_turn1841_primordial_origin_dragon_mana_heart_day2329_turn1840",
+      "type": "deposit",
+      "item_id": "primordial_origin_dragon_mana_heart_day2329_turn1840",
+      "quantity": 1,
+      "source": "Hunters' Guild acquired specimens; after research",
+      "destination": "mana_cores_and_magical_organs",
+      "day": 2329,
+      "turn": 1841,
+      "record": "inventory/hunters_guild_purchase_turn_1840.json"
+    },
+    {
+      "id": "deposit_turn1841_primordial_origin_dragon_eye_day2329_turn1840",
+      "type": "deposit",
+      "item_id": "primordial_origin_dragon_eye_day2329_turn1840",
+      "quantity": 1,
+      "source": "Hunters' Guild acquired specimens; after research",
+      "destination": "biological_research_specimens",
+      "day": 2329,
+      "turn": 1841,
+      "record": "inventory/hunters_guild_purchase_turn_1840.json"
+    },
+    {
+      "id": "deposit_turn1841_primordial_chaos_dragon_eye_day2329_turn1840",
+      "type": "deposit",
+      "item_id": "primordial_chaos_dragon_eye_day2329_turn1840",
+      "quantity": 1,
+      "source": "Hunters' Guild acquired specimens; after research",
+      "destination": "biological_research_specimens",
+      "day": 2329,
+      "turn": 1841,
+      "record": "inventory/hunters_guild_purchase_turn_1840.json"
+    },
+    {
+      "id": "deposit_turn1841_primordial_world_dragon_eye_day2329_turn1840",
+      "type": "deposit",
+      "item_id": "primordial_world_dragon_eye_day2329_turn1840",
+      "quantity": 1,
+      "source": "Hunters' Guild acquired specimens; after research",
+      "destination": "biological_research_specimens",
+      "day": 2329,
+      "turn": 1841,
+      "record": "inventory/hunters_guild_purchase_turn_1840.json"
+    },
+    {
+      "id": "deposit_turn1841_primordial_spirit_dragon_eye_day2329_turn1840",
+      "type": "deposit",
+      "item_id": "primordial_spirit_dragon_eye_day2329_turn1840",
+      "quantity": 1,
+      "source": "Hunters' Guild acquired specimens; after research",
+      "destination": "biological_research_specimens",
+      "day": 2329,
+      "turn": 1841,
+      "record": "inventory/hunters_guild_purchase_turn_1840.json"
+    },
+    {
+      "id": "deposit_turn1841_primordial_fate_serpent_eye_day2329_turn1840",
+      "type": "deposit",
+      "item_id": "primordial_fate_serpent_eye_day2329_turn1840",
+      "quantity": 1,
+      "source": "Hunters' Guild acquired specimens; after research",
+      "destination": "biological_research_specimens",
+      "day": 2329,
+      "turn": 1841,
+      "record": "inventory/hunters_guild_purchase_turn_1840.json"
+    },
+    {
+      "id": "deposit_turn1841_primordial_eclipse_phoenix_eye_day2329_turn1840",
+      "type": "deposit",
+      "item_id": "primordial_eclipse_phoenix_eye_day2329_turn1840",
+      "quantity": 1,
+      "source": "Hunters' Guild acquired specimens; after research",
+      "destination": "biological_research_specimens",
+      "day": 2329,
+      "turn": 1841,
+      "record": "inventory/hunters_guild_purchase_turn_1840.json"
+    },
+    {
+      "id": "nexus_eye_research_turn1841",
+      "type": "selective_research_consumption",
+      "day": 2329,
+      "turn": 1841,
+      "output": "items/nexus_eye.json",
+      "consumption": [
+        {
+          "name": "Primordial Origin Dragon Eye",
+          "source_record": "inventory/hunters_guild_purchase_turn_1840.json",
+          "consumed_g": 1
+        },
+        {
+          "name": "Primordial Chaos Dragon Eye",
+          "source_record": "inventory/hunters_guild_purchase_turn_1840.json",
+          "consumed_g": 1
+        },
+        {
+          "name": "Primordial World Dragon Eye",
+          "source_record": "inventory/hunters_guild_purchase_turn_1840.json",
+          "consumed_g": 1
+        },
+        {
+          "name": "Primordial Spirit Dragon Eye",
+          "source_record": "inventory/hunters_guild_purchase_turn_1840.json",
+          "consumed_g": 1
+        },
+        {
+          "name": "Primordial Fate Serpent Eye",
+          "source_record": "inventory/hunters_guild_purchase_turn_1840.json",
+          "consumed_g": 1
+        },
+        {
+          "name": "Primordial Eclipse Phoenix Eye",
+          "source_record": "inventory/hunters_guild_purchase_turn_1840.json",
+          "consumed_g": 1
+        },
+        {
+          "name": "Primordial Dimensional Dragon Ocular Tissue",
+          "source_record": "inventory/wandering_isle_samples_turn_1681.json",
+          "consumed_g": 1
+        },
+        {
+          "name": "Primordial Dimensional Dragon Mana-Bearing Tissue",
+          "source_record": "inventory/wandering_isle_samples_turn_1681.json",
+          "consumed_g": 5
+        },
+        {
+          "name": "Primordial Void Serpent Ocular Tissue",
+          "source_record": "inventory/nytharion_samples_turn_1768.json",
+          "consumed_g": 1
+        },
+        {
+          "name": "Primordial Void Serpent Mana-Bearing Tissue",
+          "source_record": "inventory/nytharion_samples_turn_1768.json",
+          "consumed_g": 5
+        }
+      ],
+      "whole_specimens_consumed": 0,
+      "note": "Purchase invoice previously paid at Turn 1840. Donor inventory files and partial ocular remnant records are authoritative; no duplicate material counts."
     }
   ],
   "integration_rules": [
@@ -387,5 +721,10 @@
       "storage": "Sovereign Spatial Treasury"
     }
   ],
-  "inventory_reconciliation_note": "Partial inventory index, historical items remain; exact full inventory and materials consumption unverified."
+  "inventory_reconciliation_note": "Partial inventory index, historical items remain; exact full inventory and materials consumption unverified.",
+  "supplemental_inventory_records": [
+    "inventory/wandering_isle_samples_turn_1681.json",
+    "inventory/nytharion_samples_turn_1768.json",
+    "inventory/hunters_guild_purchase_turn_1840.json"
+  ]
 }
