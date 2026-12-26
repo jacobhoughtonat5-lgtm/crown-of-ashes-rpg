@@ -285,5 +285,24 @@
       },
       "latest_reference_turn": 1824
     }
+  },
+  "languages": {
+    "Common Tongue": "Fluent",
+    "Elvish": "Fluent",
+    "Ancient Spirit Tongue": "Fluent",
+    "Primordial Elvish": "Fluent",
+    "Ancient High Celestial": "Fluent",
+    "Primordial Draconic": "Fluent"
+  },
+  "language_training": {
+    "day": 2329,
+    "completed_turn": 1835,
+    "temporal_ratio": "1:10000",
+    "internal_days_total": 180,
+    "external_seconds_total": 1555.2,
+    "internal_days_per_ancient_language": 45,
+    "expenditure_gold": 0,
+    "source": "Grand Celestial Archive, Aethyrium",
+    "note": "All four ancient languages recorded as Fluent per player instruction; no additional magical affinities or abilities."
   }
 }
