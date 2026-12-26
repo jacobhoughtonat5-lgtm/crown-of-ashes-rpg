@@ -1,0 +1,41 @@
+{
+  "turn": 1920,
+  "day": 2357,
+  "time": "18:00",
+  "location": "Lythorian Royal Grand Arena, royal enclosure",
+  "base_checkpoint": "recovery/checkpoint_turn_1912.json",
+  "next_turn": 1921,
+  "next_autosave": 1928,
+  "events": {
+    "1913": "Advanced to next morning. All three princesses qualified preliminaries healthy. Arabella invited voluntary demonstration.",
+    "1914": "Watched day two. Anastasia scores98/100/99/98/98=493; Victoria100/97/96/99/100=492; Arabella95/96/98/95/97=481. Criteria precision/simultaneous casting/advanced spellcraft/efficiency/creative demonstration. All qualified Day2358 duels.",
+    "1915": "Demonstrated Spatial Gravity Earth Wind Fire Water Ice Lightning Temporal Light Darkness Illusion simultaneously, both eyes dormant, no damage or injuries.",
+    "1916": "Instantly dispelled all, bowed and casually returned to seat, standing ovation. Arabella asked about eyes.",
+    "1917": "Explained eyes reserved for S+ threats due to unfair advantage; recounted Astoria victory against 15000+ with 200 men and magic. Sparring for learning and refinement not unrestricted victory. Arabella requested learning-focused exhibition.",
+    "1918": "Recounted Victoria losing to Northern Vanguard and standard Royal Infantry, nearly70 Rangers evading him in forest training, Northern Vanguard snowy forest training. Arabella interested in visiting.",
+    "1919": "Stated people rely on him not beneath him, years personally restoring agriculture, enjoys training soldiers; described Heavy Spellknights and Royal Rangers. Arabella requested visit after tournament.",
+    "1920": "Accepted informal visit, foreign nobles and royalty openly welcomed, soldiers open to sparring especially Garran Voss. King no objection subject to royal duties. Watched remaining demonstrations until18:00; all three qualified and healthy. Aurelia suggested returning to palace for dinner, not yet departed."
+  },
+  "treasury": {
+    "gold": 911530656,
+    "debt": 0,
+    "previous": 907208928,
+    "baseline_daily_net": 4321728,
+    "days_elapsed": 1,
+    "estimated": true,
+    "new_spending": 0
+  },
+  "player": {
+    "genesis_eye": "deactivated",
+    "nexus_eye": "deactivated",
+    "natural_eye_colour": "white"
+  },
+  "pending": [
+    "Day2358 individual duels pairings unknown",
+    "Day2360 learning-focused exhibition with Arabella conditions pending",
+    "Arabella informal Dravenhold visit after tournament date not fixed",
+    "Arena concept not authorised",
+    "Prior financial reconciliation unchanged"
+  ],
+  "inheritance": "All unchanged state inherited from base checkpoint and canonical records."
+}
