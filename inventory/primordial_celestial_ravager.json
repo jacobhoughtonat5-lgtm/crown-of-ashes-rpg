@@ -1,0 +1,215 @@
+{
+  "id": "primordial_celestial_ravager_day2329",
+  "name": "Primordial Celestial Ravager",
+  "permanent": true,
+  "canon_status": "Established campaign specimen, deposited intact",
+  "owner": "Azra Franks",
+  "quantity": 1,
+  "type": "Complete unharvested deceased primordial magical organism",
+  "species": "Primordial Celestial Ravager",
+  "contract_difficulty": "SS+",
+  "actual_individual_rank_unverified": true,
+  "acquisition": {
+    "day": 2329,
+    "defeat_turn": 1811,
+    "location": "Celestial Ruinlands",
+    "contract": {
+      "accepted_turn": 1807,
+      "alias": "Edric Turnwell",
+      "rank": "S",
+      "difficulty": "SS+",
+      "reward_gold": 175000000,
+      "status": "Target defeated; guild verification and payment pending",
+      "reward_credited_gold": 0,
+      "material_ownership": "Adventurer retains complete recovered materials"
+    }
+  },
+  "observations": {
+    "age_years_estimated": 17800,
+    "height_m_estimated": 134,
+    "wingspan_m_estimated": 286,
+    "mass_tonnes_estimated": 28400,
+    "affinities": [
+      "Astral",
+      "Light",
+      "Spatial",
+      "Gravity"
+    ],
+    "primary_affinity": "Astral",
+    "intelligence": "Undetermined",
+    "appearance": "Colossal humanoid celestial organism with natural platinum-white crystalline armour, six luminous biological wings, four golden eyes, crown-like crystalline horns, visible golden mana channels and floating celestial halo."
+  },
+  "examination": {
+    "day": 2329,
+    "turn": 1812,
+    "duration_minutes": 60,
+    "completed_time": "17:09",
+    "method": "Genesis Eye examination under temporal preservation",
+    "residual_original_mana_percent_estimated": 38,
+    "findings": [
+      {
+        "name": "Autonomous Mana Generation",
+        "description": "Specialised living crystalline tissues exhibited ongoing generation and refinement of astral mana while alive."
+      },
+      {
+        "name": "Distributed Mana Reservoirs",
+        "description": "Thousands of smaller crystalline reservoirs supplement the central mana heart."
+      },
+      {
+        "name": "Living Crystalline Architecture",
+        "description": "Natural crystalline biological tissues exhibit magical conductivity, regeneration and adaptive reinforcement."
+      },
+      {
+        "name": "Primordial Celestial Ocular Architecture",
+        "description": "Four eyes exhibit sensitivity to astral mana, spatial distortions, gravitational fields and fine magical phenomena."
+      },
+      {
+        "name": "Biological Gravitational Regulation",
+        "description": "Natural magical weight regulation enables levitation independent of exclusive reliance on wings."
+      },
+      {
+        "name": "Celestial Mana Purification",
+        "description": "Specialised structures refine absorbed mana before integrating it into internal circulation."
+      },
+      {
+        "name": "Distributed Mana Generation",
+        "description": "Smaller crystalline reservoirs exhibit limited independent mana generation while alive."
+      }
+    ],
+    "validation": "Preliminary fictional magical research; not yet replicated or independently verified."
+  },
+  "restoration": {
+    "day": 2329,
+    "turn": 1813,
+    "duration_minutes": 30,
+    "completed_time": "17:39",
+    "method": "Fictional restorative and temporal magic monitored using Genesis Eye; complete stasis reinstated after restoration",
+    "structural_integrity_percent": 100,
+    "status": "Complete structural restoration; no observable physical damage",
+    "vital_status": "Deceased; not resurrected",
+    "residual_mana_percent_estimated": 38,
+    "original_mana_reserves_restored": false
+  },
+  "preserved_components": [
+    {
+      "name": "Primordial Celestial Mana Heart",
+      "quantity": 1,
+      "condition": "Structurally intact, nonliving",
+      "research_potential": "Mana generation, storage, refinement and organ architecture"
+    },
+    {
+      "name": "Primordial Celestial Eyes",
+      "quantity": 4,
+      "condition": "Intact",
+      "research_potential": "Astral, spatial and gravitational perception; potential Genesis Eye research"
+    },
+    {
+      "name": "Primordial Celestial Blood",
+      "quantity": null,
+      "condition": "Preserved",
+      "research_potential": "Theoretical hereditary magical research"
+    },
+    {
+      "name": "Primordial Celestial Neural Tissue",
+      "quantity": null,
+      "condition": "Intact",
+      "research_potential": "Magical perception and processing"
+    },
+    {
+      "name": "Primordial Celestial Reproductive Cells",
+      "quantity": null,
+      "condition": "Preserved",
+      "research_potential": "Theoretical hereditary physiology"
+    },
+    {
+      "name": "Primordial Celestial Crystalline Tissue",
+      "quantity": null,
+      "condition": "Restored",
+      "research_potential": "Living magical crystalline architecture and reinforcement"
+    },
+    {
+      "name": "Primordial Celestial Wings",
+      "quantity": 6,
+      "condition": "Restored",
+      "research_potential": "Magical levitation and flight architecture"
+    },
+    {
+      "name": "Primordial Celestial Mana Channels",
+      "quantity": null,
+      "condition": "Restored",
+      "research_potential": "Mana circulation and conductivity"
+    },
+    {
+      "name": "Primordial Celestial Halo Architecture",
+      "quantity": 1,
+      "condition": "Restored",
+      "research_potential": "Astral mana projection"
+    },
+    {
+      "name": "Primordial Celestial Bone Crystals",
+      "quantity": null,
+      "condition": "Intact",
+      "research_potential": "Magical structural properties"
+    },
+    {
+      "name": "Distributed Crystalline Mana Reservoirs",
+      "quantity": null,
+      "condition": "Restored",
+      "research_potential": "Supplementary distributed mana storage and generation"
+    },
+    {
+      "name": "Muscular and Connective Tissues",
+      "quantity": null,
+      "condition": "Restored"
+    },
+    {
+      "name": "Other Internal Organs",
+      "quantity": null,
+      "condition": "Restored"
+    }
+  ],
+  "component_condition_note": "All listed intact components remain part of the single complete corpse. Quantity null means not individually measured. Structural condition is not living functionality.",
+  "storage": {
+    "name": "Sovereign Spatial Treasury — Infinite Dimensional Vault",
+    "record": "assets/sovereign_spatial_treasury.json",
+    "compartment": "magical_beast_corpses",
+    "deposited_day": 2329,
+    "deposited_turn": 1814,
+    "deposited_time": "17:40",
+    "temporal_stasis": true,
+    "isolated": true,
+    "biological_preservation": "Perfect, 100% structural condition at storage",
+    "authorized_owner": "Azra Franks",
+    "harvested": false,
+    "consumed": false,
+    "research_materials_separately_counted": false,
+    "material_yields_unmeasured": true
+  },
+  "research_potential": {
+    "projects": [
+      "Primordial Sovereign Mana Core",
+      "Future Genesis Eye enhancement",
+      "Magical biological mana generation, refinement and storage"
+    ],
+    "status": "Research material only; no new affinity, ability, enhancement or harvested samples awarded",
+    "limitations": "Exact extractable amounts, reproduction of magical functions and experimental viability remain unverified."
+  },
+  "continuity_rules": [
+    "Preserve whole specimen and all organs in stasis exactly as deposited unless Azra explicitly withdraws or modifies it.",
+    "Do not count listed components as separate harvested inventory items.",
+    "Do not treat structurally intact organs as living or functioning.",
+    "Keep original numerical measurements and residual mana as estimates.",
+    "Reward remains unpaid until guild verification and collection."
+  ],
+  "provenance": {
+    "campaign_turns": [
+      1807,
+      1811,
+      1812,
+      1813,
+      1814
+    ],
+    "base_checkpoint": "recovery/checkpoint_turn_1808.json",
+    "registration_note": "Storage timestamp advances one minute for the transfer; no further action, cost or reward applied."
+  }
+}
