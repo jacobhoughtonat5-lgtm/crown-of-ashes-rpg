@@ -1,0 +1,60 @@
+{
+  "turn": 1848,
+  "day": 2329,
+  "base": "recovery/checkpoint_turn_1840.json",
+  "next_turn": 1849,
+  "next_autosave": 1856,
+  "location": "Royal Council Chamber, Dravenhold",
+  "treasury_gold_estimated": 790522272,
+  "debt_gold": 0,
+  "health_percent": 100,
+  "mana_exact": null,
+  "eyes": {
+    "genesis": "Activated",
+    "nexus": "Activated"
+  },
+  "permanent_records": [
+    "items/nexus_eye.json",
+    "magic/biological_enhancements/nexus_eye.json",
+    "player.json",
+    "inventory/hunters_guild_purchase_turn_1840.json",
+    "inventory/wandering_isle_samples_turn_1681.json",
+    "inventory/nytharion_samples_turn_1768.json",
+    "assets/sovereign_spatial_treasury.json"
+  ],
+  "turns": [
+    {
+      "turn": 1841,
+      "event": "Nexus Eye created and permanently integrated right eye; left Genesis unchanged; 19 affinities; 25% preimplant natural mana reference ocular reservoir; 1% reference per internal hour simulated capital conditions; 60 internal days, 518.4 external seconds; no additional gold. Permanent records contain full design and material consumption."
+    },
+    {
+      "turn": 1842,
+      "event": "Three internal days complete operational mastery of Nexus Eye and dual ocular synchronisation, 25.92 external seconds."
+    },
+    {
+      "turn": 1843,
+      "event": "Seven internal days mastery of all 19 established magical disciplines, 60.48 external seconds. Undiscovered applications remain researchable."
+    },
+    {
+      "turn": 1844,
+      "event": "Returned to castle; attendant summoned Azra to Marcelle urgently. International commercial proposals pharmaceuticals, refined minerals, railway technology; foreign delegation requests personal audience; terms not yet disclosed."
+    },
+    {
+      "turn": 1845,
+      "event": "Marcelle questioned 366m guild purchase and 175m bounty receipt; no new transactions."
+    },
+    {
+      "turn": 1846,
+      "event": "Azra discussed possible supplementary mana organ or ambient city mana generator; no project authorised; Marcelle asked about eyes."
+    },
+    {
+      "turn": 1847,
+      "event": "Azra activated both eyes and explained Nexus Eye to Marcelle; she knows nineteen affinities and dual architecture."
+    },
+    {
+      "turn": 1848,
+      "event": "Azra told Marcelle no major research spending soon, miniature world containing ancient celestial capital and valuable biological samples, possible future Calamity Dragon hunt. Marcelle acknowledged nonliquid value and 250m bounty, requested discussion of commercial proposals. No hunt accepted or spending authorised."
+    }
+  ],
+  "continuity": "Apply atop 1840 and prior checkpoints; permanent Nexus records authoritative. Exact clock unresolved. No new revenue or expenditure. Origin mana heart intact. Aethyrium relocation established 1825 supersedes stale player location text."
+}
