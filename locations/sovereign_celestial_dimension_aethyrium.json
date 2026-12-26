@@ -1,0 +1,85 @@
+{
+  "id": "sovereign_celestial_dimension_aethyrium",
+  "name": "Sovereign Celestial Dimension — Aethyrium",
+  "permanent": true,
+  "canon_status": "Established permanent campaign location",
+  "day": 2329,
+  "latest_reference_turn": 1824,
+  "classification": "Independent Permanent Spatial Dimension; nested capital preservation domain",
+  "creator": "Azra Franks",
+  "created_day": 2329,
+  "created_turn": 1823,
+  "parent_location": "sovereign_celestial_world_aethyrium",
+  "parent_record": "locations/sovereign_celestial_world_aethyrium.json",
+  "nested_since_turn": 1824,
+  "authority": {
+    "Azra": "Dimensional authority and exclusive external access",
+    "Caelthar": "Independent internal administrator of Aethyrium"
+  },
+  "development": {
+    "internal_days": 14,
+    "temporal_ratio": "1:10000",
+    "external_seconds": 120.96,
+    "cost_gold": 0
+  },
+  "specifications": {
+    "dimensions_km": [
+      100,
+      100,
+      100
+    ],
+    "surface_area_km2": 10000,
+    "volume_km3": 1000000,
+    "preservation_area_km2": 840,
+    "remaining_expansion_territory_km2": 9160,
+    "default_temporal_ratio": "1:1",
+    "max_temporal_ratio": "1:10000",
+    "lifespan": "Indefinite with maintained stability",
+    "expansion": "Dynamic"
+  },
+  "systems": [
+    {
+      "name": "Sovereign Living Dimensional Boundary",
+      "description": "Self-maintaining adaptive expansion, autonomous restoration and dimensional isolation."
+    },
+    {
+      "name": "Independent Environmental Architecture",
+      "description": "Artificial sunlight, atmosphere, gravity, weather, seasonal cycles, hydrological circulation and environmental regulation."
+    },
+    {
+      "name": "Sovereign Temporal Regulation",
+      "description": "Independent clocks and separately regulated laboratory and cultivation regions."
+    },
+    {
+      "name": "Celestial Mana Integration",
+      "description": "Prepared to integrate existing Nexus and distribution network; not yet connected."
+    },
+    {
+      "name": "Sovereign Spatial Preservation",
+      "description": "Designed to preserve city geographic layout, underground structures, floating districts, existing spatial expansions and interconnected systems during planned transfer."
+    },
+    {
+      "name": "Autonomous Dimensional Maintenance",
+      "description": "Living inscriptions monitor environmental, structural and dimensional stability."
+    },
+    {
+      "name": "Sovereign Access Authority",
+      "description": "Azra's mana signature governs entry; Caelthar retains internal administration and access."
+    }
+  ],
+  "operational_status": "Created, stable, environmental systems and temporal controls operational; nested successfully in miniature world; full city load untested",
+  "planned_contained_location": "locations/celestial_ruinlands.json",
+  "actual_relocation_status": "Pending; no city structures relocated",
+  "related_records": [
+    "locations/sovereign_celestial_world_aethyrium.json",
+    "locations/celestial_ruinlands.json",
+    "locations/celestial_grand_citadel.json",
+    "characters/caelthar.json",
+    "recovery/checkpoint_turn_1824.json"
+  ],
+  "continuity_rules": [
+    "Keep separate from outer miniature world and original geographical capital.",
+    "Preserve existing capacity and independent temporal regulation.",
+    "Registration alone does not relocate anything, advance time or incur cost."
+  ]
+}
