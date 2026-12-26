@@ -1,0 +1,29 @@
+{
+  "base_checkpoint": "recovery/checkpoint_turn_1792.json",
+  "turn": 1800,
+  "day": 2328,
+  "time": "20:00",
+  "location": "Westhaven — Waterfront restaurant",
+  "treasury_gold": 977200544,
+  "debt_gold": 0,
+  "health_percent": 100,
+  "mana_percent": 100,
+  "next_autosave": 1808,
+  "turns": {
+    "1793": "Returned Royal Keep 20:05. Princesses and Nytharion completed shopping, lunch, confectionery, salon and dinner. Nytharion new black silk dress silver embroidery amethyst necklace; costs/payer unknown.",
+    "1794": "Recounted Arthur outing. Princesses suggested future joint babysitting, not arranged. Nytharion delighted by Voss dinner invitation, not scheduled.",
+    "1795": "Joked about three aunts spoiling Arthur. Next morning Day2328 baseline income 4321728 G. Teleported with Nytharion to Westhaven, toured commercial harbour, districts, railway, shipyards, naval harbour and promenade.",
+    "1796": "Both Eternal Sovereign and Harbinger departed on recreational voyage. Full deck tours, lunch aboard flagship, Harbinger tour. Nytharion prefers secluded mountains, forest, water, space for natural form and capital access.",
+    "1797": "Eternal Sovereign controlled fictional armament and barrier exhibition, no damage or casualties.",
+    "1798": "Teleported to Eternal Sovereign; Harbinger controlled exhibition of all turret systems and ammunition categories against magical constructs. Both vessels 100%, no casualties or observed environmental damage; ammunition expenditure unquantified.",
+    "1799": "Azra expressed future interest in flying ship, possibly years away; Nytharion interested in assisting. Both vessels docked Westhaven 17:35. Food tour prawns, fish, seafood skewers, cheese herb bread, cinnamon pastries, truffles, salted caramel ice cream, amber lager. Nytharion agrees in principle to relocate near Dravenhold, wants consult Vaeltharion.",
+    "1800": "Azra notes ambient mana near Vaeltharion richer than kingdom, future interest in increasing capital ambient mana, resources available but no design. Nytharion suggests theoretical generation network, dimensional reservoir, purification, living circulation, environmental regulation, primordial botanical integration. Offers research assistance and wants visit Vaeltharion."
+  },
+  "pending": {
+    "relocation": "No selected site, land grant or border change. Nytharion remains independent guest; consultation with Vaeltharion pending.",
+    "capital_ambient_mana": "Preliminary concept only, no design, research commencement, numeric target, budget or materials committed.",
+    "floating_ship": "Future concept only, no research, construction or funding authorised.",
+    "finances": "Baseline income only, expanded contracts and extra tribute receipts unverified; shopping payer, hospitality, ammunition and voyage costs unitemised."
+  },
+  "continuity": "Retain all prior checkpoint state except explicit changes. No new abilities or inventory gains."
+}
