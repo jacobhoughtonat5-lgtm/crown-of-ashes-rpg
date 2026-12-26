@@ -14,13 +14,37 @@
     },
     {
       "name": "Primordial Void Serpent Ocular Tissue",
-      "quantity": 5,
-      "unit": "g"
+      "quantity": 4,
+      "unit": "g",
+      "quantity_acquired": 5,
+      "quantity_consumed": 1,
+      "quantity_remaining": 4,
+      "consumption_history": [
+        {
+          "day": 2329,
+          "turn": 1841,
+          "quantity_g": 1,
+          "purpose": "Nexus Eye",
+          "record": "items/nexus_eye.json"
+        }
+      ]
     },
     {
       "name": "Primordial Void Serpent Mana-Bearing Tissue",
-      "quantity": 25,
-      "unit": "g"
+      "quantity": 20,
+      "unit": "g",
+      "quantity_acquired": 25,
+      "quantity_consumed": 5,
+      "quantity_remaining": 20,
+      "consumption_history": [
+        {
+          "day": 2329,
+          "turn": 1841,
+          "quantity_g": 5,
+          "purpose": "Nexus Eye",
+          "record": "items/nexus_eye.json"
+        }
+      ]
     },
     {
       "name": "Primordial Void Serpent Mana Heart Tissue",
@@ -30,5 +54,27 @@
   ],
   "consumed": false,
   "cost_gold": 0,
-  "properties": "Preliminary fictional research properties; no implemented enhancements"
+  "properties": "Preliminary fictional research properties; no implemented enhancements",
+  "partially_consumed": true,
+  "consumption_note": "Ocular and mana-bearing tissue partially used for Nexus Eye; no sample type fully exhausted. Blood and mana heart tissue unchanged. quantity reflects remaining stock for partially used samples.",
+  "consumption_history": [
+    {
+      "name": "Primordial Void Serpent Ocular Tissue",
+      "day": 2329,
+      "turn": 1841,
+      "quantity": 1,
+      "unit": "g",
+      "purpose": "Nexus Eye",
+      "record": "items/nexus_eye.json"
+    },
+    {
+      "name": "Primordial Void Serpent Mana-Bearing Tissue",
+      "day": 2329,
+      "turn": 1841,
+      "quantity": 5,
+      "unit": "g",
+      "purpose": "Nexus Eye",
+      "record": "items/nexus_eye.json"
+    }
+  ]
 }
