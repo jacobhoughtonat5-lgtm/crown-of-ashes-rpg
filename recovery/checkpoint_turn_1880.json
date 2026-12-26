@@ -1,0 +1,179 @@
+{
+  "turn": 1880,
+  "day": 2335,
+  "time": "late night",
+  "location": "Royal Maritime Administrative Palace, Westhaven",
+  "base_checkpoint": "recovery/checkpoint_turn_1872.json",
+  "next_turn": 1881,
+  "next_autosave": 1888,
+  "events": {
+    "1873": "Azra welcomed future meetings with Seraphina, joked defenses partly breached; drinks and moonlight walk.",
+    "1874": "Azra declined implied kiss playfully, finger on lips, whispered try harder next time, pointed out guards watching, returned to Marcelle Rowan Elin.",
+    "1875": "Azra recounted date and admired Seraphina. Council teased him.",
+    "1876": "Azra explicitly stated not in love with Seraphina and has not married his princesses.",
+    "1877": "Rowan and Elin disclosed filtered courtship correspondence estimates: formal 8–12, admiration 25–40, invitations 10–15, introductions 5–8 daily total 48–75.",
+    "1878": "Council disclosed notable suitors and unusual requests.",
+    "1879": "Azra interested in Arabella, Lyrielle and Isolde; council supplied profiles and Everwinter estimates.",
+    "1880": "Azra considers attending Arabella tournament with Anastasia and Victoria, or visiting Isolde for hot chocolate, ice magic and governance discussion; amused by Isadora letters. No invitations accepted or correspondence authorized."
+  },
+  "suitors": [
+    {
+      "name": "Arabella Lythoria",
+      "age": 22,
+      "title": "Crown Princess",
+      "appearance": "crimson hair emerald eyes",
+      "rank": "Master",
+      "affinities": [
+        "Fire",
+        "Lightning",
+        "Wind"
+      ],
+      "personality": "competitive adventurous outspoken",
+      "request": "courtship tournament and exhibition duel",
+      "tournament": {
+        "date": 2356,
+        "duration_days": 5,
+        "location": "Royal Grand Arena, Lythorian capital",
+        "events": [
+          "magical duelling",
+          "spellcraft",
+          "magical control",
+          "exhibition matches"
+        ],
+        "guests_permitted": true,
+        "status": "proposed"
+      }
+    },
+    {
+      "name": "Lyrielle Silverwood",
+      "age": 26,
+      "title": "First Princess",
+      "race": "High Elf",
+      "height_cm": 178,
+      "appearance": "platinum blonde hair jade green eyes",
+      "rank": "Master",
+      "affinities": [
+        "Nature",
+        "Spiritual",
+        "Light",
+        "Water"
+      ],
+      "personality": "graceful scholarly compassionate",
+      "request": "cultural exchange and private introduction",
+      "interests": [
+        "agricultural restoration",
+        "magical medicine",
+        "biological research"
+      ]
+    },
+    {
+      "name": "Isolde Everwinter",
+      "age": 28,
+      "title": "Sovereign Queen",
+      "height_cm": 180,
+      "appearance": "silver blonde hair icy blue eyes",
+      "rank": "Grandmaster",
+      "affinities": [
+        "Ice",
+        "Water",
+        "Wind",
+        "Gravity"
+      ],
+      "personality": "intelligent composed independent authoritative",
+      "reign_years": 7,
+      "request": "personal guest at Winterspire, acquaintance beyond diplomacy",
+      "personal_royal_seal": true
+    },
+    {
+      "name": "Elysia Vaelorian",
+      "age": 25,
+      "title": "Crown Princess of Vaeloria",
+      "request": "formal courtship invitation"
+    },
+    {
+      "name": "Alessandra Solvayne",
+      "age": 23,
+      "title": "Second Princess of Solvayne Empire",
+      "request": "extended diplomatic visit"
+    },
+    {
+      "name": "Cassandra Valerion",
+      "age": 24,
+      "title": "First Princess of Valerion",
+      "request": "father's formal marriage inquiry"
+    },
+    {
+      "name": "Evangeline Rosenthal",
+      "age": 27,
+      "title": "Sovereign Grand Duchess",
+      "request": "summer palace invitation"
+    }
+  ],
+  "everwinter": {
+    "capital": "Winterspire",
+    "territory_km2": 1860000,
+    "population": 14800000,
+    "capital_population": 1240000,
+    "major_cities": 18,
+    "ports": 6,
+    "standing_military": 185000,
+    "battlemages": 4800,
+    "naval_vessels": 164,
+    "annual_royal_revenue_G": 2650000000,
+    "treasury_G": 8400000000,
+    "status": "diplomatic estimates",
+    "location": "independent northern maritime kingdom beyond northwestern Varkessian Empire",
+    "industries": [
+      "enchanted metallurgy",
+      "precious minerals",
+      "magical crystals",
+      "alchemy",
+      "cold climate agriculture",
+      "maritime commerce",
+      "luxury textiles"
+    ]
+  },
+  "unusual_correspondence": [
+    [
+      "Countess Evelina Marwood",
+      "three adult daughters for courtship"
+    ],
+    [
+      "Duchess Rosalind Faircrest",
+      "12 life sized portraits of daughter"
+    ],
+    [
+      "Lady Celestine Beaumont",
+      "186 page wife manuscript"
+    ],
+    [
+      "Benedict Goldwyn",
+      "30m G dowry and lifetime wine"
+    ],
+    [
+      "Arabella Lythoria",
+      "magical tournament"
+    ],
+    [
+      "Vivienne Ashbourne",
+      "wardrobe adviser employment"
+    ],
+    [
+      "Leopold Evermont",
+      "estate marriage offer"
+    ],
+    [
+      "Isadora Ravenscourt",
+      "365 numbered handwritten love letters in mahogany chest"
+    ]
+  ],
+  "finance": {
+    "treasury_estimate_G": 816452640,
+    "debt_G": 0,
+    "railway_incremental_estimate_G": 88000000,
+    "capital_disbursed_G": 0,
+    "new_revenue_received_G": 0,
+    "unpriced_date_expenses": "ice cream dinner and drinks not booked"
+  },
+  "continuity": "All prior state retained. No new romantic commitment, travel, tournament entry, or diplomatic response authorized. Seraphina departure tomorrow morning. New foreign lore is provisional diplomatic intelligence. All listed suitors unmarried."
+}
