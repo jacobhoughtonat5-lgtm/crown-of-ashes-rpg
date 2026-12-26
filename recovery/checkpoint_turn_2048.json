@@ -1,0 +1,79 @@
+{
+  "turn": 2048,
+  "day": 2369,
+  "time": "10:04",
+  "location": "Imperial Palace private sitting room",
+  "base_checkpoint": "recovery/checkpoint_turn_2040.json",
+  "next_turn": 2049,
+  "next_autosave": 2056,
+  "events": {
+    "2041": "Approved Isolde three-night extension, planned departure Day2372; visited Emperor and Empress alone after breakfast.",
+    "2042": "Discussed Anastasia tournament victory and public mutual declaration of love; parents aware and proud.",
+    "2043": "Asked parents to refer persistent suitors to Azra; parents respect daughters' choices and reaffirm blessing.",
+    "2044": "Privately disclosed intention to propose after one final research project, sooner than previously anticipated; parents agreed confidentiality.",
+    "2045": "Proposed three individual imperial weddings followed by one joint Dravenhold wedding; parents support in principle, Empress offered contribution without specified amount. Order, legal arrangements, dates, budgets and princesses' approval pending.",
+    "2046": "Disclosed intended House Franks hereditary bloodline and three individual wedding rings.",
+    "2047": "Proposed natural affinity all magic, enhanced bodies, exceptional health, enhanced mana capacity/control using ancient primordial biological samples. Genesis and Nexus eyes explicitly nonhereditary and excluded. Possible future Voss marriage and Warseer inheritance hypothetical.",
+    "2048": "Player confirmed safety first for hereditary bloodlines, Frostward appearance change average height +20cm from Primordial Frost Giant base, personal natural lifespan increased with mana and mastered draconic cultivation, considers hereditary longevity. Wishes hypothetical son with white hair and imperial purple eyes, not fixed genetic outcome. Parents supportive."
+  },
+  "finance": {
+    "available_estimated_G": 603891392,
+    "debt_G": 0,
+    "new_allocations_G": 0,
+    "new_treaty_receipts_G": 0
+  },
+  "research": {
+    "house_franks_bloodline": {
+      "status": "Conceptual only",
+      "safety": "Highest priority",
+      "materials": "Ancient primordial biological samples; specific selection and quantities not finalised",
+      "intended": [
+        "Natural affinity for all magic",
+        "Enhanced physique",
+        "Exceptional health",
+        "Enhanced mana capacity",
+        "Enhanced mana control",
+        "Potential increased natural lifespan",
+        "Preserve human appearance and natural parental features"
+      ],
+      "excluded": [
+        "Genesis Eye",
+        "Nexus Eye"
+      ],
+      "compatibility": "Other hereditary bloodlines hypothetical, research required",
+      "materials_consumed": false,
+      "implemented": false
+    },
+    "wedding_rings": {
+      "status": "Planned",
+      "individual_count": 3,
+      "recipients": [
+        "Aurelia",
+        "Anastasia",
+        "Victoria"
+      ],
+      "designs": "Not finalised"
+    }
+  },
+  "relationships": {
+    "imperial_parents": "Blessing reaffirmed, plans confidential",
+    "princesses": "Mutual love, no formal engagement or marriage",
+    "isolde": "Three-night extension approved, departure planned Day2372"
+  },
+  "weddings": {
+    "status": "Proposal only",
+    "imperial_individual": 3,
+    "dravenhold_joint": 1,
+    "order": "Undecided",
+    "dates": "Undecided",
+    "budget": "Undecided",
+    "princesses_approval": "Pending"
+  },
+  "player": {
+    "health": "Excellent",
+    "genesis_eye": "Dormant",
+    "nexus_eye": "Dormant",
+    "longevity": "Increased naturally through mana and mastered draconic cultivation; exact lifespan unknown"
+  },
+  "continuity": "Supplemental checkpoint; preserve canonical records. No time advance beyond conversation."
+}
