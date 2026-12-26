@@ -151,7 +151,8 @@
     "Rowan": "Diplomacy councillor; involved in northern integration.",
     "Vaelthar": "Trusted independent friend, Ancient Draconic Cultivation mentor and scholarly collaborator; guardian of Wandering Isle; exchanged voluntary specimens and gifts, collaborated on Sovereign Inscription Fingers; interested in visiting Dravenhold and attending a future wedding. Distinct from Vaeltharion. Record: characters/vaelthar.json. Established through Turn 1705, Day 2256.",
     "Aethron": "Friendly independent primordial custodian and scholarly associate; administers Coastal Sanctuary and Grand Archive; completed reciprocal knowledge exchange, assisted research, and welcomed return visits. Record: characters/aethron.json. Established through Turn 1705, Day 2256.",
-    "Nytharion": "Trusted independent friend and scholarly collaborator; female Primordial Void Serpent; voluntarily exchanged knowledge and samples, mastered Primordial Serpentine Transfiguration under Azra, visited Dravenhold and chose Astral Serpent Sanctuary outside the kingdom. Mutual standing invitations; no allegiance or romance. Guild bounty permanently withdrawn, reward declined. Record: characters/nytharion.json. Established through Turn 1804, Day 2329."
+    "Nytharion": "Trusted independent friend and scholarly collaborator; female Primordial Void Serpent; voluntarily exchanged knowledge and samples, mastered Primordial Serpentine Transfiguration under Azra, visited Dravenhold and chose Astral Serpent Sanctuary outside the kingdom. Mutual standing invitations; no allegiance or romance. Guild bounty permanently withdrawn, reward declined. Record: characters/nytharion.json. Established through Turn 1804, Day 2329.",
+    "Caelthar": "Friendly independent Imperial Custodian of Aethyrium; scholarly collaborator and preservation partner. Exclusive external access and reciprocal knowledge agreement accepted Day 2329 Turn 1823; retains autonomous custodianship. Record: characters/caelthar.json."
   },
   "personality": "Player controlled",
   "morality": "Player controlled",
@@ -266,6 +267,23 @@
       "expand_military_before_departure": true,
       "orders_issued": false,
       "departure_date": null
+    },
+    "celestial_aethyrium": {
+      "record": "locations/sovereign_celestial_world_aethyrium.json",
+      "preservation_dimension": "locations/sovereign_celestial_dimension_aethyrium.json",
+      "capital": "locations/celestial_ruinlands.json",
+      "citadel": "locations/celestial_grand_citadel.json",
+      "nexus": "locations/celestial_mana_nexus.json",
+      "custodian": "characters/caelthar.json",
+      "dimensional_authority": "Azra Franks",
+      "status": "Miniature world and nested dimension created; original capital and sites not yet relocated",
+      "knowledge_copies": {
+        "count": 12,
+        "storage": "Sovereign Spatial Treasury",
+        "record": "locations/celestial_mana_nexus.json",
+        "theoretical_study_complete": true
+      },
+      "latest_reference_turn": 1824
     }
   }
 }
