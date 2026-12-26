@@ -1,0 +1,167 @@
+{
+  "id": "celestial_grand_citadel",
+  "name": "Celestial Grand Citadel",
+  "permanent": true,
+  "canon_status": "Established permanent campaign location",
+  "day": 2329,
+  "latest_reference_turn": 1824,
+  "classification": "Former royal citadel, Aethyrium's imperial administrative and scholarly centre",
+  "current_location": "Vareth — Celestial Ruinlands (approximately 2,850 km east of imperial capital)",
+  "current_parent_location": "celestial_ruinlands",
+  "planned_destination": "locations/sovereign_celestial_dimension_aethyrium.json",
+  "relocation_status": "Not commenced; no relocation performed as of Turn 1824",
+  "discovered_turn": 1815,
+  "first_entered_turn": 1819,
+  "appearance": "620 m central citadel with platinum-white crystalline pillars, golden inscriptions, floating minor towers, crystalline throne and entrance statues of winged humanoids.",
+  "architecture": {
+    "height_m_estimated": 620,
+    "width_m_estimated": 480,
+    "age_years_estimated": 24000,
+    "floors_detected": 86,
+    "underground_levels_detected": 14,
+    "internal_spatial_expansion": true,
+    "ambient_mana_relative_to_dravenhold_capital_estimated": 72,
+    "structural_integrity_percent_estimated": 94,
+    "magical_infrastructure": "Partially operational",
+    "living_inhabitants": "None detected"
+  },
+  "sections": [
+    {
+      "id": "grand_celestial_throne_hall",
+      "name": "Grand Celestial Throne Hall",
+      "description": "Vast ceremonial hall with crystalline throne, ancient royal insignia, platinum-white pillars, golden inscriptions and floating golden illumination crystals. Site of first contact with Caelthar and the preservation agreement.",
+      "status": "Entered and observed",
+      "permanent": true,
+      "reference_turn": 1819
+    },
+    {
+      "id": "celestial_sovereigns_residence",
+      "name": "Celestial Sovereign's Residence",
+      "description": "Extensive former imperial private residential chambers on upper floors.",
+      "status": "Detected; interiors not comprehensively surveyed",
+      "permanent": true,
+      "reference_turn": 1819
+    },
+    {
+      "id": "imperial_knowledge_repository",
+      "name": "Imperial Knowledge Repository",
+      "description": "Thousands of preserved knowledge crystals; distinct from the separate Grand Celestial Archive. Exact count and contents unverified.",
+      "status": "Detected; not yet systematically studied",
+      "permanent": true,
+      "reference_turn": 1819
+    },
+    {
+      "id": "celestial_sovereigns_laboratory",
+      "name": "Celestial Sovereign's Laboratory",
+      "description": "Restricted royal magical research chambers; sophisticated inscriptions. Caelthar reports advanced primordial ocular, supplementary mana organ, hereditary, artificial species and youth-preservation research in private laboratory collections.",
+      "status": "Access granted under agreement; contents not yet studied or verified",
+      "permanent": true,
+      "reference_turn": 1819
+    },
+    {
+      "id": "grand_cultivation_chamber",
+      "name": "Grand Cultivation Chamber",
+      "description": "Independent high-density mana environment and temporal enchantments; precise mana density and ratio unverified.",
+      "status": "Detected; not tested",
+      "permanent": true,
+      "reference_turn": 1819
+    },
+    {
+      "id": "celestial_treasury",
+      "name": "Celestial Treasury",
+      "description": "Sealed royal storage chambers with unidentified magical artefacts; distinct from the underground Celestial Imperial Vault.",
+      "status": "Detected; no contents removed",
+      "permanent": true,
+      "reference_turn": 1819
+    },
+    {
+      "id": "imperial_council_chamber",
+      "name": "Imperial Council Chamber",
+      "description": "Ancient administrative interface and historical records.",
+      "status": "Detected; historical archive not systematically read",
+      "permanent": true,
+      "reference_turn": 1819
+    },
+    {
+      "id": "celestial_consciousness_chamber",
+      "name": "Celestial Consciousness Chamber",
+      "description": "Source of faint repeating magical signal previously detected from the Citadel; associated with the surviving autonomous custodian, exact mechanism not examined.",
+      "status": "Detected; chamber not yet explored",
+      "permanent": true,
+      "reference_turn": 1819
+    }
+  ],
+  "administrator": {
+    "name": "Caelthar",
+    "record": "characters/caelthar.json",
+    "role": "Imperial Custodian and administrator; autonomous magical consciousness"
+  },
+  "access": {
+    "status": "Azra's mana signature registered Turn 1823",
+    "scope": "Exclusive external authorised access and unrestricted surviving research repositories under Caelthar's administration; other visitors only by Azra's permission",
+    "knowledge_removal": "Copying and research authorised; no wholesale extraction or restoration yet"
+  },
+  "history": [
+    {
+      "turn": 1815,
+      "event": "Identified regional landmark and repeating magical signal."
+    },
+    {
+      "turn": 1819,
+      "event": "Entered throne hall and met Caelthar, who appeared as translucent regal projection."
+    },
+    {
+      "turn": 1820,
+      "event": "Learned reported history and original Ravager identity."
+    },
+    {
+      "turn": 1821,
+      "event": "Discussed Azra's accomplishments; custodian offered scholarly access."
+    },
+    {
+      "turn": 1822,
+      "event": "Negotiated preservation and exclusive scholarly access agreement."
+    },
+    {
+      "turn": 1823,
+      "event": "Agreement accepted and signature registered; developed inner dimension."
+    },
+    {
+      "turn": 1824,
+      "event": "Developed nested outer miniature world; Citadel remains at original location."
+    }
+  ],
+  "agreement": {
+    "accepted_day": 2329,
+    "accepted_turn": 1823,
+    "parties": [
+      "Azra Franks",
+      "Caelthar"
+    ],
+    "status": "Active; Azra's unique mana signature registered by Caelthar",
+    "terms": {
+      "exclusive_access": "Azra is sole authorised external scholar and visitor to surviving capital under Caelthar's administration, with authority to permit additional visitors.",
+      "knowledge_access": "Unrestricted access to surviving scholarly, imperial and restricted repositories within Caelthar's authority; permission to copy, translate, study, adapt and implement preserved knowledge.",
+      "research_facilities": "Access to surviving laboratories, cultivation chambers and magical infrastructure.",
+      "restoration": "Permission to restore damaged structures and magical systems.",
+      "dimensional_preservation": "Permission to relocate the surviving capital to independent stable dimension, contingent on preserving integrity; actual relocation remains pending.",
+      "knowledge_exchange": "Azra shares his own magical discoveries and acquired draconic knowledge at his discretion; exact transfer not yet recorded.",
+      "historical_preservation": "Preserve Aethyrium's identity, history, knowledge and scholarly achievements.",
+      "custodian": "Caelthar retains independent consciousness and role as Imperial Custodian; no automatic subordination or political annexation."
+    },
+    "scope": "Surviving capital and holdings under Caelthar's administration only; other 26 historic cities not located and not included by default."
+  },
+  "related_records": [
+    "locations/celestial_ruinlands.json",
+    "locations/sovereign_celestial_world_aethyrium.json",
+    "locations/sovereign_celestial_dimension_aethyrium.json",
+    "characters/caelthar.json",
+    "recovery/checkpoint_turn_1816.json",
+    "recovery/checkpoint_turn_1824.json"
+  ],
+  "continuity_rules": [
+    "Preserve all eight named sections and established architecture; no fabricated floor plans or holdings.",
+    "No automatic acquisition of unknown restricted records or artefacts.",
+    "Do not mark Citadel as physically relocated, rebuilt, occupied by new residents or annexed without explicit later action."
+  ]
+}
