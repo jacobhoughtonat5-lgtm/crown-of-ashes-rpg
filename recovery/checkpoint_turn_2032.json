@@ -1,0 +1,77 @@
+{
+  "turn": 2032,
+  "day": 2367,
+  "time": "20:00",
+  "location": "Eternal Sovereign royal dining room, western ocean",
+  "base_checkpoint": "recovery/checkpoint_turn_2024.json",
+  "next_turn": 2033,
+  "next_autosave": 2040,
+  "events": {
+    "2025": "Visited Golden Sheaf, met Thomas and grandparents, discussed early Brackenford.",
+    "2026": "Affectionate teasing, grandparents spoke informally; Thomas requested practice observation. Grandparents called Edmund and Margaret in narrative, canonical names not independently verified.",
+    "2027": "Asked Thomas age, GitHub search recovered historical visits but no age.",
+    "2028": "Player confirmed Thomas age12 as of Day2366.",
+    "2029": "Player confirmed Thomas aspires to become general, swordsmanship since first meeting, magic/mana practice over year. Observed15min and taught40min, no rank or affinity changes.",
+    "2030": "Dinner with Barleywicks, family hospitality.",
+    "2031": "Returned castle, slept, advanced2367; baseline daily net4321728 G, treasury595247936 G estimated. Five-person royal party visited Westhaven and harbour.",
+    "2032": "Player authorised Eternal Sovereign excursion, crew readiness for excursion confirmed in narrative, departed11:00, toured accessible facilities, lunch and leisure, sunset dinner18:30–20:00. Remains at sea; overnight or return decision pending."
+  },
+  "finance": {
+    "available_estimated_G": 595247936,
+    "debt_G": 0,
+    "previous_G": 590926208,
+    "daily_net_estimated_G": 4321728,
+    "new_major_allocations_G": 0,
+    "new_treaty_receipts_G": 0,
+    "note": "Routine excursion/hospitality costs not itemised; no additional debit invented."
+  },
+  "characters": {
+    "thomas_barleywick": {
+      "age": 12,
+      "age_as_of_day": 2366,
+      "source": "Player confirmed",
+      "birth_date": "Unverified",
+      "ambition": "General",
+      "swordsmanship": "Since first meeting Azra",
+      "magic_mana_training": "Over one year",
+      "mentor": "Azra Franks",
+      "rank_change": false,
+      "academy_admission": false
+    }
+  },
+  "navy": {
+    "eternal_sovereign": {
+      "status": "At sea on royal excursion",
+      "departure": "Day2367 11:00",
+      "crew": "Excursion readiness confirmed; actual complement unverified, standard800 not actual",
+      "length_m": 500,
+      "beam_m": 90,
+      "height_above_water_m": 65,
+      "decks": 10,
+      "spatial_expansion": 5,
+      "reactors": 12,
+      "overnight": "Not decided"
+    },
+    "harbinger": {
+      "status": "Docked Westhaven"
+    }
+  },
+  "player": {
+    "health": "Excellent",
+    "genesis_eye": "Dormant",
+    "nexus_eye": "Dormant"
+  },
+  "isolde": {
+    "visit": "Day4 of five nights; extension suggested not confirmed",
+    "relationship": "Mutual affection, no formal engagement or marriage"
+  },
+  "tour": {
+    "capital": "Completed",
+    "southreach": "Completed",
+    "brakenhold": "Completed",
+    "westhaven": "Completed",
+    "eternal_sovereign": "Excursion ongoing",
+    "north": "Provisional Day2368"
+  },
+  "continuity": "Supplemental checkpoint, prior records retained."
+}
