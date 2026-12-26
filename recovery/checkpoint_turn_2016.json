@@ -1,0 +1,52 @@
+{
+  "turn": 2016,
+  "day": 2366,
+  "time": "09:16",
+  "location": "Dawnward Estate, Southreach",
+  "base_checkpoint": "recovery/checkpoint_turn_2008.json",
+  "next_turn": 2017,
+  "next_autosave": 2024,
+  "events": {
+    "2009": "Princesses and Isolde shared accounts of Everwinter visit; warm reception, asked Azra his feelings.",
+    "2010": "Azra teased Isolde about surprise cheek kisses; Isolde playfully kissed his cheek before sisters.",
+    "2011": "Azra jokingly claimed to be handsome victim of seductress; group laughed, sisters invited Isolde to extend stay; no extension confirmed.",
+    "2012": "Azra requested Aurelia's diplomatic defence jokingly; affectionate teasing; five shared lunch13:25–14:15.",
+    "2013": "Proposed capital tour next day, Brakenhold/Southreach2366, Westhaven and Eternal Sovereign excursion2367, Northern Territory2368, optional2369. Provisional, no naval orders or additional budget.",
+    "2014": "Advanced to2365 23:15. Relaxed afternoon and dinner2364. Capital tour2365 with four women: academy and Eleanor/Arthur, International Trade District, lunch, Noble and Residential Districts, public Industrial District, gardens/shopping, dinner and private lounge. Confidential technology not disclosed; Isolde purchased souvenirs personally. Treasury586604480 G estimated.",
+    "2015": "Day2366 breakfast then Azra and Isolde alone spatially travelled to Southreach09:00, Dawnward Estate09:10. Sisters stayed castle. Alexander Catherine Edmund Amelia welcomed them. Amelia asked whether Isolde was Azra's girlfriend. Treasury590926208 G estimated.",
+    "2016": "Azra joked Isolde trying to be girlfriend and asked Amelia to protect him. Amelia playfully defended him then accepted Isolde's magically sculpted snow rabbit; Edmund joked about presents. Dawnwards warmly welcomed Isolde; invited inside."
+  },
+  "finance": {
+    "available_estimated_G": 590926208,
+    "debt_G": 0,
+    "previous_checkpoint_G": 582282752,
+    "daily_net_estimated_G": 4321728,
+    "days_elapsed": 2,
+    "new_major_allocations_G": 0,
+    "new_treaty_receipts_G": 0,
+    "note": "Routine hospitality not separately itemised; baseline estimates retained."
+  },
+  "player": {
+    "health": "Excellent",
+    "genesis_eye": "Dormant",
+    "nexus_eye": "Dormant"
+  },
+  "isolde": {
+    "visit": "Day3, five nights originally agreed, extension invited not confirmed",
+    "relationship": "Mutual affection, playful cheek kisses, warmly welcomed by sisters and Dawnwards; no formal engagement or marriage",
+    "location": "Dawnward Estate"
+  },
+  "tour": {
+    "capital": "Completed2365",
+    "southreach": "In progress2366",
+    "brakenhold": "Pending optional",
+    "westhaven": "Provisional2367",
+    "eternal_sovereign": "Proposed excursion, no departure orders",
+    "north": "Provisional2368"
+  },
+  "racc": {
+    "target": 15000,
+    "status": "Progressive mobilisation underway; actual new headcount not verified"
+  },
+  "continuity": "Supplemental checkpoint only; prior records preserved."
+}
