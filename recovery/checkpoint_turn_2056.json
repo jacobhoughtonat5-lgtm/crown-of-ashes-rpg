@@ -1,0 +1,51 @@
+{
+  "turn": 2056,
+  "day": 2369,
+  "time": "10:50",
+  "location": "Royal Castle drawing room",
+  "base_checkpoint": "recovery/checkpoint_turn_2048.json",
+  "next_turn": 2057,
+  "next_autosave": 2064,
+  "events": {
+    "2049": "Joked about teaching future daughters self-defence and requiring suitors to spar; parents amused, no policy or commitment.",
+    "2050": "Complimented Emperor's fatherhood; warm familial conversation.",
+    "2051": "Discussed 366m historical purchase, Everwinter and Aurelmont agreements, industrial doubling programme; projected revenue not realised.",
+    "2052": "Disclosed Isolde staying in castle.",
+    "2053": "Recounted informal Winterspire arrival, favourite hot chocolate, first day tour and cheek kiss, business next day.",
+    "2054": "Disclosed Isolde calling him darling first day, Frozen Rose nickname, private princesses' conversation and attendants preventing eavesdropping.",
+    "2055": "Reaffirmed three imperial daughters first marriage priority; mentioned other royal admirers and noblewoman's 365 numbered love letters as player-reported. No additional relationships confirmed. Lysandra expressed desire to meet Isolde.",
+    "2056": "Lysandra voluntarily accompanied Azra to Dravenhold by teleportation10:45; greeted daughters and met Isolde10:48, friendly introductions. Emperor remained Imperial Palace. Marriage and research discussions confidential."
+  },
+  "finance": {
+    "available_estimated_G": 603891392,
+    "debt_G": 0,
+    "new_allocations_G": 0,
+    "new_treaty_receipts_G": 0
+  },
+  "present": [
+    "Azra Franks",
+    "Aurelia",
+    "Anastasia",
+    "Victoria",
+    "Isolde Everwinter",
+    "Empress Lysandra"
+  ],
+  "relationships": {
+    "isolde": "Extended stay until Day2372; mutual affection, no engagement",
+    "imperial_princesses": "First marriage priority, no formal engagement",
+    "lysandra": "Visiting Dravenhold, duration unspecified; friendly first meeting with Isolde",
+    "other_admirers": "Player-reported romantic interest, not confirmation of mutual commitments"
+  },
+  "confidential": [
+    "Proposed four wedding ceremonies",
+    "House Franks hereditary bloodline research",
+    "Three individual wedding rings",
+    "Proposal intentions"
+  ],
+  "player": {
+    "health": "Excellent",
+    "genesis_eye": "Dormant",
+    "nexus_eye": "Dormant"
+  },
+  "continuity": "Supplemental checkpoint, preserve prior records; no additional time advancement."
+}
