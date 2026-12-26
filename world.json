@@ -85,6 +85,210 @@
       "resident": "characters/nytharion.json",
       "discovered_day": 2329,
       "latest_reference_turn": 1804
+    },
+    "sovereign_celestial_world_aethyrium": {
+      "name": "Sovereign Celestial World — Aethyrium",
+      "record": "locations/sovereign_celestial_world_aethyrium.json",
+      "permanent": true,
+      "discovered": true,
+      "latest_reference_turn": 1824,
+      "independent": true,
+      "created_by": "Azra Franks",
+      "confidential": true,
+      "relocation_status": "Capital not relocated"
+    },
+    "sovereign_celestial_dimension_aethyrium": {
+      "name": "Sovereign Celestial Dimension — Aethyrium",
+      "record": "locations/sovereign_celestial_dimension_aethyrium.json",
+      "permanent": true,
+      "discovered": true,
+      "latest_reference_turn": 1824,
+      "parent_location": "sovereign_celestial_world_aethyrium",
+      "independent": true,
+      "confidential": true,
+      "relocation_status": "Awaiting capital relocation"
+    },
+    "celestial_ruinlands": {
+      "name": "Celestial Ruinlands",
+      "record": "locations/celestial_ruinlands.json",
+      "permanent": true,
+      "discovered": true,
+      "latest_reference_turn": 1824,
+      "region": "Original Vareth, approximately 2850 km east of Imperial Capital",
+      "administrator": "characters/caelthar.json",
+      "planned_parent_location": "sovereign_celestial_dimension_aethyrium",
+      "relocation_status": "Pending",
+      "confidential": true
+    },
+    "celestial_grand_citadel": {
+      "name": "Celestial Grand Citadel",
+      "record": "locations/celestial_grand_citadel.json",
+      "permanent": true,
+      "discovered": true,
+      "latest_reference_turn": 1824,
+      "parent_location": "celestial_ruinlands",
+      "relocation_status": "Pending",
+      "confidential": true
+    },
+    "celestial_mana_nexus": {
+      "name": "Celestial Mana Nexus",
+      "record": "locations/celestial_mana_nexus.json",
+      "permanent": true,
+      "discovered": true,
+      "latest_reference_turn": 1824,
+      "parent_location": "celestial_ruinlands",
+      "relocation_status": "Pending",
+      "confidential": true
+    },
+    "grand_celestial_archive": {
+      "name": "Grand Celestial Archive",
+      "record": "locations/grand_celestial_archive.json",
+      "permanent": true,
+      "discovered": true,
+      "latest_reference_turn": 1824,
+      "parent_location": "celestial_ruinlands",
+      "relocation_status": "Pending",
+      "confidential": true
+    },
+    "primordial_celestial_gardens": {
+      "name": "Primordial Celestial Gardens",
+      "record": "locations/primordial_celestial_gardens.json",
+      "permanent": true,
+      "discovered": true,
+      "latest_reference_turn": 1824,
+      "parent_location": "celestial_ruinlands",
+      "relocation_status": "Pending",
+      "confidential": true
+    },
+    "celestial_dimensional_observatory": {
+      "name": "Celestial Dimensional Observatory",
+      "record": "locations/celestial_dimensional_observatory.json",
+      "permanent": true,
+      "discovered": true,
+      "latest_reference_turn": 1824,
+      "parent_location": "celestial_ruinlands",
+      "relocation_status": "Pending",
+      "confidential": true
+    },
+    "celestial_research_complex": {
+      "name": "Celestial Research Complex",
+      "record": "locations/celestial_research_complex.json",
+      "permanent": true,
+      "discovered": true,
+      "latest_reference_turn": 1824,
+      "parent_location": "celestial_ruinlands",
+      "relocation_status": "Pending",
+      "confidential": true
+    },
+    "celestial_imperial_vault": {
+      "name": "Celestial Imperial Vault",
+      "record": "locations/celestial_imperial_vault.json",
+      "permanent": true,
+      "discovered": true,
+      "latest_reference_turn": 1824,
+      "parent_location": "celestial_ruinlands",
+      "relocation_status": "Pending",
+      "confidential": true
+    },
+    "floating_celestial_district": {
+      "name": "Floating Celestial District",
+      "record": "locations/floating_celestial_district.json",
+      "permanent": true,
+      "discovered": true,
+      "latest_reference_turn": 1824,
+      "parent_location": "celestial_ruinlands",
+      "relocation_status": "Pending",
+      "confidential": true
+    },
+    "grand_celestial_throne_hall": {
+      "name": "Grand Celestial Throne Hall",
+      "record": "locations/celestial_grand_citadel.json",
+      "sublocation_id": "grand_celestial_throne_hall",
+      "parent_location": "celestial_grand_citadel",
+      "permanent": true,
+      "discovered": true,
+      "confidential": true,
+      "latest_reference_turn": 1824
+    },
+    "celestial_sovereigns_residence": {
+      "name": "Celestial Sovereign's Residence",
+      "record": "locations/celestial_grand_citadel.json",
+      "sublocation_id": "celestial_sovereigns_residence",
+      "parent_location": "celestial_grand_citadel",
+      "permanent": true,
+      "discovered": true,
+      "confidential": true,
+      "latest_reference_turn": 1824
+    },
+    "imperial_knowledge_repository": {
+      "name": "Imperial Knowledge Repository",
+      "record": "locations/celestial_grand_citadel.json",
+      "sublocation_id": "imperial_knowledge_repository",
+      "parent_location": "celestial_grand_citadel",
+      "permanent": true,
+      "discovered": true,
+      "confidential": true,
+      "latest_reference_turn": 1824
+    },
+    "celestial_sovereigns_laboratory": {
+      "name": "Celestial Sovereign's Laboratory",
+      "record": "locations/celestial_grand_citadel.json",
+      "sublocation_id": "celestial_sovereigns_laboratory",
+      "parent_location": "celestial_grand_citadel",
+      "permanent": true,
+      "discovered": true,
+      "confidential": true,
+      "latest_reference_turn": 1824
+    },
+    "grand_cultivation_chamber": {
+      "name": "Grand Cultivation Chamber",
+      "record": "locations/celestial_grand_citadel.json",
+      "sublocation_id": "grand_cultivation_chamber",
+      "parent_location": "celestial_grand_citadel",
+      "permanent": true,
+      "discovered": true,
+      "confidential": true,
+      "latest_reference_turn": 1824
+    },
+    "celestial_treasury": {
+      "name": "Celestial Treasury",
+      "record": "locations/celestial_grand_citadel.json",
+      "sublocation_id": "celestial_treasury",
+      "parent_location": "celestial_grand_citadel",
+      "permanent": true,
+      "discovered": true,
+      "confidential": true,
+      "latest_reference_turn": 1824
+    },
+    "imperial_council_chamber": {
+      "name": "Imperial Council Chamber",
+      "record": "locations/celestial_grand_citadel.json",
+      "sublocation_id": "imperial_council_chamber",
+      "parent_location": "celestial_grand_citadel",
+      "permanent": true,
+      "discovered": true,
+      "confidential": true,
+      "latest_reference_turn": 1824
+    },
+    "celestial_consciousness_chamber": {
+      "name": "Celestial Consciousness Chamber",
+      "record": "locations/celestial_grand_citadel.json",
+      "sublocation_id": "celestial_consciousness_chamber",
+      "parent_location": "celestial_grand_citadel",
+      "permanent": true,
+      "discovered": true,
+      "confidential": true,
+      "latest_reference_turn": 1824
+    },
+    "celestial_nexus_control_chamber": {
+      "name": "Central Control Chamber",
+      "record": "locations/celestial_mana_nexus.json",
+      "sublocation_id": "celestial_nexus_control_chamber",
+      "parent_location": "celestial_mana_nexus",
+      "permanent": true,
+      "discovered": true,
+      "confidential": true,
+      "latest_reference_turn": 1824
     }
   },
   "species_registry": {
@@ -153,6 +357,13 @@
       "name": "Nytharion",
       "record": "characters/nytharion.json",
       "location": "astral_serpent_sanctuary",
+      "permanent": true,
+      "independent": true
+    },
+    "caelthar": {
+      "name": "Caelthar",
+      "record": "characters/caelthar.json",
+      "location": "celestial_grand_citadel",
       "permanent": true,
       "independent": true
     }
