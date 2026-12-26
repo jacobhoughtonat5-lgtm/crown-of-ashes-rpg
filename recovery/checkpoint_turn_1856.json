@@ -1,0 +1,167 @@
+{
+  "turn": 1856,
+  "day": 2329,
+  "base": "recovery/checkpoint_turn_1848.json",
+  "next_turn": 1857,
+  "next_autosave": 1864,
+  "location": "Royal Drawing Room, Royal Keep",
+  "treasury_gold_estimated": 790522272,
+  "debt_gold": 0,
+  "health_percent": 100,
+  "mana_exact": null,
+  "eyes": {
+    "genesis": "Activated",
+    "nexus": "Activated"
+  },
+  "aurelmont": {
+    "status": "proposed unsigned",
+    "capital": "Auremont",
+    "population": 8600000,
+    "territory_km2": 684000,
+    "major_cities": 12,
+    "ports": 7,
+    "capital_population": 780000,
+    "government": "Hereditary monarchy",
+    "house": "Aurelmont",
+    "king": "Frederick IV",
+    "annual_royal_revenue_estimate": 1400000000,
+    "industries": [
+      "Maritime commerce",
+      "Agriculture",
+      "Manufacturing"
+    ],
+    "contract_years": 20,
+    "commodities": [
+      [
+        "Royal Panacea",
+        120000,
+        "units",
+        36000000
+      ],
+      [
+        "Mana Recovery Potion",
+        600000,
+        "units",
+        30000000
+      ],
+      [
+        "Refined industrial metals",
+        150000,
+        "tonnes",
+        45000000
+      ],
+      [
+        "Refined mana crystals",
+        20000,
+        "kg",
+        24000000
+      ],
+      [
+        "Royal Premium Lager",
+        30000000,
+        "litres",
+        34285714
+      ],
+      [
+        "Royal Amber Lager",
+        15000000,
+        "litres",
+        25714286
+      ],
+      [
+        "Royal Whisky",
+        2000000,
+        "litres",
+        20000000
+      ]
+    ],
+    "annual_gross": 215000000,
+    "railway_km_proposed": 3800,
+    "railway_monthly_gross_estimate": [
+      18000000,
+      26000000
+    ],
+    "provisions": [
+      "Permanent Aurelmont trading quarter Westhaven",
+      "Direct maritime routes",
+      "Reciprocal preferential tariffs",
+      "Royal Arcane Railway construction and operation negotiated separately",
+      "Dravenhold retains proprietary inscriptions and manufacturing processes"
+    ],
+    "delegation": [
+      {
+        "name": "Princess Seraphina Aurelmont",
+        "age": 24,
+        "role": "First Princess, chief royal representative",
+        "unmarried": true,
+        "details": "Highly educated, fluent in four languages, commercially active, reputed beautiful; requested leadership herself; romantic intent unconfirmed"
+      },
+      {
+        "name": "Lord Edmund Sterling",
+        "age": 56,
+        "role": "Minister of Commerce"
+      },
+      {
+        "name": "Lady Helena Ashford",
+        "age": 38,
+        "role": "Royal economic adviser"
+      },
+      {
+        "name": "Lord Cedric Whitmore",
+        "age": 47,
+        "role": "Minister of Infrastructure"
+      },
+      {
+        "name": "Sir Alistair Hawthorne",
+        "age": 42,
+        "role": "Royal diplomatic representative"
+      }
+    ],
+    "meeting": {
+      "day": 2335,
+      "location": "Westhaven",
+      "dravenhold": [
+        "Azra Franks",
+        "Marcelle",
+        "Rowan",
+        "Elin"
+      ],
+      "preparation": "Capacity assessments, railway estimates and terms; no expenditure authorised"
+    }
+  },
+  "turns": [
+    {
+      "turn": 1849,
+      "event": "Marcelle presents Aurelmont 20-year commercial proposal."
+    },
+    {
+      "turn": 1850,
+      "event": "Population, railway and delegation briefing; Seraphina leads; expected arrival six days."
+    },
+    {
+      "turn": 1851,
+      "event": "Azra approves meeting with Marcelle Rowan Elin, princesses not attending."
+    },
+    {
+      "turn": 1852,
+      "event": "Azra jokes with Marcelle then visits three imperial princesses in drawing room."
+    },
+    {
+      "turn": 1853,
+      "event": "Tells them bounty 175m, celestial capital miniature world, languages, 366m expenditure and visiting princess."
+    },
+    {
+      "turn": 1854,
+      "event": "Tells them Seraphina identity and briefing; playful jealousy, no confirmed romantic intent."
+    },
+    {
+      "turn": 1855,
+      "event": "Explains commercial negotiations and delegation, cheekily says sisters would cause trouble; they accept not attending; Victoria requests evening together."
+    },
+    {
+      "turn": 1856,
+      "event": "Azra laughs, kisses Aurelia, activates both eyes and confirms replacement. Sisters admire contrasting appearances and ask Nexus name and abilities; not yet explained to them."
+    }
+  ],
+  "continuity": "No time advance, no new financial transactions, no signed agreement. Exact clock unresolved. Newly introduced Aurelmont details are campaign canon; projections provisional. Apply atop prior checkpoints and permanent records."
+}
