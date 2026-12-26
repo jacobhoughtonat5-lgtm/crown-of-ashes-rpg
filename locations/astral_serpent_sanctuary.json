@@ -1,0 +1,117 @@
+{
+  "id": "astral_serpent_sanctuary",
+  "name": "Astral Serpent Sanctuary",
+  "permanent": true,
+  "canon_status": "Established and player-discovered permanent location",
+  "classification": "Primordial mana-rich lake valley and independent serpent sanctuary",
+  "sovereignty": {
+    "status": "Independent natural sanctuary in Unexplored Southern Lands",
+    "dravenhold_territory": false,
+    "annexed": false,
+    "land_grant": false,
+    "resident_id": "nytharion",
+    "note": "Azra explicitly acknowledged the territory was outside his kingdom; Nytharion chose it as her home independently."
+  },
+  "discovery": {
+    "day": 2329,
+    "turn": 1802,
+    "method": "Joint survey by Azra, Nytharion and Vaeltharion of the region around Vaeltharion's domain",
+    "relative_position": "Approximately 54 km north of Vaeltharion's sanctuary, within the Unexplored Southern Lands beyond Dravenhold's southern frontier",
+    "absolute_coordinates": null,
+    "selection": {
+      "day": 2329,
+      "turn": 1803,
+      "time": "14:45",
+      "resident": "Nytharion"
+    }
+  },
+  "geography": {
+    "valley_area_km2_estimated": 364,
+    "lake_area_km2_estimated": 78,
+    "lake_maximum_depth_m_estimated": 1680,
+    "ambient_mana_relative_to_dravenhold_capital_estimated": 36,
+    "dominant_mana_affinities": [
+      "Void",
+      "Spatial",
+      "Water",
+      "Darkness"
+    ],
+    "environment": "Ancient forest, deep freshwater lake, crystalline mountains, naturally occurring overlapping dimensional structures, extensive underwater caverns and native wildlife",
+    "features": [
+      {
+        "name": "Deep lake and underwater caverns",
+        "description": "Natural primary residence selected by Nytharion; accommodates her original serpent form."
+      },
+      {
+        "name": "Ancient forest",
+        "description": "Established natural ecosystem to be preserved."
+      },
+      {
+        "name": "Crystalline mountains",
+        "description": "Natural terrain overlooking the valley."
+      },
+      {
+        "name": "Overlapping dimensional structures",
+        "description": "Naturally occurring spatial and dimensional phenomena observed during magical survey."
+      }
+    ]
+  },
+  "inhabitants": {
+    "permanent_sapient_residents": [
+      {
+        "id": "nytharion",
+        "record": "characters/nytharion.json",
+        "role": "Independent resident"
+      }
+    ],
+    "prior_known_permanent_sapient_occupants": "None identified during survey",
+    "wildlife": "Established non-sapient ecosystem; species and population counts unconfirmed"
+  },
+  "development": {
+    "status": "Natural sanctuary; no artificial construction completed",
+    "primary_residence": "Existing natural underwater caverns",
+    "proposed_lakeside_dwelling": "Discussed, not begun",
+    "natural_environment_preservation": true
+  },
+  "access": {
+    "azra": "Personally invited to visit; mutual friendship and respect for sanctuary independence",
+    "vaeltharion": "Friendly neighbouring independent dragon",
+    "public_access": "No public invitation or access right established",
+    "guild_status": "Imperial guildmaster informed of peaceful resident and relocation on Day 2329 Turn 1804; exact coordinates restricted, unauthorized hunts prohibited and expedition leaders advised not to disturb habitat",
+    "permanent_teleportation_anchor_established": false
+  },
+  "history": [
+    {
+      "day": 2329,
+      "turn": 1801,
+      "event": "Nytharion meets Vaeltharion and discusses potential independent residence."
+    },
+    {
+      "day": 2329,
+      "turn": 1802,
+      "event": "Surveyed five candidate sites; Astral Serpent Sanctuary preferred for exceptional mana, secluded environment and vast lake."
+    },
+    {
+      "day": 2329,
+      "turn": 1803,
+      "event": "Nytharion selects sanctuary as home; Azra confirms it lies outside Dravenhold and welcomes peaceful visits to his cities."
+    },
+    {
+      "day": 2329,
+      "turn": 1804,
+      "event": "Azra and Nytharion exchange invitations; guildmaster privately notified."
+    }
+  ],
+  "related_records": [
+    "characters/nytharion.json",
+    "characters/vaeltharion.json",
+    "recovery/checkpoint_turn_1800.json"
+  ],
+  "continuity_rules": [
+    "Persist location and resident across campaigns and chats.",
+    "Preserve geographical estimates, location relative to Vaeltharion, mana density, ecology and independence.",
+    "Do not treat as royal property, land grant, Dravenhold territory or a public tourist destination.",
+    "No buildings, artificial mana networks, barriers or teleportation anchors have been established by this registration.",
+    "No automatic future events, costs or time advancement."
+  ]
+}
