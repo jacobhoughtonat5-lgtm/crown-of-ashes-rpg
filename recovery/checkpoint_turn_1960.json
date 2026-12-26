@@ -1,0 +1,95 @@
+{
+  "turn": 1960,
+  "day": 2361,
+  "time": "10:15",
+  "location": "Royal Castle, private drawing room",
+  "base_checkpoint": "recovery/checkpoint_turn_1952.json",
+  "next_turn": 1961,
+  "next_autosave": 1968,
+  "events": {
+    "1953": "Council welcomed Azra and teased him about public declarations of love at tournament.",
+    "1954": "Azra joked about Seraphina hearing the news; council teased him. Her actual reaction unknown.",
+    "1955": "Discussed forthcoming Everwinter visit and Queen Isolde profile.",
+    "1956": "Azra proposed informal unannounced visit as personal guest; no advance notice dispatched.",
+    "1957": "Azra scheduled Everwinter visit tomorrow Day2362; requested Aurelmont deal and production review. Council proposed doubling industrial capacity.",
+    "1958": "Directed internal materials and RACC payroll use; revised industrial estimate75m G, 5500 personnel, 75 days.",
+    "1959": "Approved industrial expansion, 75m G allocated, mobilisation commencing.",
+    "1960": "Directed remaining RACC personnel to Aurelmont railway expansion, interpreted as authorisation of existing 88m G proposal. Existing assignments must be safely handed over before deployment; up to4500 personnel, actual immediate availability unverified. Told Aurelia Anastasia Victoria Queen Isolde asked him on a date; visit tomorrow."
+  },
+  "finance": {
+    "prior_estimated_G": 928817568,
+    "industrial_allocation_G": 75000000,
+    "railway_allocation_G": 88000000,
+    "available_estimated_G": 765817568,
+    "debt_G": 0,
+    "new_receipts_verified_G": 0,
+    "notes": "Allocations reduce available funds; actual disbursements tracked separately. No double counting."
+  },
+  "industrial": {
+    "status": "authorised mobilisation",
+    "projects": [
+      [
+        "Panacea",
+        8000000,
+        600,
+        2391
+      ],
+      [
+        "Mana Recovery Potion",
+        5000000,
+        400,
+        2386
+      ],
+      [
+        "Brewery",
+        24000000,
+        1500,
+        2421
+      ],
+      [
+        "Mining and Metalworks",
+        28000000,
+        2000,
+        2436
+      ],
+      [
+        "Plantations",
+        6000000,
+        500,
+        2401
+      ],
+      [
+        "Warehousing",
+        4000000,
+        500,
+        2391
+      ]
+    ],
+    "capacity_target": "Double existing design capacity; actual ramp and crop maturation separate",
+    "RACC_total": 10000,
+    "industrial_staff": 5500,
+    "railway_staff_target": 4500
+  },
+  "aurelmont": {
+    "railway_status": "authorised mobilisation",
+    "length_km": 3800,
+    "ownership": "100% Dravenhold",
+    "budget_G": 88000000,
+    "prior_duration_estimate_months": 18,
+    "completion": "Pending revised schedule and staff handover",
+    "commodity_annual_G": 215000000,
+    "receipts": "unverified"
+  },
+  "travel": {
+    "everwinter": {
+      "day": 2362,
+      "informal": true,
+      "advance_notice": false
+    }
+  },
+  "permanent_records": [
+    "events/lythorian_grand_magical_tournament_day_2356_2360.json",
+    "characters/seraphina_aurelmont.json"
+  ],
+  "continuity": "No main save overwrite; prior canon retained. No new romantic commitments. Council and sisters' reactions are fictional scene development."
+}
