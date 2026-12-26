@@ -1,0 +1,88 @@
+{
+  "turn": 1816,
+  "day": 2329,
+  "time": "18:45",
+  "location": "Celestial Mana Nexus, Celestial Ruinlands",
+  "base_checkpoint": "recovery/checkpoint_turn_1808.json",
+  "treasury_gold_estimated": 981522272,
+  "debt": 0,
+  "health_percent": 100,
+  "mana_percent": null,
+  "genesis_eye": "active",
+  "turns": [
+    {
+      "turn": 1809,
+      "event": "Fictional gravity and spatial magic battle continued."
+    },
+    {
+      "turn": 1810,
+      "event": "Temporal suppression and further magical battle."
+    },
+    {
+      "turn": 1811,
+      "event": "Ravager defeated by fictional magical attack; reward pending."
+    },
+    {
+      "turn": 1812,
+      "event": "One hour Genesis Eye examination under temporal stasis; seven biological discoveries, residual mana estimated 38%."
+    },
+    {
+      "turn": 1813,
+      "event": "Thirty minutes restorative magic, specimen structurally restored 100%, deceased, not resurrected."
+    },
+    {
+      "turn": 1814,
+      "event": "Whole unharvested specimen deposited in Sovereign Spatial Treasury at 17:40; permanent records inventory/primordial_celestial_ravager.json, assets/sovereign_spatial_treasury.json and player.json updated and verified."
+    },
+    {
+      "turn": 1815,
+      "event": "One hour survey of ruins, eight provisional discoveries: Grand Citadel 620m, Grand Celestial Archive, Celestial Mana Nexus, Primordial Celestial Gardens, Celestial Dimensional Observatory twelve gateways, Celestial Research Complex, Celestial Imperial Vault, Floating Celestial District 23 platforms. Civilisation estimated 20000–30000 years, no permanent inhabitants detected, faint repeating signal in citadel."
+    },
+    {
+      "turn": 1816,
+      "event": "Approached Celestial Mana Nexus and preliminary noninvasive Genesis Eye assessment. No interaction or collection."
+    }
+  ],
+  "nexus": {
+    "estimated_age_years": 24000,
+    "height_m": 280,
+    "crystal_height_m": 64,
+    "foundation_diameter_m": 420,
+    "rings": 7,
+    "estimated_operational_percent": 64,
+    "coverage_km2": 840,
+    "ambient_mana_relative_to_capital": 48,
+    "affinities": [
+      "Astral",
+      "Light",
+      "Spatial"
+    ],
+    "material": "Unidentified celestial crystalline alloy",
+    "external_fuel": "None detected",
+    "preliminary_systems": [
+      "Celestial Mana Generation Core",
+      "Autonomous Mana Purification",
+      "Regional Mana Distribution Network",
+      "Dimensional Mana Reservoir",
+      "Ambient Mana Regulation",
+      "Self-Sustaining Arcane Circulation",
+      "Living Inscription Architecture",
+      "Celestial Mana Assimilation"
+    ],
+    "control_chamber": "Detected beneath central crystal; ancient interface and unidentified knowledge crystals; not entered",
+    "hostile_response": "None detected",
+    "validation": "All new measurements and functions preliminary; no technology mastered, copied or acquired."
+  },
+  "contract": {
+    "name": "Primordial Celestial Ravager",
+    "difficulty": "SS+",
+    "status": "Defeated; guild verification pending",
+    "reward_gold": 175000000,
+    "reward_credited": 0
+  },
+  "equipment": {
+    "armor": "Equipped intact",
+    "halberd": "Intact, last confirmed at battle site; retrieval not explicitly recorded"
+  },
+  "next_autosave": 1824
+}
