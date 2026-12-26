@@ -1,0 +1,28 @@
+{
+  "id": "primordial_celestial_gardens",
+  "name": "Primordial Celestial Gardens",
+  "permanent": true,
+  "canon_status": "Established permanent campaign location",
+  "day": 2329,
+  "latest_reference_turn": 1824,
+  "classification": "Enclosed botanical sanctuary",
+  "current_location": "Vareth — Celestial Ruinlands (approximately 2,850 km east of imperial capital)",
+  "current_parent_location": "celestial_ruinlands",
+  "planned_destination": "locations/sovereign_celestial_dimension_aethyrium.json",
+  "relocation_status": "Not commenced; no relocation performed as of Turn 1824",
+  "discovered_turn": 1815,
+  "description": "Unfamiliar magical trees, flowers and crystalline vegetation; numerous species remain alive.",
+  "status": "Surveyed externally; no species inventory, samples or restoration yet.",
+  "access": "Within Caelthar-administered capital subject to preservation agreement; no completed individual exploration beyond survey unless stated",
+  "related_records": [
+    "locations/celestial_ruinlands.json",
+    "locations/celestial_grand_citadel.json",
+    "locations/sovereign_celestial_dimension_aethyrium.json",
+    "recovery/checkpoint_turn_1816.json",
+    "recovery/checkpoint_turn_1824.json"
+  ],
+  "continuity_rules": [
+    "Preserve site and known features; unverified contents remain unspecified.",
+    "No automatic loot, knowledge, samples, restoration or relocation by registering."
+  ]
+}
