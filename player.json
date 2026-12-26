@@ -10,10 +10,10 @@
   "gender": "Male",
   "race": "Human",
   "height_cm": 190.5,
-  "appearance": "Extremely handsome; tall, athletic, naturally powerful and well-proportioned. Pure-white hair and natural right iris; left Genesis Eye appears naturally white while Dormant and Divine Empyrean while Activated.",
+  "appearance": "Extremely handsome; tall, athletic, naturally powerful and well-proportioned. Pure-white hair. Left Genesis Eye and right Nexus Eye both appear naturally white while Dormant; left Divine Empyrean and right Void Empyrean while Activated, independently controlled.",
   "title": "King of Dravenhold",
   "dynasty_id": "house_franks",
-  "location": "Voss Manor — Private Bedroom",
+  "location": "Chronos Laboratory",
   "sovereign_authority": "Absolute; no regent",
   "innate_attributes": {
     "magical_aptitude": 100,
@@ -102,6 +102,16 @@
         "implementation_day": 1837,
         "implementation_turn": 1029,
         "permanent": true
+      },
+      {
+        "id": "nexus_eye",
+        "name": "Nexus Eye — Primordial Sovereign Eye",
+        "record": "items/nexus_eye.json",
+        "completed_day": 2329,
+        "completed_turn": 1841,
+        "classification": "Primordial — Artificial Magical Eye",
+        "recipient_status": "Permanently implanted in Azra Franks, right eye",
+        "permanent": true
       }
     ],
     "achievements": [],
@@ -122,6 +132,17 @@
         "permanent": true,
         "completed_turn": 1693,
         "completed_day": 2252
+      },
+      {
+        "id": "nexus_eye",
+        "name": "Nexus Eye — Primordial Sovereign Eye",
+        "record": "magic/biological_enhancements/nexus_eye.json",
+        "canonical_item_record": "items/nexus_eye.json",
+        "status": "Operational",
+        "permanent": true,
+        "side": "right",
+        "implementation_day": 2329,
+        "implementation_turn": 1841
       }
     ]
   },
@@ -136,7 +157,9 @@
     "Original natural left eye (removed intact; privately arcane-preserved in laboratory)",
     "Aetherion — Sovereign Longsword",
     "Eternal Sovereign Armor",
-    "Eternal Halberd"
+    "Eternal Halberd",
+    "Nexus Eye (one; permanently implanted in right eye)",
+    "Original natural right eye (removed intact; privately arcane-preserved in Chronos Laboratory)"
   ],
   "relationships": {
     "Aurelia": "Romantic partner; individual date Day2113 gardens, lunch, candlelit dinner, dancing; first overnight together; joined Azra again night Day2116/2117.; remains permanent castle resident, mutually in love; no engagement.",
@@ -233,7 +256,12 @@
           "record": "inventory/primordial_celestial_ravager.json"
         }
       ],
-      "note": "Earlier carcasses remain preserved; no materials counted separately."
+      "note": "Earlier carcasses remain preserved; no materials counted separately.",
+      "supplemental_inventory_records": [
+        "inventory/hunters_guild_purchase_turn_1840.json",
+        "inventory/wandering_isle_samples_turn_1681.json",
+        "inventory/nytharion_samples_turn_1768.json"
+      ]
     },
     "mercenary_contracts": {
       "completed": "Primordial Astral Dragon",
@@ -284,6 +312,40 @@
         "theoretical_study_complete": true
       },
       "latest_reference_turn": 1824
+    },
+    "nexus_eye": {
+      "record": "items/nexus_eye.json",
+      "enhancement_record": "magic/biological_enhancements/nexus_eye.json",
+      "status": "Operational",
+      "activation_state": "Dormant",
+      "side": "right",
+      "appearance": "Void Empyrean",
+      "innate_magical_affinities": [
+        "Fire",
+        "Water",
+        "Earth",
+        "Wind",
+        "Lightning",
+        "Light",
+        "Darkness",
+        "Nature",
+        "Gravity",
+        "Regeneration",
+        "Illusion",
+        "Spiritual",
+        "Astral",
+        "Spatial",
+        "Temporal",
+        "Dimensional",
+        "Void",
+        "Chaos",
+        "Fate"
+      ],
+      "dual_synchronisation": "Validated; Genesis Eye remains unchanged",
+      "oculary_reservoir_capacity_percent_of_preimplant_natural_reference": 25,
+      "original_right_eye": "Preserved in Chronos Laboratory",
+      "completed_turn": 1841,
+      "completed_day": 2329
     }
   },
   "languages": {
