@@ -1,0 +1,80 @@
+{
+  "turn": 2024,
+  "day": 2366,
+  "time": "16:30",
+  "location": "Brakenhold, near Golden Sheaf",
+  "base_checkpoint": "recovery/checkpoint_turn_2016.json",
+  "next_turn": 2025,
+  "next_autosave": 2032,
+  "events": {
+    "2017": "Spent morning with Dawnwards; asked children's ages; individual character file lookups returned404.",
+    "2018": "Player confirmed Edmund14 and Amelia11 as of Day2366; exact birth dates unverified.",
+    "2019": "10:20–10:50 taught and played with children; Earth Wind Water control and precision practice, no rank or affinity change; Isolde joined harmless games.",
+    "2020": "Accepted family lunch,12:00–13:05, discussed Everwinter and Southreach.",
+    "2021": "Playful discussion of Amelia protecting Azra from Isolde; no real treaty.",
+    "2022": "Azra teased Amelia about future plant magic lessons; departed13:20; Southreach city tour13:30–14:45 with Isolde.",
+    "2023": "Azra called Isolde a vixen affectionately while holding hands; Royal Brewery visit15:00–16:00, complimentary tasting, no confidential production methods disclosed.",
+    "2024": "Teleported Azra and Isolde to Brakenhold16:02, recounted early Brackenford agricultural development including initial700ha and later5000ha expansion, walked settlement and reached Golden Sheaf vicinity16:30."
+  },
+  "characters": {
+    "edmund_dawnward": {
+      "age": 14,
+      "age_as_of_day": 2366,
+      "source": "Player confirmed",
+      "birth_date": "Unverified, no alteration",
+      "training": "Short practice in existing Earth Wind Water affinities; no rank change"
+    },
+    "amelia_dawnward": {
+      "age": 11,
+      "age_as_of_day": 2366,
+      "source": "Player confirmed",
+      "birth_date": "Unverified, no alteration",
+      "training": "Short practice in existing Earth Wind Water affinities; no rank change"
+    }
+  },
+  "finance": {
+    "available_estimated_G": 590926208,
+    "debt_G": 0,
+    "new_major_allocations_G": 0,
+    "new_treaty_receipts_G": 0
+  },
+  "brewery": {
+    "annual_design_capacity_L": {
+      "premium": 700000000,
+      "amber": 450000000,
+      "whisky": 100000000,
+      "total": 1250000000
+    },
+    "abv_percent": {
+      "premium": 5,
+      "amber": 5.4,
+      "whisky": 43
+    },
+    "expansion": {
+      "approved_G": 24000000,
+      "racc": 1500,
+      "target_day": 2421,
+      "target_capacity_L": 2500000000
+    },
+    "status": "Expansion underway; commissioning and ramp-up separate; no new receipts; commercial pricing reconciliation remains pending."
+  },
+  "player": {
+    "health": "Excellent",
+    "genesis_eye": "Dormant",
+    "nexus_eye": "Dormant"
+  },
+  "isolde": {
+    "visit": "Day3 of five nights, extension not confirmed",
+    "relationship": "Mutual affection; no formal engagement or marriage",
+    "location": "Brakenhold with Azra"
+  },
+  "tour": {
+    "capital": "Completed2365",
+    "southreach": "Completed2366",
+    "brakenhold": "In progress2366",
+    "westhaven": "Provisional2367",
+    "eternal_sovereign": "Proposed, no departure orders",
+    "north": "Provisional2368"
+  },
+  "continuity": "Supplemental checkpoint, prior records retained; age confirmations recorded without inventing birth dates."
+}
