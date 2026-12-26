@@ -1,0 +1,181 @@
+{
+  "owner": "Azra Franks",
+  "source": "Imperial Hunters' Guild",
+  "purchase_day": 2329,
+  "purchase_turn": 1840,
+  "permanent": true,
+  "invoice_total_gold": 366000000,
+  "reward_and_invoice_record": "recovery/checkpoint_turn_1840.json",
+  "items": [
+    {
+      "id": "primordial_origin_dragon_mana_heart_day2329_turn1840",
+      "name": "Primordial Origin Dragon Mana Heart",
+      "quantity_acquired": 1,
+      "unit": "heart",
+      "cost_gold": 150000000,
+      "source_affinities": [
+        "Fire",
+        "Water",
+        "Earth",
+        "Wind",
+        "Lightning",
+        "Light",
+        "Darkness",
+        "Spatial",
+        "Temporal"
+      ],
+      "whole_specimens_consumed": 0,
+      "quantity_remaining": 1,
+      "tissue_consumed_g": 0,
+      "remaining_mass_g": null,
+      "condition": "Whole, unmodified and preserved",
+      "current_storage": "Sovereign Spatial Treasury",
+      "compartment": "mana_cores_and_magical_organs",
+      "consumption_record": null
+    },
+    {
+      "id": "primordial_origin_dragon_eye_day2329_turn1840",
+      "name": "Primordial Origin Dragon Eye",
+      "quantity_acquired": 1,
+      "unit": "eye",
+      "cost_gold": 42000000,
+      "source_affinities": [
+        "Fire",
+        "Water",
+        "Earth",
+        "Wind",
+        "Lightning",
+        "Light",
+        "Darkness",
+        "Spatial",
+        "Temporal"
+      ],
+      "whole_specimens_consumed": 0,
+      "quantity_remaining": 1,
+      "tissue_consumed_g": 1,
+      "remaining_mass_g": null,
+      "condition": "Partially sampled; remainder preserved; not a pristine whole ocular specimen",
+      "current_storage": "Sovereign Spatial Treasury",
+      "compartment": "biological_research_specimens",
+      "consumption_record": "items/nexus_eye.json"
+    },
+    {
+      "id": "primordial_chaos_dragon_eye_day2329_turn1840",
+      "name": "Primordial Chaos Dragon Eye",
+      "quantity_acquired": 1,
+      "unit": "eye",
+      "cost_gold": 35000000,
+      "source_affinities": [
+        "Chaos",
+        "Fire",
+        "Lightning",
+        "Void",
+        "Spatial"
+      ],
+      "whole_specimens_consumed": 0,
+      "quantity_remaining": 1,
+      "tissue_consumed_g": 1,
+      "remaining_mass_g": null,
+      "condition": "Partially sampled; remainder preserved; not a pristine whole ocular specimen",
+      "current_storage": "Sovereign Spatial Treasury",
+      "compartment": "biological_research_specimens",
+      "consumption_record": "items/nexus_eye.json"
+    },
+    {
+      "id": "primordial_world_dragon_eye_day2329_turn1840",
+      "name": "Primordial World Dragon Eye",
+      "quantity_acquired": 1,
+      "unit": "eye",
+      "cost_gold": 38000000,
+      "source_affinities": [
+        "Earth",
+        "Nature",
+        "Gravity",
+        "Spatial",
+        "Dimensional"
+      ],
+      "whole_specimens_consumed": 0,
+      "quantity_remaining": 1,
+      "tissue_consumed_g": 1,
+      "remaining_mass_g": null,
+      "condition": "Partially sampled; remainder preserved; not a pristine whole ocular specimen",
+      "current_storage": "Sovereign Spatial Treasury",
+      "compartment": "biological_research_specimens",
+      "consumption_record": "items/nexus_eye.json"
+    },
+    {
+      "id": "primordial_spirit_dragon_eye_day2329_turn1840",
+      "name": "Primordial Spirit Dragon Eye",
+      "quantity_acquired": 1,
+      "unit": "eye",
+      "cost_gold": 28000000,
+      "source_affinities": [
+        "Spiritual",
+        "Light",
+        "Darkness",
+        "Illusion"
+      ],
+      "whole_specimens_consumed": 0,
+      "quantity_remaining": 1,
+      "tissue_consumed_g": 1,
+      "remaining_mass_g": null,
+      "condition": "Partially sampled; remainder preserved; not a pristine whole ocular specimen",
+      "current_storage": "Sovereign Spatial Treasury",
+      "compartment": "biological_research_specimens",
+      "consumption_record": "items/nexus_eye.json"
+    },
+    {
+      "id": "primordial_fate_serpent_eye_day2329_turn1840",
+      "name": "Primordial Fate Serpent Eye",
+      "quantity_acquired": 1,
+      "unit": "eye",
+      "cost_gold": 55000000,
+      "source_affinities": [
+        "Fate",
+        "Temporal",
+        "Illusion",
+        "Spiritual"
+      ],
+      "whole_specimens_consumed": 0,
+      "quantity_remaining": 1,
+      "tissue_consumed_g": 1,
+      "remaining_mass_g": null,
+      "condition": "Partially sampled; remainder preserved; not a pristine whole ocular specimen",
+      "current_storage": "Sovereign Spatial Treasury",
+      "compartment": "biological_research_specimens",
+      "consumption_record": "items/nexus_eye.json"
+    },
+    {
+      "id": "primordial_eclipse_phoenix_eye_day2329_turn1840",
+      "name": "Primordial Eclipse Phoenix Eye",
+      "quantity_acquired": 1,
+      "unit": "eye",
+      "cost_gold": 18000000,
+      "source_affinities": [
+        "Fire",
+        "Light",
+        "Darkness",
+        "Astral"
+      ],
+      "whole_specimens_consumed": 0,
+      "quantity_remaining": 1,
+      "tissue_consumed_g": 1,
+      "remaining_mass_g": null,
+      "condition": "Partially sampled; remainder preserved; not a pristine whole ocular specimen",
+      "current_storage": "Sovereign Spatial Treasury",
+      "compartment": "biological_research_specimens",
+      "consumption_record": "items/nexus_eye.json"
+    }
+  ],
+  "latest_transaction": {
+    "day": 2329,
+    "turn": 1841,
+    "description": "Preserve all acquired material in Sovereign Spatial Treasury after Nexus Eye research; sample 1 g from each of six purchased ocular specimens; heart unused.",
+    "consumption_record": "items/nexus_eye.json"
+  },
+  "continuity_rules": [
+    "The six ocular remnants and the unmodified heart are seven original acquired specimens, not duplicate newly acquired items.",
+    "Eye remnants are partially sampled: one remaining specimen each, not one new intact eye. Original whole-eye mass was not recorded; remaining mass unknown.",
+    "No additional gold charged for research."
+  ]
+}
