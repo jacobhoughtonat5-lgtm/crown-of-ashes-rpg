@@ -73,6 +73,18 @@
       "custodian": "characters/aethron.json",
       "discovered_day": 2201,
       "latest_reference_turn": 1705
+    },
+    "astral_serpent_sanctuary": {
+      "name": "Astral Serpent Sanctuary",
+      "record": "locations/astral_serpent_sanctuary.json",
+      "permanent": true,
+      "discovered": true,
+      "independent": true,
+      "region": "Unexplored Southern Lands",
+      "dravenhold_territory": false,
+      "resident": "characters/nytharion.json",
+      "discovered_day": 2329,
+      "latest_reference_turn": 1804
     }
   },
   "species_registry": {
@@ -134,6 +146,13 @@
       "name": "Aethron",
       "record": "characters/aethron.json",
       "location": "wandering_isle",
+      "permanent": true,
+      "independent": true
+    },
+    "nytharion": {
+      "name": "Nytharion",
+      "record": "characters/nytharion.json",
+      "location": "astral_serpent_sanctuary",
       "permanent": true,
       "independent": true
     }
