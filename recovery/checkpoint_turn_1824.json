@@ -1,0 +1,132 @@
+{
+  "turn": 1824,
+  "day": 2329,
+  "time": "19:44",
+  "location": "Celestial Grand Citadel",
+  "base_checkpoint": "recovery/checkpoint_turn_1816.json",
+  "treasury_gold_estimated": 981522272,
+  "debt": 0,
+  "health_percent": 100,
+  "mana_percent": null,
+  "genesis_eye": "active",
+  "turns": [
+    {
+      "turn": 1817,
+      "event": "30 minute Nexus interface survey. 91% estimated interface condition, 36 connections 23 active 13 inactive, diagnostic access only. Twelve knowledge crystals identified, physical condition 100%, data integrity estimated 98%."
+    },
+    {
+      "turn": 1818,
+      "event": "Seven internal days at 1:10000, 60.48 external seconds. Copied, translated and studied all 12 crystals, theoretical comprehension complete, originals undisturbed, copies in Sovereign Spatial Treasury, no administrative access or construction.",
+      "crystals": [
+        "Celestial Mana Generation",
+        "Primordial Mana Refinement",
+        "Dimensional Mana Storage",
+        "Regional Mana Distribution",
+        "Environmental Mana Regulation",
+        "Celestial Living Inscriptions",
+        "Celestial Material Transmutation",
+        "Astral Energy Assimilation",
+        "Arcane Network Synchronisation",
+        "Sovereign Mana Domains",
+        "Celestial Nexus Construction",
+        "Celestial Nexus Administration"
+      ]
+    },
+    {
+      "turn": 1819,
+      "event": "Visited Grand Citadel, preliminary 620m height 480m width 86 floors 14 underground levels ambient 72x capital structural integrity 94%. Met Caelthar autonomous magical custodian, claims last living visitor 18462 years ago."
+    },
+    {
+      "turn": 1820,
+      "event": "Introduced self, disclosed Ravager defeat. Caelthar claims Ravager formerly Celestial Guardian of Aethyrium, artificial biological creation, communication lost 11000 years ago; civilisation 27 cities. Historical claims unverified."
+    },
+    {
+      "turn": 1821,
+      "event": "Azra described kingdom growth, eye, fingers, cultivation and ship. Caelthar offered scholarly exchange and restricted research access."
+    },
+    {
+      "turn": 1822,
+      "event": "Negotiated exclusive access, knowledge sharing, preservation and relocation in principle. Caelthar reports capital 840km2, former population 2.8m, 18 districts, 23 floating platforms, 7 research complexes, 1 primary Nexus, 36 secondary stations. Other 26 cities not located."
+    },
+    {
+      "turn": 1823,
+      "event": "Agreement accepted, mana signature registered, exclusive external scholarly access and permission to authorise visitors, copy/adapt knowledge, restore and relocate capital under Caelthar administration; preserve history and identity, share own/draconic knowledge at discretion. Caelthar independent custodian. Created Sovereign Celestial Dimension after 14 internal days at 1:10000, 120.96 external seconds."
+    },
+    {
+      "turn": 1824,
+      "event": "Created Sovereign Celestial World after another 14 internal days at 1:10000, 120.96 external seconds; nested existing preservation dimension within new world. Ruinlands not relocated."
+    }
+  ],
+  "preservation_dimension": {
+    "name": "Sovereign Celestial Dimension — Aethyrium",
+    "dimensions_km": [
+      100,
+      100,
+      100
+    ],
+    "surface_km2": 10000,
+    "volume_km3": 1000000,
+    "preservation_area_km2": 840,
+    "remaining_km2": 9160,
+    "default_temporal_ratio": "1:1",
+    "max_temporal_ratio": "1:10000",
+    "authority": "Azra Franks",
+    "administrator": "Caelthar",
+    "systems": [
+      "Living Dimensional Boundary",
+      "Independent Environmental Architecture",
+      "Sovereign Temporal Regulation",
+      "Celestial Mana Integration prepared",
+      "Sovereign Spatial Preservation",
+      "Autonomous Dimensional Maintenance",
+      "Sovereign Access Authority"
+    ],
+    "status": "Created and nested; city not relocated; full load untested"
+  },
+  "world": {
+    "name": "Sovereign Celestial World — Aethyrium",
+    "classification": "Independent miniature world",
+    "diameter_km": 1000,
+    "surface_km2": 3141593,
+    "land_percent": 40,
+    "ocean_percent": 60,
+    "outer_dimensions_km": [
+      100000,
+      100000,
+      100000
+    ],
+    "gravity": "Original world equivalent",
+    "atmosphere": "Stable breathable",
+    "day_hours": 24,
+    "year_days": 365,
+    "celestial_bodies": "Artificial sun, moon and starfield",
+    "default_temporal_ratio": "1:1",
+    "max_temporal_ratio": "1:10000",
+    "dynamic_expansion": true,
+    "access": "Azra exclusively authorises external entry",
+    "nested_dimension": "Sovereign Celestial Dimension — Aethyrium",
+    "systems": [
+      "Sovereign World Boundary",
+      "Artificial Celestial System",
+      "Planetary Environmental System",
+      "Sovereign Dimensional Integration",
+      "Independent Temporal Architecture",
+      "Celestial Mana Circulation prepared",
+      "Sovereign Dimensional Authority",
+      "Autonomous World Maintenance"
+    ],
+    "status": "Created, preservation dimension integrated, no capital relocation, long-term stability under load untested",
+    "cost_gold": 0
+  },
+  "contract": {
+    "name": "Primordial Celestial Ravager",
+    "status": "Defeated; guild verification pending",
+    "reward_gold": 175000000,
+    "reward_credited": 0
+  },
+  "equipment": {
+    "halberd": "Intact, retrieval not explicitly recorded",
+    "armor": "Equipped intact"
+  },
+  "next_autosave": 1832
+}
