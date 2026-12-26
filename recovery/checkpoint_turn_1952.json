@@ -1,0 +1,44 @@
+{
+  "turn": 1952,
+  "base_checkpoint": "recovery/checkpoint_turn_1944.json",
+  "base_commit": "a0280d14296a4e478c890358af253b9446c71aba",
+  "day": 2361,
+  "time": "09:05",
+  "location": "Dravenhold Royal Castle",
+  "treasury": {
+    "gold": 928817568,
+    "debt": 0,
+    "estimated": true,
+    "previous": 924495840,
+    "daily_net": 4321728,
+    "days_credited": 1
+  },
+  "events": {
+    "1945": "Watched closing ceremony 17:00–18:05, tournament concluded, 24 nations 1280 competitors 48000 arena capacity five days. Highlights included public declarations.",
+    "1946": "Returned palace, equipped canonical Obsidian Sovereign ballroom attire and Grand Cross of Astorian Liberation; both files fetched and verified main. No crown or weapon. Attended banquet19:00.",
+    "1947": "Dinner and drinks with royal family and sisters. Helena congratulated Azra and Anastasia, welcomed future rematch. King comfortable with Arabella visit subject duties. No commitments.",
+    "1948": "Fairytale hand kiss and romantic dance with Anastasia; whispered affection, she kissed him and requested private time.",
+    "1949": "Privately suggested secret room visit, Anastasia welcomed it. Danced with Victoria and Aurelia, both affectionate; relationships remain publicly unconfirmed.",
+    "1950": "Fairytale hand kiss and dance with Arabella. She expressed personal interest beyond magical instruction; no relationship or commitment.",
+    "1951": "Drinks and conversation until late, retired23:30, teleported to Anastasia room23:40 with welcome, affectionate cuddling and slept together23:45.",
+    "1952": "Day2361 breakfast08:00, announced return to Dravenhold with all three imperial princesses, said farewell09:00, Arabella will send letter when visit can be arranged, no dates agreed. Teleported party and luggage home09:05 safely. One baseline daily revenue credited."
+  },
+  "canonical_records": [
+    "wardrobe/obsidian_sovereign.json",
+    "items/grand_cross_of_astorian_liberation.json"
+  ],
+  "player": {
+    "eyes": "Both dormant at last confirmed state; no activation specified for familiar return",
+    "condition": "Healthy",
+    "equipment": "Changed out of ballroom attire before sleep; current daytime clothing unspecified"
+  },
+  "relationships": {
+    "Anastasia": "Public mutual love, champion, no engagement",
+    "Aurelia": "Private established love",
+    "Victoria": "Private established love",
+    "Arabella": "Admiration and personal interest, prospective visit unscheduled, no courtship commitment"
+  },
+  "next_turn": 1953,
+  "next_autosave": 1960,
+  "persistence": "Supplemental overlay; main save not overwritten; prior canon retained"
+}
