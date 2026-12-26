@@ -1,0 +1,210 @@
+{
+  "id": "celestial_mana_nexus",
+  "name": "Celestial Mana Nexus",
+  "permanent": true,
+  "canon_status": "Established permanent campaign location",
+  "day": 2329,
+  "latest_reference_turn": 1824,
+  "classification": "Primordial regional magical energy infrastructure",
+  "current_location": "Vareth — Celestial Ruinlands (approximately 2,850 km east of imperial capital)",
+  "current_parent_location": "celestial_ruinlands",
+  "planned_destination": "locations/sovereign_celestial_dimension_aethyrium.json",
+  "relocation_status": "Not commenced; no relocation performed as of Turn 1824",
+  "discovered_turn": 1815,
+  "studied_turns": [
+    1816,
+    1817,
+    1818
+  ],
+  "architecture": {
+    "age_years_estimated": 24000,
+    "height_m_estimated": 280,
+    "central_crystal_height_m_estimated": 64,
+    "foundation_diameter_m_estimated": 420,
+    "concentric_floating_inscription_rings": 7,
+    "material": "Unidentified celestial crystalline alloy",
+    "operational_condition_percent_estimated": 64,
+    "coverage_km2_estimated": 840,
+    "ambient_mana_relative_to_dravenhold_capital_estimated": 48,
+    "affinities": [
+      "Astral",
+      "Light",
+      "Spatial"
+    ],
+    "external_fuel": "None detected"
+  },
+  "systems": [
+    "Celestial Mana Generation Core",
+    "Autonomous Mana Purification",
+    "Regional Mana Distribution Network",
+    "Dimensional Mana Reservoir",
+    "Ambient Mana Regulation",
+    "Self-Sustaining Arcane Circulation",
+    "Living Inscription Architecture",
+    "Celestial Mana Assimilation"
+  ],
+  "control_chamber": {
+    "id": "celestial_nexus_control_chamber",
+    "name": "Central Control Chamber",
+    "permanent": true,
+    "location": "Beneath central crystal; circular inscription interface and 12 suspended golden knowledge crystals",
+    "interface_condition_percent_estimated": 91,
+    "authentication": "Ancient celestial mana signature",
+    "script": "Ancient celestial script, translated in scholarly study",
+    "diagnostic_access": "Available",
+    "administrative_access": "Restricted; operational control not established for Azra",
+    "network_connections": 36,
+    "operational": 23,
+    "inactive": 13,
+    "automated_maintenance": true
+  },
+  "knowledge_crystals": {
+    "original_count": 12,
+    "physical_condition_percent": 100,
+    "estimated_data_integrity_percent": 98,
+    "originals_undisturbed": true,
+    "read_only_archival_connection": true,
+    "records": [
+      {
+        "number": 1,
+        "name": "Celestial Mana Generation",
+        "subject": "Autonomous continuous mana generation architecture",
+        "copied": true,
+        "translated": true,
+        "theoretical_study_complete": true
+      },
+      {
+        "number": 2,
+        "name": "Primordial Mana Refinement",
+        "subject": "Continuous purification and refinement",
+        "copied": true,
+        "translated": true,
+        "theoretical_study_complete": true
+      },
+      {
+        "number": 3,
+        "name": "Dimensional Mana Storage",
+        "subject": "Expanded independent dimensional reservoirs",
+        "copied": true,
+        "translated": true,
+        "theoretical_study_complete": true
+      },
+      {
+        "number": 4,
+        "name": "Regional Mana Distribution",
+        "subject": "Large-scale spatial mana networks",
+        "copied": true,
+        "translated": true,
+        "theoretical_study_complete": true
+      },
+      {
+        "number": 5,
+        "name": "Environmental Mana Regulation",
+        "subject": "Environmental mana concentration management",
+        "copied": true,
+        "translated": true,
+        "theoretical_study_complete": true
+      },
+      {
+        "number": 6,
+        "name": "Celestial Living Inscriptions",
+        "subject": "Adaptive self-restoring inscriptions",
+        "copied": true,
+        "translated": true,
+        "theoretical_study_complete": true
+      },
+      {
+        "number": 7,
+        "name": "Celestial Material Transmutation",
+        "subject": "Specialised celestial crystalline materials",
+        "copied": true,
+        "translated": true,
+        "theoretical_study_complete": true
+      },
+      {
+        "number": 8,
+        "name": "Astral Energy Assimilation",
+        "subject": "Conversion of ambient astral energy into usable mana",
+        "copied": true,
+        "translated": true,
+        "theoretical_study_complete": true
+      },
+      {
+        "number": 9,
+        "name": "Arcane Network Synchronisation",
+        "subject": "Coordination of multiple Nexus structures",
+        "copied": true,
+        "translated": true,
+        "theoretical_study_complete": true
+      },
+      {
+        "number": 10,
+        "name": "Sovereign Mana Domains",
+        "subject": "Artificial high-density cultivation environments",
+        "copied": true,
+        "translated": true,
+        "theoretical_study_complete": true
+      },
+      {
+        "number": 11,
+        "name": "Celestial Nexus Construction",
+        "subject": "Theoretical architectural designs and construction principles",
+        "copied": true,
+        "translated": true,
+        "theoretical_study_complete": true
+      },
+      {
+        "number": 12,
+        "name": "Celestial Nexus Administration",
+        "subject": "Authentication, diagnostics, maintenance and operational control",
+        "copied": true,
+        "translated": true,
+        "theoretical_study_complete": true
+      }
+    ],
+    "copies": {
+      "quantity": 12,
+      "owner": "Azra Franks",
+      "storage": "Sovereign Spatial Treasury",
+      "acquired_day": 2329,
+      "turn": 1818
+    },
+    "study": {
+      "internal_days": 7,
+      "temporal_ratio": "1:10000",
+      "external_seconds": 60.48,
+      "research_expenditure_gold": 0,
+      "outcome": "Theoretical comprehension complete; original systems left undisturbed; practical implementation untested"
+    }
+  },
+  "theoretical_discoveries": [
+    "Self-sustaining generation supplemented by ambient assimilation",
+    "Interconnected scalable regional distribution",
+    "Selective neutral or specialised affinity distribution",
+    "Independent dimensional reservoirs for excess mana",
+    "Environmental adaptation to population, use, vegetation and natural fluctuation",
+    "Incremental network expansion",
+    "Celestial crystalline material designed for mana conductivity, storage, stability and restoration"
+  ],
+  "potential_projects": [
+    "Sovereign Mana Generation Network",
+    "Sovereign Cultivation Domain",
+    "Primordial Sovereign Mana Core",
+    "Sovereign Dimensional Mana Reservoir",
+    "Celestial Crystalline Alloy",
+    "Sovereign Living Inscription Network"
+  ],
+  "operational_status": "Original Nexus operating without alteration; no connection to new dimension yet; theoretical technology studied but no replicated Nexus constructed",
+  "related_records": [
+    "locations/celestial_ruinlands.json",
+    "locations/sovereign_celestial_dimension_aethyrium.json",
+    "locations/sovereign_celestial_world_aethyrium.json",
+    "recovery/checkpoint_turn_1816.json",
+    "recovery/checkpoint_turn_1824.json"
+  ],
+  "continuity_rules": [
+    "Preserve original crystals, 12 copies and existing operation.",
+    "Do not treat scholarly access as completed administrative control or practical implementation.",
+    "All observed dimensions, age and operating figures remain estimates."
+  ]
+}
