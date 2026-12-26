@@ -1,0 +1,45 @@
+{
+  "turn": 1904,
+  "day": 2355,
+  "time": "12:45",
+  "location": "Lythorian Royal Palace, dining hall",
+  "base_checkpoint": "recovery/checkpoint_turn_1896.json",
+  "next_turn": 1905,
+  "next_autosave": 1912,
+  "events": {
+    "1897": "Identified himself as King Azra Franks of Dravenhold to reception officer.",
+    "1898": "Accepted palace escort, met Crown Princess Arabella. Explicit correction: both eyes deactivated after arrival before palace meeting; natural white eyes, Arabella has not seen transformations.",
+    "1899": "Shook Arabella's hand, mutually accepted exhibition duel provisionally Day2360, conditions pending. Guest accommodation offered for all four, room allocation pending. Tournament programme Day2356 opening assessments preliminaries,2357 spellcraft precision control,2358 duelling rounds,2359 advanced rounds semifinals,2360 finals exhibition closing banquet.",
+    "1900": "Accepted capital tour, discussed Astoria reputation and medal. Visited Grand Arcane Boulevard, Lythorian Royal Academy, Enchanted Botanical Gardens, Grand Magical Exchange and Royal Grand Arena as narrated tour attractions.",
+    "1901": "Explained courtship preferences: genuine love, tolerance of antics, knowing him personally, people first money second, almost 50 requests daily.",
+    "1902": "Stated he does not actually own a crown in context of royal regalia; does not remove separate Celestial Sovereign Crown held in Aethyrium vault. Garden pavilion refreshments hosted.",
+    "1903": "Said heart may have room for multiple lovers, accepts challengers. Arabella prefers genuine affection not trophy. Royal luncheon with unnamed King and Queen of Lythoria, Arabella and three imperial princesses.",
+    "1904": "Recounted academy scholarship under commoner alias Edric Turnwell after stabilising poor kingdom, Lord Cassian daughters friends with princesses, befriended Anastasia and Victoria first day, later introduced Aurelia. Sisters recalled perfect 850 score. Arabella asks how royal identity was revealed; awaiting response."
+  },
+  "eyes": {
+    "genesis": "deactivated natural white",
+    "nexus": "deactivated natural white"
+  },
+  "finance": {
+    "treasury_estimate_G": 902887200,
+    "debt_G": 0,
+    "elapsed_days": 0,
+    "new_receipts_G": 0,
+    "new_expenses_booked_G": 0
+  },
+  "travel": {
+    "lythoria": {
+      "arrived": true,
+      "tournament_days": [
+        2356,
+        2360
+      ],
+      "exhibition_duel": "mutually accepted provisionally Day2360, conditions pending",
+      "anastasia_victoria_registration": "intent expressed, formal registration pending",
+      "accommodation": "royal guest suites offered, exact allocation pending"
+    },
+    "everwinter": "after tournament, date pending"
+  },
+  "relationships": "No new commitment or public declaration. Sisters attending as close friends with private mutual love retained. Arabella interested in getting to know Azra.",
+  "continuity": "Retain all previous checkpoint state unless changed. No invented exact Lythorian demographics or names of monarchs."
+}
