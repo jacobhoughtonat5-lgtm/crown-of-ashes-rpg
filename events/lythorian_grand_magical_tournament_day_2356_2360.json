@@ -1,0 +1,121 @@
+{
+  "name": "Lythorian Grand International Magical Tournament",
+  "permanent": true,
+  "days": {
+    "arrival": 2355,
+    "opening": 2356,
+    "closing": 2360,
+    "departure": 2361
+  },
+  "venue": "Lythorian Royal Grand Arena",
+  "attendance_capacity": 48000,
+  "nations": 24,
+  "competitors": 1280,
+  "masters": 46,
+  "grandmasters": 4,
+  "participants": {
+    "Anastasia": {
+      "affinities": [
+        "Gravity",
+        "Spatial",
+        "Earth",
+        "Wind"
+      ],
+      "assessment": 579,
+      "demonstration": 493,
+      "result": "Champion",
+      "record": "8–0",
+      "defeated_grandmasters": [
+        "Aldren Valcrest",
+        "Thaddeus Ironheart",
+        "Helena Brightwood"
+      ],
+      "rank": "Master, Grandmaster assessment pending",
+      "memories": [
+        "Seventeen days of preparation with Azra",
+        "Dedicated championship to Azra and publicly declared love",
+        "Azra publicly reciprocated; embraced and kissed publicly",
+        "Romantic first banquet dance and private affectionate overnight stay"
+      ]
+    },
+    "Victoria": {
+      "affinities": [
+        "Light",
+        "Wind",
+        "Fire"
+      ],
+      "assessment": 565,
+      "demonstration": 492,
+      "result": "Semifinalist",
+      "record": "6–1",
+      "defeated_grandmaster": "Evander Frosthelm",
+      "lost_to": "Helena Brightwood",
+      "memories": [
+        "Seventeen days of preparation with Azra",
+        "Golden semifinal medallion and creativity certificate",
+        "Playful banquet dance and private declaration of love"
+      ]
+    },
+    "Arabella": {
+      "affinities": [
+        "Fire",
+        "Lightning",
+        "Wind"
+      ],
+      "assessment": 572,
+      "demonstration": 481,
+      "result": "Quarterfinalist",
+      "record": "5–1",
+      "lost_to": "Thaddeus Ironheart",
+      "memories": [
+        "Hosted Azra and princesses",
+        "Thirty-minute educational exhibition with Azra, continuous teaching at her limits",
+        "Improved simultaneous casting, elemental coordination and adaptive spellcraft; consolidation needed",
+        "Azra praised her and authorised academic use of recording",
+        "Fairytale banquet dance; expressed personal interest beyond instruction",
+        "Prospective Dravenhold visit and lessons, dates unconfirmed"
+      ]
+    },
+    "Aurelia": {
+      "memories": [
+        "Accompanied Azra and sisters throughout tournament",
+        "Private affectionate moments",
+        "Elegant banquet waltz recalling Imperial Winter Ball",
+        "Expressed hope for future openness of relationships"
+      ]
+    },
+    "Azra": {
+      "memories": [
+        "Demonstrated twelve affinities simultaneously with both eyes dormant",
+        "Publicly reciprocated Anastasia's love; no formal engagement",
+        "Thirty-minute exhibition with Arabella restricted to Fire Lightning Wind, comparable mana output, no weapons, eyes dormant; time-limit conclusion no victor",
+        "Granted academic recording use",
+        "Wore Obsidian Sovereign and Grand Cross of Astorian Liberation at banquet",
+        "Danced with Anastasia, Victoria, Aurelia and Arabella",
+        "Returned home with three imperial princesses Day2361"
+      ]
+    }
+  },
+  "scores": {
+    "assessment_max": 600,
+    "demonstration_max": 500
+  },
+  "relationships": {
+    "Anastasia": "Publicly acknowledged mutual love; no formal engagement",
+    "Aurelia": "Private established relationship",
+    "Victoria": "Private established relationship",
+    "Arabella": "Increased admiration, trust and personal interest; no established romance"
+  },
+  "diplomacy": "Strengthened goodwill; no treaties signed",
+  "source_checkpoints": [
+    "recovery/checkpoint_turn_1896.json",
+    "recovery/checkpoint_turn_1904.json",
+    "recovery/checkpoint_turn_1912.json",
+    "recovery/checkpoint_turn_1920.json",
+    "recovery/checkpoint_turn_1928.json",
+    "recovery/checkpoint_turn_1936.json",
+    "recovery/checkpoint_turn_1944.json",
+    "recovery/checkpoint_turn_1952.json"
+  ],
+  "canon_note": "Permanent shared event and NPC memory reference; private moments remain private; no new rank or commitments inferred."
+}
