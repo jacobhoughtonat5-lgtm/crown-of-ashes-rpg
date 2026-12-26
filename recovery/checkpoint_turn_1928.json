@@ -1,0 +1,41 @@
+{
+  "turn": 1928,
+  "day": 2358,
+  "time": "12:30",
+  "location": "Lythorian Royal Grand Arena private royal dining suite",
+  "base_checkpoint": "recovery/checkpoint_turn_1920.json",
+  "next_turn": 1929,
+  "next_autosave": 1936,
+  "events": {
+    "1921": "Privately teased Aurelia about calling him darling publicly and jealousy; returned for dinner; Arabella requested personal tour of Dravenhold.",
+    "1922": "Agreed to guide Arabella if free. Finished dinner, said goodnight, privately visited Aurelia by teleport, privacy barrier, mutually affectionate kisses.",
+    "1923": "Aurelia requested he stay with her.",
+    "1924": "Joined Aurelia in bed, affectionate teasing; Aurelia expressed trust and love.",
+    "1925": "Held Aurelia until asleep.",
+    "1926": "Gently left sleeping Aurelia, dispelled barrier, teleported to own room and slept.",
+    "1927": "Advanced to arena morning Day2358 08:45. 256 qualified from1280. Schedule 09:00 round256,11:00 round128,12:30 lunch,14:00 round64,16:00 round32,18:00 final16. Rules surrender/ring-out/stoppage, nonlethal, medical protection. Aurelia asked prediction.",
+    "1928": "Predicted Anastasia would narrowly beat Victoria. Watched morning rounds. Round256 Anastasia defeated Cedric Ashbourne Master Earth Lightning surrender2m14s; Victoria defeated Elenora Silvercrest Master Water Ice ring-out3m42s; Arabella defeated Roland Emberheart Master Fire Earth surrender2m51s. Round128 Anastasia defeated Helena Stormvale surrender4m18s; Victoria defeated Alistair Mooncrest ring-out5m36s; Arabella defeated Cassandra Ironwood official stoppage4m47s. All three advanced final64. Lunch12:30, Victoria asked performance; Aurelia mentioned prediction, Victoria asks what it was."
+  },
+  "treasury": {
+    "gold": 915852384,
+    "debt": 0,
+    "previous": 911530656,
+    "baseline_daily_net": 4321728,
+    "days_elapsed": 1,
+    "estimated": true,
+    "new_spending": 0
+  },
+  "player": {
+    "genesis_eye": "deactivated",
+    "nexus_eye": "deactivated",
+    "natural_eye_colour": "white"
+  },
+  "pending": [
+    "Round64 and32 afternoon",
+    "Day2360 exhibition conditions",
+    "Arabella informal visit date pending",
+    "Arena concept not authorised",
+    "Prior financial reconciliation unchanged"
+  ],
+  "inheritance": "All unchanged state inherited from base checkpoint and canonical records."
+}
