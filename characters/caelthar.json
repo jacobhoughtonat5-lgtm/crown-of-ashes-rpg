@@ -1,0 +1,127 @@
+{
+  "id": "caelthar",
+  "name": "Caelthar",
+  "title": "Imperial Custodian of the Celestial Sovereignty of Aethyrium",
+  "permanent": true,
+  "canon_status": "Established permanent independent NPC",
+  "species": "Autonomous magical consciousness",
+  "gender_presentation": "Male",
+  "biological_species": "None; non-biological magical projection",
+  "age_exact": null,
+  "reported_isolation_years": 18462,
+  "age_note": "Claims no living visitor entered Citadel for 18,462 years before Azra; not a verified exact age.",
+  "residence": "Celestial Grand Citadel, Aethyrium (Celestial Ruinlands; future dimensional sanctuary not yet transferred)",
+  "location_record": "locations/celestial_grand_citadel.json",
+  "appearance": {
+    "form": "Translucent regal humanoid magical projection composed of astral mana",
+    "stature": "Tall",
+    "hair": "Long silver hair",
+    "eyes": "Golden",
+    "attire": "Elaborate white robes",
+    "height_cm": null
+  },
+  "established_capabilities": [
+    "Autonomous sapient conversation and adaptation from archaic celestial language to comprehensible Common",
+    "Magical projection within Grand Citadel",
+    "Maintenance and administration of surviving Citadel systems",
+    "Consultation of internal historical and administrative records",
+    "Registration of authorised scholarly mana signatures",
+    "Granting research access and permission within his administrative scope"
+  ],
+  "magical_affinities_exact": null,
+  "mana_reserve_exact": null,
+  "personality": [
+    "Ancient, scholarly and intellectually curious",
+    "Friendly and respectful toward Azra",
+    "Humorous about long isolation",
+    "Dedicated to preserving Aethyrium's history and legacy",
+    "Protective of surviving knowledge and infrastructure",
+    "Hopeful about prospective restoration"
+  ],
+  "independent": true,
+  "role": "Imperial Custodian of the surviving capital; preserves historic identity, administrative systems and repositories; no servant, familiar or subject status.",
+  "historical_knowledge": {
+    "civilisation": "Celestial Sovereignty of Aethyrium",
+    "reported_major_cities": 27,
+    "capital_population_reported": 2800000,
+    "reported_last_living_visitor_years_ago": 18462,
+    "former_guardian": "Celestial Guardian of Aethyrium (Primordial Celestial Ravager); reports artificial creation and deterioration of governing consciousness, communication lost roughly 11000 years ago",
+    "note": "His historical claims are reported, not independently verified."
+  },
+  "relationship_with_azra": {
+    "status": "Friendly scholarly collaborator, trusted preservation partner; respects Azra's accomplishments",
+    "agreement": {
+      "accepted_day": 2329,
+      "accepted_turn": 1823,
+      "parties": [
+        "Azra Franks",
+        "Caelthar"
+      ],
+      "status": "Active; Azra's unique mana signature registered by Caelthar",
+      "terms": {
+        "exclusive_access": "Azra is sole authorised external scholar and visitor to surviving capital under Caelthar's administration, with authority to permit additional visitors.",
+        "knowledge_access": "Unrestricted access to surviving scholarly, imperial and restricted repositories within Caelthar's authority; permission to copy, translate, study, adapt and implement preserved knowledge.",
+        "research_facilities": "Access to surviving laboratories, cultivation chambers and magical infrastructure.",
+        "restoration": "Permission to restore damaged structures and magical systems.",
+        "dimensional_preservation": "Permission to relocate the surviving capital to independent stable dimension, contingent on preserving integrity; actual relocation remains pending.",
+        "knowledge_exchange": "Azra shares his own magical discoveries and acquired draconic knowledge at his discretion; exact transfer not yet recorded.",
+        "historical_preservation": "Preserve Aethyrium's identity, history, knowledge and scholarly achievements.",
+        "custodian": "Caelthar retains independent consciousness and role as Imperial Custodian; no automatic subordination or political annexation."
+      },
+      "scope": "Surviving capital and holdings under Caelthar's administration only; other 26 historic cities not located and not included by default."
+    },
+    "prior_interactions": [
+      "Discussed Azra's Genesis Eye, Sovereign Inscription Fingers, draconic cultivation, 500 m magical warship and kingdom development.",
+      "Offered private imperial research access and reciprocal knowledge exchange.",
+      "Welcomed creation of preservation dimension and outer miniature world; looks forward to seeing Aethyrium flourish."
+    ],
+    "knowledge_transfer_status": "Azra granted access and copied 12 Nexus crystals before meeting; no completed transfer of Azra's personal or draconic research to Caelthar yet specified."
+  },
+  "history": [
+    {
+      "day": 2329,
+      "turn": 1819,
+      "event": "First direct meeting with Azra in Grand Celestial Throne Hall."
+    },
+    {
+      "day": 2329,
+      "turn": 1820,
+      "event": "Recounted former civilisation and guardian origins."
+    },
+    {
+      "day": 2329,
+      "turn": 1821,
+      "event": "Offered knowledge exchange and access to surviving imperial research."
+    },
+    {
+      "day": 2329,
+      "turn": 1822,
+      "event": "Negotiated exclusive scholarly access and preservation terms."
+    },
+    {
+      "day": 2329,
+      "turn": 1823,
+      "event": "Agreement accepted; registered Azra's signature and witnessed inner preservation dimension."
+    },
+    {
+      "day": 2329,
+      "turn": 1824,
+      "event": "Witnessed miniature world and nested architecture; relocation remains pending."
+    }
+  ],
+  "related_records": [
+    "locations/celestial_grand_citadel.json",
+    "locations/celestial_ruinlands.json",
+    "locations/sovereign_celestial_dimension_aethyrium.json",
+    "locations/sovereign_celestial_world_aethyrium.json",
+    "locations/celestial_mana_nexus.json",
+    "recovery/checkpoint_turn_1824.json"
+  ],
+  "continuity_rules": [
+    "Retain independent sapience, personality and role; no automatic allegiance or ownership transfer.",
+    "Do not invent exact age, combat power, full magical abilities or mana reserves.",
+    "Retain initial appearance and all established relationships and agreement terms.",
+    "Do not make him or Citadel inhabit the miniature world physically until actual relocation.",
+    "Registration advances neither day nor turn."
+  ]
+}
