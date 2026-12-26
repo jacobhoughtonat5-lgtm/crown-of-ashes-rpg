@@ -150,7 +150,8 @@
     "Marcelle": "Treasurer; knows new construction projects, financial projections and planned developments; no authority to approve new discretionary spending.",
     "Rowan": "Diplomacy councillor; involved in northern integration.",
     "Vaelthar": "Trusted independent friend, Ancient Draconic Cultivation mentor and scholarly collaborator; guardian of Wandering Isle; exchanged voluntary specimens and gifts, collaborated on Sovereign Inscription Fingers; interested in visiting Dravenhold and attending a future wedding. Distinct from Vaeltharion. Record: characters/vaelthar.json. Established through Turn 1705, Day 2256.",
-    "Aethron": "Friendly independent primordial custodian and scholarly associate; administers Coastal Sanctuary and Grand Archive; completed reciprocal knowledge exchange, assisted research, and welcomed return visits. Record: characters/aethron.json. Established through Turn 1705, Day 2256."
+    "Aethron": "Friendly independent primordial custodian and scholarly associate; administers Coastal Sanctuary and Grand Archive; completed reciprocal knowledge exchange, assisted research, and welcomed return visits. Record: characters/aethron.json. Established through Turn 1705, Day 2256.",
+    "Nytharion": "Trusted independent friend and scholarly collaborator; female Primordial Void Serpent; voluntarily exchanged knowledge and samples, mastered Primordial Serpentine Transfiguration under Azra, visited Dravenhold and chose Astral Serpent Sanctuary outside the kingdom. Mutual standing invitations; no allegiance or romance. Guild bounty permanently withdrawn, reward declined. Record: characters/nytharion.json. Established through Turn 1804, Day 2329."
   },
   "personality": "Player controlled",
   "morality": "Player controlled",
