@@ -73,7 +73,7 @@
     },
     {
       "name": "Primordial Dimensional Dragon Ocular Tissue",
-      "quantity": 5,
+      "quantity": 4,
       "unit": "g",
       "rank": "Primordial",
       "preliminary_properties": [
@@ -81,11 +81,23 @@
         "Overlapping spatial environment recognition",
         "Exceptional spatial awareness",
         "Potential Genesis Eye research compatibility"
+      ],
+      "quantity_acquired": 5,
+      "quantity_consumed": 1,
+      "quantity_remaining": 4,
+      "consumption_history": [
+        {
+          "day": 2329,
+          "turn": 1841,
+          "quantity_g": 1,
+          "purpose": "Nexus Eye",
+          "record": "items/nexus_eye.json"
+        }
       ]
     },
     {
       "name": "Primordial Dimensional Dragon Mana-Bearing Tissue",
-      "quantity": 25,
+      "quantity": 20,
       "unit": "g",
       "rank": "Primordial",
       "preliminary_properties": [
@@ -93,12 +105,49 @@
         "Biological mana storage",
         "Adaptive mana circulation",
         "Potential supplementary mana heart research"
+      ],
+      "quantity_acquired": 25,
+      "quantity_consumed": 5,
+      "quantity_remaining": 20,
+      "consumption_history": [
+        {
+          "day": 2329,
+          "turn": 1841,
+          "quantity_g": 5,
+          "purpose": "Nexus Eye",
+          "record": "items/nexus_eye.json"
+        }
       ]
     }
   ],
   "preservation": "Enchanted preservation containers",
-  "consumed_samples": [],
-  "research_status": "Unmodified; preliminary properties not experimentally verified",
+  "consumed_samples": [
+    {
+      "name": "Primordial Dimensional Dragon Ocular Tissue",
+      "day": 2329,
+      "turn": 1841,
+      "quantity": 1,
+      "unit": "g",
+      "purpose": "Nexus Eye",
+      "record": "items/nexus_eye.json"
+    },
+    {
+      "name": "Primordial Dimensional Dragon Mana-Bearing Tissue",
+      "day": 2329,
+      "turn": 1841,
+      "quantity": 5,
+      "unit": "g",
+      "purpose": "Nexus Eye",
+      "record": "items/nexus_eye.json"
+    }
+  ],
+  "research_status": "Ocular and mana-bearing tissue partially consumed by Nexus Eye, remaining samples preserved. Blood and botanical samples unchanged.",
   "checkpoint_reference": "recovery/checkpoint_turn_1680.json",
-  "persistence_note": "Permanent supplemental inventory record; inherit in future saves without double counting botanical acquisitions already recorded in checkpoint 1680. No alcohol transferred."
+  "persistence_note": "Permanent supplemental inventory record; inherit in future saves without double counting botanical acquisitions already recorded in checkpoint 1680. No alcohol transferred.",
+  "latest_inventory_transaction": {
+    "day": 2329,
+    "turn": 1841,
+    "record": "items/nexus_eye.json",
+    "quantity_field_note": "quantity is now remaining stock for partially used samples; quantity_acquired preserves original amounts."
+  }
 }
