@@ -1,0 +1,48 @@
+{
+  "turn": 1896,
+  "day": 2355,
+  "time": "09:04",
+  "location": "Lythorian capital, near royal district",
+  "base_checkpoint": "recovery/checkpoint_turn_1888.json",
+  "next_turn": 1897,
+  "next_autosave": 1904,
+  "events": {
+    "1889": "Azra casually disclosed Arabella courtship tournament and exhibition duel invitation.",
+    "1890": "Confirmed attendance; Anastasia and Victoria want training and attendance, Victoria suggested public kiss.",
+    "1891": "Suggested Aurelia flirt while watching; sisters jokingly agreed winner gets Azra for evening; no binding commitment.",
+    "1892": "Specified adaptive magical combat instruction.",
+    "1893": "17 days intensive training without temporal acceleration, Day2337 to2354; Anastasia advanced Master qualitative assessment, no Grandmaster breakthrough; Victoria significant improvements in light magic, illusions, constructs, perception, efficiency, defence, adaptability, existing rank unchanged pending assessment.",
+    "1894": "Kissed Anastasia, announced teleportation with both eyes tomorrow.",
+    "1895": "Suggested arriving as friends; sisters agreed discretion, Aurelia would not lie if directly asked.",
+    "1896": "Reaffirmed love for all three, public declaration optional. Day2355 09:00 activated both eyes, spatial/dimensional perception established destination from geographical information, teleported four travellers with luggage, arrived 09:04 near Lythorian royal district. Reception officer recognised imperial princesses, asked Azra's name; awaiting response."
+  },
+  "finance": {
+    "previous_estimate_G": 825096096,
+    "elapsed_days": 18,
+    "baseline_daily_net_G": 4321728,
+    "baseline_accrual_G": 77791104,
+    "treasury_estimate_G": 902887200,
+    "debt_G": 0,
+    "new_contract_receipts_G": 0,
+    "railway_capital_disbursed_G": 0,
+    "travel_costs_booked_G": 0
+  },
+  "travel": {
+    "lythoria": {
+      "arrived": true,
+      "tournament_days": [
+        2356,
+        2360
+      ],
+      "registration_pending": true,
+      "accommodation_pending": true,
+      "exhibition_duel_not_confirmed": true
+    },
+    "everwinter": "after tournament, date pending"
+  },
+  "eyes": {
+    "genesis": "active Divine Empyrean",
+    "nexus": "active Void Empyrean"
+  },
+  "continuity": "Retain previous checkpoint state except changes above. No formal engagement or public declaration yet. Training gains qualitative, no numerical mana changes. No new Aurelmont income booked."
+}
