@@ -1,0 +1,158 @@
+{
+  "turn": 2008,
+  "day": 2364,
+  "time": "13:05",
+  "location": "Dravenhold Royal Castle private lounge",
+  "base_checkpoint": "recovery/checkpoint_turn_2000.json",
+  "next_turn": 2009,
+  "next_autosave": 2016,
+  "events": {
+    "2001": "Azra teleported Isolde and luggage to castle09:01; voluntary five-night visit began. Elin greeted, Aurelia Anastasia Victoria met Isolde.",
+    "2002": "Azra joked accidental marriage certificate and10b dowry, Isolde clarified no marriage/dowry, admitted affection. Princesses welcomed her and began private conversation.",
+    "2003": "Azra joked princesses see through lies, left them and attended council09:20.",
+    "2004": "Authorised RACC expansion10000→15000, 20 additional divisions of250,37.5m G allocated, progressive30d mobilisation. Everwinter railway internal cost estimate159m G presented.",
+    "2005": "Authorised full Everwinter railway159m G; available treasury582282752 G. Existing Aurelmont and industrial allocations retained.",
+    "2006": "Visited Eleanor at academy10:05, played with godson Arthur aged215 days, healthy, Warseer Eyes dormant, Voss Warseer Physiology V2.",
+    "2007": "Joked teaching Arthur charm, returned castle11:30, read primordial demonology until12:15 while four women privately conversed. Newly introduced lore, no powers acquired.",
+    "2008": "Read The Eyes Beyond the Veil, translated Ancient High Celestial,12:20–13:05. Preliminary ocular theory only; both eyes dormant, no modifications. Princesses and Isolde emerged from private conversation, warm reception."
+  },
+  "finance": {
+    "available_estimated_G": 582282752,
+    "debt_G": 0,
+    "prior_available_G": 778782752,
+    "racc_expansion_G": 37500000,
+    "everwinter_railway_G": 159000000,
+    "new_treaty_receipts_G": 0
+  },
+  "racc": {
+    "current_personnel": 10000,
+    "target_personnel": 15000,
+    "target_divisions": 60,
+    "division_size": 250,
+    "new_personnel": 5000,
+    "mobilisation_days_estimated": 30,
+    "allocations_target": {
+      "industrial": 5500,
+      "aurelmont": 4500,
+      "everwinter": 5000
+    },
+    "expansion_cost_breakdown_G": {
+      "recruitment_initial_salaries": 10000000,
+      "equipment": 9000000,
+      "training": 6000000,
+      "accommodation": 5000000,
+      "transport_supplies": 4500000,
+      "administration": 3000000
+    },
+    "industrial_release_targets": [
+      {
+        "day": 2386,
+        "personnel": 400
+      },
+      {
+        "day": 2391,
+        "personnel": 1100
+      },
+      {
+        "day": 2401,
+        "personnel": 500
+      },
+      {
+        "day": 2421,
+        "personnel": 1500
+      },
+      {
+        "day": 2436,
+        "personnel": 2000
+      }
+    ],
+    "caveat": "Recruitment underway, release subject to completion/handover; recurring payroll pending."
+  },
+  "everwinter_railway": {
+    "status": "Signed1997, construction budget authorised2005",
+    "network_km": 8400,
+    "stations": 120,
+    "maintenance_complexes": 12,
+    "ownership": "100% Dravenhold",
+    "commercial_valuation_G": 500000000,
+    "approved_incremental_G": 159000000,
+    "breakdown_G": {
+      "tracks": 48000000,
+      "tunnels": 29000000,
+      "inscriptions": 24000000,
+      "stations": 19000000,
+      "rolling_stock": 17000000,
+      "incremental_labour": 0,
+      "logistics": 12000000,
+      "contingency": 10000000
+    },
+    "caveat": "Existing payroll excluded; additional recurring payroll, material opportunity cost, availability and timetable pending. No revenue yet."
+  },
+  "research": {
+    "demonology": {
+      "status": "Preliminary reading only",
+      "origins": [
+        "Natural-born",
+        "Mana-born",
+        "Ascended",
+        "Corrupted",
+        "Primordial"
+      ],
+      "classifications": [
+        "Lesser Demon",
+        "Greater Demon",
+        "High Demon",
+        "Archdemon",
+        "Demon Lord",
+        "Demon Sovereign",
+        "Primordial Demon"
+      ],
+      "concepts": [
+        "Demonic Mana Core",
+        "Adaptive Mana Circulation",
+        "Regenerative Architecture",
+        "Hereditary Affinity Expression",
+        "Dimensional Adaptation",
+        "Evolutionary Potential"
+      ],
+      "note": "Ancestry not moral disposition, political titles not strength ranks; compatibility and coordinates unverified."
+    },
+    "ocular": {
+      "title": "The Eyes Beyond the Veil",
+      "language": "Ancient High Celestial translated",
+      "phenomena": [
+        "Causal Vision",
+        "Origin Sight",
+        "Conceptual Perception",
+        "Dimensional Parallax",
+        "Mana Resonance Vision",
+        "Existential Sight",
+        "Ocular Memory Crystallisation",
+        "Dreamscape Vision",
+        "Chronological Echo Sight",
+        "Primordial Inscription Sight",
+        "Probability Vision",
+        "Infinite Focal Architecture"
+      ],
+      "theories": [
+        "Autonomous Ocular Cultivation",
+        "Dimensional Ocular Reservoir",
+        "Adaptive Ocular Evolution",
+        "Multilayered Ocular Consciousness",
+        "Ocular Law Resonance",
+        "Primordial Ocular Ascension"
+      ],
+      "status": "Preliminary theoretical reading, no acquired abilities or modifications; newly introduced campaign lore."
+    }
+  },
+  "player": {
+    "genesis_eye": "Dormant",
+    "nexus_eye": "Dormant",
+    "health": "Excellent"
+  },
+  "isolde": {
+    "visit": "Day1 of voluntary five nights, extendable",
+    "relationship": "Mutual affection, no marriage or engagement; warmly received by princesses"
+  },
+  "continuity": "Supplemental checkpoint, main save not overwritten; all earlier records retained."
+}
