@@ -86,7 +86,8 @@
     "magical_beast_corpses": {
       "contents": [
         "ancient_highland_behemoth_day1497",
-        "greater_mountain_wyvern_day1497"
+        "greater_mountain_wyvern_day1497",
+        "primordial_celestial_ravager_day2329"
       ],
       "stasis": true,
       "isolated": true
@@ -269,6 +270,39 @@
       "temporal_stasis": true,
       "harvested": false,
       "research_materials_separately_counted": false
+    },
+    {
+      "id": "primordial_celestial_ravager_day2329",
+      "name": "Primordial Celestial Ravager",
+      "rank": "SS+",
+      "rank_note": "Contract difficulty; actual individual rank unverified",
+      "quantity": 1,
+      "age_years_estimated": 17800,
+      "height_m_estimated": 134,
+      "wingspan_m_estimated": 286,
+      "mass_kg_estimated": 28400000,
+      "affinities": [
+        "Astral",
+        "Light",
+        "Spatial",
+        "Gravity"
+      ],
+      "condition": "Complete deceased corpse, restored to 100% structural condition, heart and all organs intact, 38% residual original mana estimated; not resurrected",
+      "structural_integrity_percent": 100,
+      "residual_mana_percent_estimated": 38,
+      "heart_intact": true,
+      "celestial_eyes_intact": 4,
+      "wings_intact": 6,
+      "compartment": "magical_beast_corpses",
+      "temporal_stasis": true,
+      "owner": "Azra Franks",
+      "deposited_day": 2329,
+      "deposited_time": "17:40",
+      "deposited_turn": 1814,
+      "harvested": false,
+      "consumed": false,
+      "research_materials_separately_counted": false,
+      "record": "inventory/primordial_celestial_ravager.json"
     }
   ],
   "transactions": [
@@ -311,6 +345,18 @@
       "reproductive_cell_samples": 1,
       "destination": "Dawnward Physiology research",
       "other_parts_preserved": true
+    },
+    {
+      "id": "deposit_day2329_1740_primordial_celestial_ravager",
+      "type": "deposit",
+      "item_id": "primordial_celestial_ravager_day2329",
+      "quantity": 1,
+      "source": "Celestial Ruinlands",
+      "destination": "magical_beast_corpses",
+      "day": 2329,
+      "time": "17:40",
+      "turn": 1814,
+      "record": "inventory/primordial_celestial_ravager.json"
     }
   ],
   "integration_rules": [
