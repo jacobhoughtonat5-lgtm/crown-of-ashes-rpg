@@ -1,0 +1,107 @@
+{
+  "id": "seraphina_aurelmont",
+  "name": "Princess Seraphina Aurelmont",
+  "permanent": true,
+  "age": 24,
+  "age_reference_day": 2329,
+  "title": "First Princess of Aurelmont",
+  "house": "Aurelmont",
+  "father": "King Frederick IV",
+  "birth_order": "Eldest daughter",
+  "marital_status": "Unmarried",
+  "nationality": "Kingdom of Aurelmont",
+  "capital": "Auremont",
+  "appearance": {
+    "hair": "Golden blonde",
+    "eyes": "Sapphire blue",
+    "reputation": "Beautiful",
+    "height_cm": null,
+    "other_dimensions": null,
+    "observed_attire": [
+      "Ivory gown with navy embroidery and gold jewellery at negotiations",
+      "Ivory travel coat with navy embroidery at farewell"
+    ]
+  },
+  "education": {
+    "highly_educated": true,
+    "languages_fluent_count": 4,
+    "languages_names": null
+  },
+  "personality": {
+    "observed": [
+      "Intelligent",
+      "Commercially active",
+      "Diplomatically capable",
+      "Playful",
+      "Competitive",
+      "Personally confident"
+    ],
+    "boundary": "Expressed reluctance to compete for a committed man's affection"
+  },
+  "magic": {
+    "rank": null,
+    "affinities": null
+  },
+  "role": "Royal diplomatic and commercial representative; personally requested leadership of Aurelmont delegation to Dravenhold",
+  "delegation": [
+    "Lord Edmund Sterling — Minister of Commerce",
+    "Lady Helena Ashford — Royal economic adviser",
+    "Lord Cedric Whitmore — Minister of Infrastructure",
+    "Sir Alistair Hawthorne — Royal diplomatic representative"
+  ],
+  "history": [
+    {
+      "day": 2335,
+      "events": [
+        "Arrived in Westhaven and negotiated with Azra, Marcelle, Rowan and Elin",
+        "Signed both commodity and railway treaties, subsequently signed by Azra",
+        "Requested personal tour and lunch; lunch at Azure Terrace",
+        "Shared playful discussion of romantic defences and marriage; Azra complimented her beauty and personality",
+        "Afternoon walk, ice cream, sunset dinner at Golden Horizon, drinks and moonlight walk",
+        "Expressed desire for future personal meetings; Azra welcomed them",
+        "Implied kiss was playfully declined by Azra placing finger on her lips and whispering to try harder next time; he pointed out guards watching; no kiss occurred"
+      ]
+    },
+    {
+      "day": 2336,
+      "events": [
+        "Farewell at Westhaven diplomatic quay",
+        "Azra warmly hugged her and thanked her; requested no scandalous account to her father",
+        "Personal invitation to Aurelmont remains undated",
+        "Delegation departed"
+      ]
+    }
+  ],
+  "relationships": {
+    "azra": {
+      "status": "Friendly diplomatic relationship with mutual flirtation and personal interest; no formal courtship, engagement or established romance",
+      "azra_position": "Explicitly stated on turn1876 that he is not in love with Seraphina",
+      "memories": "Retains firsthand shared negotiations, date and farewell; does not know private conversations she did not witness",
+      "pending": "Future personal visit to Aurelmont not scheduled; reaction to Anastasia public declaration not established; receipt of news unconfirmed"
+    }
+  },
+  "diplomatic_legacy": {
+    "commodity_treaty": {
+      "duration_years": 20,
+      "annual_gross_G": 215000000,
+      "status": "Signed and ratified; actual receipts not verified"
+    },
+    "railway_treaty": {
+      "length_km": 3800,
+      "ownership": "100% Dravenhold",
+      "status": "Signed and ratified; construction budget preliminary pending approval and resource checks"
+    },
+    "other": "Permanent Aurelmont trading quarter in Westhaven, direct maritime routes and reciprocal preferential tariffs"
+  },
+  "last_confirmed_location": "Departed Westhaven with Aurelmont delegation Day2336; current exact location unconfirmed",
+  "source_checkpoints": [
+    "recovery/checkpoint_turn_1856.json",
+    "recovery/checkpoint_turn_1864.json",
+    "recovery/checkpoint_turn_1872.json",
+    "recovery/checkpoint_turn_1880.json",
+    "recovery/checkpoint_turn_1888.json"
+  ],
+  "canon_rules": "Preserve independent agency, established memories and boundaries; do not infer magical abilities, physical measurements, love, jealousy or knowledge of unwitnessed events.",
+  "registered_day": 2361,
+  "registered_turn": 1954
+}
