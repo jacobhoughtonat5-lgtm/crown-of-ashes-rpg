@@ -1,0 +1,51 @@
+{
+  "turn": 1872,
+  "day": 2335,
+  "time": "sunset",
+  "location": "The Golden Horizon, Westhaven",
+  "base_checkpoint": "recovery/checkpoint_turn_1864.json",
+  "next_turn": 1873,
+  "next_autosave": 1880,
+  "events": {
+    "1865": "Seraphina signed both treaties; requested tour and lunch.",
+    "1866": "Azra signed both treaties, thanked council, accepted date.",
+    "1867": "Azra directed internal sourcing from royal mine, forestry, RACC and ships where appropriate. Preliminary internal estimate 120m G. Walk with Seraphina.",
+    "1868": "Removed 32m RACC existing payroll from incremental budget, revised 88m G. Lunch Azure Terrace paid 18 G personal.",
+    "1869": "Playful honey trap and magical defenses discussion.",
+    "1870": "Azra jokingly evaded marital question; Seraphina stated she does not wish to compete for a committed man's affection.",
+    "1871": "Azra complimented beauty and personality; Seraphina invited afternoon together.",
+    "1872": "Azra took her arm, invited playful challenge to defenses but nothing too scandalous. Romantic walk, ice cream, sunset dinner at Golden Horizon. Seraphina placed hand on his and expressed desire to meet again personally, awaiting response."
+  },
+  "finance": {
+    "treasury_estimate_G": 816452640,
+    "debt_G": 0,
+    "personal_lunch_G": 18,
+    "ice_cream_and_dinner_cost": "not specified or booked",
+    "new_revenue_received": 0,
+    "railway_capital_disbursed": 0
+  },
+  "treaties": {
+    "status": "both signed and ratified",
+    "commodity_annual_G": 215000000,
+    "years": 20,
+    "railway_km": 3800,
+    "ownership": "100% Dravenhold",
+    "commercial_valuation_G": 190000000,
+    "incremental_budget_estimate_G": 88000000,
+    "breakdown_G": {
+      "metals": 24000000,
+      "forestry": 6000000,
+      "RACC_incremental_payroll": 0,
+      "inscriptions_components": 28000000,
+      "transport": 8000000,
+      "stations": 16000000,
+      "contingency": 6000000
+    },
+    "budget_status": "preliminary pending approval and resource checks",
+    "monthly_net_railway_range_G": [
+      13200000,
+      21200000
+    ]
+  },
+  "continuity": "All prior checkpoint state retained unless explicitly changed. No formal romantic commitment to Seraphina; existing relationships unchanged. Delegation scheduled departure tomorrow morning. Eyes last activated 1856, no explicit deactivation."
+}
