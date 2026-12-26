@@ -1,0 +1,77 @@
+{
+  "turn": 2000,
+  "day": 2364,
+  "time": "09:00",
+  "location": "Everwinter Royal Palace entrance hall",
+  "base_checkpoint": "recovery/checkpoint_turn_1992.json",
+  "next_turn": 2001,
+  "next_autosave": 2008,
+  "events": {
+    "1993": "Reviewed Everwinter military expenditure 09:52–11:40. Potential annual savings51m G, defence480m→429m; provisions12m, procurement12m, naval maintenance13m, facilities6m, logistics5m, administration3m. Salaries pensions training essential services preserved. Isolde ordered independent verification; no savings realised.",
+    "1994": "Joked about 51m gold lunch, joined Isolde private terrace lunch 12:00–13:05, she expressed interest in visiting Dravenhold and meeting three princesses.",
+    "1995": "Azra jokingly offered to steal Isolde for several nights; she welcomed voluntary visit. Returned negotiations13:25, final drafts presented.",
+    "1996": "Azra joked dowry and accepted terms. Isolde signed both treaties; Azra signature pending at that turn.",
+    "1997": "Azra joked marriage certificate and signed both treaties13:38. Both authenticated and legally binding subject to phased deliveries, price and capacity verification. No marriage or engagement. Isolde kissed cheek. Construction funding separately pending.",
+    "1998": "Joked billion gold dowry worth more, spent afternoon and evening with Isolde: gardens14:00, commercial district16:20, private dinner18:15, drawing room20:30, affectionate farewell embrace and cheek kiss23:45, slept separate guest chamber23:55. Hospitality paid by Isolde.",
+    "1999": "Day2364 awoke07:30 rested, breakfast08:00 with Isolde, she offered several days personal visit. Baseline daily income4321728 G credited.",
+    "2000": "Azra joked accidental teleport with queen attached. Isolde willingly took arm, arranged five nights personal visit extendable, no diplomatic escort, Chancellor Winterborne routine affairs, magical correspondence urgent matters. Luggage ready09:00 entrance hall, awaiting Azra teleport; no travel yet."
+  },
+  "finance": {
+    "available_estimated_G": 778782752,
+    "debt_G": 0,
+    "baseline_daily_net_G": 4321728,
+    "new_treaty_receipts_G": 0,
+    "new_construction_authorisations_G": 0
+  },
+  "treaties": {
+    "railway": {
+      "status": "Signed both sovereigns turn1997 day2363 13:38",
+      "network_km": 8400,
+      "stations": 120,
+      "maintenance_complexes": 12,
+      "commercial_valuation_G": 500000000,
+      "ownership": "100% Dravenhold, equal pricing, host territorial sovereignty, free land corridors subject to protections",
+      "annual_gross_range_G": [
+        576000000,
+        816000000
+      ],
+      "annual_operating_G": 144000000,
+      "annual_net_range_G": [
+        432000000,
+        672000000
+      ],
+      "funding": "Separate authorisation pending, actual internal cost not calculated"
+    },
+    "maritime": {
+      "status": "Signed both sovereigns turn1997, phased deliveries and final unit price and capacity verification required",
+      "duration_years": 20,
+      "annual_gross_G": 899714285,
+      "total_nominal_G": 17994285700,
+      "agriculture": "Excluded",
+      "commercial_quarters": {
+        "Dravenhold_in_Everwinter": 6,
+        "Everwinter_in_Westhaven": 1
+      },
+      "crown_annual_provisional_G": 135000000,
+      "private_annual_provisional_G": 764714285,
+      "caveats": "Commodity quantities and prices retained from checkpoint1992; brewery price inconsistency and aggregate capacity shortfall pending; shipping separate; no receipts or net profit verified."
+    }
+  },
+  "everwinter_review": {
+    "potential_annual_savings_G": 51000000,
+    "projected_defence_G": 429000000,
+    "projected_surplus_before_imports_G": 851000000,
+    "projected_surplus_after_imports_G": 716000000,
+    "status": "Independent verification pending, no implemented savings"
+  },
+  "player": {
+    "health": "Excellent, fully rested",
+    "genesis_eye": "Dormant",
+    "nexus_eye": "Dormant"
+  },
+  "isolde": {
+    "relationship": "Mutual affectionate flirtation, cheek kisses, no formal engagement or marriage",
+    "visit": "Voluntary personal guest, five nights planned extendable, no escort, luggage ready, awaiting teleport"
+  },
+  "continuity": "Supplemental checkpoint preserves previous records. Main save not overwritten."
+}
