@@ -4,15 +4,15 @@
   "permanent": true,
   "canon_status": "Established permanent campaign location",
   "day": 2329,
-  "latest_reference_turn": 1824,
+  "latest_reference_turn": 1830,
   "classification": "Underground imperial storage complex",
-  "current_location": "Vareth — Celestial Ruinlands (approximately 2,850 km east of imperial capital)",
+  "current_location": "Sovereign Celestial Dimension — Aethyrium, Celestial Ruinlands",
   "current_parent_location": "celestial_ruinlands",
   "planned_destination": "locations/sovereign_celestial_dimension_aethyrium.json",
-  "relocation_status": "Not commenced; no relocation performed as of Turn 1824",
+  "relocation_status": "Completed turn 1825; fully restored",
   "discovered_turn": 1815,
   "description": "Vast underground structure protected by sophisticated spatial barrier; substantial concentrations of magical materials detected by Genesis Eye. Distinct from Citadel's Celestial Treasury.",
-  "status": "No entry, barrier modification, material count or extraction recorded.",
+  "status": "All ten repositories visited turn 1827; preliminary inventory; no extraction",
   "access": "Within Caelthar-administered capital subject to preservation agreement; no completed individual exploration beyond survey unless stated",
   "related_records": [
     "locations/celestial_ruinlands.json",
@@ -22,7 +22,206 @@
     "recovery/checkpoint_turn_1824.json"
   ],
   "continuity_rules": [
-    "Preserve site and known features; unverified contents remain unspecified.",
-    "No automatic loot, knowledge, samples, restoration or relocation by registering."
-  ]
+    "Preserve all holdings in vault; scholarly access does not transfer ownership or grant mastery.",
+    "Relocation complete turn 1825.",
+    "No extraction or expenditure recorded."
+  ],
+  "specifications": {
+    "age_years_estimated": 24000,
+    "depth_m": 1800,
+    "footprint_km2": 4.8,
+    "levels": 24,
+    "spatial_expansion": 10,
+    "effective_floor_area_km2": 1152,
+    "condition_percent": 100,
+    "administrator": "Caelthar",
+    "authorised_external_access": "Azra Franks"
+  },
+  "inventory": {
+    "primordial_materials_kg": {
+      "Primordial Astralium": 18400,
+      "Primordial Celestialium": 42600,
+      "Primordial Chronosium": 8250,
+      "Primordial Voidium": 12800,
+      "Sovereign Aetherium": 186000,
+      "Primordial Gravitanium": 34500,
+      "Eternal Adamantine": 64000,
+      "Celestial Crystalline Alloy": 280000,
+      "Primordial Orichalcum": 26400,
+      "Dimensional Silver": 19200,
+      "Sovereign Mithril": 148000,
+      "Primordial Solar Gold": 16800
+    },
+    "biological": {
+      "Primordial Celestial Dragon Mana Heart": 3,
+      "Primordial Chronos Dragon Mana Heart": 2,
+      "Primordial Dimensional Dragon Mana Heart": 2,
+      "Primordial Void Dragon Mana Heart": 4,
+      "Primordial Astral Phoenix Mana Heart": 6,
+      "Primordial World Serpent Mana Heart": 1,
+      "Primordial Celestial Dragon Eyes": 8,
+      "Primordial Oracle Dragon Eyes": 6,
+      "Primordial Chronos Dragon Eyes": 4,
+      "Primordial Dimensional Dragon Eyes": 4,
+      "Primordial Dreamweaver Dragon Eyes": 12,
+      "Primordial World Serpent Eyes": 2,
+      "Primordial Celestial Sovereign Ocular Tissue samples": 24,
+      "blood samples": 1846,
+      "neural samples": 624,
+      "reproductive samples": 982,
+      "mana-bearing samples": 1280,
+      "complete creature specimens": 38
+    },
+    "botanical_seeds": {
+      "Primordial Celestial Worldtree": 12,
+      "Eternal Mana Tree": 48,
+      "Primordial Dragonheart Tree": 120,
+      "Sovereign Astral Lotus": 240,
+      "Chronos Blossom": 180,
+      "Primordial Void Orchid": 96,
+      "Celestial Immortality Fruit": 32,
+      "Primordial Solar Tree": 64,
+      "Sovereign Lunar Flower": 480,
+      "additional species count": 386
+    },
+    "mana_tonnes": {
+      "standard purified crystals": 4800,
+      "superior crystals": 1200,
+      "sovereign crystals": 240,
+      "primordial crystals": 48,
+      "pure astral crystals": 18,
+      "pure spatial crystals": 12,
+      "pure temporal crystals": 6,
+      "pure void crystals": 8,
+      "crystallised neutral mana": 84
+    },
+    "condensed_primordial_mana_essence_litres": 24000,
+    "artefacts": {
+      "legendary": 486,
+      "sovereign": 128,
+      "primordial": 24,
+      "jewellery": 1840,
+      "scholarly_instruments": 624,
+      "spatial_storage": 286,
+      "temporal_research": 48,
+      "cultivation": 184,
+      "environmental": 96
+    },
+    "experimental": {
+      "Artificial Primordial Mana Hearts": 8,
+      "Artificial Supplementary Mana Cores": 24,
+      "Artificial Celestial Eyes pairs": 12,
+      "Artificial Dimensional Eyes pairs": 4,
+      "Artificial Temporal Eyes pairs": 3,
+      "Artificial Mana Circulatory Networks": 16,
+      "Living Biological Inscription Matrices": 48,
+      "Autonomous Regenerative Tissue Constructs": 32,
+      "Artificial Mana Generation Organs": 18,
+      "Artificial Biological Vessel Prototypes": 6,
+      "Autonomous Magical Consciousness Cores": 12
+    },
+    "dimensional_materials_kg": {
+      "Crystallised Spatial Essence": 2400,
+      "Crystallised Temporal Essence": 840,
+      "Primordial Void Crystals": 1680,
+      "Astral Realm Crystalline Matter": 8400,
+      "Celestial Realm Matter": 4200,
+      "Elemental Realm Crystals": 12600,
+      "Spirit Realm Crystalline Essence": 640
+    },
+    "dimensional_boundary_fragments": 128,
+    "unidentified_material_varieties": 46,
+    "prototypes": {
+      "Miniature Celestial Mana Nexus": 4,
+      "Autonomous Mana Generation Core": 12,
+      "Independent Dimensional Environment Core": 6,
+      "Temporal Regulation Core": 8,
+      "Living Inscription Network Core": 16,
+      "Magical Consciousness Architecture": 4,
+      "Autonomous Research Construct": 18,
+      "Celestial Matter Transmutation Core": 6,
+      "Environmental Restoration Core": 12,
+      "Artificial Celestial Sun Core": 2
+    },
+    "knowledge": {
+      "reported_total": 18640,
+      "disciplines": {
+        "Primordial Biological Engineering": 3240,
+        "Artificial Ocular Architecture": 1480,
+        "Mana Organ Development": 1860,
+        "Spatial and Dimensional Magic": 2640,
+        "Temporal Magic": 1420,
+        "Living Inscription Architecture": 1680,
+        "Magical Material Engineering": 1840,
+        "Magical Consciousness Development": 860,
+        "Primordial Cultivation": 1240,
+        "Botanical Engineering": 980,
+        "Independent World Creation": 640,
+        "Extradimensional Research": 760
+      },
+      "itemised_total": 18640
+    },
+    "private_repository": [
+      "Celestial Sovereign's Crown",
+      "Celestial Sovereign's Regalia",
+      "Primordial Sovereign Mana Core",
+      "Celestial Genesis Eyes",
+      "Heart of Aethyrium",
+      "Celestial World Seed",
+      "Eternal Life Manuscripts",
+      "Sovereign Genome Archive",
+      "Primordial Celestial Sovereign Specimen",
+      "Imperial Dimensional Atlas",
+      "Celestial Sovereign's Personal Archive (1284 crystals)",
+      "Imperial Legacy Crystal"
+    ]
+  },
+  "research": {
+    "core": {
+      "turn": 1828,
+      "hours": 4,
+      "diameter_cm": 8.4,
+      "appearance": "platinum-white living celestial crystalline tissue, golden channels",
+      "capabilities": [
+        "Autonomous Mana Generation",
+        "Independent Dimensional Mana Reservoir",
+        "Continuous Primordial Mana Refinement",
+        "Dual-Core Synchronisation",
+        "Living Crystalline Architecture",
+        "Affinity Adaptation",
+        "Autonomous Cultivation",
+        "Dimensional Reservoir Expansion"
+      ],
+      "theory_understood": true,
+      "compatibility_estimate_percent": 85,
+      "improved_design_estimate_percent": 40,
+      "implanted": false,
+      "player_goal": "All affinities and original cultivation system"
+    },
+    "crown": {
+      "turn": 1829,
+      "condition_percent": 100,
+      "appearance": "Twelve platinum-white crystalline points, golden inscriptions, central golden gemstone",
+      "materials": [
+        "Primordial Celestialium",
+        "Primordial Astralium",
+        "Primordial Solar Gold",
+        "Sovereign Mana Crystals",
+        "Celestial Sovereign Crystal"
+      ],
+      "abilities": [
+        "Sovereign Mana Amplification",
+        "Celestial Consciousness Interface",
+        "Sovereign Mental Sanctuary",
+        "Celestial Mana Assimilation",
+        "Sovereign Inscription Network",
+        "Celestial Sovereign's Authority",
+        "Eternal Preservation",
+        "Sovereign Dimensional Storage"
+      ],
+      "authentication": "Bound to last Sovereign; unchanged",
+      "removed": false
+    }
+  },
+  "inventory_note": "Preliminary catalogue, exact properties untested; no materials removed. Other location records may still reflect pre-relocation state."
 }
