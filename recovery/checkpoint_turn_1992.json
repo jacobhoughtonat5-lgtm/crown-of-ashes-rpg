@@ -1,0 +1,159 @@
+{
+  "turn": 1992,
+  "day": 2363,
+  "time": "09:52",
+  "location": "Everwinter Royal Council Chamber",
+  "base_checkpoint": "recovery/checkpoint_turn_1984.json",
+  "next_turn": 1993,
+  "next_autosave": 2000,
+  "events": {
+    "1985": "Azra called blushing Isolde Frozen Rose of Everwinter, agreed diplomacy. Council convened Chancellor Alistair Winterborne, Treasury/Commerce Elara Silvercrest, Infrastructure Cedric Frosthaven, Maritime Admiral Roland Iceborne.",
+    "1986": "Azra specified exclusive Dravenhold railway ownership, costs, staffing, maintenance, research and revenue. Everwinter accepted in principle, retains territorial sovereignty and offers free corridors subject to protections.",
+    "1987": "Azra confirmed equal pricing across kingdoms. Preliminary 8400km network, 18 metropolitan terminals,6 harbour terminals,72 regional stations,24 industrial stations,12 maintenance complexes,120 stations. Commercial valuation500m G, monthly gross48–68m, costs12m, net36–56m; not approved budget.",
+    "1988": "Azra accepted drafting railway treaty and moved to maritime trade, mentioned future Imperial expansion. Preliminary 20-year commodity offer1073714285 G annually including agriculture.",
+    "1989": "Azra removed agriculture entirely and asked Everwinter annual income. Revised maritime offer899714285 G annual gross, unsigned. Financial breakdown introduced.",
+    "1990": "Azra joked about dowry and questioned defence spending. Everwinter defence budget480m annually, 185000 standing land forces including4800 battlemages,164 vessels, newly introduced28400 naval personnel.",
+    "1991": "Azra described Dravenhold army40100 and navy22 vessels, standard crew2800, estimated upkeep3238500 monthly; no confidential designs disclosed. Comparison not like-for-like.",
+    "1992": "Azra joked about professional diplomacy, explained Valmere financial reform experience and concern over Everwinter affordability. Proposed Crown purchases135m annually, private764714285, Crown monthly incremental11.25m, remaining surplus55.416667m. Isolde ordered financial efficiency review and invited Azra to examine accounts; no cuts authorised."
+  },
+  "finance": {
+    "available_estimated_G": 774461024,
+    "debt_G": 0,
+    "new_receipts_verified_G": 0,
+    "new_commitments_G": 0
+  },
+  "railway": {
+    "status": "Accepted in principle for drafting, unsigned, no construction funding or deployment authorised",
+    "ownership": "100% Dravenhold infrastructure, funding, staffing, research, maintenance, operation and income; equal pricing; Everwinter territorial sovereignty, free corridors subject to protections",
+    "network_km": 8400,
+    "commercial_valuation_G": 500000000,
+    "valuation_breakdown_G": {
+      "tracks": 145000000,
+      "tunnels": 82000000,
+      "inscriptions": 76000000,
+      "stations": 48000000,
+      "trains": 42000000,
+      "labour": 70000000,
+      "logistics": 18000000,
+      "contingency": 19000000
+    },
+    "monthly_gross_range_G": [
+      48000000,
+      68000000
+    ],
+    "monthly_operating_G": 12000000,
+    "monthly_net_range_G": [
+      36000000,
+      56000000
+    ],
+    "caveat": "Preliminary estimates, internal materials and existing payroll not deducted"
+  },
+  "maritime": {
+    "status": "Unsigned preliminary offer; agriculture removed",
+    "duration_years": 20,
+    "annual_gross_G": 899714285,
+    "commodities": [
+      [
+        "Royal Panacea",
+        500000,
+        "units",
+        150000000
+      ],
+      [
+        "Mana Recovery Potion",
+        2400000,
+        "units",
+        120000000
+      ],
+      [
+        "Premium Lager",
+        100000000,
+        "L",
+        114285714
+      ],
+      [
+        "Amber Lager",
+        65000000,
+        "L",
+        111428571
+      ],
+      [
+        "Whisky",
+        10000000,
+        "L",
+        100000000
+      ],
+      [
+        "Refined industrial metals",
+        500000,
+        "tonnes",
+        150000000
+      ],
+      [
+        "Refined mana crystals",
+        80000,
+        "kg",
+        96000000
+      ],
+      [
+        "Processed timber",
+        300000,
+        "m3",
+        18000000
+      ],
+      [
+        "Manufactured goods",
+        null,
+        "various",
+        40000000
+      ]
+    ],
+    "crown_annual_G": 135000000,
+    "private_annual_G": 764714285,
+    "caveat": "Prices require reconciliation, capacity and delivery verification, shipping separate; 175m L brewery demand exceeds current80m L aggregate spare capacity. No net profit established."
+  },
+  "everwinter": {
+    "annual_revenue_G": 2650000000,
+    "annual_expenses_G": 1850000000,
+    "annual_surplus_G": 800000000,
+    "treasury_G": 8400000000,
+    "debt_G": 0,
+    "defence_annual_G": 480000000,
+    "defence_breakdown_G": {
+      "land_salaries": 185000000,
+      "naval_salaries": 34000000,
+      "provisions": 62000000,
+      "equipment": 42000000,
+      "naval_maintenance_shipbuilding": 65000000,
+      "facilities": 32000000,
+      "training": 25000000,
+      "logistics": 20000000,
+      "administration_pensions": 15000000
+    },
+    "revenue_breakdown_G": {
+      "personal_tax": 420000000,
+      "business_tax": 580000000,
+      "customs": 460000000,
+      "mining_metallurgy": 520000000,
+      "alchemy": 210000000,
+      "land_tax": 180000000,
+      "harbour_leases": 160000000,
+      "other": 120000000
+    },
+    "expenses_breakdown_G": {
+      "defence": 480000000,
+      "infrastructure": 260000000,
+      "education": 180000000,
+      "health_welfare": 210000000,
+      "administration": 150000000,
+      "agricultural_subsidies": 140000000,
+      "crown_enterprises": 220000000,
+      "household": 35000000,
+      "research": 95000000,
+      "other": 80000000
+    },
+    "review": "Ordered by Isolde; no cuts or changes yet",
+    "relationship": "Warm mutual flirtation; no formal commitment"
+  },
+  "continuity": "Supplemental checkpoint; previous commitments retained. All newly introduced financial and infrastructure figures are fictional campaign planning records, not audited actuals."
+}
