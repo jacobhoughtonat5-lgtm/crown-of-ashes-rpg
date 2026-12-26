@@ -1,0 +1,45 @@
+{
+  "turn": 1936,
+  "base_checkpoint": "recovery/checkpoint_turn_1928.json",
+  "base_commit": "af28fb68829612e3e7e1b5f47c81a735c0785532",
+  "day": 2360,
+  "time": "10:45",
+  "location": "Lythorian Royal Grand Arena royal viewing enclosure",
+  "treasury": {
+    "gold": 924495840,
+    "debt": 0,
+    "estimated": true,
+    "daily_net": 4321728
+  },
+  "events": {
+    "1929": "Day2358 afternoon round64 and32 all three princesses won, final16, Azra favoured Anastasia narrowly over Victoria.",
+    "1930": "Royal palace dinner; Arabella asked Azra magical rank.",
+    "1931": "Azra described himself as humble magic student, esteemed Imperial Academy fellow retaining room and friendship with Aldric. Day2359 round16 Anastasia defeated Damian Stormcrest surrender 10m48s; Arabella defeated Freya Silverwind ring-out 14m32s; Victoria defeated Celestine Dawncrest surrender 12m57s.",
+    "1932": "Quarterfinals Anastasia defeated Aldren Valcrest ring-out 22m46s; Arabella lost to Thaddeus Ironheart surrender 18m34s; Victoria defeated Evander Frosthelm ring-out 26m18s; Helena Brightwood defeated Sebastian Nightfall surrender 13m42s.",
+    "1933": "Azra praised Arabella performance and age. Anastasia defeated Thaddeus ring-out 32m41s; Victoria lost to Helena surrender 35m52s. Victoria called Azra darling.",
+    "1934": "Azra advised Anastasia rest and praised Victoria endurance and experience, expressed pride. Celebratory palace dinner. Arabella requested challenging educational exhibition.",
+    "1935": "Day2360 breakfast and arena arrival with snacks, royal hospitality no additional charge. Both finalists fully recovered.",
+    "1936": "Anastasia defeated Helena Brightwood by ring-out 43m26s, champion 8–0, three Grandmasters defeated. Medical assessment completed, returned to enclosure, thanked Azra for believing in her. No formal rank promotion."
+  },
+  "standings": {
+    "Anastasia": "Champion 8–0 Master; Gravity Spatial Earth Wind",
+    "Victoria": "Semifinalist 6–1 Master-level; Light Wind Fire",
+    "Arabella": "Quarterfinalist 5–1 Master; Fire Lightning Wind",
+    "Helena": "Runner-up 7–1 Grandmaster; Light Wind Lightning",
+    "Thaddeus": "Semifinalist 6–1 Grandmaster"
+  },
+  "schedule": {
+    "11:30": "Awards",
+    "12:30": "Lunch",
+    "15:00": "Azra–Arabella exhibition, conditions pending",
+    "17:00": "Closing ceremony",
+    "19:00": "Banquet"
+  },
+  "player": {
+    "eyes": "Both dormant natural white; Arabella has not seen activated eyes",
+    "changes": "None"
+  },
+  "next_turn": 1937,
+  "next_autosave": 1944,
+  "persistence": "Supplemental overlay; all prior canon retained; main save not overwritten"
+}
