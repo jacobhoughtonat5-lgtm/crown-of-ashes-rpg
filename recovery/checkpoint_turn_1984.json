@@ -1,0 +1,44 @@
+{
+  "turn": 1984,
+  "day": 2363,
+  "time": "08:16",
+  "location": "Everwinter Royal Palace, private breakfast room",
+  "base_checkpoint": "recovery/checkpoint_turn_1976.json",
+  "next_turn": 1985,
+  "next_autosave": 1992,
+  "events": {
+    "1977": "Azra joked about getting lost in snow; conversation at Sapphire Heights, sunset, dinner at Celestial Aurora. Isolde invited overnight stay.",
+    "1978": "Azra accepted overnight invitation; dinner18G60S personal, total day28G60S. Evening drinks and conversation in private palace lounge until23:50.",
+    "1979": "Azra complimented Isolde's charm, said goodnight; she kissed his cheek. Slept in separate guest suite00:05, awoke07:30 Day2363, fully rested. Breakfast invitation08:00.",
+    "1980": "Joined breakfast08:03, joked about cheek kiss bypassing defences. Isolde provided hot chocolate and offered formal commercial discussions later.",
+    "1981": "Azra joked another kiss might knock him out. Isolde kissed his cheek again, playfully called him darling.",
+    "1982": "Azra joked about ice prison. Isolde affirmed voluntary stay and asked what he would tell princesses.",
+    "1983": "Azra joked he would tell princesses she relentlessly kissed him. Isolde kissed other cheek, expressed interest in visiting Dravenhold and meeting all three princesses.",
+    "1984": "Azra called Isolde adorable and flirtatious compared with reputation. Isolde explained public composure, expressed personal attraction and comfort, held his hand, asked whether to begin diplomacy."
+  },
+  "finance": {
+    "available_estimated_G": 774461024,
+    "prior_G": 770139296,
+    "baseline_daily_net_G": 4321728,
+    "days_credited": 1,
+    "debt_G": 0,
+    "personal_expense_day2362_G": 28.6,
+    "new_receipts_verified_G": 0
+  },
+  "player": {
+    "eyes": "Dormant",
+    "condition": "Fully rested"
+  },
+  "everwinter": {
+    "relationship": "Mutual flirtation and growing personal affection; Isolde explicitly expressed attraction. Three cheek kisses initiated by Isolde, no formal relationship, engagement or other commitment. Azra has not declared love to Isolde. Existing relationships unchanged.",
+    "commercial_interest": [
+      "Railway",
+      "Agricultural exports",
+      "Medicines",
+      "Direct maritime trade"
+    ],
+    "agreements": [],
+    "visit": "Overnight in separate royal guest suite; breakfast together; departure not decided."
+  },
+  "continuity": "Supplemental checkpoint only; previous project authorisations, inventory, finances and relationships retained. New commercial receipts not credited."
+}
