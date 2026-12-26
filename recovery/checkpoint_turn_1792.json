@@ -1,0 +1,27 @@
+{
+  "base_checkpoint": "recovery/checkpoint_turn_1784.json",
+  "turn": 1792,
+  "day": 2327,
+  "time": "19:25",
+  "location": "House Voss Manor",
+  "treasury_gold": 972878816,
+  "debt_gold": 0,
+  "health_percent": 100,
+  "mana_percent": 100,
+  "next_autosave": 1800,
+  "turns": {
+    "1785": "Discussed Nytharion relocation near Vaeltharion outside borders, pending consultation and survey. Capital food tour, return 18:45, dinner 19:15 with princesses; fashion outing proposed.",
+    "1786": "Day 2327 baseline income 4321728 G. Princesses and Nytharion depart shopping. Azra visits Eleanor at academy and plays with Arthur, age 178 days.",
+    "1787": "Azra describes Nytharion, gently plays with Arthur; Eleanor curious.",
+    "1788": "Azra proposes land for Nytharion in Dravenhold, no grant finalised. Eleanor authorises day outing with Arthur, provides supplies, requests return to manor evening.",
+    "1789": "Eleanor authorises Westhaven visit; teleport, shaded beach play, feet dipped in shallows, feed and nap by 12:05.",
+    "1790": "Reads holding sleeping Arthur for three hours; promenade frozen treat tiny taste, dairy suitability not independently established.",
+    "1791": "Harbour tour and short recreational voyage aboard Eternal Sovereign, returned to berth 17:30 condition 100%. Teleport to Voss manor 17:45, Arthur safely returned, dinner 18:30.",
+    "1792": "Azra recounts declined 75m bounty, knowledge exchange, transfiguration teaching and prospective land offer. Garran and Eleanor welcome Nytharion for future dinner, not scheduled."
+  },
+  "pending": {
+    "nytharion": "Guest at Royal Keep, shopping with princesses today; no confirmed return time or land grant. Latest proposed Dravenhold land offer supersedes no earlier site selection; consult Nytharion.",
+    "finances": "Baseline daily income only; expanded contracts and additional tribute receipts unverified. Hospitality and voyage costs unitemised."
+  },
+  "continuity": "All prior checkpoint state retained except explicit changes above; no new abilities or inventory gains."
+}
