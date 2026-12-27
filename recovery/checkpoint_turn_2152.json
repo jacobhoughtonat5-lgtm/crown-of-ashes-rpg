@@ -1,0 +1,70 @@
+{
+  "turn": 2152,
+  "day": 2481,
+  "time": "15:55",
+  "location": "Dravenhold Arena public gardens",
+  "previous_checkpoint": "recovery/checkpoint_turn_2144.json",
+  "events": [
+    {
+      "turn": 2145,
+      "event": "Revised Valmere construction estimate 70m using Crown materials and RACC, 130 days after mobilisation."
+    },
+    {
+      "turn": 2146,
+      "event": "Authorised additional 5000 RACC exclusively Valmere, no redistribution, total authorised 30000/120 divisions. Recruitment estimate 37.5m, target2466, programme target2596."
+    },
+    {
+      "turn": 2147,
+      "event": "Reviewed projects, broadcasting research and foreign permissions outstanding, railway progress unverified."
+    },
+    {
+      "turn": 2148,
+      "event": "Arena provisional 68% and revised target2481."
+    },
+    {
+      "turn": 2149,
+      "event": "44 days training princesses, Day2480. 44 sessions 132 internal hours, cumulative82 sessions246h. Aurelia Master breakthrough2467 Light Water Master, water walking propulsion Advanced; Anastasia and Victoria Grandmaster consolidated. Relative mana order unchanged. Improvements capacity/control/refinement Aurelia64/43/48%, Anastasia37/32/36%, Victoria44/36/39%."
+    },
+    {
+      "turn": 2150,
+      "event": "Day2481 visited arena with princesses council Eleanor Arthur; Azra finalised inscriptions and fully approved arena; physical completion and commissioning 100%, 55 days early; international broadcasting separate. 5000 RACC available after handover, not reassigned."
+    },
+    {
+      "turn": 2151,
+      "event": "Full arena tour with group, Azra holding Arthur who fell asleep."
+    },
+    {
+      "turn": 2152,
+      "event": "Azra proposed five-day open international grand combat tournament champion500000 G, first-day monster hunt, boat water battle and horse or chariot race with top three prizes. Council proposed separate horse/chariot races, opening prizes420000, combat prizes950000, total1370000, 4096 entrant provisional bracket, 60-day notice. No event budget/date or secondary prizes approved."
+    }
+  ],
+  "treasury": {
+    "uncommitted_estimate": 802903200,
+    "projected_valmere_savings": 27500000,
+    "not_released": true,
+    "debt": 0,
+    "daily_baseline": 4321728
+  },
+  "arena": {
+    "status": "complete commissioned royal approval",
+    "completion_day": 2481,
+    "capacity": 125000,
+    "budget_reserved": 60000000,
+    "actual_cost": "pending reconciliation",
+    "racc_release": 5000
+  },
+  "racc": {
+    "authorised": 30000,
+    "divisions": 120,
+    "allocations": {
+      "aurelmont": 7250,
+      "everwinter": 7750,
+      "broadcasting": 5000,
+      "valmere": 5000,
+      "arena_handover": 5000
+    },
+    "actual_headcount": "unverified"
+  },
+  "next_turn": 2153,
+  "next_autosave": 2160
+}
