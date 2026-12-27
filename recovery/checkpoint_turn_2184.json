@@ -1,0 +1,77 @@
+{
+  "turn": 2184,
+  "day": 2531,
+  "time": "18:30",
+  "location": "Arena Administrative Suite",
+  "previous_checkpoint": "recovery/checkpoint_turn_2176.json",
+  "events": [
+    {
+      "turn": 2177,
+      "event": "Azra delivered humorous thankful energetic opening speech; arena and annual tournament officially opened."
+    },
+    {
+      "turn": 2178,
+      "event": "Monster hunt 186 teams; podium Dravenhold Royal Rangers1485, Varkessian Imperial Hunters1410, Northern Wildhunters1355."
+    },
+    {
+      "turn": 2179,
+      "event": "Aquatic competition94 teams; Everwinter Royal Maritime Spellcasters1860, Westhaven Arcane Mariners1795, Aurelmont Royal Oceanic Guild1740."
+    },
+    {
+      "turn": 2180,
+      "event": "Horse race312 entrants podium Golden Tempest Aurelmont, Imperial Dawn Empire, Silver Horizon Dravenhold. Chariot128 teams podium Western Legion Charioteers, Imperial Royal Charioteers, Astorian Crown Charioteers."
+    },
+    {
+      "turn": 2181,
+      "event": "Arena feast previous evening; Day2531 individual championship4096 qualified from6842 applicants, morning2048 remaining."
+    },
+    {
+      "turn": 2182,
+      "event": "Afternoon rounds reduce field to512. Helena Brightwood, Cedric Stormveil, Astrid Winterfang, Roland Ashford, Marcus Ironwood, Elara Mooncrest, Edmund Vale advance."
+    },
+    {
+      "turn": 2183,
+      "event": "Marcelle preliminary Day2530 financial report gross1232800, tickets707500, arena commercial389300, broadcast136000, estimated peak remote498600, operating cost estimate25%, profit924600. Five day projected gross6330800. No receipts credited; actual costs, suite treatment and feast reconciliation pending."
+    },
+    {
+      "turn": 2184,
+      "event": "Player approves 25% increase to all tournament prizes including retroactive opening day winners. Full revised prize fund1712500 reserved, no payout yet."
+    }
+  ],
+  "prizes": {
+    "combat": {
+      "first": 625000,
+      "second": 250000,
+      "third": 125000,
+      "fourth": 62500,
+      "fifth_through_eighth_each": 31250,
+      "total": 1187500
+    },
+    "monster_and_aquatic_each": {
+      "first": 93750,
+      "second": 43750,
+      "third": 18750,
+      "total": 156250
+    },
+    "horse_and_chariot_each": {
+      "first": 62500,
+      "second": 31250,
+      "third": 12500,
+      "total": 106250
+    },
+    "total": 1712500
+  },
+  "finance": {
+    "treasury_before_reservation": 1018989600,
+    "prize_reservation": 1712500,
+    "available_after_reservation": 1017277100,
+    "projected_gross": 6330800,
+    "official_cost_ratio": 0.25,
+    "projected_net": 3035600,
+    "alternative_cost_ratio": 0.15,
+    "alternative_projected_net": 3668680,
+    "actual_receipts_credited": false
+  },
+  "next_turn": 2185,
+  "next_autosave": 2192
+}
