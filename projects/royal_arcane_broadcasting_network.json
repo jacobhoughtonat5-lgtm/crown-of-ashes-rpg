@@ -1,0 +1,219 @@
+{
+  "name": "Royal Arcane Broadcasting Network",
+  "classification": "Crown-owned international magical broadcasting and entertainment infrastructure",
+  "authorisation": {
+    "day": 2386,
+    "turn": 2090,
+    "time": "10:15",
+    "authority": "King Azra Franks",
+    "status": "Construction budget and additional RACC recruitment approved; foreign permissions, research, mobilisation, construction and commissioning pending",
+    "approved_incremental_construction_G": 10700000,
+    "additional_RACC_personnel": 5000
+  },
+  "ownership": {
+    "owner": "Royal Crown of Dravenhold",
+    "percentage": 100,
+    "operation": "Crown retains all broadcasting technology, national centres, regional relays, terminals, licences, broadcast-specific advertising and recorded programme distribution; foreign agreements to be negotiated, not represented as signed."
+  },
+  "purpose": [
+    "Live image and sound broadcasts of arena events",
+    "Magical tournaments and international competitions",
+    "Royal ceremonies",
+    "Theatrical performances",
+    "Academy lectures",
+    "Commercial exhibitions and advertisements",
+    "Recorded event distribution"
+  ],
+  "technology": {
+    "status": "Proposed research and design, not yet completed or tested",
+    "designer": "Azra Franks",
+    "concept": "Spatial, illusion and inscription magic convey live visual and audio programmes to authorised magical projection crystals through Crown-operated central studio, national centres, regional relay stations and terminals. Artificial mana generation supports operation. Exact design to be researched and commissioned.",
+    "central_studio": "Dravenhold Arena; incremental external network infrastructure only, separate from existing arena screens and acoustic/projection budgets",
+    "host_access": "Licensed establishments may charge admission and sell refreshments independently; Crown owns technology and receives event-day licence income."
+  },
+  "coverage": {
+    "phase": 1,
+    "nations": [
+      {
+        "name": "Dravenhold",
+        "national_centre": "Central studio",
+        "regional_relays": 5,
+        "terminals": 300
+      },
+      {
+        "name": "Valmere",
+        "national_centres": 1,
+        "regional_relays": 3,
+        "terminals": 120
+      },
+      {
+        "name": "Varkessian Empire",
+        "national_centres": 1,
+        "regional_relays": 7,
+        "terminals": 400
+      },
+      {
+        "name": "Aurelmont",
+        "national_centres": 1,
+        "regional_relays": 4,
+        "terminals": 150
+      },
+      {
+        "name": "Everwinter",
+        "national_centres": 1,
+        "regional_relays": 5,
+        "terminals": 230
+      }
+    ],
+    "central_studios": 1,
+    "foreign_centres": 4,
+    "regional_relays": 24,
+    "terminals": 1200,
+    "coverage_goal": "Regional availability throughout the home kingdom and four existing treaty partners, including cities, towns and surrounding villages; individual sites, coverage and foreign hosting permission must be confirmed.",
+    "future_market": "Lythoria and other states subject to additional agreement"
+  },
+  "budget": {
+    "currency": "G",
+    "approved_construction_G": 10700000,
+    "categories_G": {
+      "central_studio": 600000,
+      "foreign_national_centres": 1400000,
+      "regional_relay_stations": 3000000,
+      "broadcast_terminals": 2400000,
+      "transmission_inscriptions": 900000,
+      "artificial_mana_infrastructure": 600000,
+      "transport_logistics": 450000,
+      "commissioning_training": 350000,
+      "contingency": 1000000
+    },
+    "unit_estimates_G": {
+      "foreign_national_centre": 350000,
+      "regional_relay_station": 125000,
+      "terminal": 2000
+    },
+    "suppliers": [
+      "Royal Ashen Basin Mining and Metalworks",
+      "Royal Forestry Operations",
+      "Royal Industrial District",
+      "Royal Arcane Railway",
+      "Royal Arcane Construction Company",
+      "Azra Franks"
+    ],
+    "note": "Crown materials/supplies and existing payroll; do not charge construction labour twice. Additional recruitment/establishment is separate; no duplicate reservation of previous RACC allocation. Prices estimates except expressly approved overall construction ceiling.",
+    "actual_disbursement_G": null
+  },
+  "construction": {
+    "prior_proposal": {
+      "personnel": 1500,
+      "days_after_mobilisation": [
+        60,
+        90
+      ],
+      "assignments": {
+        "centres": 300,
+        "relays": 600,
+        "terminals": 400,
+        "magical_infrastructure": 200
+      }
+    },
+    "authorised_dedicated_personnel": 5000,
+    "divisions": 20,
+    "division_size": 250,
+    "productive_use": "Additional personnel dedicated to acceleration, simultaneous international work, equipment manufacture, logistics, installation and commissioning; detailed internal allocations to be planned.",
+    "indicative_schedule": {
+      "recruitment_days": 30,
+      "mobilisation_target_day": 2416,
+      "accelerated_days_after_mobilisation": [
+        30,
+        45
+      ],
+      "indicative_completion_days": [
+        2446,
+        2461
+      ],
+      "conditions": "Provisional revised estimate, assumes timely recruitment, research, supply and international permissions; do not assume linear staffing acceleration or completed works."
+    },
+    "progress_percent": 0
+  },
+  "racc_expansion": {
+    "previous_authorised_personnel": 20000,
+    "additional_authorised_personnel": 5000,
+    "new_authorised_personnel": 25000,
+    "new_authorised_divisions": 100,
+    "division_size": 250,
+    "new_allocations_target": {
+      "aurelmont_railway": 7250,
+      "everwinter_railway": 7750,
+      "dravenhold_arena": 5000,
+      "royal_arcane_broadcasting_network": 5000
+    },
+    "unallocated_target": 0,
+    "actual_headcount_unverified": true,
+    "recruitment_priorities": [
+      "retired military mages",
+      "medically discharged mages suited to civilian work",
+      "former military engineers and support personnel",
+      "retired civilian mages",
+      "qualified civilian construction staff"
+    ],
+    "adapted_duties": true,
+    "existing_benefits_preserved": true,
+    "previous_5000_expansion_estimate_G": 37500000,
+    "additional_expansion_provisional_reserve_G": 37500000,
+    "additional_expansion_reserve_note": "Derived using same 7500 G per authorised recruit/establishment slot as prior identical expansion; expansion itself expressly authorised; amount is provisional precedent estimate, not a separately stated user-approved numeric ceiling. Reconcile actual recruitment and ongoing payroll before booking disbursements."
+  },
+  "commercial_model": {
+    "status": "Proposed tariffs and assumptions for financial modelling, not individually approved by King",
+    "licences_per_event_day_G": [
+      {
+        "venue": "Taverns and small establishments",
+        "capacity_up_to": 100,
+        "fee_G": 20,
+        "model_venues": 600
+      },
+      {
+        "venue": "Commercial viewing halls",
+        "capacity_up_to": 500,
+        "fee_G": 100,
+        "model_venues": 450
+      },
+      {
+        "venue": "Grand public viewing venues",
+        "capacity_up_to": 2000,
+        "fee_G": 300,
+        "model_venues": 150
+      }
+    ],
+    "annual_event_days": 80,
+    "licences_annual_G": 8160000,
+    "broadcast_specific_advertising_annual_G": 2000000,
+    "recorded_event_distribution_annual_G": 600000,
+    "gross_annual_G": 10760000,
+    "expense_ratio": 0.25,
+    "annual_expenses_G": 2690000,
+    "annual_net_G": 8070000,
+    "monthly_gross_G": 896666.67,
+    "monthly_expenses_G": 224166.67,
+    "monthly_net_G": 672500,
+    "construction_only_simple_payback_months": 15.91,
+    "including_full_recruitment_reserve_simple_payback_months": 71.67,
+    "scenario_note": "Constant venue mix, demand, ads and recordings scale with active licensed venues; historical arena advertising must not be double counted; payroll and actual receipts to be reconciled; not guaranteed."
+  },
+  "finance": {
+    "treasury_before_estimated_G": 579860768,
+    "construction_allocation_G": 10700000,
+    "available_after_construction_estimated_G": 569160768,
+    "additional_recruitment_provisional_reserve_G": 37500000,
+    "available_after_both_estimated_G": 531660768,
+    "debt_G": 0,
+    "actual_new_revenue_G": 0,
+    "actual_new_disbursement_G": null
+  },
+  "continuity": {
+    "base_checkpoint": "recovery/checkpoint_turn_2088.json",
+    "arena_project": "projects/dravenhold_arena.json",
+    "next_autosave": 2096,
+    "latest_event_turn": 2090,
+    "prior_turn_2089": "Reviewed 10.7m construction proposal with 24 relays, 4 foreign centres, 1200 terminals and initial 1500-person deployment; no costs committed until turn 2090."
+  }
+}
