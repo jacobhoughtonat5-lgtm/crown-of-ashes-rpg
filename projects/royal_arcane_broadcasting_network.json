@@ -6,9 +6,15 @@
     "turn": 2090,
     "time": "10:15",
     "authority": "King Azra Franks",
-    "status": "Construction budget and additional RACC recruitment approved; foreign permissions, research, mobilisation, construction and commissioning pending",
+    "status": "Approved, licence tariffs approved, recruitment and progressive domestic construction preparations authorised immediately; foreign agreements, research, mobilisation, construction and commissioning pending",
     "approved_incremental_construction_G": 10700000,
-    "additional_RACC_personnel": 5000
+    "additional_RACC_personnel": 5000,
+    "latest_implementation_order": {
+      "day": 2386,
+      "turn": 2091,
+      "authority": "King Azra Franks",
+      "order": "Approve all three event-day licence prices. Direct Rowan to negotiate agreements with allied kingdoms and commence construction as soon as possible."
+    }
   },
   "ownership": {
     "owner": "Royal Crown of Dravenhold",
@@ -133,7 +139,15 @@
       ],
       "conditions": "Provisional revised estimate, assumes timely recruitment, research, supply and international permissions; do not assume linear staffing acceleration or completed works."
     },
-    "progress_percent": 0
+    "progress_percent": 0,
+    "immediate_actions": [
+      "Begin recruitment and establishment of new RACC divisions",
+      "Initiate domestic site preparations, Crown material orders and equipment manufacture as workforce and design readiness permit",
+      "Coordinate magical transmission research and prototype testing with Azra",
+      "Prepare foreign sites and logistics with Rowan; begin physical foreign works only after required permissions",
+      "Deploy the additional 5000 personnel progressively as recruitment and training finish"
+    ],
+    "status": "Commencement authorised immediately; mobilisation and preparations underway in campaign, physical completion unverified; no actual progress percentage credited."
   },
   "racc_expansion": {
     "previous_authorised_personnel": 20000,
@@ -163,7 +177,7 @@
     "additional_expansion_reserve_note": "Derived using same 7500 G per authorised recruit/establishment slot as prior identical expansion; expansion itself expressly authorised; amount is provisional precedent estimate, not a separately stated user-approved numeric ceiling. Reconcile actual recruitment and ongoing payroll before booking disbursements."
   },
   "commercial_model": {
-    "status": "Proposed tariffs and assumptions for financial modelling, not individually approved by King",
+    "status": "Three event-day licence tariffs formally approved at turn 2091; financial model assumptions and other revenue projections not guaranteed.",
     "licences_per_event_day_G": [
       {
         "venue": "Taverns and small establishments",
@@ -197,7 +211,12 @@
     "monthly_net_G": 672500,
     "construction_only_simple_payback_months": 15.91,
     "including_full_recruitment_reserve_simple_payback_months": 71.67,
-    "scenario_note": "Constant venue mix, demand, ads and recordings scale with active licensed venues; historical arena advertising must not be double counted; payroll and actual receipts to be reconciled; not guaranteed."
+    "scenario_note": "Constant venue mix, demand, ads and recordings scale with active licensed venues; historical arena advertising must not be double counted; payroll and actual receipts to be reconciled; not guaranteed.",
+    "tariff_approval": {
+      "day": 2386,
+      "turn": 2091,
+      "scope": "20 G / 100 G / 300 G per event day per licensed establishment, applied uniformly across participating kingdoms."
+    }
   },
   "finance": {
     "treasury_before_estimated_G": 579860768,
@@ -213,7 +232,38 @@
     "base_checkpoint": "recovery/checkpoint_turn_2088.json",
     "arena_project": "projects/dravenhold_arena.json",
     "next_autosave": 2096,
-    "latest_event_turn": 2090,
+    "latest_event_turn": 2091,
     "prior_turn_2089": "Reviewed 10.7m construction proposal with 24 relays, 4 foreign centres, 1200 terminals and initial 1500-person deployment; no costs committed until turn 2090."
+  },
+  "diplomacy": {
+    "lead": "Rowan",
+    "instruction": "Arrange international hosting and operating agreements with existing treaty partners immediately",
+    "status": "Negotiations authorised; agreements not yet concluded",
+    "target_agreements": [
+      {
+        "kingdom": "Valmere",
+        "status": "Pending negotiation and signature"
+      },
+      {
+        "kingdom": "Varkessian Empire",
+        "status": "Pending negotiation and signature"
+      },
+      {
+        "kingdom": "Aurelmont",
+        "status": "Pending negotiation and signature"
+      },
+      {
+        "kingdom": "Everwinter",
+        "status": "Pending negotiation and signature"
+      }
+    ],
+    "proposed_terms": [
+      "Crown of Dravenhold retains 100% ownership, maintenance, operational control, broadcasting technology and licensing income",
+      "Host permission and agreed sites for national centres, regional relay stations and licensed terminals",
+      "Dravenhold funds construction from approved network allocation",
+      "Same approved event-day licence prices in all participating nations; establishments retain their own admissions and refreshment income",
+      "No transfer of proprietary magical broadcasting research or designs"
+    ],
+    "note": "Terms proposed for negotiation; existing railway/trade treaties do not automatically grant broadcasting or construction rights."
   }
 }
