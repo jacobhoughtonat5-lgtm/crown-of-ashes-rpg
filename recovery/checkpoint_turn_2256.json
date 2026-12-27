@@ -1,0 +1,30 @@
+{
+  "turn": 2256,
+  "day": 2544,
+  "time": "09:49",
+  "previous_checkpoint": 2248,
+  "location": "Grand Dungeon floor 1 Verdant Wilderness Sanctuary",
+  "treasury": 695773003,
+  "unreconciled_income": 40267512,
+  "daily_net": 9355167,
+  "events": {
+    "2249": "Approved estate monthly rents 60000/30000/8000 for 20/40/70 plots; residential 12/25/45/400/1500 for 5000/4500/3000/900/100 units; hospitality 25000/12000/5000/2500/1500 for 15/30/60/100/50 properties.",
+    "2250": "Hybrid material exchange proposed.",
+    "2251": "Approved hybrid exchange: F/E 85%, D/C 80%, B/A 75%, S 70%, SS 65%, SSS individual appraisal; marketplace 5%, auction 8%, international wholesale 3%, direct Crown 0%; common unrestricted, rare licensed, sovereign first refusal, primordial restricted; 15m existing purchasing capital, ownership protected, supply regulated. Forecast only 35m sales 14m gross profit.",
+    "2252": "Delegated commercial pricing approved: monthly rents large restaurants 3500 x40, standard 1500 x100, taverns 2000 x80, retail 900 x250, equipment 2000 x150, enchanting 3000 x100, smithing 2500 x100, alchemy 2500 x80, material merchants 3500 x120, stalls 150 x500. Total 2220000 monthly; district total 7357500 gross at full occupancy, 3531500 surplus before property costs. Leadership continues preparations independently; opening day2564 construction target2552. No additional spending.",
+    "2253": "Returned to princesses private drawing room.",
+    "2254": "Invited all three to private combat expedition, Aurelia beside Azra.",
+    "2255": "Revised to after breakfast; day2544 toured district then entered floor1 at 09:45. One day income 9355167 credited.",
+    "2256": "Azra revealed 100 floors, increasing difficulty, bosses, safe zones, living monsters and biomes. Princesses impressed; Anastasia suggests floor60 or70; Victoria eager for final floors; Aurelia asks where to begin."
+  },
+  "party": [
+    "Azra",
+    "Aurelia",
+    "Anastasia",
+    "Victoria"
+  ],
+  "party_condition": "healthy, combat equipped, no combat yet",
+  "public_access": false,
+  "next_turn": 2257,
+  "next_autosave": 2264
+}
