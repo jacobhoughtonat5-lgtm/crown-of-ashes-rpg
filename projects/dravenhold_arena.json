@@ -1,0 +1,321 @@
+{
+  "name": "Dravenhold Arena",
+  "classification": "Grand International Multipurpose Arena",
+  "authorised": {
+    "day": 2386,
+    "turn": 2085,
+    "status": "approved; progressive mobilisation and construction pending"
+  },
+  "location": "Capital of Dravenhold",
+  "ownership": "Royal Crown 100%",
+  "authority": "Royal Arcane Construction Company",
+  "purpose": "International competitions, entertainment, commercial activity and royal events",
+  "structure": {
+    "capacity": 125000,
+    "length_m": 480,
+    "width_m": 390,
+    "height_m": 85,
+    "central_arena_m": [
+      220,
+      150
+    ],
+    "central_area_m2": 33000,
+    "land_ha": 60,
+    "shape": "Elliptical",
+    "tiers": 7,
+    "underground_levels": 4,
+    "suites": 100,
+    "roof": "Retractable magical canopy",
+    "materials": "Crown-supplied reinforced stone, steel, arcane glass and magically reinforced materials"
+  },
+  "architecture": [
+    "Polished ivory-white stone exterior",
+    "Obsidian-black structural columns",
+    "Platinum decorative borders and inscriptions",
+    "Monumental arched entrances and surrounding colonnades",
+    "Statues representing Dravenhold history and achievements",
+    "House Franks crowned white eagle above principal entrance",
+    "Royal banners Above All, Sovereign",
+    "Illuminated magical inscriptions",
+    "Landscaped gardens fountains and public plazas",
+    "Magically reinforced column-free seating tiers with unobstructed views",
+    "Retractable magical canopy covering entire arena"
+  ],
+  "seating": [
+    {
+      "class": "General",
+      "capacity": 100000,
+      "standard_G": 0.5,
+      "major_G": 2
+    },
+    {
+      "class": "Premium",
+      "capacity": 15000,
+      "standard_G": 2,
+      "major_G": 8
+    },
+    {
+      "class": "VIP",
+      "capacity": 7500,
+      "standard_G": 10,
+      "major_G": 25
+    },
+    {
+      "class": "Private luxury suite guest",
+      "capacity": 2000,
+      "standard_G": 25,
+      "major_G": 100
+    },
+    {
+      "class": "Royal and diplomatic",
+      "capacity": 500,
+      "standard_G": 0,
+      "major_G": 0
+    }
+  ],
+  "suite_configuration": "100 suites each 20 guests; dedicated royal viewing pavilion with private dining, reception rooms, lounges and reserved seating for Azra, royal household, visiting sovereigns and distinguished international guests",
+  "seating_benefits": {
+    "general": "Individual seats, magical viewing screens, weather protection, public commercial facilities",
+    "premium": "Padded seating, superior viewing positions, extra legroom, dedicated refreshments",
+    "vip": "Exceptional viewing positions, exclusive lounges, priority entrances, complimentary refreshments",
+    "suite": "Private enclosed hospitality rooms, attendants, dining and panoramic views",
+    "royal": "Invitation only, private entrances, diplomatic hospitality and dedicated galleries"
+  },
+  "uses": [
+    "International magical tournaments",
+    "Martial arts and weapons competitions",
+    "Individual and team duelling",
+    "Magical demonstrations",
+    "Equestrian competitions",
+    "Horse racing",
+    "International academy championships",
+    "Commercial and industrial exhibitions",
+    "Musical and theatrical performances",
+    "Aquatic magical competitions",
+    "Royal ceremonies and national celebrations"
+  ],
+  "configuration": "Earth, Water, Spatial and Gravity Magic enable rapid terrain, elevation, surface and aquatic reconfiguration",
+  "magical_systems": {
+    "designer": "King Azra Franks using Sovereign Inscription Fingers",
+    "systems": {
+      "Sovereign Arena Barrier": "Adjustable magical barrier separating arena from spectators and surrounding facilities for high-level competitions",
+      "Structural Reinforcement": "Permanent reinforcement of foundations, supports, tiers, walls and roof against deterioration, magical disturbances and environment",
+      "Automatic Restoration": "Restore damaged terrain and compatible structural components",
+      "Terrain Configuration System": "Rapid terrain and environmental modification",
+      "Spatial Infrastructure": "Expand selected internal facilities, storage, preparation halls and logistics",
+      "Gravity Regulation": "Independent adjustable gravity in designated competition and training areas",
+      "Climate Regulation": "Comfortable temperature, humidity and ventilation throughout seating, commercial and internal areas",
+      "Arcane Illumination": "Adjustable lighting for competitions, performances and night events",
+      "Acoustic Inscription Network": "Clear announcements, commentary, music and performances across all tiers",
+      "Arcane Projection Network": "Large screens for live competition, participant information, standings, announcements and replays",
+      "Mana Recovery Network": "Collect, purify and recycle compatible residual magical energy",
+      "Retractable Magical Canopy": "Adjustable rain, snow, wind and sunlight protection, open-air option",
+      "Emergency Protection Systems": "Emergency lighting, medical infrastructure, fire suppression, accessible evacuation and independent emergency mana reserves"
+    }
+  },
+  "facilities": {
+    "retail_shops": 300,
+    "restaurants": 60,
+    "food_beverage_outlets": 180,
+    "royal_brewery_outlets": 40,
+    "exhibition_halls": 30,
+    "luxury_hospitality_lounges": 20,
+    "conference_halls": 12,
+    "competitor_preparation_halls": 24,
+    "training_arenas": 12,
+    "medical_centres": 8,
+    "international_delegation_facilities": 10,
+    "private_luxury_suites": 100,
+    "policy": "Year-round operation independent of events; domestic and international merchant leases; Crown retains complete ownership; dedicated Crown industry and Royal Brewery and Distillery outlets"
+  },
+  "underground": {
+    "level1": [
+      "Competitor preparation",
+      "Changing rooms",
+      "Medical and recovery",
+      "Tournament administration",
+      "Competitor lounges"
+    ],
+    "level2": [
+      "Training arenas",
+      "Equipment storage",
+      "Maintenance workshops",
+      "Terrain configuration"
+    ],
+    "level3": [
+      "Magical infrastructure",
+      "Mana distribution",
+      "Water and sanitation",
+      "Environmental regulation",
+      "Terrain material storage"
+    ],
+    "level4": [
+      "Central mana infrastructure",
+      "Commercial freight",
+      "Logistics and distribution",
+      "Bulk storage",
+      "Emergency utility reserves"
+    ]
+  },
+  "district": [
+    "Grand public plazas",
+    "Landscaped gardens and fountains",
+    "Commercial establishments",
+    "Hotels and luxury accommodation",
+    "Restaurants and entertainment venues",
+    "International merchant facilities",
+    "Pedestrian boulevards",
+    "Public transportation",
+    "Carriage facilities",
+    "Dedicated royal arrival facilities"
+  ],
+  "railway": "Royal Arcane Railway — Dravenhold Arena Station, connecting capital network and wider railway for spectators, competitors, merchants and delegations",
+  "construction": {
+    "personnel": 5000,
+    "divisions": 20,
+    "division_size": 250,
+    "duration_days": 120,
+    "mobilisation_target_day": 2416,
+    "indicative_completion_day": 2536,
+    "phases": [
+      [
+        "Land preparation and excavation",
+        15,
+        0
+      ],
+      [
+        "Foundations and underground infrastructure",
+        30,
+        15
+      ],
+      [
+        "Primary structural construction",
+        45,
+        35
+      ],
+      [
+        "Seating and commercial facilities",
+        35,
+        60
+      ],
+      [
+        "Magical infrastructure installation",
+        25,
+        80
+      ],
+      [
+        "Final finishing and testing",
+        15,
+        105
+      ]
+    ],
+    "phase_note": "Overlapping provisional schedule; Azra may personally accelerate; progressive commencement as personnel available; commissioning separate",
+    "suppliers": [
+      "Royal Ashen Basin Mining and Metalworks",
+      "Royal Forestry Operations",
+      "Royal Industrial District",
+      "RACC",
+      "Royal Arcane Railway",
+      "Royal magical research facilities",
+      "Azra"
+    ],
+    "progress_percent": 0
+  },
+  "budget": {
+    "original_estimate_G": 180000000,
+    "approved_incremental_G": 60000000,
+    "savings_G": 120000000,
+    "categories_G": {
+      "materials_logistics": 28000000,
+      "magical_infrastructure": 8000000,
+      "furnishings_equipment": 9000000,
+      "railway_district": 10000000,
+      "contingency": 5000000
+    },
+    "details_G": {
+      "steel_alloys": 10000000,
+      "stone_foundations_masonry": 7000000,
+      "timber": 3000000,
+      "glass_components": 5000000,
+      "transport": 3000000,
+      "mana_crystals_inscription_materials": 5000000,
+      "magical_equipment": 3000000,
+      "seating_furnishings": 5000000,
+      "commercial_hospitality_equipment": 4000000,
+      "station": 4000000,
+      "district_landscaping": 4000000,
+      "utilities": 2000000,
+      "contingency": 5000000
+    },
+    "note": "Existing payroll and recruitment allocations excluded; preliminary incremental estimates, quantity survey, material availability, ramp-up, opportunity costs and recurring payroll reconciliation pending"
+  },
+  "finance": {
+    "treasury_before_G": 639860768,
+    "allocation_G": 60000000,
+    "treasury_after_estimated_G": 579860768,
+    "debt_G": 0,
+    "actual_disbursement_G": null,
+    "actual_revenue_G": 0,
+    "standard_sold_out_G": 205000,
+    "major_sold_out_G": 707500,
+    "projection": {
+      "major_event_days": 80,
+      "occupancy": 0.85,
+      "average_spectators": 106250,
+      "annual_admissions": 8500000,
+      "commercial_per_admission_G": 2.5,
+      "tickets_G": 48110000,
+      "event_commercial_G": 21250000,
+      "fixed_commercial_G": 18000000,
+      "gross_G": 87360000,
+      "expenses_G": 21840000,
+      "expense_ratio": 0.25,
+      "net_G": 65520000,
+      "monthly_net_G": 5460000,
+      "payback_months": 10.989,
+      "assumptions_not_guaranteed": true
+    },
+    "original_projection_superseded": {
+      "average_admission_G": 4,
+      "tickets_G": 34000000,
+      "gross_G": 73250000,
+      "expenses_G": 18312500,
+      "net_G": 54937500,
+      "monthly_net_G": 4578125,
+      "payback_years": 3.28
+    }
+  },
+  "events": [
+    "Dravenhold Grand International Magical Tournament",
+    "Sovereign Martial Championship",
+    "International Academy Championships",
+    "Grand Equestrian Championship",
+    "International Arcane Technology Exhibition",
+    "Royal Commercial and Trade Exhibition",
+    "Grand Elemental Magic Festival",
+    "Dravenhold Founding Anniversary Celebrations"
+  ],
+  "advertising": "Dravenhold, Valmere, Aurelmont, Everwinter, Empire and other accessible markets; invite foreign academies, magical organisations, martial institutions, merchants, noble houses and royal delegations",
+  "administration": {
+    "ownership": "Complete Crown ownership of land, properties, magical infrastructure and facilities",
+    "responsibilities": [
+      "Event organisation",
+      "International advertising",
+      "Ticket sales and reservations",
+      "Commercial leasing",
+      "Financial administration",
+      "Facility maintenance",
+      "Magical infrastructure maintenance",
+      "Medical services",
+      "Spectator safety",
+      "International delegation management"
+    ],
+    "profits": "Royal Treasury of Dravenhold",
+    "tracking": "Track actual construction progress, expenditure, operational costs and revenue through kingdom management system"
+  },
+  "continuity": {
+    "base_checkpoint": "recovery/checkpoint_turn_2080.json",
+    "next_autosave": 2088,
+    "no_duplicate_recruitment_charge": true
+  }
+}
