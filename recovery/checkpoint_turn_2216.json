@@ -1,0 +1,81 @@
+{
+  "turn": 2216,
+  "day": 2535,
+  "time": "14:50",
+  "location": "Blackstone Keep — Royal Treasury Office",
+  "treasury_gold": 1034564012,
+  "previous_checkpoint": "recovery/checkpoint_turn_2208.json",
+  "next_autosave": 2224,
+  "events": [
+    {
+      "turn": 2209,
+      "event": "Proposed 100-floor dungeon; progression and guardians preliminary."
+    },
+    {
+      "turn": 2210,
+      "event": "Considered three dungeon size configurations."
+    },
+    {
+      "turn": 2211,
+      "event": "Approved Grand size 100 floors each 25x25 km, total 62500 km²; no construction authorized."
+    },
+    {
+      "turn": 2212,
+      "event": "Deferred samples and final design until guild established. Caelthar observes prototype. Returned Vaelthar to Wandering Isle, returned castle."
+    },
+    {
+      "turn": 2213,
+      "event": "Teased princesses and dragon guests with monster research hint only. Authorized Royal Adventurers' Guild of Dravenhold in principle; appointments and structure pending."
+    },
+    {
+      "turn": 2214,
+      "event": "Proposed massive Adventurers' District for independent guilds; reviewed RACC allocations and international projects. No transfers."
+    },
+    {
+      "turn": 2215,
+      "event": "Reviewed active projects, completed construction and pending commissioning."
+    },
+    {
+      "turn": 2216,
+      "event": "Requested completion dates; Valmere schedule reviewed; Aurelmont original estimated target Day2406 passed, revised date unknown; Everwinter date unknown. No fabricated completion or personnel release."
+    }
+  ],
+  "racc": {
+    "authorized_personnel": 30000,
+    "divisions": 120,
+    "allocations": {
+      "aurelmont": 7250,
+      "everwinter": 7750,
+      "valmere": 5000,
+      "arena": 5000,
+      "broadcasting": 5000
+    },
+    "potentially_available": 10000,
+    "actual_release_unverified": true
+  },
+  "valmere": {
+    "agriculture_target": 2526,
+    "commercial_target": 2541,
+    "industrial_target": 2566,
+    "residential_target": 2586,
+    "commissioning_target": 2596,
+    "additional_tribute_after_commissioning": 20000000
+  },
+  "dungeon": {
+    "floors": 100,
+    "floor_dimensions_km": [
+      25,
+      25
+    ],
+    "total_area_km2": 62500,
+    "prototype_operational": true,
+    "construction_authorized": false
+  },
+  "pending": [
+    "Updated international railway completion reports",
+    "Valmere agricultural handover",
+    "RACC actual personnel reconciliation",
+    "Guild and district design",
+    "Tournament financial reconciliation"
+  ]
+}
