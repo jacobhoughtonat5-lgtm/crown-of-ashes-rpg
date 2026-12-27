@@ -1,0 +1,59 @@
+{
+  "turn": 2176,
+  "day": 2530,
+  "time": "08:25",
+  "location": "Dravenhold Arena Royal Pavilion",
+  "previous_checkpoint": "recovery/checkpoint_turn_2168.json",
+  "events": [
+    {
+      "turn": 2169,
+      "event": "Returned to Blackstone Keep with Vaeltharion and Nytharion for dinner with princesses."
+    },
+    {
+      "turn": 2170,
+      "event": "Day2528 Emperor and Empress Lysandra arrived, private living room reunion."
+    },
+    {
+      "turn": 2171,
+      "event": "Princesses reported training progress; Aurelia Upper Master Light Water, Anastasia Grandmaster Gravity Spatial Upper Master Earth Wind, Victoria Grandmaster Light Upper Master Wind Fire. 125 structured sessions375 internal hours before additional guest session."
+    },
+    {
+      "turn": 2172,
+      "event": "Player clarified cultivation foundation rank distinct from actual spell proficiency, knowledge, control, refinement and experience."
+    },
+    {
+      "turn": 2173,
+      "event": "Azra self-assessed Primordial threat level from eyes alone; full upper classification unestablished."
+    },
+    {
+      "turn": 2174,
+      "event": "Discussed human cultivation ceiling and supplementary mana organ; existing Primordial Sovereign Mana Core experimental, no implantation."
+    },
+    {
+      "turn": 2175,
+      "event": "Azra deferred research, Day2529 all confirmed honoured guests arrived including Valmere, Everwinter, Aurelmont, Astoria, Lythoria, Voss, Frostward, Dawnward, Barleywick, Headmaster Aldric, Cassian family and Lucien."
+    },
+    {
+      "turn": 2176,
+      "event": "Day2530 arena opening ceremony underway, royal procession and announcer completed, live broadcasting, awaiting player opening address and formal declaration."
+    }
+  ],
+  "treasury": {
+    "uncommitted_estimate": 1014667872,
+    "daily_baseline": 4321728,
+    "unreconciled_costs": true
+  },
+  "tournament": {
+    "opening_day": 2530,
+    "final_day": 2534,
+    "opening_day_reservations": 125000,
+    "remote_audience_capacity": 585000,
+    "broadcast_terminals": 1200,
+    "actual_remote_audience": null,
+    "champion_prize": 500000,
+    "qualification_and_secondary_prizes_pending": true,
+    "formal_opening_pending": true
+  },
+  "next_turn": 2177,
+  "next_autosave": 2184
+}
