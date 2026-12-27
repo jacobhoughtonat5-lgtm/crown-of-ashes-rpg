@@ -1,0 +1,131 @@
+{
+  "turn": 2240,
+  "day": 2543,
+  "time": "13:05",
+  "base": "recovery/checkpoint_turn_2232.json",
+  "events": [
+    {
+      "turn": 2233,
+      "event": "Azra reveals 100 floors, 10 bosses, 25x25km each, safe zones, safe return equipment and living monsters to Selene and Elara."
+    },
+    {
+      "turn": 2234,
+      "event": "Private tour of ten biomes and 21 sanctuaries; proprietary research withheld."
+    },
+    {
+      "turn": 2235,
+      "event": "Commercial strategy explained; emergency evacuation free; specific tariffs pending."
+    },
+    {
+      "turn": 2236,
+      "event": "Grand Guildmaster discussion; Eleanor remains military academy head."
+    },
+    {
+      "turn": 2237,
+      "event": "Candidates introduced: Alistair Silverthorn SS age58 Grandmaster Gravity Earth Lightning 37 years experience semi-retired expedition commander; Edmund Ashbourne S former senior administrator; Cassandra Stormveil S independent guild leader."
+    },
+    {
+      "turn": 2238,
+      "event": "Silverthorn Manor 18km NW imperial capital; returned to Marcelle."
+    },
+    {
+      "turn": 2239,
+      "event": "Executive salaries, budgets, authority and 50m initial funding proposed."
+    },
+    {
+      "turn": 2240,
+      "event": "All proposals approved; 50m allocated once; Azra visits Alistair at manor, greeted and offered tea."
+    }
+  ],
+  "guild": {
+    "ownership": "Crown 100%",
+    "executives": [
+      {
+        "role": "Grand Guildmaster",
+        "candidate": "Alistair Silverthorn",
+        "monthly_G": 25000,
+        "status": "Offer pending",
+        "transaction_limit_G": 250000
+      },
+      {
+        "role": "Magical Research",
+        "name": "Elara Mooncrest",
+        "monthly_G": 18000,
+        "status": "Approved; contract preparation",
+        "transaction_limit_G": 100000
+      },
+      {
+        "role": "Hunting and Exploration",
+        "name": "Selene Nightveil",
+        "monthly_G": 18000,
+        "status": "Approved; contract preparation",
+        "transaction_limit_G": 100000
+      },
+      {
+        "role": "Deputy Commerce",
+        "monthly_G": 15000,
+        "status": "Vacant",
+        "transaction_limit_G": 100000
+      }
+    ],
+    "monthly_budgets_G": {
+      "central": 300000,
+      "research": 1000000,
+      "hunting": 750000,
+      "commerce": 350000,
+      "medical": 400000,
+      "sanctuaries": 300000,
+      "training": 250000,
+      "maintenance": 150000,
+      "contingency": 250000,
+      "executives": 76000
+    },
+    "monthly_total_G": 3826000,
+    "annual_total_G": 45912000,
+    "initial_funding_G": 50000000,
+    "allocations_G": {
+      "six_month_operating_reserve": 22956000,
+      "material_purchasing": 15000000,
+      "recruitment": 3000000,
+      "research_equipment": 5000000,
+      "emergency_reserve": 4044000
+    },
+    "benefits": [
+      "Crown luxury residence",
+      "support staff",
+      "rail travel",
+      "dungeon services",
+      "medical coverage",
+      "departmental expenses",
+      "personal research and expedition freedom",
+      "Crown-approved bonuses"
+    ],
+    "authority": {
+      "Azra": "Absolute ownership, appointments, budgets, policy, international agreements, exclusive core and proprietary research, unrestricted access",
+      "Grand": "Department supervision, senior recruitment, branches, contracts, regulations, foreign coordination, temporary safety closure",
+      "Research": "Research administration, recruitment, programmes, classification, research expeditions, laboratories; no core or proprietary research access",
+      "Hunting": "Registration, ranks, contracts, expeditions, progression, sanctuaries, training, rescue, safety suspension",
+      "Commerce": "Purchasing, appraisal, distribution, licensing, concessions, finance, estate leases",
+      "oversight": "Marcelle treasury oversight"
+    }
+  },
+  "state": {
+    "treasury_G": 686417836,
+    "unreconciled_prior_income_G": 40267512,
+    "monthly_net_baseline_G": 280655007,
+    "daily_net_baseline_G": 9355167,
+    "monthly_net_after_guild_expenses_G": 276829007,
+    "accounting": "Initial 50m deducted once; six months operating reserve prepaid, no duplicate expense; no guild revenue credited; prior income correction pending.",
+    "district_progress_last_estimate": 81,
+    "district_target_day": 2552,
+    "racc_assigned": 30000,
+    "public_dungeon_open": false,
+    "location": "Silverthorn Manor, Empire",
+    "present": [
+      "Azra Franks",
+      "Alistair Silverthorn"
+    ],
+    "next_turn": 2241,
+    "next_autosave": 2248
+  }
+}
