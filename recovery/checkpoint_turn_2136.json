@@ -1,0 +1,74 @@
+{
+  "turn": 2136,
+  "day": 2435,
+  "time": "19:00",
+  "location": "Dravenhold Royal Castle",
+  "previous_checkpoint": "recovery/checkpoint_turn_2128.json",
+  "events": [
+    {
+      "turn": 2129,
+      "event": "After breakfast Azra and Aurelia teleport via existing anchor to unnamed secluded island with white sand, clear water, reef and fish."
+    },
+    {
+      "turn": 2130,
+      "event": "Affectionate swimming together."
+    },
+    {
+      "turn": 2131,
+      "event": "Playful splash; Aurelia confirmed competent swimmer."
+    },
+    {
+      "turn": 2132,
+      "event": "Recreation until 10:15, no magical advancement."
+    },
+    {
+      "turn": 2133,
+      "event": "Water Magic tuition until 17:30 with lunch and breaks. Surface walking demonstrated approximately 20m calm water. Overall rank Advanced unchanged."
+    },
+    {
+      "turn": 2134,
+      "event": "Azra praises aptitude; Aurelia personally aspires to Master then Grandmaster."
+    },
+    {
+      "turn": 2135,
+      "event": "Romantic sunset; Aurelia creates two water hearts."
+    },
+    {
+      "turn": 2136,
+      "event": "Returned castle for dinner 19:00; Aurelia disclosed training progress, island location remains private."
+    }
+  ],
+  "aurelia": {
+    "rank": "Advanced",
+    "water_magic": "Upper Advanced",
+    "proficiencies": {
+      "manifestation": "Advanced",
+      "manipulation": "Advanced",
+      "external_manipulation": "Advanced",
+      "stream": "Advanced",
+      "barrier": "Advanced",
+      "constructs": "Advanced",
+      "parallel_manipulation": "Advanced",
+      "current_manipulation": "Intermediate",
+      "aquatic_propulsion": "Intermediate",
+      "surface_walking": "Foundational"
+    },
+    "aspiration": "Master then Grandmaster",
+    "progression_basis": "GM adjudication, no rank breakthrough"
+  },
+  "anastasia": {
+    "rank": "Grandmaster"
+  },
+  "victoria": {
+    "rank": "Grandmaster"
+  },
+  "treasury": {
+    "last_estimate_G": 734781984,
+    "additional_daily_baseline_net_G": 4321728,
+    "estimated_G": 739103712,
+    "debt_G": 0,
+    "unquantified_personal_expenses": true
+  },
+  "next_autosave": 2144,
+  "other_state": "Preserve prior checkpoints and authoritative project records."
+}
