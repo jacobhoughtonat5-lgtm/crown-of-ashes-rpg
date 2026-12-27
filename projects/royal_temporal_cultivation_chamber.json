@@ -1,0 +1,144 @@
+{
+  "id": "royal_temporal_cultivation_chamber",
+  "name": "Royal Temporal Cultivation Chamber",
+  "creator": "King Azra Franks",
+  "classification": "Primordial Magical Cultivation Facility",
+  "location": "Private wing of Dravenhold Royal Castle (Blackstone Keep)",
+  "ownership": "Royal Household of Dravenhold",
+  "status": "Complete; autonomous operation verified in controlled tests; authorised individual compatibility screening required before prolonged cultivation",
+  "completion": {
+    "day": 2396,
+    "turn": 2113,
+    "time": "16:30",
+    "start_time": "10:48",
+    "method": "Azra personally develops components in Chronos Laboratory and constructs and inscribes the private facility using Sovereign Inscription Fingers, Genesis Eye, Nexus Eye, Temporal, Spatial, Dimensional and Earth Magic.",
+    "internal_research_days": 7,
+    "lab_temporal_ratio": "1:10000",
+    "external_research_seconds": 60.48,
+    "time_assumption": "One internal week of component adaptation and same-day personal construction/testing chosen as GM adjudication; no additional external day elapsed.",
+    "racc_personnel": 0
+  },
+  "specifications": {
+    "length_m": 30,
+    "width_m": 30,
+    "height_m": 8,
+    "floor_area_m2": 900,
+    "volume_m3": 7200,
+    "maximum_occupancy": 20,
+    "individual_platforms": 20,
+    "central_core": "Sovereign Mana Crystal",
+    "framework": "Sovereign Arcane Alloy",
+    "temporal_ratio": "1:50",
+    "temporal_acceleration_activated_by_authorised_control": true,
+    "ambient_mana_density_multiple_of_natural_baseline": 75,
+    "continuous_ambient_mana": true,
+    "independent_of_DAMN": true,
+    "operational_duration": "Continuous, subject to autonomous emergency safeguards",
+    "theoretical_mana_exposure_factor": 3750,
+    "exposure_note": "Not a guaranteed 3750-fold increase in personal cultivation progress; biological ageing, food, water, rest and fatigue follow internal time."
+  },
+  "interior": [
+    "Polished obsidian-black stone flooring",
+    "Ivory-white walls with platinum decorative borders",
+    "Twenty individual cultivation platforms arranged symmetrically around the suspended central crystal and concentric inscription rings",
+    "Comfortable cultivation cushions",
+    "Soft adjustable magical illumination",
+    "Concealed wall, floor and ceiling inscriptions",
+    "Comfortable resting areas",
+    "Private bathing and sanitation",
+    "Food and potable water storage",
+    "Independent ventilation and climate regulation",
+    "Complete sound insulation"
+  ],
+  "inscriptions": [
+    "Eternal Indestructibility",
+    "Sovereign Arcane Conduit",
+    "Sovereign Temporal Acceleration",
+    "Sovereign Temporal Stabilisation",
+    "Sovereign Temporal Isolation",
+    "Sovereign Mana Generation",
+    "Sovereign Mana Refinement",
+    "Sovereign Mana Equilibrium",
+    "Sovereign Dimensional Expansion",
+    "Sovereign Mana Circulation",
+    "Sovereign Mana Recovery",
+    "Sovereign Environmental Regulation",
+    "Sovereign Autonomous Restoration",
+    "Sovereign Royal Scripture"
+  ],
+  "access": {
+    "administrator": "Azra Franks",
+    "initial_authorised_occupants": [
+      "Azra Franks",
+      "Aurelia",
+      "Anastasia",
+      "Victoria"
+    ],
+    "other_occupants": "Members of royal household and individuals personally authorised by Azra",
+    "public_access": false,
+    "commercial_use": false,
+    "compatibility_screening_required": true
+  },
+  "materials": {
+    "basis": "GM-adjudicated construction quantities for same-day fictional build, not an inventory audit; no claims about remaining stock or raw refinement yield.",
+    "reinforced_stone_m3": 850,
+    "sovereign_arcane_alloy_kg": 3000,
+    "alloy_constituents_kg": {
+      "Aetherium": 1500,
+      "Celestium": 900,
+      "Gravitanium": 600
+    },
+    "sovereign_mana_crystal_cores": 1,
+    "refined_core_kg": 120,
+    "cultivation_platforms": 20,
+    "cultivation_cushions": 20,
+    "furnishings": "Resting areas, private bathing and sanitation, food and water storage, lighting, climate and ventilation per specification; component counts of fittings not separately measured.",
+    "source": "Existing Crown mining, industrial and castle supplies, with Azra's personal fabrication. No Primordial Astralium used.",
+    "raw_crystal_feedstock_kg": null
+  },
+  "costs": {
+    "incremental_external_procurement_G": 0,
+    "incremental_RACC_payroll_G": 0,
+    "external_contracts": false,
+    "internal_material_value_G": null,
+    "total_economic_cost_G": null,
+    "note": "No new cash purchases or external contracts authorised or incurred in adjudicated build; Crown materials consumed, their internal cost and inventory reconciliation remain pending. No treasury debit entered until cost reconciliation."
+  },
+  "verification": [
+    {
+      "test": "Ambient mana generation",
+      "result": "Maintains precisely 75× natural baseline within isolated chamber in controlled tests; independent of public DAMN."
+    },
+    {
+      "test": "Temporal ratio and independent clocks",
+      "result": "30 external minutes corresponded to 25 internal hours; activation, deactivation, entry/exit and boundary isolation passed."
+    },
+    {
+      "test": "Occupancy",
+      "result": "Twenty concurrent representative cultivation loads simulated; uniform distribution and recovery passed. Not twenty live occupants."
+    },
+    {
+      "test": "Platform independence",
+      "result": "Independent circulation and isolation of simulated disturbances passed."
+    },
+    {
+      "test": "Environmental compatibility",
+      "result": "Controlled climate, air, temperature, sanitation, isolation and short-term Azra compatibility verified; each other individual must be screened before prolonged cultivation."
+    },
+    {
+      "test": "Autonomous and emergency systems",
+      "result": "Emergency shutdown, exit, alarm, reserve, restoration, temporal and ambient regulation passed controlled verification without continuous personal mana input."
+    }
+  ],
+  "cultivation": {
+    "demonstrated_benefits": "Verified 50× elapsed internal time and 75× ambient mana availability in controlled chamber; mana recovery/refinement environment available; no guaranteed increase to personal capacity or rank.",
+    "princesses_training_started": false,
+    "princesses_rank_or_mana_change": "None; no training session authorised yet."
+  },
+  "public_DAMN_unchanged": {
+    "target_multiple": 15,
+    "commissioning_target_day": 2426
+  },
+  "source_file": "Pasted text(20261227-022106).txt",
+  "verbatim_supplied_design": "# Royal Temporal Cultivation Chamber\n\n**Creator:** King Azra Franks  \n**Classification:** Primordial Magical Cultivation Facility  \n**Location:** Private wing of Dravenhold Royal Castle  \n**Ownership:** Royal Household of Dravenhold  \n**Temporal Ratio:** 1:50  \n**Ambient Mana Density:** 75× natural ambient mana density  \n**Maximum Occupancy:** 20 individuals  \n**Access:** Private and restricted.\n\n## 1. Overview\n\nConstruct a private Royal Temporal Cultivation Chamber within Dravenhold Royal Castle, designed to accommodate multiple individuals simultaneously for advanced magical cultivation, mana refinement, meditation and magical development.\n\nIntegrate advanced Temporal Magic with an autonomous ambient mana generation system to permanently maintain an internal ambient mana concentration of 75 times natural levels and a temporal ratio of 1:50 when activated.\n\nThe chamber shall operate independently of the Dravenhold Ambient Mana Nexus (DAMN).\n\n## 2. Structural Specifications\n\n| Property | Specification |\n|---|---|\n| Chamber length | 30 metres |\n| Chamber width | 30 metres |\n| Chamber height | 8 metres |\n| Total floor area | 900 m² |\n| Maximum occupancy | 20 individuals |\n| Individual cultivation platforms | 20 |\n| Central mana generation core | Sovereign Mana Crystal |\n| Magical framework | Sovereign Arcane Alloy |\n| Temporal ratio | 1:50 |\n| Ambient mana density | 75× natural levels |\n| Operational duration | Continuous |\n\nConstruct the chamber using magically reinforced stone and Sovereign Arcane Alloy, incorporating a spacious, luxurious and peaceful interior suitable for prolonged cultivation.\n\n## 3. Interior Design\n\n- Polished obsidian-black stone flooring.\n- Ivory-white walls with platinum decorative borders.\n- Twenty individual cultivation platforms arranged symmetrically around the central mana generation core.\n- Comfortable cultivation cushions.\n- Large central Sovereign Mana Crystal suspended within concentric inscription rings.\n- Soft, adjustable magical illumination.\n- Concealed magical inscriptions throughout the walls, floor and ceiling.\n- Comfortable resting areas.\n- Private bathing and sanitation facilities.\n- Food and drinking water storage.\n- Independent ventilation and climate regulation.\n- Complete sound insulation.\n\nMaintain sufficient space between cultivation platforms to allow occupants to cultivate independently without interfering with one another.\n\n## 4. Sovereign Temporal Architecture\n\nIntegrate advanced Temporal and Spatial Magic throughout the chamber to establish a stable temporal ratio of exactly 1:50.\n\nFor every unit of time passing outside the chamber, fifty equivalent units of time shall pass inside.\n\n| External time | Internal time |\n|---|---|\n| 1 minute | 50 minutes |\n| 10 minutes | 8 hours, 20 minutes |\n| 30 minutes | 25 hours |\n| 1 hour | 50 hours |\n| 8 hours | 400 hours |\n| 24 hours | 50 days |\n| 7 days | 350 days |\n\n### Temporal Regulation\n\n- Uniform temporal acceleration throughout the chamber.\n- Stable temporal boundaries.\n- Instantaneous activation and deactivation.\n- Safe entry and departure during operation.\n- Independent internal and external time measurement.\n- Automatic temporal stabilisation.\n- Prevention of temporal disturbances outside the chamber.\n- Continuous operation without requiring Azra's presence.\n\nThe chamber shall maintain its fixed 1:50 temporal ratio whenever temporal acceleration is activated.\n\nBiological ageing, nutritional requirements, fatigue and cultivation progress shall follow the actual time experienced inside the chamber unless separately addressed through established magical abilities.\n\n## 5. Sovereign Ambient Mana Generation\n\nConstruct a dedicated miniature mana generation system using Sovereign Mana Crystals and Sovereign Arcane Alloy, incorporating the magical principles developed for the Dravenhold Ambient Mana Nexus.\n\nPermanently maintain an internal ambient mana concentration of exactly 75 times natural ambient mana density.\n\n### Mana Generation Properties\n\n- Continuous autonomous mana generation.\n- Pure, neutral and unaffiliated ambient mana.\n- Compatibility with all magical affinities.\n- Automatic mana purification and refinement.\n- Spatially expanded internal mana reserves.\n- Uniform mana distribution throughout the chamber.\n- Continuous recovery of residual magical energy.\n- Automatic compensation for simultaneous cultivation.\n- Independent operation from external mana infrastructure.\n\nThe system shall maintain its designated ambient mana concentration even when all twenty occupants are simultaneously cultivating.\n\nThe 75× concentration is measured against natural ambient mana density, not the enhanced 15× concentration generated by DAMN.\n\n## 6. Individual Cultivation Platforms\n\nConstruct twenty individual cultivation platforms incorporating Sovereign Arcane Alloy inscription architecture.\n\nEach platform shall provide:\n\n- Uniform ambient mana availability.\n- Enhanced mana circulation.\n- Independent cultivation space.\n- Personal magical stabilisation.\n- Protection against interference from neighbouring cultivators.\n- Automatic detection of unstable personal mana circulation.\n- Comfortable seating for prolonged meditation.\n- Compatibility with different cultivation methods and magical affinities.\n\nOccupants shall remain free to practise their own cultivation techniques, including Ancient Draconic Cultivation where compatible.\n\n## 7. Permanent Magical Inscriptions\n\nUtilise Azra's Sovereign Inscription Fingers to directly integrate permanent inscriptions throughout the chamber.\n\n| Inscription | Function |\n|---|---|\n| Eternal Indestructibility | Prevents permanent structural deterioration |\n| Sovereign Arcane Conduit | Maximises mana transmission efficiency |\n| Sovereign Temporal Acceleration | Establishes the fixed 1:50 temporal ratio |\n| Sovereign Temporal Stabilisation | Maintains stable internal temporal conditions |\n| Sovereign Temporal Isolation | Prevents temporal effects from extending outside the chamber |\n| Sovereign Mana Generation | Continuously generates ambient mana |\n| Sovereign Mana Refinement | Maintains exceptional mana purity |\n| Sovereign Mana Equilibrium | Permanently maintains 75× ambient mana density |\n| Sovereign Dimensional Expansion | Expands internal mana storage capacity |\n| Sovereign Mana Circulation | Ensures uniform mana distribution |\n| Sovereign Mana Recovery | Recovers and recycles residual magical energy |\n| Sovereign Environmental Regulation | Maintains comfortable environmental conditions |\n| Sovereign Autonomous Restoration | Restores damaged magical architecture |\n| Sovereign Royal Scripture | Restricts access and administrative control |\n\n## 8. Autonomous Protection Systems\n\nIntegrate autonomous magical safeguards to ensure safe simultaneous cultivation.\n\n- Prevention of ambient mana instability.\n- Prevention of uncontrolled mana accumulation.\n- Detection of dangerous cultivation disturbances.\n- Automatic isolation of unstable magical phenomena.\n- Protection against temporal fluctuations.\n- Emergency temporal deactivation.\n- Unrestricted emergency departure.\n- Independent emergency mana reserves.\n- Automatic notification of serious magical or medical disturbances.\n\nVerify that the elevated ambient mana concentration is compatible with each authorised occupant before permitting prolonged cultivation.\n\n## 9. Access and Administration\n\nRestrict access to the Royal Temporal Cultivation Chamber through Sovereign Royal Scripture.\n\nAuthorised individuals may include:\n\n- King Azra Franks.\n- Members of the royal household.\n- Aurelia, Anastasia and Victoria.\n- Individuals personally authorised by Azra.\n\nAzra shall retain complete administrative authority over the chamber, including access permissions, temporal activation and emergency controls.\n\nThe chamber shall remain private and unavailable for public or commercial use.\n\n## 10. Autonomous Operation\n\nDesign the chamber to operate indefinitely without requiring continuous personal mana expenditure from Azra.\n\nThe integrated magical architecture shall autonomously maintain:\n\n- The fixed 1:50 temporal ratio during activation.\n- The fixed 75× ambient mana concentration.\n- Mana generation and refinement.\n- Temporal stability.\n- Environmental regulation.\n- Magical infrastructure maintenance.\n- Cultivation platform operation.\n- Emergency protection.\n- Automatic restoration.\n\n## 11. Cultivation Benefits\n\nThe Royal Temporal Cultivation Chamber shall provide:\n\n- Fifty times more available cultivation time relative to external time.\n- Seventy-five times natural ambient mana availability.\n- Enhanced mana recovery conditions.\n- Improved mana refinement conditions.\n- Accelerated magical development.\n- Improved opportunities for increasing personal mana capacity.\n- Improved magical control and mastery.\n- Simultaneous cultivation for up to twenty individuals.\n\nThe combined temporal acceleration and ambient mana density provide a theoretical mana-exposure factor of 3,750 times natural external conditions.\n\nActual cultivation progress shall depend upon individual absorption rates, cultivation methods, magical aptitude, biological limitations and mana refinement efficiency.\n\n## 12. Construction and Permanent Implementation\n\nDevelop the principal magical components within Azra's Chronos Laboratory using the established temporal ratio of 1:10000.\n\nUtilise:\n\n- Sovereign Mana Crystals.\n- Sovereign Arcane Alloy.\n- Sovereign Inscription Fingers.\n- Genesis Eye.\n- Nexus Eye.\n- Advanced Temporal Magic.\n- Advanced Spatial Magic.\n- Dimensional Magic.\n- Primordial inscription architecture.\n- Established DAMN mana generation principles.\n\nConstruct the completed Royal Temporal Cultivation Chamber within the private wing of Dravenhold Royal Castle.\n\nVerify temporal stability, ambient mana generation, simultaneous occupancy, environmental compatibility, inscription stability and autonomous operation before permitting regular use.\n\nUpon successful completion, permanently register the Royal Temporal Cultivation Chamber within the Crown of Ashes RPG GitHub repository and add it to Dravenhold Royal Castle's permanent infrastructure.\n\nRecord its complete specifications, magical architecture, material consumption, construction costs, authorised occupants and demonstrated cultivation benefits.\n\n**Official Name: Royal Temporal Cultivation Chamber.**\n\n**Temporal Ratio: 1:50.**\n\n**Permanent Ambient Mana Density: 75× Natural Ambient Mana Density.**\n\n**Maximum Simultaneous Occupancy: 20 Individuals.**"
+}
