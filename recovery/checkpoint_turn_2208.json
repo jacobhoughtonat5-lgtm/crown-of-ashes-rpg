@@ -1,0 +1,117 @@
+{
+  "turn": 2208,
+  "day": 2535,
+  "time": "13:45",
+  "location": "Aethyrium — Celestial Research Complex",
+  "treasury_gold": 1034564012,
+  "previous_checkpoint": "recovery/checkpoint_turn_2200.json",
+  "next_autosave": 2216,
+  "events": [
+    {
+      "turn": 2201,
+      "event": "Revealed artificial monster-spawning dungeon concept to Vaelthar."
+    },
+    {
+      "turn": 2202,
+      "event": "Specified real harvestable monsters, increasing difficulty with depth, integrated guild research and commercial/training objectives."
+    },
+    {
+      "turn": 2203,
+      "event": "Disclosed ownership and relocation of Aethyrium."
+    },
+    {
+      "turn": 2204,
+      "event": "Explained Ravager hunt, Celestial capital exploration, Caelthar and studies in Primordial Draconic."
+    },
+    {
+      "turn": 2205,
+      "event": "Teleported with Vaelthar to Aethyrium, toured world and capital, introduced Caelthar. Accompanied guest only."
+    },
+    {
+      "turn": 2206,
+      "event": "Explained dungeon project to Caelthar; proposed research programme."
+    },
+    {
+      "turn": 2207,
+      "event": "90 internal days research at 1:10000; experimental architecture and nonliving biological manifestation developed."
+    },
+    {
+      "turn": 2208,
+      "event": "7 internal days at 1:10000; constructed and tested single-floor prototype, Mana Slime renewable manifestation and materials stable during observation, 10 tests passed. Temporal acceleration off."
+    }
+  ],
+  "research": {
+    "name": "Sovereign Artificial Dungeon Architecture",
+    "day": 2535,
+    "turn": 2208,
+    "location": "Aethyrium — Celestial Research Complex",
+    "researchers": [
+      "Azra Franks",
+      "Vaelthar",
+      "Caelthar"
+    ],
+    "internal_research_days": 90,
+    "internal_prototype_days": 7,
+    "temporal_ratio": "1:10000",
+    "external_total_seconds": 838.08,
+    "additional_treasury_expenditure_gold": 0,
+    "materials_consumption": "Unquantified existing research resources; specimen provenance not individually verified.",
+    "technologies": [
+      "Sovereign Biological Template",
+      "Sovereign Biological Manifestation",
+      "Sovereign Dungeon Core"
+    ],
+    "systems": [
+      "Sovereign Mana Generation",
+      "Sovereign Biological Template Repository",
+      "Sovereign Biological Manifestation",
+      "Sovereign Dimensional Architecture",
+      "Sovereign Population Regulation",
+      "Sovereign Environmental Restoration",
+      "Sovereign Dungeon Administration",
+      "Sovereign Dimensional Containment"
+    ],
+    "prototype": {
+      "status": "Functional restricted experimental prototype",
+      "floors": 1,
+      "width_m": 200,
+      "length_m": 200,
+      "area_m2": 40000,
+      "species": "Mana Slime",
+      "classification": "Low-ranked; exact rank not established",
+      "tested_population_limit": 20,
+      "environment": [
+        "grassland",
+        "woodland",
+        "rocky terrain",
+        "freshwater pond"
+      ],
+      "access": "Research personnel only",
+      "autonomous": true,
+      "tests_passed": [
+        "Living monster manifestation",
+        "Independent biological function",
+        "Renewable manifestation",
+        "Harvestable physical materials",
+        "Permanent recovered mana cores within observation period",
+        "Autonomous mana supply",
+        "Population regulation",
+        "Environmental restoration",
+        "Dimensional containment",
+        "Administrative controls"
+      ]
+    },
+    "limitations": [
+      "Only one low-ranked species tested",
+      "Long-term permanence and operation beyond observation window unverified",
+      "Higher-ranked creatures, multi-species ecosystems, scaling, mana throughput and costs unverified",
+      "No commercial dungeon construction authorised"
+    ]
+  },
+  "pending": [
+    "Full-scale dungeon design and authorization",
+    "Vaelthar reunion with Nytharion and meeting Vaeltharion",
+    "Tournament financial reconciliation",
+    "Guild appointments and budgets"
+  ]
+}
