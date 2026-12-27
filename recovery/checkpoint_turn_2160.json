@@ -1,0 +1,67 @@
+{
+  "turn": 2160,
+  "day": 2526,
+  "time": "09:15",
+  "location": "Blackstone Keep royal reception hall",
+  "previous_checkpoint": "recovery/checkpoint_turn_2152.json",
+  "events": [
+    {
+      "turn": 2153,
+      "event": "Playful discussion of Isolde and Adelaide attending while princesses compete."
+    },
+    {
+      "turn": 2154,
+      "event": "Azra suggests princesses watch inaugural tournament; all three agree."
+    },
+    {
+      "turn": 2155,
+      "event": "Annual tournament approved in principle, broadcasting research planned."
+    },
+    {
+      "turn": 2156,
+      "event": "Day2481 20:30 Chronos lab 14 internal days at1:10000, 120.96s external, completed Royal Sovereign Broadcasting System research. Core recording, spatial transmission, illusion projection, synchronisation, authentication, autonomous mana and archive. Simulated1200 terminals passed. Marcelle instructed commence implementation. Priority invitations ordered."
+    },
+    {
+      "turn": 2157,
+      "event": "Day2482 council confirms tournament Day2530–2534 annually and international promotion. Advance Day2525,43 additional cultivation sessions129h internal, cumulative125 sessions375h. Aurelia Upper Master Light/Water, water walking/propulsion Master, capacity/control/refinement +49/36/41%; Anastasia Grandmaster consolidated Gravity/Spatial, Earth/Wind Upper Master +29/26/28%; Victoria Grandmaster Light, Wind/Fire Upper Master +34/29/32%. Broadcasting commissioned2521, all24 relays1200 terminals, foreign permissions secured in simulation. Tournament reservations613125 including complimentary, combat applications6842, monster186 teams, aquatic94 teams, horse312, chariot128. Secondary prizes and qualification arrangements pending. Royal and personal invitees accepted as narrated."
+    },
+    {
+      "turn": 2158,
+      "event": "Personally invited Vaeltharion and Nytharion; both accepted as spectators."
+    },
+    {
+      "turn": 2159,
+      "event": "Requested early arrival in humanoid forms, tour for Vaeltharion, reunion with princesses for Nytharion. Verified characters/nytharion.json and characters/vaeltharion.json. Nytharion female Primordial Void Serpent independent scholarly friend, previous visit2325–2328; Vaeltharion male Ancient Sovereign Dragon independent scholarly partner."
+    },
+    {
+      "turn": 2160,
+      "event": "Azra mentioned doubled brewery, returned home; Day2526 welcomed both guests at Blackstone Keep in canonical humanoid forms. Princesses reunited with Nytharion and met Vaeltharion. Guest suites prepared, tour not yet begun."
+    }
+  ],
+  "treasury": {
+    "uncommitted_estimate": 997380960,
+    "debt": 0,
+    "daily_baseline": 4321728,
+    "projected_valmere_savings_unreleased": 27500000,
+    "new_tournament_and_broadcast_receipts_not_credited": true
+  },
+  "broadcasting": {
+    "commissioned_day": 2521,
+    "budget_reserved": 10700000,
+    "actual_cost": "pending reconciliation",
+    "relays": 24,
+    "terminals": 1200,
+    "research_complete": true
+  },
+  "tournament": {
+    "annual": true,
+    "opening_day": 2530,
+    "final_day": 2534,
+    "champion_prize": 500000,
+    "secondary_prizes": "proposed not approved",
+    "combat_applications": 6842,
+    "reservations": 613125
+  },
+  "next_turn": 2161,
+  "next_autosave": 2168
+}
