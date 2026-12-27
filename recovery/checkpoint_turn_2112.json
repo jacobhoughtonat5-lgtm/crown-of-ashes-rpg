@@ -1,0 +1,56 @@
+{
+  "turn": 2112,
+  "day": 2396,
+  "time": "10:46",
+  "location": "Primary DAMN Chamber",
+  "previous_checkpoint": "recovery/checkpoint_turn_2104.json",
+  "next_autosave": 2120,
+  "treasury_estimated_G": 574878048,
+  "treasury_note": "Before DAMN material reconciliation",
+  "debt_G": 0,
+  "health": "Excellent",
+  "events": [
+    {
+      "turn": 2105,
+      "summary": "14 internal days crystalline refinement and metallurgy research; Sovereign Mana Crystal 500x capacity 250x conductivity 200x throughput 99.99% purity; Sovereign Arcane Alloy 50% Aetherium 30% Celestium 20% Gravitanium; laboratory validated, industrial yields pending",
+      "file": "magic/research/sovereign_crystalline_and_arcane_metallurgy.json"
+    },
+    {
+      "turn": 2106,
+      "summary": "DAMN prototype developed in Chronos Laboratory 14 internal days at 1:10000; four installations design 15x fixed target. Original two-week construction superseded."
+    },
+    {
+      "turn": 2107,
+      "summary": "Revised construction to three days personally by Azra, zero RACC, four sites capital Westhaven Southreach Brakenhold, completed day2396; project updated commit 54ff71f5dd4fa4e4d4bbea5ca7607fa7311b4db0",
+      "file": "projects/dravenhold_ambient_mana_nexus.json"
+    },
+    {
+      "turn": 2108,
+      "summary": "Started gradual activation day2396 09:30 across four regions; 30-day ramp to 15x day2426 conditional monitoring; council informed."
+    },
+    {
+      "turn": 2109,
+      "summary": "Deferred nationwide coverage expansion; four installations expected sufficient but unverified."
+    },
+    {
+      "turn": 2110,
+      "summary": "Delegated public announcement to Rowan; technical architecture confidential. Informed three princesses."
+    },
+    {
+      "turn": 2111,
+      "summary": "Showed Aurelia Anastasia Victoria primary DAMN chamber."
+    },
+    {
+      "turn": 2112,
+      "summary": "Azra stated small-area 50x test and proposed private 50x cultivation room for three princesses, possible Grandmaster-level mana after months. All interested; Anastasia suggested Royal Keep daily morning routine. No construction or training commenced, no rank or mana changes. Grandmaster reserves distinct from mastery; adaptation and outcome unverified."
+    }
+  ],
+  "damn": {
+    "commissioning_day": 0,
+    "target_day": 2426,
+    "target_multiple": 15,
+    "sites": 4,
+    "nationwide_expansion": "deferred",
+    "additional_cost_G": null
+  }
+}
