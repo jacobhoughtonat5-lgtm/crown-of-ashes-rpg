@@ -1,0 +1,98 @@
+{
+  "turn": 2120,
+  "day": 2434,
+  "time": "08:40",
+  "previous_checkpoint": "recovery/checkpoint_turn_2112.json",
+  "events": [
+    {
+      "turn": 2113,
+      "day": 2396,
+      "event": "Royal Temporal Cultivation Chamber completed; full design in projects/royal_temporal_cultivation_chamber.json and castle registry."
+    },
+    {
+      "turn": 2114,
+      "event": "All three princesses passed initial 75x compatibility screening."
+    },
+    {
+      "turn": 2115,
+      "event": "Relative mana capacity Anastasia > Victoria > Aurelia."
+    },
+    {
+      "turn": 2116,
+      "day": 2397,
+      "event": "First morning chamber visit."
+    },
+    {
+      "turn": 2117,
+      "event": "Three internal hours standard cultivation, personal instruction Aurelia, no Draconic techniques."
+    },
+    {
+      "turn": 2118,
+      "day": 2427,
+      "event": "30 additional daily sessions, 90 internal hours; capacity/control/refinement relative increases Anastasia 38/24/32%, Victoria 46/31/39%, Aurelia 68/52/57%. DAMN reached 15x at all four installations day2426, no significant disturbances reported."
+    },
+    {
+      "turn": 2119,
+      "event": "Player confirms Anastasia near Grandmaster, Victoria slightly behind, Aurelia Advanced."
+    },
+    {
+      "turn": 2120,
+      "day": 2434,
+      "event": "Seven additional daily three-hour internal sessions; personal guidance Anastasia and Victoria. Anastasia Grandmaster day2430, Victoria Grandmaster day2433, Aurelia consolidates Advanced."
+    }
+  ],
+  "princesses": {
+    "Anastasia": {
+      "rank": "Grandmaster",
+      "breakthrough_day": 2430,
+      "affinities": [
+        "Gravity",
+        "Spatial",
+        "Earth",
+        "Wind"
+      ]
+    },
+    "Victoria": {
+      "rank": "Grandmaster",
+      "breakthrough_day": 2433,
+      "affinities": [
+        "Light",
+        "Wind",
+        "Fire"
+      ]
+    },
+    "Aurelia": {
+      "rank": "Advanced",
+      "affinities": "unchanged"
+    }
+  },
+  "cultivation": {
+    "method": "standard",
+    "total_sessions": 38,
+    "total_internal_hours": 114,
+    "ambient_multiple": 75,
+    "temporal_ratio": "1:50",
+    "new_week_internal_hours": 21,
+    "new_week_external_minutes": 25.2,
+    "absolute_mana_capacity": "unmeasured",
+    "breakthroughs": "GM adjudicated; consolidation pending"
+  },
+  "DAMN": {
+    "status": "fully operational",
+    "day": 2426,
+    "multiple": 15,
+    "installations": [
+      "Dravenhold Capital",
+      "Westhaven",
+      "Southreach",
+      "Brakenhold"
+    ]
+  },
+  "treasury": {
+    "estimated_G": 734781984,
+    "debt_G": 0,
+    "basis": "704529888 + 7*4321728; new receipts and material reconciliation excluded"
+  },
+  "next_autosave": 2128,
+  "other_state": "Preserve previous checkpoint and subsequent authoritative project records; no other project completion or revenue assumed."
+}
