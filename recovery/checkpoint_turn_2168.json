@@ -1,0 +1,55 @@
+{
+  "turn": 2168,
+  "day": 2527,
+  "time": "19:20",
+  "location": "Eternal Sovereign returning toward Westhaven",
+  "previous_checkpoint": "recovery/checkpoint_turn_2160.json",
+  "events": [
+    {
+      "turn": 2161,
+      "event": "Azra and princesses show Vaeltharion and Nytharion capital DAMN, noninvasive inspection, stable15x."
+    },
+    {
+      "turn": 2162,
+      "event": "Tour Royal Temporal Cultivation Chamber, 75x, 1:50 inactive initially."
+    },
+    {
+      "turn": 2163,
+      "event": "Six occupants cultivate three internal hours, external216s, Azra Primordial Draconic, Vaeltharion natural draconic, Nytharion Void, princesses standard; short duration compatibility successful, no quantified permanent growth."
+    },
+    {
+      "turn": 2164,
+      "event": "Azra explains stability and beginner concerns, capital tour residential trade industrial academy arena. Incorrect Vaeltharion title removed from permanent profile, verified commit86eb86dcc2713600cc309741337955c616a72112."
+    },
+    {
+      "turn": 2165,
+      "event": "Day2527 Westhaven tour with Vaeltharion and Nytharion, both vessels toured; Nytharion recalls prior visit."
+    },
+    {
+      "turn": 2166,
+      "event": "Both vessels recreational voyage, established rated speeds and maneuverability demonstrated, no upgrades."
+    },
+    {
+      "turn": 2167,
+      "event": "Eternal Sovereign controlled fictional armament exhibition, exact armament record not retrieved."
+    },
+    {
+      "turn": 2168,
+      "event": "Harbinger fictional armament exhibition, simultaneous main display then remaining systems and ammunition categories explained. Nytharion recalls prior demonstration. Canonical design navy/harbinger_class_design_turn_1640.md retrieved. Both vessels operational, returning toward Westhaven; ammunition expenditure and costs unreconciled."
+    }
+  ],
+  "treasury": {
+    "uncommitted_estimate": 1001702688,
+    "debt": 0,
+    "daily_baseline": 4321728,
+    "unreconciled_costs": true
+  },
+  "tournament": {
+    "opening_day": 2530,
+    "final_day": 2534,
+    "days_remaining": 3,
+    "qualification_and_secondary_prizes_pending": true
+  },
+  "next_turn": 2169,
+  "next_autosave": 2176
+}
