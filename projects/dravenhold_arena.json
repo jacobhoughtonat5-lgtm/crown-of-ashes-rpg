@@ -316,6 +316,91 @@
   "continuity": {
     "base_checkpoint": "recovery/checkpoint_turn_2080.json",
     "next_autosave": 2088,
-    "no_duplicate_recruitment_charge": true
+    "no_duplicate_recruitment_charge": true,
+    "latest_explicit_commercial_approval_turn": 2088
+  },
+  "commercial_leasing": {
+    "status": "approved; leases not yet executed; arena not operational",
+    "approved_day": 2386,
+    "approved_turn": 2088,
+    "currency": "G",
+    "rent_period": "monthly",
+    "ownership": "All property remains 100% Crown-owned; tenants operate their own businesses",
+    "premises": [
+      {
+        "premises": "Large restaurants",
+        "units": 20,
+        "monthly_rent_G": 5000,
+        "full_occupancy_monthly_G": 100000
+      },
+      {
+        "premises": "Standard restaurants",
+        "units": 40,
+        "monthly_rent_G": 2500,
+        "full_occupancy_monthly_G": 100000
+      },
+      {
+        "premises": "Food outlets",
+        "units": 100,
+        "monthly_rent_G": 800,
+        "full_occupancy_monthly_G": 80000
+      },
+      {
+        "premises": "Retail shops",
+        "units": 80,
+        "monthly_rent_G": 1500,
+        "full_occupancy_monthly_G": 120000
+      },
+      {
+        "premises": "Merchandise shops",
+        "units": 40,
+        "monthly_rent_G": 1000,
+        "full_occupancy_monthly_G": 40000
+      },
+      {
+        "premises": "Market stalls",
+        "units": 200,
+        "monthly_rent_G": 200,
+        "full_occupancy_monthly_G": 40000
+      },
+      {
+        "premises": "Commercial exhibition spaces",
+        "units": 10,
+        "monthly_rent_G": 2000,
+        "full_occupancy_monthly_G": 20000
+      }
+    ],
+    "total_units": 490,
+    "full_occupancy_monthly_G": 500000,
+    "full_occupancy_annual_G": 6000000,
+    "occupancy_scenarios": [
+      {
+        "occupancy": 0.75,
+        "monthly_G": 375000,
+        "annual_G": 4500000
+      },
+      {
+        "occupancy": 0.9,
+        "monthly_G": 450000,
+        "annual_G": 5400000
+      },
+      {
+        "occupancy": 1,
+        "monthly_G": 500000,
+        "annual_G": 6000000
+      }
+    ],
+    "crown_operated": [
+      "All beverage concessions",
+      "All 100 private luxury suites",
+      "Magical broadcasting infrastructure",
+      "Ticketing operations",
+      "Arena and event hire",
+      "Advertising and sponsorship rights",
+      "Royal Arcane Railway station"
+    ],
+    "tenant_policy": "Tenants retain their own business profits and employ their own staff; alcoholic beverages purchased from Royal Brewery.",
+    "capacity_note": "The approved 490-unit schedule supersedes no structural counts. The 200 market stalls are commercial district/plaza stalls as needed, not all additional enclosed retail shops. Final allocation to existing retail, exhibition and food facilities must be confirmed; no unapproved building expansion.",
+    "financial_note": "6,000,000 G annual rent is already included in the historical 87,360,000 G gross projection. No duplicate revenue, new expenditure or actual receipts recognized. Tenant retail/restaurant sales are not Crown revenue; historic event-commercial forecast must be reconciled to retained Crown operations before using it as net Crown income. Broadcasting rates and investment not yet approved."
   }
 }
