@@ -1,0 +1,1742 @@
+{
+  "name": "Dravenhold Grand Dungeon",
+  "record_type": "Permanent dimensional construction and accession record",
+  "turn": 2227,
+  "day": 2535,
+  "base": "projects/dravenhold_dungeon_district/construction_authorization.json",
+  "latest_autosave": "recovery/checkpoint_turn_2224.json",
+  "design": "projects/dravenhold_dungeon_district/grand_dungeon_design.md",
+  "prototype": "recovery/checkpoint_turn_2208.json",
+  "player_authorization": "I then visit the hunters guild to purchase all the biological samples I will need for the 100 floors of the Dravenhold Grand Dungeon. and finish the dungeon in a temporal ratio",
+  "status": {
+    "internal_construction": "Complete, tested in restricted administrative mode; temporal acceleration ended",
+    "public_operation": "Not commissioned; no public access, registrations or adventurer entry",
+    "exterior": "Still under RACC construction; target Day 2595 for district",
+    "gateway": "Internal gateway architecture complete; physical exterior integration and public commissioning pending",
+    "guild": "Headquarters under construction; appointments and commercial operation pending",
+    "ownership": "Royal Crown of Dravenhold — 100%",
+    "administrator": "King Azra Franks"
+  },
+  "procurement": {
+    "source": "Imperial Hunters' Guild",
+    "date_day": 2535,
+    "source_location": "Imperial Hunters' Guild — specimen archives",
+    "elapsed_minutes": 35,
+    "basis": "New in-game quoted and paid prices resolved for specimen aliquot lots, not whole rare organs or complete carcasses.",
+    "lot_count": 49,
+    "existing_template_count": 1,
+    "synthetic_registry_entries": 30,
+    "invoice_total_G": 139450000,
+    "treasury_before_G": 841294012,
+    "treasury_after_G": 701844012,
+    "stock": "49 distinct purchased reference-specimen lots preserved in the restricted Sovereign Biological Template Repository; research aliquots used; exact masses not established. No duplicate pristine organs, individual sapient persons or external live monsters purchased.",
+    "bands": [
+      {
+        "theme": "Verdant Wilderness",
+        "purchased_reference_lots": [
+          "Giant rats",
+          "Dire wolves",
+          "Giant spiders",
+          "Horned boars",
+          "Forest serpents"
+        ],
+        "invoice_subtotal_G": 150000
+      },
+      {
+        "theme": "Forgotten Caverns",
+        "purchased_reference_lots": [
+          "Giant scorpions",
+          "Armoured beetles",
+          "Lesser mimics",
+          "Crystal serpents",
+          "Cave wyverns"
+        ],
+        "invoice_subtotal_G": 350000
+      },
+      {
+        "theme": "Mountain Labyrinth",
+        "purchased_reference_lots": [
+          "Thunder wolves",
+          "Rock drakes",
+          "Armoured basilisks"
+        ],
+        "invoice_subtotal_G": 750000
+      },
+      {
+        "theme": "Abyssal Wetlands",
+        "purchased_reference_lots": [
+          "Hydras",
+          "Giant crocodilians",
+          "Venomous wyverns",
+          "Swamp drakes",
+          "Acid slimes",
+          "Abyssal serpents"
+        ],
+        "invoice_subtotal_G": 2200000
+      },
+      {
+        "theme": "Eternal Frostlands",
+        "purchased_reference_lots": [
+          "Frost wolves",
+          "Glacial serpents",
+          "Frost drakes",
+          "Arctic behemoths"
+        ],
+        "invoice_subtotal_G": 4000000
+      },
+      {
+        "theme": "Infernal Wastelands",
+        "purchased_reference_lots": [
+          "Infernal hounds",
+          "Flame wyverns",
+          "Obsidian behemoths",
+          "Volcanic serpents",
+          "Greater fire drakes"
+        ],
+        "invoice_subtotal_G": 7000000
+      },
+      {
+        "theme": "Ancient Magical Forest",
+        "purchased_reference_lots": [
+          "Thunder drakes",
+          "Chimeras",
+          "Arcane manticores",
+          "Ancient basilisks",
+          "Spirit beasts"
+        ],
+        "invoice_subtotal_G": 12000000
+      },
+      {
+        "theme": "Celestial Expanse",
+        "purchased_reference_lots": [
+          "Celestial griffins",
+          "Lightning behemoths",
+          "Celestial serpents",
+          "Greater chimeras",
+          "Celestial phoenixes"
+        ],
+        "invoice_subtotal_G": 19000000
+      },
+      {
+        "theme": "Astral Abyss",
+        "purchased_reference_lots": [
+          "Dimensional serpents",
+          "Spatial behemoths",
+          "Eclipse phoenixes",
+          "Astral chimeras",
+          "Dimensional leviathans",
+          "Sovereign-class magical beasts"
+        ],
+        "invoice_subtotal_G": 32000000
+      },
+      {
+        "theme": "Primordial Dominion",
+        "purchased_reference_lots": [
+          "Primordial Void serpents",
+          "Primordial chimeras",
+          "Primordial astral beasts",
+          "Dimensional hydras",
+          "Primordial phoenixes"
+        ],
+        "invoice_subtotal_G": 62000000
+      }
+    ]
+  },
+  "temporal_construction": {
+    "time_ratio": "1:10000",
+    "workspace": "Aethyrium — Celestial Research Complex; existing validated accelerated dungeon research environment",
+    "internal_days": 500,
+    "external_seconds": 4320,
+    "external_duration": "1 hour 12 minutes",
+    "phases": [
+      {
+        "days": 70,
+        "work": "Validate all biological references and artificial magical templates"
+      },
+      {
+        "days": 190,
+        "work": "Assemble Sovereign Dungeon Core and 100 stabilized dimensional floors"
+      },
+      {
+        "days": 130,
+        "work": "Complete rank-banded ecosystems, manifestations and resource renewal"
+      },
+      {
+        "days": 50,
+        "work": "Build ten boss encounters, 21 sanctuaries and transportation/progression architecture"
+      },
+      {
+        "days": 60,
+        "work": "Restricted validation of floor isolation, mana throughput, manifestation, rewards, revival, restoration and evacuation"
+      }
+    ],
+    "personal_internal_elapsed_days": 500,
+    "calendar_age_change": "Chronological external age advances by external time; separate subjective/biological age accounting and any experimental age-preservation effects remain unreconciled",
+    "additional_cash_G": 0,
+    "materials": "Existing Crown research materials and renewable sovereign material stock used; consumed quantities not measured",
+    "acceleration_after_completion": "1:1"
+  },
+  "registry": {
+    "floors": 100,
+    "dimensions_km": [
+      25,
+      25
+    ],
+    "area_per_floor_km2": 625,
+    "total_area_km2": 62500,
+    "major_bosses": 10,
+    "sanctuaries": 21,
+    "normal_monster_registry_entries": 80,
+    "restriction": "Only dungeon-bound non-sapient biological manifestations and artificial magical constructs. Humanoid, giant, treant and draconic forms that could otherwise refer to sapient races are wholly artificial non-sapient encounter constructs and do not reproduce any sapient person, mind, soul or unique bloodline. No real-world biological methods are implied.",
+    "bands": [
+      {
+        "band": 1,
+        "from_floor": 1,
+        "to_floor": 10,
+        "environment": "Verdant Wilderness",
+        "normal_rank": "F–E",
+        "ambient_mana_multiplier": 15,
+        "purchased_reference_monsters": [
+          "Giant rats",
+          "Dire wolves",
+          "Giant spiders",
+          "Horned boars",
+          "Forest serpents"
+        ],
+        "existing_reference_monsters": [
+          "Slimes (Mana Slime prototype template)"
+        ],
+        "artificial_construct_forms": [
+          "Goblins",
+          "Lesser earth elementals"
+        ],
+        "major_boss": {
+          "floor": 10,
+          "name": "Verdant Ogre King",
+          "rank": "D",
+          "design": "Artificial dungeon-bound encounter; regeneration controlled by the Core"
+        }
+      },
+      {
+        "band": 2,
+        "from_floor": 11,
+        "to_floor": 20,
+        "environment": "Forgotten Caverns",
+        "normal_rank": "E–D",
+        "ambient_mana_multiplier": 20,
+        "purchased_reference_monsters": [
+          "Giant scorpions",
+          "Armoured beetles",
+          "Lesser mimics",
+          "Crystal serpents",
+          "Cave wyverns"
+        ],
+        "existing_reference_monsters": [],
+        "artificial_construct_forms": [
+          "Hobgoblins",
+          "Cave trolls",
+          "Stone golems"
+        ],
+        "major_boss": {
+          "floor": 20,
+          "name": "Ancient Crystal Golem",
+          "rank": "C",
+          "design": "Artificial dungeon-bound encounter; regeneration controlled by the Core"
+        }
+      },
+      {
+        "band": 3,
+        "from_floor": 21,
+        "to_floor": 30,
+        "environment": "Mountain Labyrinth",
+        "normal_rank": "D–C",
+        "ambient_mana_multiplier": 25,
+        "purchased_reference_monsters": [
+          "Thunder wolves",
+          "Rock drakes",
+          "Armoured basilisks"
+        ],
+        "existing_reference_monsters": [],
+        "artificial_construct_forms": [
+          "Ogres",
+          "Minotaurs",
+          "Mountain trolls",
+          "Greater earth elementals",
+          "Iron golems"
+        ],
+        "major_boss": {
+          "floor": 30,
+          "name": "Sovereign Mountain Minotaur",
+          "rank": "B",
+          "design": "Artificial dungeon-bound encounter; regeneration controlled by the Core"
+        }
+      },
+      {
+        "band": 4,
+        "from_floor": 31,
+        "to_floor": 40,
+        "environment": "Abyssal Wetlands",
+        "normal_rank": "C–B",
+        "ambient_mana_multiplier": 30,
+        "purchased_reference_monsters": [
+          "Hydras",
+          "Giant crocodilians",
+          "Venomous wyverns",
+          "Swamp drakes",
+          "Acid slimes",
+          "Abyssal serpents"
+        ],
+        "existing_reference_monsters": [],
+        "artificial_construct_forms": [
+          "Water elementals",
+          "Regenerative trolls"
+        ],
+        "major_boss": {
+          "floor": 40,
+          "name": "Nine-Headed Abyssal Hydra",
+          "rank": "A",
+          "design": "Artificial dungeon-bound encounter; regeneration controlled by the Core"
+        }
+      },
+      {
+        "band": 5,
+        "from_floor": 41,
+        "to_floor": 50,
+        "environment": "Eternal Frostlands",
+        "normal_rank": "B–A",
+        "ambient_mana_multiplier": 40,
+        "purchased_reference_monsters": [
+          "Frost wolves",
+          "Glacial serpents",
+          "Frost drakes",
+          "Arctic behemoths"
+        ],
+        "existing_reference_monsters": [],
+        "artificial_construct_forms": [
+          "Ice golems",
+          "Frost giants",
+          "Ice elementals",
+          "Lesser frost dragons"
+        ],
+        "major_boss": {
+          "floor": 50,
+          "name": "Glacial Frost Giant Monarch",
+          "rank": "A+",
+          "design": "Artificial dungeon-bound encounter; regeneration controlled by the Core"
+        }
+      },
+      {
+        "band": 6,
+        "from_floor": 51,
+        "to_floor": 60,
+        "environment": "Infernal Wastelands",
+        "normal_rank": "A",
+        "ambient_mana_multiplier": 50,
+        "purchased_reference_monsters": [
+          "Infernal hounds",
+          "Flame wyverns",
+          "Obsidian behemoths",
+          "Volcanic serpents",
+          "Greater fire drakes"
+        ],
+        "existing_reference_monsters": [],
+        "artificial_construct_forms": [
+          "Magma golems",
+          "Fire elementals",
+          "Lesser infernal dragons"
+        ],
+        "major_boss": {
+          "floor": 60,
+          "name": "Infernal Obsidian Dragon",
+          "rank": "S",
+          "design": "Artificial dungeon-bound encounter; regeneration controlled by the Core"
+        }
+      },
+      {
+        "band": 7,
+        "from_floor": 61,
+        "to_floor": 70,
+        "environment": "Ancient Magical Forest",
+        "normal_rank": "A–S",
+        "ambient_mana_multiplier": 60,
+        "purchased_reference_monsters": [
+          "Thunder drakes",
+          "Chimeras",
+          "Arcane manticores",
+          "Ancient basilisks",
+          "Spirit beasts"
+        ],
+        "existing_reference_monsters": [],
+        "artificial_construct_forms": [
+          "Ancient treants",
+          "Greater nature elementals",
+          "Ancient forest dragons"
+        ],
+        "major_boss": {
+          "floor": 70,
+          "name": "Ancient Sovereign Chimera",
+          "rank": "S+",
+          "design": "Artificial dungeon-bound encounter; regeneration controlled by the Core"
+        }
+      },
+      {
+        "band": 8,
+        "from_floor": 71,
+        "to_floor": 80,
+        "environment": "Celestial Expanse",
+        "normal_rank": "S",
+        "ambient_mana_multiplier": 75,
+        "purchased_reference_monsters": [
+          "Celestial griffins",
+          "Lightning behemoths",
+          "Celestial serpents",
+          "Greater chimeras",
+          "Celestial phoenixes"
+        ],
+        "existing_reference_monsters": [],
+        "artificial_construct_forms": [
+          "Storm dragons",
+          "Astral elementals",
+          "Gravity golems"
+        ],
+        "major_boss": {
+          "floor": 80,
+          "name": "Celestial Thunder Dragon",
+          "rank": "SS",
+          "design": "Artificial dungeon-bound encounter; regeneration controlled by the Core"
+        }
+      },
+      {
+        "band": 9,
+        "from_floor": 81,
+        "to_floor": 90,
+        "environment": "Astral Abyss",
+        "normal_rank": "S–SS",
+        "ambient_mana_multiplier": 100,
+        "purchased_reference_monsters": [
+          "Dimensional serpents",
+          "Spatial behemoths",
+          "Eclipse phoenixes",
+          "Astral chimeras",
+          "Dimensional leviathans",
+          "Sovereign-class magical beasts"
+        ],
+        "existing_reference_monsters": [],
+        "artificial_construct_forms": [
+          "Astral dragons",
+          "Void elementals"
+        ],
+        "major_boss": {
+          "floor": 90,
+          "name": "Astral Void Leviathan",
+          "rank": "SS+",
+          "design": "Artificial dungeon-bound encounter; regeneration controlled by the Core"
+        }
+      },
+      {
+        "band": 10,
+        "from_floor": 91,
+        "to_floor": 100,
+        "environment": "Primordial Dominion",
+        "normal_rank": "SS–SSS",
+        "ambient_mana_multiplier": 150,
+        "purchased_reference_monsters": [
+          "Primordial Void serpents",
+          "Primordial chimeras",
+          "Primordial astral beasts",
+          "Dimensional hydras",
+          "Primordial phoenixes"
+        ],
+        "existing_reference_monsters": [],
+        "artificial_construct_forms": [
+          "Artificial Primordial dragons",
+          "Chaos elementals",
+          "Primordial magical constructs"
+        ],
+        "major_boss": {
+          "floor": 100,
+          "name": "Primordial Dungeon Sovereign",
+          "rank": "SSS",
+          "design": "Artificial dungeon-bound encounter; regeneration controlled by the Core"
+        }
+      }
+    ],
+    "floor_registry": [
+      {
+        "floor": 1,
+        "theme": "Verdant Wilderness",
+        "terrain": "Meadow",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "F–E",
+        "ambient_mana_multiplier": 15,
+        "monster_registry_band": 1,
+        "sanctuary": "major"
+      },
+      {
+        "floor": 2,
+        "theme": "Verdant Wilderness",
+        "terrain": "Woodland",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "F–E",
+        "ambient_mana_multiplier": 15,
+        "monster_registry_band": 1,
+        "sanctuary": null
+      },
+      {
+        "floor": 3,
+        "theme": "Verdant Wilderness",
+        "terrain": "Riverbank",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "F–E",
+        "ambient_mana_multiplier": 15,
+        "monster_registry_band": 1,
+        "sanctuary": null
+      },
+      {
+        "floor": 4,
+        "theme": "Verdant Wilderness",
+        "terrain": "Thicket",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "F–E",
+        "ambient_mana_multiplier": 15,
+        "monster_registry_band": 1,
+        "sanctuary": null
+      },
+      {
+        "floor": 5,
+        "theme": "Verdant Wilderness",
+        "terrain": "Forest glade",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "F–E",
+        "ambient_mana_multiplier": 15,
+        "monster_registry_band": 1,
+        "sanctuary": "rest"
+      },
+      {
+        "floor": 6,
+        "theme": "Verdant Wilderness",
+        "terrain": "Rolling grasslands",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "F–E",
+        "ambient_mana_multiplier": 15,
+        "monster_registry_band": 1,
+        "sanctuary": null
+      },
+      {
+        "floor": 7,
+        "theme": "Verdant Wilderness",
+        "terrain": "Old-growth woodland",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "F–E",
+        "ambient_mana_multiplier": 15,
+        "monster_registry_band": 1,
+        "sanctuary": null
+      },
+      {
+        "floor": 8,
+        "theme": "Verdant Wilderness",
+        "terrain": "Rocky woodland",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "F–E",
+        "ambient_mana_multiplier": 15,
+        "monster_registry_band": 1,
+        "sanctuary": null
+      },
+      {
+        "floor": 9,
+        "theme": "Verdant Wilderness",
+        "terrain": "Deep forest",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "F–E",
+        "ambient_mana_multiplier": 15,
+        "monster_registry_band": 1,
+        "sanctuary": null
+      },
+      {
+        "floor": 10,
+        "theme": "Verdant Wilderness",
+        "terrain": "Verdant boss arena",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "F–E",
+        "ambient_mana_multiplier": 15,
+        "monster_registry_band": 1,
+        "sanctuary": null,
+        "major_boss": {
+          "name": "Verdant Ogre King",
+          "rank": "D"
+        }
+      },
+      {
+        "floor": 11,
+        "theme": "Forgotten Caverns",
+        "terrain": "Limestone caverns",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "E–D",
+        "ambient_mana_multiplier": 20,
+        "monster_registry_band": 2,
+        "sanctuary": "major"
+      },
+      {
+        "floor": 12,
+        "theme": "Forgotten Caverns",
+        "terrain": "Ruined galleries",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "E–D",
+        "ambient_mana_multiplier": 20,
+        "monster_registry_band": 2,
+        "sanctuary": null
+      },
+      {
+        "floor": 13,
+        "theme": "Forgotten Caverns",
+        "terrain": "Crystal chambers",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "E–D",
+        "ambient_mana_multiplier": 20,
+        "monster_registry_band": 2,
+        "sanctuary": null
+      },
+      {
+        "floor": 14,
+        "theme": "Forgotten Caverns",
+        "terrain": "Underground river",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "E–D",
+        "ambient_mana_multiplier": 20,
+        "monster_registry_band": 2,
+        "sanctuary": null
+      },
+      {
+        "floor": 15,
+        "theme": "Forgotten Caverns",
+        "terrain": "Sheltered cavern",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "E–D",
+        "ambient_mana_multiplier": 20,
+        "monster_registry_band": 2,
+        "sanctuary": "rest"
+      },
+      {
+        "floor": 16,
+        "theme": "Forgotten Caverns",
+        "terrain": "Fungal grottos",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "E–D",
+        "ambient_mana_multiplier": 20,
+        "monster_registry_band": 2,
+        "sanctuary": null
+      },
+      {
+        "floor": 17,
+        "theme": "Forgotten Caverns",
+        "terrain": "Collapsed ruins",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "E–D",
+        "ambient_mana_multiplier": 20,
+        "monster_registry_band": 2,
+        "sanctuary": null
+      },
+      {
+        "floor": 18,
+        "theme": "Forgotten Caverns",
+        "terrain": "Deep crystal caverns",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "E–D",
+        "ambient_mana_multiplier": 20,
+        "monster_registry_band": 2,
+        "sanctuary": null
+      },
+      {
+        "floor": 19,
+        "theme": "Forgotten Caverns",
+        "terrain": "Wyvern caverns",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "E–D",
+        "ambient_mana_multiplier": 20,
+        "monster_registry_band": 2,
+        "sanctuary": null
+      },
+      {
+        "floor": 20,
+        "theme": "Forgotten Caverns",
+        "terrain": "Crystal golem arena",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "E–D",
+        "ambient_mana_multiplier": 20,
+        "monster_registry_band": 2,
+        "sanctuary": null,
+        "major_boss": {
+          "name": "Ancient Crystal Golem",
+          "rank": "C"
+        }
+      },
+      {
+        "floor": 21,
+        "theme": "Mountain Labyrinth",
+        "terrain": "Foothills",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "D–C",
+        "ambient_mana_multiplier": 25,
+        "monster_registry_band": 3,
+        "sanctuary": "major"
+      },
+      {
+        "floor": 22,
+        "theme": "Mountain Labyrinth",
+        "terrain": "Mountain valleys",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "D–C",
+        "ambient_mana_multiplier": 25,
+        "monster_registry_band": 3,
+        "sanctuary": null
+      },
+      {
+        "floor": 23,
+        "theme": "Mountain Labyrinth",
+        "terrain": "Rocky escarpments",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "D–C",
+        "ambient_mana_multiplier": 25,
+        "monster_registry_band": 3,
+        "sanctuary": null
+      },
+      {
+        "floor": 24,
+        "theme": "Mountain Labyrinth",
+        "terrain": "Winding tunnels",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "D–C",
+        "ambient_mana_multiplier": 25,
+        "monster_registry_band": 3,
+        "sanctuary": null
+      },
+      {
+        "floor": 25,
+        "theme": "Mountain Labyrinth",
+        "terrain": "Mountain plateau",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "D–C",
+        "ambient_mana_multiplier": 25,
+        "monster_registry_band": 3,
+        "sanctuary": "rest"
+      },
+      {
+        "floor": 26,
+        "theme": "Mountain Labyrinth",
+        "terrain": "Stone labyrinth",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "D–C",
+        "ambient_mana_multiplier": 25,
+        "monster_registry_band": 3,
+        "sanctuary": null
+      },
+      {
+        "floor": 27,
+        "theme": "Mountain Labyrinth",
+        "terrain": "Deep ravines",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "D–C",
+        "ambient_mana_multiplier": 25,
+        "monster_registry_band": 3,
+        "sanctuary": null
+      },
+      {
+        "floor": 28,
+        "theme": "Mountain Labyrinth",
+        "terrain": "Basalt caverns",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "D–C",
+        "ambient_mana_multiplier": 25,
+        "monster_registry_band": 3,
+        "sanctuary": null
+      },
+      {
+        "floor": 29,
+        "theme": "Mountain Labyrinth",
+        "terrain": "High mountain maze",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "D–C",
+        "ambient_mana_multiplier": 25,
+        "monster_registry_band": 3,
+        "sanctuary": null
+      },
+      {
+        "floor": 30,
+        "theme": "Mountain Labyrinth",
+        "terrain": "Mountain minotaur arena",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "D–C",
+        "ambient_mana_multiplier": 25,
+        "monster_registry_band": 3,
+        "sanctuary": null,
+        "major_boss": {
+          "name": "Sovereign Mountain Minotaur",
+          "rank": "B"
+        }
+      },
+      {
+        "floor": 31,
+        "theme": "Abyssal Wetlands",
+        "terrain": "Marsh",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "C–B",
+        "ambient_mana_multiplier": 30,
+        "monster_registry_band": 4,
+        "sanctuary": "major"
+      },
+      {
+        "floor": 32,
+        "theme": "Abyssal Wetlands",
+        "terrain": "Reed wetlands",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "C–B",
+        "ambient_mana_multiplier": 30,
+        "monster_registry_band": 4,
+        "sanctuary": null
+      },
+      {
+        "floor": 33,
+        "theme": "Abyssal Wetlands",
+        "terrain": "Flooded woodland",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "C–B",
+        "ambient_mana_multiplier": 30,
+        "monster_registry_band": 4,
+        "sanctuary": null
+      },
+      {
+        "floor": 34,
+        "theme": "Abyssal Wetlands",
+        "terrain": "Mudflats",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "C–B",
+        "ambient_mana_multiplier": 30,
+        "monster_registry_band": 4,
+        "sanctuary": null
+      },
+      {
+        "floor": 35,
+        "theme": "Abyssal Wetlands",
+        "terrain": "Lakeside sanctuary terrain",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "C–B",
+        "ambient_mana_multiplier": 30,
+        "monster_registry_band": 4,
+        "sanctuary": "rest"
+      },
+      {
+        "floor": 36,
+        "theme": "Abyssal Wetlands",
+        "terrain": "Subterranean lakes",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "C–B",
+        "ambient_mana_multiplier": 30,
+        "monster_registry_band": 4,
+        "sanctuary": null
+      },
+      {
+        "floor": 37,
+        "theme": "Abyssal Wetlands",
+        "terrain": "Waterlogged ruins",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "C–B",
+        "ambient_mana_multiplier": 30,
+        "monster_registry_band": 4,
+        "sanctuary": null
+      },
+      {
+        "floor": 38,
+        "theme": "Abyssal Wetlands",
+        "terrain": "Deep swamp",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "C–B",
+        "ambient_mana_multiplier": 30,
+        "monster_registry_band": 4,
+        "sanctuary": null
+      },
+      {
+        "floor": 39,
+        "theme": "Abyssal Wetlands",
+        "terrain": "Abyssal waterways",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "C–B",
+        "ambient_mana_multiplier": 30,
+        "monster_registry_band": 4,
+        "sanctuary": null
+      },
+      {
+        "floor": 40,
+        "theme": "Abyssal Wetlands",
+        "terrain": "Hydra arena",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "C–B",
+        "ambient_mana_multiplier": 30,
+        "monster_registry_band": 4,
+        "sanctuary": null,
+        "major_boss": {
+          "name": "Nine-Headed Abyssal Hydra",
+          "rank": "A"
+        }
+      },
+      {
+        "floor": 41,
+        "theme": "Eternal Frostlands",
+        "terrain": "Snowfields",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "B–A",
+        "ambient_mana_multiplier": 40,
+        "monster_registry_band": 5,
+        "sanctuary": "major"
+      },
+      {
+        "floor": 42,
+        "theme": "Eternal Frostlands",
+        "terrain": "Frozen forest",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "B–A",
+        "ambient_mana_multiplier": 40,
+        "monster_registry_band": 5,
+        "sanctuary": null
+      },
+      {
+        "floor": 43,
+        "theme": "Eternal Frostlands",
+        "terrain": "Ice caves",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "B–A",
+        "ambient_mana_multiplier": 40,
+        "monster_registry_band": 5,
+        "sanctuary": null
+      },
+      {
+        "floor": 44,
+        "theme": "Eternal Frostlands",
+        "terrain": "Glacier",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "B–A",
+        "ambient_mana_multiplier": 40,
+        "monster_registry_band": 5,
+        "sanctuary": null
+      },
+      {
+        "floor": 45,
+        "theme": "Eternal Frostlands",
+        "terrain": "Sheltered ice valley",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "B–A",
+        "ambient_mana_multiplier": 40,
+        "monster_registry_band": 5,
+        "sanctuary": "rest"
+      },
+      {
+        "floor": 46,
+        "theme": "Eternal Frostlands",
+        "terrain": "Frozen lake",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "B–A",
+        "ambient_mana_multiplier": 40,
+        "monster_registry_band": 5,
+        "sanctuary": null
+      },
+      {
+        "floor": 47,
+        "theme": "Eternal Frostlands",
+        "terrain": "Arctic mountains",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "B–A",
+        "ambient_mana_multiplier": 40,
+        "monster_registry_band": 5,
+        "sanctuary": null
+      },
+      {
+        "floor": 48,
+        "theme": "Eternal Frostlands",
+        "terrain": "Deep glacier",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "B–A",
+        "ambient_mana_multiplier": 40,
+        "monster_registry_band": 5,
+        "sanctuary": null
+      },
+      {
+        "floor": 49,
+        "theme": "Eternal Frostlands",
+        "terrain": "Glacial wilderness",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "B–A",
+        "ambient_mana_multiplier": 40,
+        "monster_registry_band": 5,
+        "sanctuary": null
+      },
+      {
+        "floor": 50,
+        "theme": "Eternal Frostlands",
+        "terrain": "Frost monarch arena",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "B–A",
+        "ambient_mana_multiplier": 40,
+        "monster_registry_band": 5,
+        "sanctuary": null,
+        "major_boss": {
+          "name": "Glacial Frost Giant Monarch",
+          "rank": "A+"
+        }
+      },
+      {
+        "floor": 51,
+        "theme": "Infernal Wastelands",
+        "terrain": "Ash plains",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "A",
+        "ambient_mana_multiplier": 50,
+        "monster_registry_band": 6,
+        "sanctuary": "major"
+      },
+      {
+        "floor": 52,
+        "theme": "Infernal Wastelands",
+        "terrain": "Obsidian cliffs",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "A",
+        "ambient_mana_multiplier": 50,
+        "monster_registry_band": 6,
+        "sanctuary": null
+      },
+      {
+        "floor": 53,
+        "theme": "Infernal Wastelands",
+        "terrain": "Volcanic caverns",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "A",
+        "ambient_mana_multiplier": 50,
+        "monster_registry_band": 6,
+        "sanctuary": null
+      },
+      {
+        "floor": 54,
+        "theme": "Infernal Wastelands",
+        "terrain": "Basalt field",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "A",
+        "ambient_mana_multiplier": 50,
+        "monster_registry_band": 6,
+        "sanctuary": null
+      },
+      {
+        "floor": 55,
+        "theme": "Infernal Wastelands",
+        "terrain": "Sheltered caldera",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "A",
+        "ambient_mana_multiplier": 50,
+        "monster_registry_band": 6,
+        "sanctuary": "rest"
+      },
+      {
+        "floor": 56,
+        "theme": "Infernal Wastelands",
+        "terrain": "Lava-lit ravines",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "A",
+        "ambient_mana_multiplier": 50,
+        "monster_registry_band": 6,
+        "sanctuary": null
+      },
+      {
+        "floor": 57,
+        "theme": "Infernal Wastelands",
+        "terrain": "Obsidian labyrinth",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "A",
+        "ambient_mana_multiplier": 50,
+        "monster_registry_band": 6,
+        "sanctuary": null
+      },
+      {
+        "floor": 58,
+        "theme": "Infernal Wastelands",
+        "terrain": "Volcanic mountains",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "A",
+        "ambient_mana_multiplier": 50,
+        "monster_registry_band": 6,
+        "sanctuary": null
+      },
+      {
+        "floor": 59,
+        "theme": "Infernal Wastelands",
+        "terrain": "Deep caldera",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "A",
+        "ambient_mana_multiplier": 50,
+        "monster_registry_band": 6,
+        "sanctuary": null
+      },
+      {
+        "floor": 60,
+        "theme": "Infernal Wastelands",
+        "terrain": "Obsidian dragon arena",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "A",
+        "ambient_mana_multiplier": 50,
+        "monster_registry_band": 6,
+        "sanctuary": null,
+        "major_boss": {
+          "name": "Infernal Obsidian Dragon",
+          "rank": "S"
+        }
+      },
+      {
+        "floor": 61,
+        "theme": "Ancient Magical Forest",
+        "terrain": "Ancient woodland",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "A–S",
+        "ambient_mana_multiplier": 60,
+        "monster_registry_band": 7,
+        "sanctuary": "major"
+      },
+      {
+        "floor": 62,
+        "theme": "Ancient Magical Forest",
+        "terrain": "Mana groves",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "A–S",
+        "ambient_mana_multiplier": 60,
+        "monster_registry_band": 7,
+        "sanctuary": null
+      },
+      {
+        "floor": 63,
+        "theme": "Ancient Magical Forest",
+        "terrain": "Giant-tree forest",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "A–S",
+        "ambient_mana_multiplier": 60,
+        "monster_registry_band": 7,
+        "sanctuary": null
+      },
+      {
+        "floor": 64,
+        "theme": "Ancient Magical Forest",
+        "terrain": "Arcane ruins",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "A–S",
+        "ambient_mana_multiplier": 60,
+        "monster_registry_band": 7,
+        "sanctuary": null
+      },
+      {
+        "floor": 65,
+        "theme": "Ancient Magical Forest",
+        "terrain": "Sacred glade",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "A–S",
+        "ambient_mana_multiplier": 60,
+        "monster_registry_band": 7,
+        "sanctuary": "rest"
+      },
+      {
+        "floor": 66,
+        "theme": "Ancient Magical Forest",
+        "terrain": "Enchanted ravines",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "A–S",
+        "ambient_mana_multiplier": 60,
+        "monster_registry_band": 7,
+        "sanctuary": null
+      },
+      {
+        "floor": 67,
+        "theme": "Ancient Magical Forest",
+        "terrain": "Spirit woodland",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "A–S",
+        "ambient_mana_multiplier": 60,
+        "monster_registry_band": 7,
+        "sanctuary": null
+      },
+      {
+        "floor": 68,
+        "theme": "Ancient Magical Forest",
+        "terrain": "Deep forest",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "A–S",
+        "ambient_mana_multiplier": 60,
+        "monster_registry_band": 7,
+        "sanctuary": null
+      },
+      {
+        "floor": 69,
+        "theme": "Ancient Magical Forest",
+        "terrain": "Ancient canopy",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "A–S",
+        "ambient_mana_multiplier": 60,
+        "monster_registry_band": 7,
+        "sanctuary": null
+      },
+      {
+        "floor": 70,
+        "theme": "Ancient Magical Forest",
+        "terrain": "Sovereign chimera arena",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "A–S",
+        "ambient_mana_multiplier": 60,
+        "monster_registry_band": 7,
+        "sanctuary": null,
+        "major_boss": {
+          "name": "Ancient Sovereign Chimera",
+          "rank": "S+"
+        }
+      },
+      {
+        "floor": 71,
+        "theme": "Celestial Expanse",
+        "terrain": "Floating grasslands",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "S",
+        "ambient_mana_multiplier": 75,
+        "monster_registry_band": 8,
+        "sanctuary": "major"
+      },
+      {
+        "floor": 72,
+        "theme": "Celestial Expanse",
+        "terrain": "Cloud islands",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "S",
+        "ambient_mana_multiplier": 75,
+        "monster_registry_band": 8,
+        "sanctuary": null
+      },
+      {
+        "floor": 73,
+        "theme": "Celestial Expanse",
+        "terrain": "Celestial ruins",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "S",
+        "ambient_mana_multiplier": 75,
+        "monster_registry_band": 8,
+        "sanctuary": null
+      },
+      {
+        "floor": 74,
+        "theme": "Celestial Expanse",
+        "terrain": "Storm islands",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "S",
+        "ambient_mana_multiplier": 75,
+        "monster_registry_band": 8,
+        "sanctuary": null
+      },
+      {
+        "floor": 75,
+        "theme": "Celestial Expanse",
+        "terrain": "Sheltered sky island",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "S",
+        "ambient_mana_multiplier": 75,
+        "monster_registry_band": 8,
+        "sanctuary": "rest"
+      },
+      {
+        "floor": 76,
+        "theme": "Celestial Expanse",
+        "terrain": "Gravity terraces",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "S",
+        "ambient_mana_multiplier": 75,
+        "monster_registry_band": 8,
+        "sanctuary": null
+      },
+      {
+        "floor": 77,
+        "theme": "Celestial Expanse",
+        "terrain": "Suspended mountains",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "S",
+        "ambient_mana_multiplier": 75,
+        "monster_registry_band": 8,
+        "sanctuary": null
+      },
+      {
+        "floor": 78,
+        "theme": "Celestial Expanse",
+        "terrain": "Astral bridges",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "S",
+        "ambient_mana_multiplier": 75,
+        "monster_registry_band": 8,
+        "sanctuary": null
+      },
+      {
+        "floor": 79,
+        "theme": "Celestial Expanse",
+        "terrain": "Celestial stormlands",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "S",
+        "ambient_mana_multiplier": 75,
+        "monster_registry_band": 8,
+        "sanctuary": null
+      },
+      {
+        "floor": 80,
+        "theme": "Celestial Expanse",
+        "terrain": "Thunder dragon arena",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "S",
+        "ambient_mana_multiplier": 75,
+        "monster_registry_band": 8,
+        "sanctuary": null,
+        "major_boss": {
+          "name": "Celestial Thunder Dragon",
+          "rank": "SS"
+        }
+      },
+      {
+        "floor": 81,
+        "theme": "Astral Abyss",
+        "terrain": "Astral plains",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "S–SS",
+        "ambient_mana_multiplier": 100,
+        "monster_registry_band": 9,
+        "sanctuary": "major"
+      },
+      {
+        "floor": 82,
+        "theme": "Astral Abyss",
+        "terrain": "Dimensional caverns",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "S–SS",
+        "ambient_mana_multiplier": 100,
+        "monster_registry_band": 9,
+        "sanctuary": null
+      },
+      {
+        "floor": 83,
+        "theme": "Astral Abyss",
+        "terrain": "Astral ruins",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "S–SS",
+        "ambient_mana_multiplier": 100,
+        "monster_registry_band": 9,
+        "sanctuary": null
+      },
+      {
+        "floor": 84,
+        "theme": "Astral Abyss",
+        "terrain": "Spatial labyrinth",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "S–SS",
+        "ambient_mana_multiplier": 100,
+        "monster_registry_band": 9,
+        "sanctuary": null
+      },
+      {
+        "floor": 85,
+        "theme": "Astral Abyss",
+        "terrain": "Anchored sanctuary terrain",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "S–SS",
+        "ambient_mana_multiplier": 100,
+        "monster_registry_band": 9,
+        "sanctuary": "rest"
+      },
+      {
+        "floor": 86,
+        "theme": "Astral Abyss",
+        "terrain": "Eclipse expanse",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "S–SS",
+        "ambient_mana_multiplier": 100,
+        "monster_registry_band": 9,
+        "sanctuary": null
+      },
+      {
+        "floor": 87,
+        "theme": "Astral Abyss",
+        "terrain": "Void-lit caverns",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "S–SS",
+        "ambient_mana_multiplier": 100,
+        "monster_registry_band": 9,
+        "sanctuary": null
+      },
+      {
+        "floor": 88,
+        "theme": "Astral Abyss",
+        "terrain": "Dimensional archipelago",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "S–SS",
+        "ambient_mana_multiplier": 100,
+        "monster_registry_band": 9,
+        "sanctuary": null
+      },
+      {
+        "floor": 89,
+        "theme": "Astral Abyss",
+        "terrain": "Astral abyss",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "S–SS",
+        "ambient_mana_multiplier": 100,
+        "monster_registry_band": 9,
+        "sanctuary": null
+      },
+      {
+        "floor": 90,
+        "theme": "Astral Abyss",
+        "terrain": "Void leviathan arena",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "S–SS",
+        "ambient_mana_multiplier": 100,
+        "monster_registry_band": 9,
+        "sanctuary": null,
+        "major_boss": {
+          "name": "Astral Void Leviathan",
+          "rank": "SS+"
+        }
+      },
+      {
+        "floor": 91,
+        "theme": "Primordial Dominion",
+        "terrain": "Primordial plains",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "SS–SSS",
+        "ambient_mana_multiplier": 150,
+        "monster_registry_band": 10,
+        "sanctuary": "major"
+      },
+      {
+        "floor": 92,
+        "theme": "Primordial Dominion",
+        "terrain": "Void wilderness",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "SS–SSS",
+        "ambient_mana_multiplier": 150,
+        "monster_registry_band": 10,
+        "sanctuary": null
+      },
+      {
+        "floor": 93,
+        "theme": "Primordial Dominion",
+        "terrain": "Astral tempest lands",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "SS–SSS",
+        "ambient_mana_multiplier": 150,
+        "monster_registry_band": 10,
+        "sanctuary": null
+      },
+      {
+        "floor": 94,
+        "theme": "Primordial Dominion",
+        "terrain": "Dimensional mountains",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "SS–SSS",
+        "ambient_mana_multiplier": 150,
+        "monster_registry_band": 10,
+        "sanctuary": null
+      },
+      {
+        "floor": 95,
+        "theme": "Primordial Dominion",
+        "terrain": "Anchored sanctuary terrain",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "SS–SSS",
+        "ambient_mana_multiplier": 150,
+        "monster_registry_band": 10,
+        "sanctuary": "rest"
+      },
+      {
+        "floor": 96,
+        "theme": "Primordial Dominion",
+        "terrain": "Chaos expanse",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "SS–SSS",
+        "ambient_mana_multiplier": 150,
+        "monster_registry_band": 10,
+        "sanctuary": null
+      },
+      {
+        "floor": 97,
+        "theme": "Primordial Dominion",
+        "terrain": "Primordial ruins",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "SS–SSS",
+        "ambient_mana_multiplier": 150,
+        "monster_registry_band": 10,
+        "sanctuary": null
+      },
+      {
+        "floor": 98,
+        "theme": "Primordial Dominion",
+        "terrain": "Deep void realm",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "SS–SSS",
+        "ambient_mana_multiplier": 150,
+        "monster_registry_band": 10,
+        "sanctuary": null
+      },
+      {
+        "floor": 99,
+        "theme": "Primordial Dominion",
+        "terrain": "Sovereign threshold",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "SS–SSS",
+        "ambient_mana_multiplier": 150,
+        "monster_registry_band": 10,
+        "sanctuary": null
+      },
+      {
+        "floor": 100,
+        "theme": "Primordial Dominion",
+        "terrain": "Primordial Sovereign Arena",
+        "width_km": 25,
+        "length_km": 25,
+        "rank": "SS–SSS",
+        "ambient_mana_multiplier": 150,
+        "monster_registry_band": 10,
+        "sanctuary": "final post-boss",
+        "major_boss": {
+          "name": "Primordial Dungeon Sovereign",
+          "rank": "SSS"
+        }
+      }
+    ]
+  },
+  "core": {
+    "name": "Sovereign Dungeon Core",
+    "materials": [
+      "Sovereign Mana Crystal",
+      "Sovereign Arcane Alloy"
+    ],
+    "location": "Isolated protected pocket dimension",
+    "functions": "All registered Section 2, 14 and 15 architecture implemented; independent per-floor mana generation, density and regulation; autonomous generation and restoration; independent of DAMN; administrator restricted to Azra and explicitly authorised individuals",
+    "design_reference": "projects/dravenhold_dungeon_district/grand_dungeon_design.md#2-sovereign-dungeon-core",
+    "energy": "Autonomous; no ongoing personal mana drain from Azra",
+    "future_expansion": "Supported after validation and sufficient capacity",
+    "test_status": "Passed initial restricted in-game checks; long-term public demand and operating economy not observed"
+  },
+  "systems": {
+    "major_bosses": "Ten independent boss arenas with protected preparation areas, reward chambers, reset controls, progression locks, next-section gates and emergency evacuation. Floor 100 boss rank SSS, affinities and characteristics preserved from Section 8 of design; fully subordinate to Core.",
+    "safe_zones": [
+      {
+        "floor": 1,
+        "type": "major"
+      },
+      {
+        "floor": 5,
+        "type": "rest"
+      },
+      {
+        "floor": 11,
+        "type": "major"
+      },
+      {
+        "floor": 15,
+        "type": "rest"
+      },
+      {
+        "floor": 21,
+        "type": "major"
+      },
+      {
+        "floor": 25,
+        "type": "rest"
+      },
+      {
+        "floor": 31,
+        "type": "major"
+      },
+      {
+        "floor": 35,
+        "type": "rest"
+      },
+      {
+        "floor": 41,
+        "type": "major"
+      },
+      {
+        "floor": 45,
+        "type": "rest"
+      },
+      {
+        "floor": 51,
+        "type": "major"
+      },
+      {
+        "floor": 55,
+        "type": "rest"
+      },
+      {
+        "floor": 61,
+        "type": "major"
+      },
+      {
+        "floor": 65,
+        "type": "rest"
+      },
+      {
+        "floor": 71,
+        "type": "major"
+      },
+      {
+        "floor": 75,
+        "type": "rest"
+      },
+      {
+        "floor": 81,
+        "type": "major"
+      },
+      {
+        "floor": 85,
+        "type": "rest"
+      },
+      {
+        "floor": 91,
+        "type": "major"
+      },
+      {
+        "floor": 95,
+        "type": "rest"
+      },
+      {
+        "floor": 100,
+        "type": "final post-boss"
+      }
+    ],
+    "transport": "All internal floor progression and major-sanctuary links implemented, with independent administrative access; internal emergency evacuation validated to a restricted receiving area. Exterior return linkage and integration with live Guild ID cards pending.",
+    "renewal": "Registered iron, copper, silver, gold, mithril, adamantite, Aetherium, Astralium, mana crystals, gemstones, herbs, alchemical and monster materials; rank-appropriate deposits and renewal. Primordial materials remain restricted to successfully validated reproduction templates; no fabricated stock mass, cash or production rate.",
+    "treasure": "Registered treasure classes and progression-limited rewards as specified in Section 12; no public loot generated or revenue credited.",
+    "population": "Bounded renewable populations, rank limits, monster exclusion from safe zones and containment across dimension boundaries; no unregulated evolution",
+    "validation": [
+      "100 floor boundary and mana regulation checks",
+      "All 80 standard template entries validated for rank-banded manifestation or artificial construct",
+      "Ten major boss instances validated at intended rank",
+      "21 sanctuary exclusion and evacuation checks",
+      "Independent core mana generation",
+      "Regeneration and stable recoverable material demonstration",
+      "Restricted gateway and progression tests",
+      "Temporal return to 1:1"
+    ],
+    "pending": [
+      "Physical entrance complex construction and final linkage",
+      "Guild personnel, appointments, live registry integration",
+      "Final public commissioning and opening only on separate player instruction",
+      "Operating economy, spawn/renewal interval tuning and long-term monitoring"
+    ]
+  },
+  "state_after_turn": {
+    "day": 2535,
+    "time": "17:42",
+    "location": "Aethyrium — Celestial Research Complex / restricted dungeon administrative chamber",
+    "treasury_G": 701844012,
+    "racc_available": 0,
+    "active_district_project": "Unchanged; 30,000 RACC assigned",
+    "monthly_net_G": 280655007,
+    "next_turn": 2228,
+    "next_autosave": 2232,
+    "public_entry": false
+  },
+  "accounting": "All invoice and construction figures in this new record are GM-resolved current-turn results. District allocation previously paid once; no duplicate RACC charge, no daily profit credited because no external day elapsed, no dungeon revenue. Original approved design and historical records left intact."
+}
