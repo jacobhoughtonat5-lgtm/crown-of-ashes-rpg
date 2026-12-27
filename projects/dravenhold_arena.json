@@ -401,6 +401,15 @@
     ],
     "tenant_policy": "Tenants retain their own business profits and employ their own staff; alcoholic beverages purchased from Royal Brewery.",
     "capacity_note": "The approved 490-unit schedule supersedes no structural counts. The 200 market stalls are commercial district/plaza stalls as needed, not all additional enclosed retail shops. Final allocation to existing retail, exhibition and food facilities must be confirmed; no unapproved building expansion.",
-    "financial_note": "6,000,000 G annual rent is already included in the historical 87,360,000 G gross projection. No duplicate revenue, new expenditure or actual receipts recognized. Tenant retail/restaurant sales are not Crown revenue; historic event-commercial forecast must be reconciled to retained Crown operations before using it as net Crown income. Broadcasting rates and investment not yet approved."
+    "financial_note": "6,000,000 G annual rent is already included in the historical 87,360,000 G gross projection. No duplicate revenue, new expenditure or actual receipts recognized. Tenant retail/restaurant sales are not Crown revenue; historic event-commercial forecast must be reconciled to retained Crown operations before using it as net Crown income. Broadcasting network investment subsequently approved separately at turn 2090; individual broadcasting tariffs remain proposed. See projects/royal_arcane_broadcasting_network.json."
+  },
+  "related_projects": {
+    "royal_arcane_broadcasting_network": {
+      "path": "projects/royal_arcane_broadcasting_network.json",
+      "approved_turn": 2090,
+      "approved_construction_G": 10700000,
+      "dedicated_additional_RACC_personnel": 5000,
+      "note": "Separate network investment; arena projection and acoustic systems included in arena budget. No duplicate capex or advertising revenue."
+    }
   }
 }
