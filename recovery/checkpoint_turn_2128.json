@@ -1,0 +1,63 @@
+{
+  "turn": 2128,
+  "day": 2434,
+  "time": "23:15",
+  "location": "Dravenhold Royal Castle",
+  "previous_checkpoint": "recovery/checkpoint_turn_2120.json",
+  "events": [
+    {
+      "turn": 2121,
+      "event": "Azra offers Aurelia practical magic tuition; sisters consolidate Grandmaster rank."
+    },
+    {
+      "turn": 2122,
+      "event": "Westhaven hillside affinity assessment: Light exceptional, Water and Nature high, Wind moderate; GM adjudicated, not explicitly confirmed except Water training."
+    },
+    {
+      "turn": 2123,
+      "event": "Full day Water Magic tuition with breaks and snacks; manifestation and manipulation Advanced; continuous flow, barrier, constructs and parallel manipulation Intermediate; overall Advanced unchanged."
+    },
+    {
+      "turn": 2124,
+      "event": "Affectionate sunset together; Aurelia expresses interest in private holiday."
+    },
+    {
+      "turn": 2125,
+      "event": "Discussed secluded island getaway."
+    },
+    {
+      "turn": 2126,
+      "event": "Azra reveals existing spatial anchor on island with white sand, clear water and fish; Aurelia agrees to next-day Water Magic lesson and leisure."
+    },
+    {
+      "turn": 2127,
+      "event": "Agreed dinner in Westhaven."
+    },
+    {
+      "turn": 2128,
+      "event": "Romantic waterfront dinner, promenade, dessert, dance; returned castle 23:15, spoke with sisters; Aurelia announced further lessons tomorrow."
+    }
+  ],
+  "next_day_plan": {
+    "day": 2435,
+    "participants": [
+      "Azra",
+      "Aurelia"
+    ],
+    "location": "Unnamed secluded island, existing spatial anchor",
+    "activity": "Water Magic instruction and leisure",
+    "status": "planned, not begun"
+  },
+  "treasury": {
+    "last_estimate_G": 734781984,
+    "personal_evening_expenses": "not quantified",
+    "debt_G": 0
+  },
+  "ranks": {
+    "Anastasia": "Grandmaster",
+    "Victoria": "Grandmaster",
+    "Aurelia": "Advanced"
+  },
+  "next_autosave": 2136,
+  "other_state": "Preserve previous checkpoint and authoritative project records."
+}
