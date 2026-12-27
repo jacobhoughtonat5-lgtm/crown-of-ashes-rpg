@@ -1,0 +1,68 @@
+{
+  "name": "Sovereign Artificial Dungeon Architecture",
+  "day": 2535,
+  "turn": 2208,
+  "location": "Aethyrium — Celestial Research Complex",
+  "researchers": [
+    "Azra Franks",
+    "Vaelthar",
+    "Caelthar"
+  ],
+  "internal_research_days": 90,
+  "internal_prototype_days": 7,
+  "temporal_ratio": "1:10000",
+  "external_total_seconds": 838.08,
+  "additional_treasury_expenditure_gold": 0,
+  "materials_consumption": "Unquantified existing research resources; specimen provenance not individually verified.",
+  "technologies": [
+    "Sovereign Biological Template",
+    "Sovereign Biological Manifestation",
+    "Sovereign Dungeon Core"
+  ],
+  "systems": [
+    "Sovereign Mana Generation",
+    "Sovereign Biological Template Repository",
+    "Sovereign Biological Manifestation",
+    "Sovereign Dimensional Architecture",
+    "Sovereign Population Regulation",
+    "Sovereign Environmental Restoration",
+    "Sovereign Dungeon Administration",
+    "Sovereign Dimensional Containment"
+  ],
+  "prototype": {
+    "status": "Functional restricted experimental prototype",
+    "floors": 1,
+    "width_m": 200,
+    "length_m": 200,
+    "area_m2": 40000,
+    "species": "Mana Slime",
+    "classification": "Low-ranked; exact rank not established",
+    "tested_population_limit": 20,
+    "environment": [
+      "grassland",
+      "woodland",
+      "rocky terrain",
+      "freshwater pond"
+    ],
+    "access": "Research personnel only",
+    "autonomous": true,
+    "tests_passed": [
+      "Living monster manifestation",
+      "Independent biological function",
+      "Renewable manifestation",
+      "Harvestable physical materials",
+      "Permanent recovered mana cores within observation period",
+      "Autonomous mana supply",
+      "Population regulation",
+      "Environmental restoration",
+      "Dimensional containment",
+      "Administrative controls"
+    ]
+  },
+  "limitations": [
+    "Only one low-ranked species tested",
+    "Long-term permanence and operation beyond observation window unverified",
+    "Higher-ranked creatures, multi-species ecosystems, scaling, mana throughput and costs unverified",
+    "No commercial dungeon construction authorised"
+  ]
+}
