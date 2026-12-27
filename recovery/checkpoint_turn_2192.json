@@ -1,0 +1,64 @@
+{
+  "turn": 2192,
+  "day": 2534,
+  "time": "19:55",
+  "location": "Dravenhold Arena",
+  "previous_checkpoint": "recovery/checkpoint_turn_2184.json",
+  "events": [
+    {
+      "turn": 2185,
+      "event": "Day2532 tournament reduced512 to64. Roland Ashford eliminated round256, Edmund Vale round128."
+    },
+    {
+      "turn": 2186,
+      "event": "Day2533 reduced64 to8. Finalists Helena Brightwood, Darius Blacksteel, Cedric Stormveil, Selene Nightveil, Astrid Winterfang, Kaelen Stormfang, Elara Mooncrest, Garrick Stoneward. Four S-rank adventurers Darius, Selene, Kaelen, Garrick. Other introduced adventurers Thorne Ironheart S, Lyra Frostwind S, Roderick Ashblade A+."
+    },
+    {
+      "turn": 2187,
+      "event": "Day2534 quarterfinal winners Darius, Selene, Astrid, Elara. Semifinal winners Selene15–13 Darius and Elara ring-out Astrid. Third Astrid15–13 Darius."
+    },
+    {
+      "turn": 2188,
+      "event": "Elara wins grand final20–18 Selene after58m42s. Master cultivation unchanged."
+    },
+    {
+      "turn": 2189,
+      "event": "Azra gave short humorous congratulatory speech and personally awarded all prizes. Tournament concluded19:15. Full1712500G prize fund disbursed from existing reservation, no double deduction."
+    },
+    {
+      "turn": 2190,
+      "event": "Azra met finalists. Selene32 independent S-rank adventurer Grandmaster Darkness Spatial14 years experience no permanent residence. Elara26 independent researcher Master Spatial Illusion predominantly self-taught travelling researcher specialising spatial perception and multidimensional illusions."
+    },
+    {
+      "turn": 2191,
+      "event": "Azra offered both indefinite stay and option of citizenship, citing low taxes and amenities. Both accepted stay, citizenship not yet acquired. Elara interested private residence/lab and academy; Selene considering local guild and permanent residence."
+    },
+    {
+      "turn": 2192,
+      "event": "Azra expressed intention to create proper Adventurers' Guild with opportunities and bounties in northern/southern unexplored zones. Selene offers advice, Elara interested research division. Suggestions only: capital HQ, Southreach Westhaven Northern Territory branches, rank recognition, fair commissions, exploration, material exchange, medical recovery, research commissions, international recognition. No authorisation or spending. Sapient peaceful beings distinguished from dangerous monsters; Nytharion prior bounty withdrawn remains unchanged."
+    }
+  ],
+  "tournament": {
+    "status": "concluded",
+    "champion": "Elara Mooncrest",
+    "runner_up": "Selene Nightveil",
+    "third": "Astrid Winterfang",
+    "fourth": "Darius Blacksteel",
+    "quarterfinalists": [
+      "Helena Brightwood",
+      "Cedric Stormveil",
+      "Kaelen Stormfang",
+      "Garrick Stoneward"
+    ],
+    "prizes_disbursed": 1712500,
+    "prizes_outstanding": 0,
+    "financial_reconciliation_pending": true
+  },
+  "finance": {
+    "treasury": 1030242284,
+    "baseline_daily_net": 4321728,
+    "tournament_receipts_credited": false
+  },
+  "next_turn": 2193,
+  "next_autosave": 2200
+}
