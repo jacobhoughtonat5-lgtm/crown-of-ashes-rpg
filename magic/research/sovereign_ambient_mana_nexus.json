@@ -1,0 +1,69 @@
+{
+  "name": "Sovereign Ambient Mana Nexus",
+  "classification": "Primordial Arcane Infrastructure Technology",
+  "developer": "Azra Franks",
+  "assistant": "Caelthar",
+  "day": 2393,
+  "turn": 2101,
+  "location": "Celestial Research Complex, Aethyrium",
+  "status": "Integrated experimental prototype validated; full-scale city design and deployment pending",
+  "temporal_ratio": "1:10000",
+  "internal_days": 14,
+  "external_seconds": 120.96,
+  "research": [
+    [
+      "Autonomous mana generation",
+      2
+    ],
+    [
+      "Dimensional mana architecture",
+      2
+    ],
+    [
+      "Citywide mana distribution",
+      2
+    ],
+    [
+      "Mana purification and regulation",
+      2
+    ],
+    [
+      "Environmental compatibility",
+      2
+    ],
+    [
+      "Integrated prototype development",
+      4
+    ]
+  ],
+  "systems": {
+    "Autonomous Mana Generation": "Continuous neutral mana generation without drawing surrounding ambient mana",
+    "Sovereign Dimensional Mana Reservoir": "Independent dimensional storage of surplus, balancing generation and demand",
+    "Spatial Mana Distribution": "Uniform distribution within designed coverage",
+    "Sovereign Mana Purification": "Stable neutral mana compatible with different affinities",
+    "Regional Mana Regulation": "Adjustable district concentrations, stabilisation and emergency reduction"
+  },
+  "prototype_test_density_multiples": [
+    1,
+    2,
+    5,
+    10,
+    25,
+    100
+  ],
+  "test_scope": "Controlled experimental chamber only; city-scale performance and long-term biological safety not established",
+  "proposed_district_density_multiples": {
+    "residential": 3,
+    "commercial": 5,
+    "agricultural": 5,
+    "industrial": 10,
+    "royal_academy": 15,
+    "royal_keep": 25,
+    "specialised_laboratories": 50
+  },
+  "proposal_status": "Not approved for deployment; gradual introduction and monitoring recommended",
+  "materials": "Existing experimental apparatus; exact material consumption not quantified",
+  "additional_gold_G": 0,
+  "construction_authorised": false,
+  "treasury_available_estimated_G": 561912864
+}
