@@ -1,0 +1,50 @@
+{
+  "turn": 2264,
+  "day": 2544,
+  "time": "13:55",
+  "previous_checkpoint": 2256,
+  "location": "Grand Dungeon floor 61 Ancient Magical Forest Sanctuary",
+  "treasury": 695773003,
+  "unreconciled_income": 40267512,
+  "events": {
+    "2257": "Royal administrative transport to floor40; hydra encounter prepared.",
+    "2258": "Anastasia and Victoria fight; Azra protects Aurelia.",
+    "2259": "Azra creates seat, Aurelia sits on lap; hydra defeated 7m18s; health all100 mana Anastasia96 Victoria94.",
+    "2260": "Floor50 Glacial Frost Giant Monarch A+ defeated 11m24s; health100 mana Anastasia89 Victoria85.",
+    "2261": "Transport floor59 to experience ordinary floor traversal.",
+    "2262": "Azra protects and teaches Aurelia Water/Light stability, efficiency, simultaneous casting, awareness and protective magic. Qualitative improvement no rank change. Traversal 1h22m, 78 monsters defeated: 12 magma golems,18 fire elementals,24 infernal hounds,6 flame wyverns,3 obsidian behemoths,8 volcanic serpents,5 fire drakes,2 infernal dragon constructs. Mana Azra100 Aurelia92 Anastasia84 Victoria78.",
+    "2263": "Floor60 Infernal Obsidian Dragon S defeated 52m16s by Anastasia and Victoria under Azra supervision, no direct intervention. Health Anastasia96 Victoria94 others100; mana Azra100 Aurelia90 Anastasia41 Victoria32.",
+    "2264": "Azra says steepest difficulty increase after floor60. Party enters floor61 sanctuary 12:46, tours facilities, lunch from spatial treasury, rests and recovers fully by13:55. Victoria asks comparative strength of S+ chimera."
+  },
+  "party": {
+    "Azra": {
+      "health": 100,
+      "mana": 100
+    },
+    "Aurelia": {
+      "health": 100,
+      "mana": 100,
+      "rank": "Upper Master"
+    },
+    "Anastasia": {
+      "health": 100,
+      "mana": 100,
+      "rank": "Grandmaster"
+    },
+    "Victoria": {
+      "health": 100,
+      "mana": 100,
+      "rank": "Grandmaster"
+    }
+  },
+  "bosses_defeated": [
+    40,
+    50,
+    60
+  ],
+  "ordinary_monsters_defeated": 78,
+  "materials_harvested": 0,
+  "public_access": false,
+  "next_turn": 2265,
+  "next_autosave": 2272
+}
