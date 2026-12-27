@@ -10,7 +10,23 @@
     "Royal living quarters",
     "Archive",
     "Granary",
-    "Barracks"
+    "Barracks",
+    "Royal Temporal Cultivation Chamber"
   ],
-  "repair_projects": []
+  "repair_projects": [],
+  "permanent_infrastructure": {
+    "royal_temporal_cultivation_chamber": {
+      "reference": "projects/royal_temporal_cultivation_chamber.json",
+      "location": "Private royal wing",
+      "completed_day": 2396,
+      "turn": 2113,
+      "ownership": "Royal Household of Dravenhold",
+      "status": "Complete, controlled testing passed; individual compatibility screening before prolonged use",
+      "temporal_ratio": "1:50",
+      "ambient_mana_density_multiple": 75,
+      "maximum_occupancy": 20,
+      "private": true,
+      "independent_of_DAMN": true
+    }
+  }
 }
