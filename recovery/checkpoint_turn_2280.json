@@ -1,0 +1,34 @@
+{
+  "turn": 2280,
+  "day": 2565,
+  "time": "08:45",
+  "previous_checkpoint": 2272,
+  "location": "Royal Adventurers' Guild headquarters, Dravenhold",
+  "treasury": 882876343,
+  "unreconciled_income": 40267512,
+  "events": {
+    "2273": "Azra deferred residential expansion until after opening and proposed dungeon expansion Floors1-50; Alistair recommended 100x100,75x75,60x60,50x50,40x40 km for five ten-floor bands.",
+    "2274": "Dungeon expansion plan approved conceptually, not yet implementation.",
+    "2275": "Azra expanded Floors1-50 overnight to recommended dimensions; 380 autonomous minor sanctuaries added; total dungeon area264500km2; 401 sanctuaries. Construction expenditure 0G; daily net income credited 9,355,167G; prior recorded treasury854810842G.",
+    "2276": "Grand opening Day2564. International guests; Emperor proposed 100-person Imperial Expeditionary Corps, delegated applications to Marcelle and Alistair. Continental Adventurers Association partnership proposed, detailed terms delegated. Day opening registration 4216, 86 independent guild applications,34 research institution applications,17 delegations. Guild opened; no opening receipts reconciled.",
+    "2277": "Azra thanked Alistair and Sebastian, joined street celebrations, returned home and slept."
+  },
+  "party": [
+    "Azra"
+  ],
+  "party_condition": "healthy",
+  "guild": {
+    "grand_guildmaster": "Alistair Silverthorn",
+    "research": "Elara",
+    "hunting": "Selene",
+    "commerce": "Sebastian Ashford",
+    "public_open": true,
+    "initial_admissions_daily_cap": 5000,
+    "opening_registrations": 4216,
+    "independent_guild_applications": 86,
+    "research_applications": 34,
+    "delegations": 17
+  },
+  "next_turn": 2281,
+  "next_autosave": 2288
+}
