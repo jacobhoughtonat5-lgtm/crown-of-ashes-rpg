@@ -1,0 +1,234 @@
+{
+  "name": "Dravenhold Dungeon District",
+  "campaign": "Crown of Ashes RPG",
+  "authorization": {
+    "turn": 2226,
+    "day": 2535,
+    "authority": "King Azra Franks",
+    "verbatim": "I authorise the entire district construction for 193,270,000 G using all 30000 RACC personnel, commence construction asap and permanently record the full design in github.",
+    "status": "Authorized, funded and commenced",
+    "commencement_day": 2535,
+    "completion_target_day": 2595,
+    "estimated_duration_days": 60,
+    "headquarters_target_day": 2565
+  },
+  "supersedes": "District and guild proposals after checkpoint_turn_2224; no approval of internal dungeon construction",
+  "site": {
+    "capital": "Dravenhold",
+    "area_km2": 7,
+    "hectares": 700,
+    "ownership": "Royal Crown of Dravenhold",
+    "ownership_percent": 100,
+    "independent_guild_estates": 130,
+    "residential_units": 13500,
+    "resident_capacity": [
+      35000,
+      45000
+    ],
+    "ambient_mana_multiplier": 15
+  },
+  "costs": {
+    "currency": "G",
+    "base_construction": 175700000,
+    "contingency": 17570000,
+    "total_authorized_and_allocated": 193270000,
+    "treasury_before": 1034564012,
+    "treasury_after": 841294012,
+    "monthly_net_unchanged": 280655007,
+    "daily_net_rounded": 9355167,
+    "projected_treasury_after_60_days": 1402604026,
+    "accounting": "Entire approved allocation deducted once. No duplicate RACC payroll, no commercial working capital or regional branch costs, no internal dimensional dungeon construction.",
+    "material_sources": [
+      "Royal mines",
+      "Royal Forestry",
+      "Crown-owned processing and industrial facilities"
+    ],
+    "private_estate_buildings": "Independent guilds finance their own private buildings on Crown-owned leased plots"
+  },
+  "racc": {
+    "total": 30000,
+    "assigned": 30000,
+    "unallocated": 0,
+    "divisions_total": 120,
+    "division_size": 250,
+    "allocated_divisions": 120,
+    "payroll_already_in_base_expenditure": true,
+    "personnel_days_target": 1800000
+  },
+  "zones": [
+    {
+      "name": "Grand Dungeon entrance complex",
+      "area_ha": 8,
+      "cash_cost_G": 8800000,
+      "initial_racc": 2000
+    },
+    {
+      "name": "Royal Adventurers' Guild Headquarters and magical systems",
+      "area_ha": 10,
+      "cash_cost_G": 21000000,
+      "initial_racc": 2500
+    },
+    {
+      "name": "Adventurers' Grand Plaza",
+      "area_ha": 2,
+      "cash_cost_G": 1200000,
+      "initial_racc": 500
+    },
+    {
+      "name": "Independent Adventuring Guild District",
+      "area_ha": 100,
+      "cash_cost_G": 4500000,
+      "initial_racc": 1000
+    },
+    {
+      "name": "Residential District",
+      "area_ha": 120,
+      "cash_cost_G": 31700000,
+      "initial_racc": 6500
+    },
+    {
+      "name": "Commercial and Retail District",
+      "area_ha": 85,
+      "cash_cost_G": 13500000,
+      "initial_racc": 2500
+    },
+    {
+      "name": "Hospitality and Entertainment District",
+      "area_ha": 65,
+      "cash_cost_G": 19500000,
+      "initial_racc": 2750
+    },
+    {
+      "name": "Magical Research District",
+      "area_ha": 50,
+      "cash_cost_G": 11500000,
+      "initial_racc": 1750
+    },
+    {
+      "name": "Equipment Manufacturing District",
+      "area_ha": 65,
+      "cash_cost_G": 9500000,
+      "initial_racc": 2000
+    },
+    {
+      "name": "Monster Material and Resource Exchange",
+      "area_ha": 45,
+      "cash_cost_G": 10500000,
+      "initial_racc": 1250
+    },
+    {
+      "name": "Training and Cultivation District",
+      "area_ha": 45,
+      "cash_cost_G": 10500000,
+      "initial_racc": 1750
+    },
+    {
+      "name": "Medical and Recovery District",
+      "area_ha": 20,
+      "cash_cost_G": 7500000,
+      "initial_racc": 1250
+    },
+    {
+      "name": "Transportation and Grand Railway Station",
+      "area_ha": 35,
+      "cash_cost_G": 12000000,
+      "initial_racc": 1750
+    },
+    {
+      "name": "Public gardens, roads and civic infrastructure",
+      "area_ha": 50,
+      "cash_cost_G": 9500000,
+      "initial_racc": 2500
+    },
+    {
+      "name": "District-wide magical infrastructure",
+      "area_ha": 0,
+      "cash_cost_G": 4500000,
+      "initial_racc": 0
+    }
+  ],
+  "schedule": [
+    {
+      "relative_days": [
+        1,
+        10
+      ],
+      "work": "Land preparation, foundations and underground utilities"
+    },
+    {
+      "relative_days": [
+        11,
+        30
+      ],
+      "work": "Primary structural construction across all fourteen development zones"
+    },
+    {
+      "relative_days": [
+        31,
+        45
+      ],
+      "work": "Completion of residential, commercial and institutional buildings"
+    },
+    {
+      "relative_days": [
+        46,
+        55
+      ],
+      "work": "Interior finishing, magical infrastructure, landscaping"
+    },
+    {
+      "relative_days": [
+        56,
+        60
+      ],
+      "work": "Final inspections, testing and commissioning"
+    }
+  ],
+  "design_documents": [
+    {
+      "kind": "district",
+      "path": "projects/dravenhold_dungeon_district/district_design.md",
+      "source_filename": "Pasted text(20261227-074021).txt",
+      "source_byte_count": 26474,
+      "source_sha256": "120a2bacdf1f481ebd36589367fd13486cadb2be68f0e33dbc939282c0121889",
+      "commit": "62f980507f26a7c65585aa09c52c5b3ed8af2b0b",
+      "status": "Full design preserved; construction scope authorized for district facilities; institutional appointments and commercial operation pending"
+    },
+    {
+      "kind": "guild",
+      "path": "projects/dravenhold_dungeon_district/royal_adventurers_guild_design.md",
+      "source_filename": "Pasted text (3).txt",
+      "source_byte_count": 30518,
+      "source_sha256": "2be14feab5f8a733f679fe006c242742818976dc968a3e4504da5b60c33906d3",
+      "commit": "793989304f1ab7e33ab0e43d43a145bef9cd0f15",
+      "status": "Full design preserved; construction scope authorized for district facilities; institutional appointments and commercial operation pending"
+    },
+    {
+      "kind": "dungeon",
+      "path": "projects/dravenhold_dungeon_district/grand_dungeon_design.md",
+      "source_filename": "Pasted text (2).txt",
+      "source_byte_count": 34075,
+      "source_sha256": "6d895a18aae90bddc901e008bd935ea3913316a8676c27acfbd391d53bd755eb",
+      "commit": "1db9cff24eadeb7454b4e710c0a31540f69fb730",
+      "status": "Complete design preserved; exterior construction approved, internal dimensional floors and core not yet authorised"
+    }
+  ],
+  "unfunded_or_pending": [
+    "Internal 100-floor dimensional dungeon, monster template procurement and commissioning",
+    "Five regional guild branches",
+    "Guild recruitment, working capital and appointments",
+    "Private buildings financed by independent guilds",
+    "Final operating readiness and safety inspections"
+  ],
+  "state_after_turn": {
+    "day": 2535,
+    "turn": 2226,
+    "time": "15:55",
+    "location": "Blackstone Keep — Royal Treasury Office",
+    "treasury_G": 841294012,
+    "RACC_available": 0,
+    "active_major_project": "Dravenhold Dungeon District",
+    "guild_status": "HQ under construction, national institution authorized in principle",
+    "grand_dungeon_status": "Exterior under construction; dimensional dungeon prototype research completed, final construction not authorized"
+  }
+}
