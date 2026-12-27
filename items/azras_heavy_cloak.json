@@ -1,0 +1,105 @@
+{
+  "name": "Azra's Heavy Cloak",
+  "common_name": "Heavy Cloak",
+  "creator": "Azra Franks",
+  "owner": "Azra Franks",
+  "classification": "Primordial Enchanted Exploration Clothing",
+  "purpose": "Exploration, travelling and environmental protection; wilderness, ancient ruins, foreign territories and dimensional exploration without royal identification",
+  "material": "Thirty-Fold Primordial Astralium",
+  "physical": {
+    "construction": "Dense multilayer fine metallic fibre weave",
+    "length_cm": 170,
+    "thickness_mm": 4,
+    "mass_kg": 35,
+    "colour": "Matte obsidian black",
+    "finish": "Subtle metallic texture",
+    "hood": "Deep oversized integrated hood concealing most of face",
+    "fastening": "Concealed Primordial Astralium clasp",
+    "interior": "Smooth flexible metallic lining",
+    "coverage": "Shoulders to ankles"
+  },
+  "appearance": "Full-length heavy cloak, broad naturally flowing folds, wide shoulder coverage, plain undecorated edges, no embroidery, decorative borders, royal insignia or visible magical markings; flexible natural fabric movement",
+  "weave_properties": [
+    "Exceptional physical durability and tensile strength",
+    "High resistance to cutting, tearing and abrasion",
+    "Exceptional magical conductivity",
+    "Corrosion and oxidation resistance",
+    "Extreme temperature resistance",
+    "Natural flexibility",
+    "Long-term structural stability",
+    "Seamless mana circulation throughout"
+  ],
+  "inscriptions": {
+    "Eternal Indestructibility": [
+      "Prevents permanent physical and magical deterioration, tearing, fraying and structural degradation",
+      "Preserves original weave, appearance and physical properties indefinitely"
+    ],
+    "Environmental Isolation": [
+      "Extreme heat and cold protection",
+      "Complete waterproofing",
+      "Snow, dust and environmental contaminant protection",
+      "Internal temperature regulation and wearer comfort"
+    ],
+    "Sovereign Arcane Conduit": [
+      "Exceptional conductivity",
+      "Integration with Azra's magical circulation",
+      "Uniform mana distribution",
+      "Compatibility with Azra's affinities",
+      "Efficient inscription mana transmission"
+    ],
+    "Weight Regulation": [
+      "Conscious gravity-based increase, decrease or neutralisation of effective weight",
+      "Physical mass remains 35 kg",
+      "Preserves natural appearance and movement"
+    ],
+    "Self-Cleansing": [
+      "Automatically removes dirt, dust, blood, moisture and other contaminants",
+      "Prevents unpleasant odours",
+      "Maintains original cleanliness and appearance without conventional washing"
+    ],
+    "Silent Weave": [
+      "Prevents metallic rattling and scraping",
+      "Suppresses unnecessary fabric movement noise",
+      "Preserves natural flexibility and movement for silent exploration"
+    ]
+  },
+  "compatibility": [
+    "Casual clothing",
+    "Exploration clothing",
+    "Formal clothing",
+    "Eternal Armour",
+    "Other personal equipment",
+    "Unrestricted movement, magical disciplines and spatial storage"
+  ],
+  "manufacture": {
+    "location": "Chronos Laboratory",
+    "ratio": "1:10000",
+    "internal_days": 2,
+    "external_seconds": 17.28,
+    "method": "Advanced metallurgy, magical material manipulation, fine fibre weaving, Sovereign Inscription Fingers directly inscribing individual fibres and completed cloak, Primordial inscription expertise",
+    "material_consumed_kg": 35,
+    "manufacturing_loss_kg": 0,
+    "prior_documented_balance_kg": 167.7,
+    "remaining_estimated_kg": 132.7,
+    "balance_note": "Based on last documented Eternal Armor balance; intervening unrecorded consumption not independently ruled out. No duplicate debit.",
+    "additional_gold": 0
+  },
+  "validation": {
+    "status": "Completed successfully in campaign",
+    "tests": [
+      "Flexibility and unrestricted movement",
+      "Durability and weave stability",
+      "Heat, cold, water and contaminant protection",
+      "Magical conductivity and uniform mana distribution",
+      "Conscious weight regulation",
+      "Inscription stability",
+      "Self-cleansing and silent fabric movement",
+      "Fit over Eternal Armour"
+    ],
+    "limits": "Environmental protection is not proof of survival in every dimension or immunity to all attacks; no additional abilities granted."
+  },
+  "created_day": 2393,
+  "created_turn": 2093,
+  "storage": "Personal equipment; compatible with Sovereign Spatial Treasury",
+  "status": "Complete and operational"
+}
