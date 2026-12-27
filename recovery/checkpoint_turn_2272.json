@@ -1,0 +1,94 @@
+{
+  "turn": 2272,
+  "day": 2560,
+  "time": "10:15",
+  "previous_checkpoint": 2264,
+  "treasury": 845455675,
+  "unreconciled_income": 40267512,
+  "daily_net": 9355167,
+  "events": {
+    "2265": "Floors61 and62 traversed, 31 and28 monsters defeated, total137 ordinary, Aurelia qualitative training improvement no promotion.",
+    "2266": "Returned castle dinner.",
+    "2267": "Azra explained district as adventurer mecca; princesses interested in opening.",
+    "2268": "Opening in20 days; discussed Alistair.",
+    "2269": "Opening arrangements delegated.",
+    "2270": "15 days leisure with princesses to2559; district construction completed2552, Sebastian appointed at15000G monthly; income140327505 treasury836100508.",
+    "2271": "Day2560 visited Alistair, reported private expedition; daily income9355167 treasury845455675.",
+    "2272": "Alistair detailed preliminary report, recruitment and reservations simulated under delegated authority, no income credited; proposed fees, sanctuary prices, admission cap and ceremony pending approval."
+  },
+  "report": {
+    "staff_target": [
+      300,
+      500,
+      600,
+      400,
+      350,
+      650,
+      200,
+      300
+    ],
+    "staff_recruited": [
+      285,
+      420,
+      568,
+      382,
+      326,
+      604,
+      186,
+      288
+    ],
+    "estate_reserved": [
+      14,
+      29,
+      22
+    ],
+    "estate_monthly": 1886000,
+    "residential_reserved": [
+      3450,
+      2810,
+      1620,
+      540,
+      48
+    ],
+    "complimentary_executive": 4,
+    "residential_monthly": 466550,
+    "commercial_reserved": [
+      28,
+      76,
+      65,
+      184,
+      119,
+      72,
+      78,
+      63,
+      96,
+      340
+    ],
+    "commercial_monthly": 1701100,
+    "hospitality_reserved": [
+      12,
+      24,
+      48,
+      78,
+      38
+    ],
+    "hospitality_monthly": 1080000,
+    "total_reserved_monthly": 5133650,
+    "applicants": 38470,
+    "rank_counts": [
+      6850,
+      8940,
+      9760,
+      7240,
+      3920,
+      1520,
+      218,
+      22,
+      0
+    ],
+    "opening_day": 2564,
+    "public_access": false
+  },
+  "next_turn": 2273,
+  "next_autosave": 2280
+}
