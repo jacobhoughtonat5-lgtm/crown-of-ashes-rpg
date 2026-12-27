@@ -1,0 +1,90 @@
+{
+  "turn": 2080,
+  "day": 2386,
+  "time": "08:53",
+  "location": "Royal Council Chamber",
+  "base_checkpoint": "recovery/checkpoint_turn_2072.json",
+  "next_turn": 2081,
+  "next_autosave": 2088,
+  "events": {
+    "2073": "Seven days magical construction assistance; three industrial projects construction complete, others accelerated; Day2379 treasury647108672.",
+    "2074": "Second week magical assistance; all six industrial expansions construction complete Day2385; commissioning separate; Day2386 treasury677360768.",
+    "2075": "Reviewed release of5500 RACC personnel.",
+    "2076": "Authorised2750 additional each Aurelmont and Everwinter, targets7250 and7750.",
+    "2077": "Authorised RACC expansion15000 to20000, 20 additional divisions,37.5m G allocated, 30 day mobilisation target2416.",
+    "2078": "Reaffirmed priority recruitment retired mages, medically discharged mages suitable for civilian employment, former military engineers/support, retired civilian mages and qualified civilian staff; adapted duties and benefits preserved. Original historical policy not independently located.",
+    "2079": "Confirmed expansion, no duplicate charge.",
+    "2080": "Requested125000 seat arena:100000 general,15000 premium,7500 VIP,2000 private luxury suite places,500 free royal/diplomatic. Pricing proposed standard0.5/2/8/25 G and major2/8/25/100 G per guest; not approved. Suite count unresolved; construction not authorised."
+  },
+  "finance": {
+    "available_estimated_G": 639860768,
+    "debt_G": 0,
+    "baseline_daily_net_G": 4321728,
+    "last_credited_day": 2386,
+    "racc_expansion_G": 37500000,
+    "new_treaty_receipts_G": 0
+  },
+  "racc": {
+    "authorised_personnel": 20000,
+    "division_size": 250,
+    "divisions": 80,
+    "allocations_target": {
+      "aurelmont": 7250,
+      "everwinter": 7750,
+      "domestic_reserve": 5000
+    },
+    "mobilisation_target_day": 2416,
+    "actual_headcount_unverified": true,
+    "priority_recruitment": [
+      "retired military mages",
+      "medically discharged mages suited to civilian work",
+      "former military engineers and support personnel",
+      "retired civilian mages",
+      "qualified civilian construction staff"
+    ],
+    "adapted_duties": true,
+    "existing_benefits_preserved": true,
+    "recurring_payroll_pending": true
+  },
+  "industrial": {
+    "construction_complete": true,
+    "completion_days": {
+      "panacea": 2378,
+      "mana_recovery": 2378,
+      "warehousing": 2378,
+      "plantations": 2380,
+      "brewery": 2382,
+      "mining_metalworks": 2385
+    },
+    "commissioning_and_ramp_up_pending": true
+  },
+  "arena": {
+    "capacity": 125000,
+    "general": 100000,
+    "premium": 15000,
+    "vip": 7500,
+    "luxury_suite_guest_places": 2000,
+    "royal_diplomatic_free": 500,
+    "proposed_prices_G": {
+      "standard": [
+        0.5,
+        2,
+        8,
+        25
+      ],
+      "major": [
+        2,
+        8,
+        25,
+        100
+      ]
+    },
+    "pricing_approved": false,
+    "construction_approved": false
+  },
+  "player": {
+    "health": "Excellent",
+    "genesis_eye": "Dormant",
+    "nexus_eye": "Dormant"
+  }
+}
