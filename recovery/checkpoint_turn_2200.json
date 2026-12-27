@@ -1,0 +1,51 @@
+{
+  "turn": 2200,
+  "day": 2535,
+  "time": "11:06",
+  "location": "Wandering Isle — Vaelthar's Primordial Sanctuary",
+  "previous_checkpoint": "recovery/checkpoint_turn_2192.json",
+  "treasury_gold": 1034564012,
+  "next_autosave": 2208,
+  "events": [
+    {
+      "turn": 2193,
+      "event": "Proposed Selene Nightveil and Elara Mooncrest as capital guildmasters for Hunting and Exploration and Magical Research respectively; interested in principle, no appointments or spending."
+    },
+    {
+      "turn": 2194,
+      "event": "Azra mentioned secret ambitious adventurer capital project without revealing details; tournament banquet."
+    },
+    {
+      "turn": 2195,
+      "event": "Celebrations until late; retired 02:10 Day2535; baseline daily net 4321728 G credited."
+    },
+    {
+      "turn": 2196,
+      "event": "Breakfast then intended visit to Vaelthar; spelling clarified."
+    },
+    {
+      "turn": 2197,
+      "event": "Visited Vaelthar on Wandering Isle 10:16; permanent character record verified."
+    },
+    {
+      "turn": 2198,
+      "event": "Explained Nexus Eye creation and abilities, demonstrated dual ocular synchronisation; no enhancements or samples."
+    },
+    {
+      "turn": 2199,
+      "event": "Told Vaelthar of Nytharion's wish to reunite after over 6000 years and her adapted transfiguration; Vaelthar willing to visit Dravenhold and meet both dragons."
+    },
+    {
+      "turn": 2200,
+      "event": "Confirmed Nytharion and Vaeltharion guests at castle; mentioned potentially impossible research task and Aethyrium; Vaelthar asks for research details. No disclosure of actual project yet."
+    }
+  ],
+  "pending": [
+    "Tournament receipts and expenses reconciliation",
+    "Guild appointments and budgets",
+    "Secret adventurer research project",
+    "Vaelthar reunion with Nytharion and meeting Vaeltharion",
+    "Aethyrium discussion"
+  ],
+  "continuity": "All prior canonical records unchanged; no new expenditure, research, appointments or departure authorized."
+}
