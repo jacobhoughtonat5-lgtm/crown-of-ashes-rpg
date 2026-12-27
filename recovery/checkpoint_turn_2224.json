@@ -1,0 +1,206 @@
+{
+  "turn": 2224,
+  "day": 2535,
+  "time": "15:42",
+  "location": "Blackstone Keep — Royal Treasury Office",
+  "treasury_gold": 1034564012,
+  "previous_checkpoint": "recovery/checkpoint_turn_2216.json",
+  "next_autosave": 2232,
+  "events": [
+    {
+      "turn": 2217,
+      "event": "Azra explicitly directed completion of all Valmere development construction and the Aurelmont and Everwinter Royal Arcane Railways. All completed and commissioned on Day 2535; all RACC released; no additional deduction or time advance."
+    },
+    {
+      "turn": 2218,
+      "event": "Reviewed consolidated kingdom financial position."
+    },
+    {
+      "turn": 2219,
+      "event": "Reconciled industrial expansion, international trade, new railway receipts, and Valmere tribute discrepancy."
+    },
+    {
+      "turn": 2220,
+      "event": "Azra fixed Valmere tribute at exactly 20 million G per month total; final consolidated budget adopted. No retroactive treasury adjustment."
+    },
+    {
+      "turn": 2221,
+      "event": "Azra joked proudly with Marcelle about earning over nine million G daily profit."
+    },
+    {
+      "turn": 2222,
+      "event": "Submitted full Royal Adventurers' Guild of Dravenhold specification (Pasted text(20261227-065930).txt). Marcelle proposed 45 million G funding, 5000 RACC and 30 days; not authorized for construction or expenditure."
+    },
+    {
+      "turn": 2223,
+      "event": "Azra told Marcelle that the guild must be in a new large Adventurers' District and privately disclosed his plan for an artificial dungeon generating living monsters with harvestable resources and magical safety systems."
+    },
+    {
+      "turn": 2224,
+      "event": "Azra confirmed 100 dungeon floors, each 25 by 25 km, progressively stronger monsters and a boss every tenth floor. Set new Adventurers' District land area at 7 km² (700 hectares). District construction and budget not authorized; no funds allocated."
+    }
+  ],
+  "finances": {
+    "currency": "G",
+    "monthly_gross": 335756841,
+    "monthly_expenditure": 55101834,
+    "monthly_net": 280655007,
+    "daily_net_rounded": 9355167,
+    "annual_gross": 4029082092,
+    "annual_expenditure": 661222008,
+    "annual_net": 3367860084,
+    "days_per_month": 30,
+    "apply_daily_net_from_day": 2536,
+    "debt": 0,
+    "valmere_total_monthly_tribute": 20000000,
+    "reconciled_monthly_components": {
+      "expanded_industrial_commercial_base": {
+        "gross": 232580174,
+        "expenditure": 36257667,
+        "includes_valmere_tribute": 5000000
+      },
+      "aurelmont_railway": {
+        "gross": 22000000,
+        "expenditure": 4800000
+      },
+      "everwinter_railway": {
+        "gross": 58000000,
+        "expenditure": 12000000
+      },
+      "valmere_tribute_adjustment": {
+        "gross": 15000000,
+        "expenditure": 0
+      },
+      "arena": {
+        "gross": 7280000,
+        "expenditure": 1820000
+      },
+      "broadcasting": {
+        "gross": 896667,
+        "expenditure": 224167
+      }
+    },
+    "notes": "Adopted campaign model, not separately audited cash receipts. No double counting prize pool, historical tournament receipts, working capital, or unverified reservation savings."
+  },
+  "racc": {
+    "authorized_personnel": 30000,
+    "divisions": 120,
+    "available": 30000,
+    "allocated": 0,
+    "all_international_construction_completed_day": 2535,
+    "payroll_already_in_base_expenditure": true
+  },
+  "valmere": {
+    "development_completed_day": 2535,
+    "monthly_tribute_total": 20000000,
+    "additional_relative_to_5m_baseline": 15000000,
+    "city_capacity_after_expansion": 500000,
+    "new_farmland_hectares": 25000,
+    "new_industrial_districts": 3,
+    "new_railway_commercial_districts": 6
+  },
+  "railways": {
+    "aurelmont": {
+      "completed_and_commissioned": 2535,
+      "crown_owned": true,
+      "length_km": 3800,
+      "budget": 88000000
+    },
+    "everwinter": {
+      "completed_and_commissioned": 2535,
+      "crown_owned": true,
+      "length_km": 8400,
+      "budget": 159000000
+    }
+  },
+  "dungeon": {
+    "name": "Dravenhold Grand Dungeon",
+    "floors": 100,
+    "floor_dimensions_km": [
+      25,
+      25
+    ],
+    "floor_area_km2": 625,
+    "total_area_km2": 62500,
+    "boss_floors": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "progressively_stronger_monsters": true,
+    "prototype_operational": true,
+    "full_scale_construction_authorized": false,
+    "knowledge": "Azra, Vaelthar, Caelthar know research particulars; Marcelle privately informed of artificial monster generation, harvestable resources, safety measures and scale on Day 2535. Others previously heard only a monster-related research hint."
+  },
+  "adventurers_district": {
+    "name": "Grand Adventurers' District",
+    "area_km2": 7,
+    "area_hectares": 700,
+    "site": "Capital of Dravenhold, specific location not yet confirmed",
+    "purpose": "Host guild headquarters, Grand Dungeon entrance complex, independent adventuring guilds, commercial and support services",
+    "land_area_confirmed": true,
+    "construction_authorized": false,
+    "land_allocation_and_budget_pending": true
+  },
+  "adventurers_guild": {
+    "name": "Royal Adventurers' Guild of Dravenhold",
+    "crown_ownership_percent": 100,
+    "motto": "Beyond the Known",
+    "status": "Authorized in principle, full design submitted, construction funding and appointments pending",
+    "submitted_specification_filename": "Pasted text(20261227-065930).txt",
+    "headquarters": {
+      "land_hectares": 10,
+      "dimensions_m": [
+        180,
+        120
+      ],
+      "aboveground_floors": 5,
+      "underground_floors": 3
+    },
+    "rank_order": [
+      "F",
+      "E",
+      "D",
+      "C",
+      "B",
+      "A",
+      "S",
+      "SS",
+      "SSS"
+    ],
+    "candidate_research_guildmaster": "Elara Mooncrest",
+    "candidate_hunting_exploration_guildmaster": "Selene Nightveil",
+    "proposed_fees": {
+      "initial_registration_G": 1,
+      "annual_renewal_S": 50,
+      "replacement_card_S": 25,
+      "permanent_party_registration_G": 2,
+      "issuer_contract_fee_percent": 5,
+      "rank_promotion_G": 0,
+      "dungeon_registration_G": 0,
+      "emergency_evacuation_G": 0
+    },
+    "proposal": {
+      "establishment_cost": 33000000,
+      "working_capital": 12000000,
+      "total_funding": 45000000,
+      "RACC_personnel": 5000,
+      "duration_days": 30,
+      "monthly_profit_projection_excluding_dungeon": 1500000,
+      "authorized": false
+    }
+  },
+  "pending": [
+    "District master plan and budget",
+    "Guild construction approval, staffing and senior appointments",
+    "Dungeon final design, specimens, safety validation and construction authorization",
+    "Historical tournament financial reconciliation"
+  ]
+}
