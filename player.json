@@ -363,7 +363,10 @@
     "Ancient Spirit Tongue": "Fluent",
     "Primordial Elvish": "Fluent",
     "Ancient High Celestial": "Fluent",
-    "Primordial Draconic": "Fluent"
+    "Primordial Draconic": "Fluent",
+    "Common Demonic": "Fluent",
+    "High Demonic": "Fluent",
+    "Primordial Demonic": "Fluent"
   },
   "language_training": {
     "day": 2329,
@@ -375,5 +378,30 @@
     "expenditure_gold": 0,
     "source": "Grand Celestial Archive, Aethyrium",
     "note": "All four ancient languages recorded as Fluent per player instruction; no additional magical affinities or abilities."
+  },
+  "demonic_language_training": {
+    "day": 2393,
+    "completed_turn": 2099,
+    "temporal_ratio": "1:10000",
+    "internal_days_total": 90,
+    "internal_days_per_language": 30,
+    "external_seconds_total": 777.6,
+    "source": "Grand Celestial Archive, Aethyrium",
+    "instructor": "Caelthar",
+    "expenditure_gold": 0,
+    "proficiency": "Fluent speaking, listening, reading and writing in all three; examinations passed",
+    "collection": {
+      "Common Demonic": 186,
+      "High Demonic": 124,
+      "Primordial Demonic": 217,
+      "Abyssal Tongue": 83,
+      "Infernal Tongue": 96,
+      "total": 706
+    },
+    "unlearned": [
+      "Abyssal Tongue",
+      "Infernal Tongue"
+    ],
+    "note": "No new magical affinities or abilities; local temporal chamber, outside world continues normally."
   }
 }
