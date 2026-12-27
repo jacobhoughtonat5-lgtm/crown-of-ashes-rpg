@@ -159,7 +159,8 @@
     "Eternal Sovereign Armor",
     "Eternal Halberd",
     "Nexus Eye (one; permanently implanted in right eye)",
-    "Original natural right eye (removed intact; privately arcane-preserved in Chronos Laboratory)"
+    "Original natural right eye (removed intact; privately arcane-preserved in Chronos Laboratory)",
+    "Azra's Heavy Cloak"
   ],
   "relationships": {
     "Aurelia": "Romantic partner; individual date Day2113 gardens, lunch, candlelit dinner, dancing; first overnight together; joined Azra again night Day2116/2117.; remains permanent castle resident, mutually in love; no engagement.",
@@ -218,6 +219,14 @@
         "core": "Substantial personal mana stored; exact quantity unknown",
         "condition": "Operational; tested against Primordial Astral Dragon",
         "storage": "Sovereign Spatial Treasury"
+      },
+      {
+        "name": "Azra's Heavy Cloak",
+        "record": "items/azras_heavy_cloak.json",
+        "created_day": 2393,
+        "created_turn": 2093,
+        "condition": "Complete and operational",
+        "material_consumed_kg": 35
       }
     ],
     "spatial_treasury": {
