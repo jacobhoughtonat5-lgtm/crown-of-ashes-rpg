@@ -1,7 +1,6 @@
 {
   "id": "vaeltharion",
   "name": "Vaeltharion",
-  "title": "Sovereign of the Eternal Horizon",
   "permanent": true,
   "canon_status": "Recovered established gameplay; permanent NPC",
   "species": "Ancient Sovereign Dragon",
@@ -82,6 +81,7 @@
   "continuity_rules": [
     "Preserve established identity, appearance, affinities, independence and relationship across sessions.",
     "Do not automatically scale power to Azra.",
-    "Do not advance campaign time or initiate new events through registration."
+    "Do not advance campaign time or initiate new events through registration.",
+    "Do not refer to Vaeltharion as Sovereign of the Eternal Horizon; title explicitly corrected by player on turn 2164."
   ]
 }
