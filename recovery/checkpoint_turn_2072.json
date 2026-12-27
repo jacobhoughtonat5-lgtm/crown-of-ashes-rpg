@@ -1,0 +1,39 @@
+{
+  "turn": 2072,
+  "day": 2372,
+  "time": "00:15",
+  "location": "Royal Castle private chambers",
+  "base_checkpoint": "recovery/checkpoint_turn_2064.json",
+  "next_turn": 2073,
+  "next_autosave": 2080,
+  "events": {
+    "2065": "Lunch with Eleanor, Lysandra and Arthur; parental permission to take Arthur to castle for afternoon.",
+    "2066": "Azra, three princesses, Isolde and Lysandra spent afternoon with Arthur, supervised play, nap and gardens; Isolde met Arthur.",
+    "2067": "Returned Arthur safely to Voss parents; all attended dinner at Voss residence, friendly evening.",
+    "2068": "Teleported Lysandra home Imperial Palace Day2370 21:45, returned castle; advanced Day2371 breakfast, baseline daily income4321728 G. Princesses bid Isolde farewell; Azra teleported Isolde and belongings to Winterspire09:20, one day earlier than planned; no new commitments.",
+    "2069": "Kissed Isolde forehead and whispered he would return for his Frozen Rose soon; teleported home09:28.",
+    "2070": "Playful wrestling with three princesses15 minutes, no magic or injuries, Azra allowed them to win ten-second challenge; promised day together.",
+    "2071": "Accepted playful surrender terms; no actual political change.",
+    "2072": "Spent entire day and night with three princesses: trade district, lunch, gardens, castle relaxation, private dinner, dancing and affectionate private time; asleep by Day2372 00:15."
+  },
+  "finance": {
+    "available_estimated_G": 612534848,
+    "debt_G": 0,
+    "new_crown_allocations_G": 0,
+    "new_treaty_receipts_G": 0,
+    "baseline_daily_net_G": 4321728,
+    "last_credited_day": 2371,
+    "note": "Day2372 morning accrual not yet posted; outing purchases and meals not itemised, no invented Crown charges."
+  },
+  "relationships": {
+    "imperial_princesses": "Mutual affection strengthened; no formal engagement; wedding plans confidential",
+    "isolde": "Returned to Winterspire Day2371; mutual affection, friendships with princesses and Lysandra, no formal engagement",
+    "lysandra": "Returned Imperial Palace Day2370; private wedding and research plans remain confidential"
+  },
+  "player": {
+    "health": "Excellent",
+    "genesis_eye": "Dormant",
+    "nexus_eye": "Dormant"
+  },
+  "continuity": "Supplemental checkpoint; no new project approvals or canonical overwrite."
+}
