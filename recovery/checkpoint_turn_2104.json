@@ -1,0 +1,106 @@
+{
+  "turn": 2104,
+  "day": 2393,
+  "time": "09:56",
+  "location": "Celestial Research Complex, Aethyrium",
+  "previous_checkpoint": "recovery/checkpoint_turn_2096.json",
+  "next_autosave": 2112,
+  "treasury_estimated_G": 561912864,
+  "debt_G": 0,
+  "health": "Excellent",
+  "events": [
+    {
+      "turn": 2097,
+      "summary": "Explained Nexus Eye to Caelthar; no modifications."
+    },
+    {
+      "turn": 2098,
+      "summary": "Discovered demonic linguistic collection of 706 volumes."
+    },
+    {
+      "turn": 2099,
+      "summary": "90 internal days at 1:10000, fluent Common Demonic, High Demonic, Primordial Demonic; 777.6 external seconds; zero G; player.json verified",
+      "commit": "7cde59c23a65589f1adb1574924701dfb1bdf13b"
+    },
+    {
+      "turn": 2100,
+      "summary": "Proposed 14-day ambient mana nexus research."
+    },
+    {
+      "turn": 2101,
+      "summary": "Completed 14 internal days, 120.96 external seconds, zero additional G; prototype tested up to 100x in chamber only; full-scale validation pending.",
+      "file": "magic/research/sovereign_ambient_mana_nexus.json",
+      "commit": "df225c16de366328aa3adeaba763f88e1fca15bb"
+    },
+    {
+      "turn": 2102,
+      "summary": "Discussed 15x citywide density, potential benefits and adaptation risks; no established permanent adverse effect but long-term safety unverified."
+    },
+    {
+      "turn": 2103,
+      "summary": "Discussed 20x uniform citywide target and conditional 30-day gradual ramp; no construction approved."
+    },
+    {
+      "turn": 2104,
+      "summary": "Caelthar disclosed historical crystalline refinement methods and classifications, suggested metals and six research manuscripts; new lore, not yet researched or manufactured by Azra.",
+      "techniques": [
+        "Crystalline Purification",
+        "Mana Compression",
+        "Crystalline Reconstruction",
+        "Crystalline Fusion",
+        "Permanent Mana Enrichment"
+      ],
+      "historical_crystal_classes": [
+        [
+          "Natural Mana Crystal",
+          1,
+          1
+        ],
+        [
+          "Refined Mana Crystal",
+          3,
+          2
+        ],
+        [
+          "High-Purity Mana Crystal",
+          8,
+          5
+        ],
+        [
+          "Condensed Mana Crystal",
+          20,
+          10
+        ],
+        [
+          "Celestial Mana Crystal",
+          50,
+          25
+        ],
+        [
+          "Primordial Celestial Mana Crystal",
+          100,
+          50
+        ]
+      ],
+      "multipliers": "relative mana capacity, relative conductivity; historical standards, not player validated",
+      "materials": [
+        "Aetherium",
+        "Celestium",
+        "Gravitanium",
+        "Primordial Astralium",
+        "Royal Enchanted Steel"
+      ],
+      "manuscripts": [
+        "Principles of Celestial Crystalline Refinement",
+        "The Art of Primordial Mana Compression",
+        "Celestial Crystalline Fusion",
+        "Permanent Crystalline Mana Enrichment",
+        "Celestial Arcane Metallurgy",
+        "The Architecture of the Twelve Crystalline Hearts"
+      ]
+    }
+  ],
+  "construction_authorised": false,
+  "additional_gold_G": 0,
+  "notes": "Supplemental checkpoint; preserve prior authoritative records. No new crystal production or material consumption. No newly verified treasury receipts."
+}
