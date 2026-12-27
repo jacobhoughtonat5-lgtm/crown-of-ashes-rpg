@@ -1,0 +1,53 @@
+{
+  "turn": 2096,
+  "day": 2393,
+  "time": "09:17",
+  "location": "Celestial Grand Citadel, Aethyrium",
+  "base_checkpoint": "recovery/checkpoint_turn_2088.json",
+  "treasury_available_estimated_G": 561912864,
+  "debt_G": 0,
+  "health": "Excellent",
+  "events": [
+    {
+      "turn": 2089,
+      "event": "Broadcast network construction proposal 10.7m G"
+    },
+    {
+      "turn": 2090,
+      "event": "Approved network and 5000 additional RACC; 37.5m provisional recruitment reserve; target 25000",
+      "record": "projects/royal_arcane_broadcasting_network.json"
+    },
+    {
+      "turn": 2091,
+      "event": "Approved 20/100/300 G event-day licences; Rowan tasked with allied agreements; progressive commencement"
+    },
+    {
+      "turn": 2092,
+      "event": "Seven days temporal construction assistance Day2386–2392; arena land excavation foundations complete, underground infrastructure 30%, overall estimated25%; other phases zero; baseline income 30252096 G; Day2393 breakfast"
+    },
+    {
+      "turn": 2093,
+      "event": "Created Heavy Cloak 35kg Astralium, two internal days,17.28s external; estimated remaining132.7kg; no gold cost",
+      "record": "items/azras_heavy_cloak.json"
+    },
+    {
+      "turn": 2094,
+      "event": "Showed cloak to Aurelia Anastasia Victoria and explained properties"
+    },
+    {
+      "turn": 2095,
+      "event": "Told princesses private reading, won't be gone long; Aurelia suggested lunch"
+    },
+    {
+      "turn": 2096,
+      "event": "Travelled to Aethyrium, visited Caelthar at Celestial Grand Citadel; custodian greeted Azra and asked research purpose; no research yet"
+    }
+  ],
+  "pending": [
+    "Foreign broadcasting agreements unsigned",
+    "Broadcast technology research pending",
+    "RACC recruitment underway",
+    "Industrial commissioning and ramp-up; no new receipts credited"
+  ],
+  "next_autosave": 2104
+}
