@@ -1,0 +1,67 @@
+{
+  "turn": 2144,
+  "day": 2436,
+  "time": "10:20",
+  "location": "Valmere Royal Palace gardens",
+  "previous_checkpoint": "recovery/checkpoint_turn_2136.json",
+  "events": [
+    {
+      "turn": 2137,
+      "event": "Azra visited Adelaide privately."
+    },
+    {
+      "turn": 2138,
+      "event": "Development briefing; DAMN foreign expansion deferred."
+    },
+    {
+      "turn": 2139,
+      "event": "Industrial 30m, agriculture 20m, railway commercial 15m proposals."
+    },
+    {
+      "turn": 2140,
+      "event": "Industrial half funding approved; current national census unknown; original stale profile 1.2m."
+    },
+    {
+      "turn": 2141,
+      "event": "Provisional GM capital population 286400, capacity 300000."
+    },
+    {
+      "turn": 2142,
+      "event": "Agriculture and commercial approved; residential 200000 additional capacity proposed 70m; tribute 20m proposed."
+    },
+    {
+      "turn": 2143,
+      "event": "Adelaide accepted full Dravenhold funding 135m replacing 32.5m commitment; permanent tribute 20m monthly upon completion and commissioning of programme; Valmere owns developments; railway remains Dravenhold owned; DAMN excluded."
+    },
+    {
+      "turn": 2144,
+      "event": "Azra intends return after walk to organise RACC and domestic stock and commence ASAP; currently walking with Adelaide, who asks whether he appreciates accomplishments."
+    }
+  ],
+  "development": {
+    "industrial": 30000000,
+    "agriculture": 20000000,
+    "railway_commercial": 15000000,
+    "residential": 70000000,
+    "total_reserved": 135000000,
+    "additional_farmland_ha": 25000,
+    "industrial_districts": 3,
+    "commercial_station_districts": 6,
+    "capital_capacity_target": 500000,
+    "construction_allocation": "pending",
+    "domestic_stock": "intended, quantities and availability pending",
+    "tribute_previous": 15000000,
+    "tribute_new": 20000000,
+    "tribute_effective": "after programme completion and commissioning",
+    "receipts": "unverified; no new tribute credited"
+  },
+  "treasury": {
+    "opening_estimate": 743425440,
+    "reserved": 135000000,
+    "uncommitted": 608425440,
+    "debt": 0,
+    "daily_baseline": 4321728
+  },
+  "next_turn": 2145,
+  "next_autosave": 2152
+}
