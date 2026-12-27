@@ -1,0 +1,55 @@
+{
+  "turn": 2064,
+  "day": 2370,
+  "time": "11:58",
+  "location": "Royal Academy, Eleanor's office",
+  "base_checkpoint": "recovery/checkpoint_turn_2056.json",
+  "next_turn": 2065,
+  "next_autosave": 2072,
+  "events": {
+    "2057": "Azra left Lysandra with three princesses and Isolde, visited Eleanor and played with Arthur at Academy until noon.",
+    "2058": "Joked about five women at castle and House Voss refuge; Eleanor invited lunch.",
+    "2059": "Lunch with Eleanor and Arthur; with parental permission afternoon city walk, returned Arthur safely to parents at Voss residence17:55.",
+    "2060": "Returned castle18:10, dinner with Lysandra, Isolde and princesses.",
+    "2061": "Joked about asylum; dinner completed20:15; drawing room; Lysandra requested overnight stay.",
+    "2062": "Advanced Day2370, baseline estimated daily income4321728 G; breakfast then Azra and Lysandra visited Eleanor at Academy09:20; Lysandra first met Arthur, held him with permission.",
+    "2063": "Azra proposed zoo for families, arena next major project after industrial expansion; preliminary zoological garden concept only, no approvals.",
+    "2064": "Expressed desire to improve public recreation and design more boats to expand navy, no design or procurement approved. With Eleanor's permission Azra and Lysandra took Arthur on morning city walk, boulevard, trade district, gardens; returned safely11:55. Eleanor invited both to lunch."
+  },
+  "finance": {
+    "available_estimated_G": 608213120,
+    "debt_G": 0,
+    "new_allocations_G": 0,
+    "new_treaty_receipts_G": 0,
+    "daily_baseline_net_G": 4321728
+  },
+  "present": [
+    "Azra Franks",
+    "Empress Lysandra",
+    "Eleanor Ravenshield",
+    "Arthur Voss"
+  ],
+  "arthur": {
+    "age_days": 221,
+    "health": "Excellent",
+    "warseer_eyes": "Dormant",
+    "physiology": "Voss Warseer Physiology V2 naturally developing",
+    "new_acquaintance": "Empress Lysandra"
+  },
+  "projects": {
+    "arena": "Intended next major construction project after industrial expansion; not authorised",
+    "zoo": "Preliminary concept; Crown ownership, habitat welfare, education and affordable family access suggested, no budget or site approved",
+    "navy": "Player expressed intention to design more vessels and expand navy; no specifications, orders or budget approved"
+  },
+  "relationships": {
+    "isolde": "At castle with princesses; planned departure Day2372",
+    "lysandra": "Overnight guest, no fixed departure; met Arthur and spent morning with him and Azra",
+    "imperial_princesses": "No formal engagement; wedding plans confidential"
+  },
+  "player": {
+    "health": "Excellent",
+    "genesis_eye": "Dormant",
+    "nexus_eye": "Dormant"
+  },
+  "continuity": "Supplemental checkpoint, no overwrite of canonical records; preserve prior commitments and estimates."
+}
