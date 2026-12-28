@@ -1,0 +1,53 @@
+{
+  "day": 2577,
+  "time": "12:02",
+  "owner": "Azra Franks",
+  "species": "Primordial Fate Chimera",
+  "rank": "SSS",
+  "origin": "Dravenhold Grand Dungeon Floor 96",
+  "length_m": 76,
+  "shoulder_height_m": 29,
+  "heads": 3,
+  "eyes": 6,
+  "affinities": [
+    "Fate",
+    "Chaos",
+    "Spiritual"
+  ],
+  "sentient": false,
+  "status": "defeated, complete specimen stored",
+  "storage": "Sovereign Spatial Treasury",
+  "preservation": "complete spatial stasis",
+  "organs": [
+    "Primordial Fate Mana Heart",
+    "Causality Resonance Organ",
+    "Chaos Regulation Organ",
+    "Spiritual Convergence Organ",
+    "Primordial Triple Neural Network",
+    "Two Fate Eyes",
+    "Two Chaos Eyes",
+    "Two Spiritual Eyes",
+    "Reproductive cells",
+    "Neural tissues",
+    "Mana-bearing tissues",
+    "Blood",
+    "Skeletal and muscular tissues",
+    "Connective tissues"
+  ],
+  "research_findings": [
+    "Parallel neurological processing",
+    "Probability-sensitive causality resonance",
+    "Natural Chaos mana stabilisation",
+    "Spiritual mana assimilation"
+  ],
+  "research_applications": "Proposed only: Nexus Eye refinement, parallel magical processing, multi-affinity regulation, Primordial Sovereign Mana Core research. No enhancements implemented; no absolute fate control.",
+  "samples_extracted": 0,
+  "acquisition_cost_G": 0,
+  "estimated_value_G": [
+    450000000,
+    900000000
+  ],
+  "valuation_status": "provisional, not realised revenue",
+  "player_health": "uninjured",
+  "treasury_change_G": 0
+}
