@@ -14,7 +14,7 @@
     "Gravity",
     "Spatial"
   ],
-  "status": "defeated, complete specimen stored",
+  "status": "Defeated; selectively sampled Day 2577; remaining specimen preserved in spatial stasis",
   "storage": "Sovereign Spatial Treasury",
   "preservation": "complete spatial stasis",
   "organs": [
@@ -38,7 +38,7 @@
     "Distributed supplementary mana reservoirs"
   ],
   "research_applications": "Proposed only; no enhancements implemented",
-  "samples_extracted": 0,
+  "samples_extracted": 5,
   "acquisition_cost_G": 0,
   "estimated_value_G": [
     200000000,
@@ -46,5 +46,18 @@
   ],
   "valuation_status": "provisional, not realised revenue",
   "player_health": "uninjured",
-  "treasury_change_G": 0
+  "treasury_change_G": 0,
+  "samples_extracted_note": "Five recorded material categories; not five whole organs",
+  "latest_research_consumption": {
+    "day": 2577,
+    "time": "14:06:22",
+    "blood_ml": 50,
+    "reproductive_cell_samples": 1,
+    "neural_tissue_g": 20,
+    "spatial_resonance_organ_tissue_g": 10,
+    "gravitational_regulation_organ_tissue_g": 10,
+    "record": "research/silverthorn_hereditary_project_day_2577.json"
+  },
+  "remaining_specimen": "One partially sampled specimen; all remaining materials retained; remaining mass unmeasured",
+  "whole_specimens_consumed": 0
 }

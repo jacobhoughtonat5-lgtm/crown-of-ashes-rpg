@@ -178,9 +178,9 @@
     "deposited_time": "17:40",
     "temporal_stasis": true,
     "isolated": true,
-    "biological_preservation": "Perfect, 100% structural condition at storage",
+    "biological_preservation": "Remaining material in spatial stasis after selective sampling Day 2577; historical deposited condition retained in restoration record",
     "authorized_owner": "Azra Franks",
-    "harvested": false,
+    "harvested": true,
     "consumed": false,
     "research_materials_separately_counted": false,
     "material_yields_unmeasured": true
@@ -199,7 +199,8 @@
     "Do not count listed components as separate harvested inventory items.",
     "Do not treat structurally intact organs as living or functioning.",
     "Keep original numerical measurements and residual mana as estimates.",
-    "Reward remains unpaid until guild verification and collection."
+    "Reward remains unpaid until guild verification and collection.",
+    "Day 2577 authorized Silverthorn research is the recorded exception to prior whole-specimen condition; do not count consumed amounts as available."
   ],
   "provenance": {
     "campaign_turns": [
@@ -211,5 +212,21 @@
     ],
     "base_checkpoint": "recovery/checkpoint_turn_1808.json",
     "registration_note": "Storage timestamp advances one minute for the transfer; no further action, cost or reward applied."
+  },
+  "current_condition": {
+    "day": 2577,
+    "time": "14:06:22",
+    "status": "Selectively sampled; remaining specimen preserved in stasis; historical pre-harvest restoration remains unchanged",
+    "whole_specimens_consumed": 0,
+    "remaining_quantity": 1,
+    "remaining_mass": null,
+    "consumption": {
+      "blood_ml": 50,
+      "reproductive_cell_samples": 1,
+      "ocular_tissue_g": 10,
+      "neural_tissue_g": 20,
+      "mana_bearing_tissue_g": 20
+    },
+    "record": "research/silverthorn_hereditary_project_day_2577.json"
   }
 }

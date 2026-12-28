@@ -296,11 +296,11 @@
         "Spatial",
         "Gravity"
       ],
-      "condition": "Complete deceased corpse, restored to 100% structural condition, heart and all organs intact, 38% residual original mana estimated; not resurrected",
-      "structural_integrity_percent": 100,
+      "condition": "Deceased specimen, selectively sampled Day 2577; remaining body and material preserved in stasis; prior 100% structural condition is historical",
+      "structural_integrity_percent": null,
       "residual_mana_percent_estimated": 38,
       "heart_intact": true,
-      "celestial_eyes_intact": 4,
+      "celestial_eyes_intact": null,
       "wings_intact": 6,
       "compartment": "magical_beast_corpses",
       "temporal_stasis": true,
@@ -308,10 +308,20 @@
       "deposited_day": 2329,
       "deposited_time": "17:40",
       "deposited_turn": 1814,
-      "harvested": false,
+      "harvested": true,
       "consumed": false,
       "research_materials_separately_counted": false,
-      "record": "inventory/primordial_celestial_ravager.json"
+      "record": "inventory/primordial_celestial_ravager.json",
+      "latest_research_consumption": {
+        "day": 2577,
+        "blood_ml": 50,
+        "reproductive_cell_samples": 1,
+        "ocular_tissue_g": 10,
+        "neural_tissue_g": 20,
+        "mana_bearing_tissue_g": 20,
+        "record": "research/silverthorn_hereditary_project_day_2577.json"
+      },
+      "remaining_mass_g": null
     },
     {
       "id": "primordial_origin_dragon_mana_heart_day2329_turn1840",
@@ -414,16 +424,26 @@
       ],
       "whole_specimens_consumed": 0,
       "quantity_remaining": 1,
-      "tissue_consumed_g": 1,
+      "tissue_consumed_g": 2,
       "remaining_mass_g": null,
-      "condition": "Partially sampled; remainder preserved; not a pristine whole ocular specimen",
+      "condition": "Partially sampled twice; remainder preserved; mass unmeasured",
       "current_storage": "Sovereign Spatial Treasury",
       "compartment": "biological_research_specimens",
       "consumption_record": "items/nexus_eye.json",
       "quantity": 1,
       "owner": "Azra Franks",
       "temporal_stasis": true,
-      "record": "inventory/hunters_guild_purchase_turn_1840.json"
+      "record": "inventory/hunters_guild_purchase_turn_1840.json",
+      "consumption_records": [
+        "items/nexus_eye.json",
+        "research/silverthorn_hereditary_project_day_2577.json"
+      ],
+      "latest_consumption": {
+        "day": 2577,
+        "time": "14:06:22",
+        "consumed_g": 1,
+        "record": "research/silverthorn_hereditary_project_day_2577.json"
+      }
     },
     {
       "id": "primordial_spirit_dragon_eye_day2329_turn1840",
@@ -499,6 +519,30 @@
       "owner": "Azra Franks",
       "temporal_stasis": true,
       "record": "inventory/hunters_guild_purchase_turn_1840.json"
+    },
+    {
+      "id": "primordial_astral_dragon_floor94_day2577",
+      "name": "Primordial Astral Dragon — Floor 94",
+      "rank": "SSS",
+      "day": 2577,
+      "quantity": 1,
+      "owner": "Azra Franks",
+      "compartment": "magical_beast_corpses",
+      "temporal_stasis": true,
+      "harvested": true,
+      "condition": "Defeated; selectively sampled Day 2577; remaining specimen preserved in spatial stasis",
+      "whole_specimens_consumed": 0,
+      "latest_research_consumption": {
+        "day": 2577,
+        "time": "14:06:22",
+        "blood_ml": 50,
+        "reproductive_cell_samples": 1,
+        "neural_tissue_g": 20,
+        "spatial_resonance_organ_tissue_g": 10,
+        "gravitational_regulation_organ_tissue_g": 10,
+        "record": "research/silverthorn_hereditary_project_day_2577.json"
+      },
+      "record": "inventory/primordial_astral_dragon_floor94_day2577.json"
     }
   ],
   "transactions": [
@@ -691,6 +735,50 @@
       ],
       "whole_specimens_consumed": 0,
       "note": "Purchase invoice previously paid at Turn 1840. Donor inventory files and partial ocular remnant records are authoritative; no duplicate material counts."
+    },
+    {
+      "id": "silverthorn_research_day2577",
+      "type": "selective_research_consumption",
+      "day": 2577,
+      "time": "14:06:22",
+      "output": [
+        "magic/hereditary/silverthorn_physiology.json",
+        "magic/hereditary/silverthorn_eyes.json"
+      ],
+      "record": "research/silverthorn_hereditary_project_day_2577.json",
+      "consumption": [
+        {
+          "name": "Primordial Astral Dragon — Floor 94",
+          "source_record": "inventory/primordial_astral_dragon_floor94_day2577.json",
+          "consumed": {
+            "blood_ml": 50,
+            "reproductive_cell_samples": 1,
+            "neural_tissue_g": 20,
+            "spatial_resonance_organ_tissue_g": 10,
+            "gravitational_regulation_organ_tissue_g": 10
+          }
+        },
+        {
+          "name": "Primordial Celestial Ravager",
+          "source_record": "inventory/primordial_celestial_ravager.json",
+          "consumed": {
+            "blood_ml": 50,
+            "reproductive_cell_samples": 1,
+            "ocular_tissue_g": 10,
+            "neural_tissue_g": 20,
+            "mana_bearing_tissue_g": 20
+          }
+        },
+        {
+          "name": "Primordial World Dragon Eye",
+          "source_record": "inventory/hunters_guild_purchase_turn_1840.json",
+          "consumed": {
+            "ocular_tissue_g": 1
+          }
+        }
+      ],
+      "whole_specimens_consumed": 0,
+      "note": "One previously narrated debit; not charged again at implantation. World Dragon Eye cumulative 2g including earlier 1g Nexus research. No Vaelthar or Nytharion."
     }
   ],
   "integration_rules": [
@@ -725,6 +813,11 @@
   "supplemental_inventory_records": [
     "inventory/wandering_isle_samples_turn_1681.json",
     "inventory/nytharion_samples_turn_1768.json",
-    "inventory/hunters_guild_purchase_turn_1840.json"
+    "inventory/hunters_guild_purchase_turn_1840.json",
+    "inventory/primordial_astral_dragon_floor94_day2577.json",
+    "inventory/primordial_celestial_ravager.json",
+    "research/silverthorn_hereditary_project_day_2577.json",
+    "inventory/primordial_fate_chimera_floor96_day2577.json",
+    "inventory/primordial_chronos_serpent_floor96_day2577.json"
   ]
 }

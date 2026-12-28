@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "campaign": "Crown of Ashes",
+  "day": 2577,
+  "time": "14:36:22",
+  "location": "Royal Adventurers' Guild headquarters — Alistair Silverthorn's private office",
+  "scene": "Azra has returned from Chronos Laboratory, implemented Silverthorn Physiology and bilateral Silverthorn Eyes in consenting Lord Alistair Silverthorn, and completed the successful combined Genesis/Nexus Eye examination. Await player action.",
+  "completed_turn": null,
+  "last_verified_numbered_checkpoint": 2280,
+  "next_turn": null,
+  "next_autosave": null,
+  "turn_status": "Exact later turn number not recoverable from current sources; do not renumber or replay prior action.",
+  "base_checkpoint": "recovery/checkpoint_turn_2280.json",
+  "prior_later_records": [
+    "recovery/day_2577_dungeon_commercial_reconciliation.json",
+    "inventory/primordial_astral_dragon_floor94_day2577.json",
+    "inventory/primordial_fate_chimera_floor96_day2577.json",
+    "inventory/primordial_chronos_serpent_floor96_day2577.json"
+  ],
+  "treasury": {
+    "central_gold": 809761026,
+    "debt": 0,
+    "reference": "recovery/day_2577_dungeon_commercial_reconciliation.json",
+    "status": "Latest verified central treasury carried forward; no new gold charge or income posted for this action."
+  },
+  "player": {
+    "name": "Azra Franks",
+    "adventurer_rank": "SS (previously registered in own name)",
+    "location": "Royal Adventurers' Guild headquarters",
+    "health": "No injury incurred",
+    "mana": "No exact numerical change established",
+    "genesis_and_nexus_eyes": "Used for examination; no new alteration"
+  },
+  "events": [
+    {
+      "sequence": 1,
+      "status": "Prior narrated gameplay",
+      "event": "Alistair accepted hereditary covenant, was ennobled as Lord Silverthorn and rejuvenated from age 58 to biological age 25; house established."
+    },
+    {
+      "sequence": 2,
+      "status": "Prior narrated gameplay",
+      "time": "14:06:22",
+      "event": "65 internal days of Chronos Laboratory research at 1:10000 (9m22s external), design completed with specified sample consumption. No implantation then."
+    },
+    {
+      "sequence": 3,
+      "status": "New resolved action",
+      "event": "Azra teleported to Alistair, implemented the completed physiology and both eyes with consent, and conducted comprehensive paired-eye examination. New permanent abilities integrated and no complications observed."
+    }
+  ],
+  "records": {
+    "house": "dynasties/house_silverthorn.json",
+    "character": "characters/alistair_silverthorn.json",
+    "physiology": "magic/hereditary/silverthorn_physiology.json",
+    "eyes": "magic/hereditary/silverthorn_eyes.json",
+    "design": "magic/hereditary/silverthorn_complete_design.md",
+    "research": "research/silverthorn_hereditary_project_day_2577.json",
+    "treasury": "assets/sovereign_spatial_treasury.json"
+  },
+  "examination": "Healthy; successful immediate full integration and functional validation. No complications detected.",
+  "continuity_notes": [
+    "External time of new action resolved as 30 minutes on Day 2577.",
+    "No mastery or rank promotion awarded, no other recipients, no further sample debit or gold expense.",
+    "No other action, time skip, or unrelated development authorized. Latest verified numbered checkpoint remains Turn 2280; this day-based checkpoint takes precedence for current scene."
+  ]
+}

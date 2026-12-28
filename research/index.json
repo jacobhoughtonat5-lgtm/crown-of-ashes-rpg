@@ -11,6 +11,19 @@
       "status": "Permanently implanted in Azra Franks — left eye; healthy and fully functional",
       "implementation_day": 1837,
       "implementation_turn": 1029
+    },
+    {
+      "id": "silverthorn_hereditary_project_day_2577",
+      "name": "Silverthorn Physiology and Silverthorn Eyes",
+      "record": "research/silverthorn_hereditary_project_day_2577.json",
+      "completed_day": 2577,
+      "completed_time": "14:06:22",
+      "implementation_day": 2577,
+      "status": "Implemented in Lord Alistair Silverthorn; immediate validation passed",
+      "outputs": [
+        "magic/hereditary/silverthorn_physiology.json",
+        "magic/hereditary/silverthorn_eyes.json"
+      ]
     }
   ],
   "failed": []

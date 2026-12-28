@@ -1,0 +1,112 @@
+{
+  "id": "silverthorn_eyes",
+  "name": "Silverthorn Eyes",
+  "creator": "King Azra Franks",
+  "classification": "Artificial Hereditary Magical Eyes",
+  "configuration": "Bilateral",
+  "activation": "Voluntary",
+  "permanent": true,
+  "status": "Implemented and immediately validated",
+  "implementation_day": 2577,
+  "recipient_record": "characters/alistair_silverthorn.json",
+  "physiology_record": "magic/hereditary/silverthorn_physiology.json",
+  "research_record": "research/silverthorn_hereditary_project_day_2577.json",
+  "complete_design": "magic/hereditary/silverthorn_complete_design.md",
+  "dormant_appearance": [
+    "Natural human eyes",
+    "Pale silver irises",
+    "Normal circular pupils",
+    "Subtle metallic silver undertones"
+  ],
+  "activated_appearance": [
+    "Luminous platinum-silver irises",
+    "Two concentric violet-silver rings around each pupil",
+    "Eight delicate silver radial markings per iris",
+    "Deep obsidian circular pupils",
+    "Luminous silver fibres connecting rings",
+    "Faint platinum-white illumination during intensive perception"
+  ],
+  "abilities": {
+    "Sovereign Arcane Perception": [
+      "Ambient mana",
+      "Internal circulation",
+      "Affinities and signatures",
+      "Mana channels and reservoirs",
+      "Active formations",
+      "Energy distribution",
+      "Disturbances",
+      "Spell structure"
+    ],
+    "Spatial Perception": [
+      "Spatial distortions",
+      "Dimensional anomalies",
+      "Barriers",
+      "Concealed dimensional gateways",
+      "Expanded environments",
+      "Boundaries",
+      "Instability",
+      "Residual spatial signatures",
+      "3D and distance comprehension"
+    ],
+    "Gravitational Perception": [
+      "Field intensity",
+      "Direction",
+      "Gradients",
+      "Local anomalies",
+      "Artificial fields",
+      "Gravitational mana circulation",
+      "Gravity-Spatial interactions"
+    ],
+    "Biological Vitality Perception": [
+      "General biological health",
+      "External/internal injuries",
+      "Tissue damage",
+      "Organ abnormalities",
+      "Mana-channel damage",
+      "Exhaustion",
+      "Regeneration",
+      "Abnormal circulation",
+      "Deterioration and contamination"
+    ],
+    "Arcane Structural Analysis": [
+      "Inscriptions",
+      "Enchantments",
+      "Barriers",
+      "Mana pathways",
+      "Magical circuits",
+      "Ancient artefacts",
+      "Magical material composition",
+      "Irregularities",
+      "Damaged or incomplete inscriptions"
+    ],
+    "Complete Neurological Synchronisation": [
+      "Seamless integration of ocular information",
+      "Complex magical processing",
+      "Simultaneous analysis",
+      "Reduced strain during extended activation",
+      "Visual processing speed",
+      "Magical calculation",
+      "Simultaneous casting and perception",
+      "Coordination of Gravity, Spatial and Regeneration"
+    ]
+  },
+  "simultaneous_or_independent": true,
+  "mana_dependent": true,
+  "automatic_knowledge_or_spell_mastery": false,
+  "heredity": {
+    "permanent": true,
+    "house": "House Silverthorn",
+    "preserves_human_identity": true,
+    "existing_affinities_retained": true,
+    "all_three_affinities_inheritable": true,
+    "bilateral_eyes_inheritable": true,
+    "natural_reproductive_compatibility": true,
+    "natural_maturation": true,
+    "ocular_activation_voluntary": true,
+    "progressive_genetic_deterioration_prevented_by_design": true,
+    "uncontrolled_mutation_prevented_by_design": true,
+    "mutual_compatibility": true,
+    "actual_descendant_validation": "Not observed; research models and founder imprint validated."
+  },
+  "validation": "Advanced mana perception, dimensional and spatial anomaly detection, gravitational field perception, biological vitality assessment, arcane structural analysis and combined processing responsive in controlled checks."
+}

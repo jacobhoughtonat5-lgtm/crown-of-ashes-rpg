@@ -9356,5 +9356,32 @@
       "range": "Financial ledger, population, military strength, inventory",
       "status": "Current estimates preserved; unresolved conflicts and missing audited counts explicitly marked."
     }
-  ]
+  ],
+  "unnumbered_recovery_events": [
+    {
+      "day": 2577,
+      "time": "14:36:22",
+      "record": "recovery/day_2577_silverthorn_implementation.json",
+      "events": [
+        {
+          "sequence": 1,
+          "status": "Prior narrated gameplay",
+          "event": "Alistair accepted hereditary covenant, was ennobled as Lord Silverthorn and rejuvenated from age 58 to biological age 25; house established."
+        },
+        {
+          "sequence": 2,
+          "status": "Prior narrated gameplay",
+          "time": "14:06:22",
+          "event": "65 internal days of Chronos Laboratory research at 1:10000 (9m22s external), design completed with specified sample consumption. No implantation then."
+        },
+        {
+          "sequence": 3,
+          "status": "New resolved action",
+          "event": "Azra teleported to Alistair, implemented the completed physiology and both eyes with consent, and conducted comprehensive paired-eye examination. New permanent abilities integrated and no complications observed."
+        }
+      ],
+      "numbered_turn": null
+    }
+  ],
+  "latest_recovery_checkpoint": "recovery/day_2577_silverthorn_implementation.json"
 }

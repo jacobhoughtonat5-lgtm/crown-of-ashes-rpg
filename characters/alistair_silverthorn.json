@@ -1,0 +1,68 @@
+{
+  "id": "alistair_silverthorn",
+  "name": "Alistair Silverthorn",
+  "title": "Lord Silverthorn",
+  "house": "House Silverthorn",
+  "position": "Grand Guildmaster of the Royal Adventurers' Guild of Dravenhold",
+  "species": "Human",
+  "chronological_age_years": 58,
+  "biological_age_years_after_rejuvenation": 25,
+  "age_note": "Prior Day 2577 gameplay; no additional rejuvenation in current action",
+  "location": "Royal Adventurers' Guild headquarters — private office",
+  "status": "Alive, healthy",
+  "nobility": {
+    "status": "Formally ennobled and House Silverthorn established before this implementation",
+    "day": 2577
+  },
+  "allegiance": "House Franks and Dravenhold",
+  "covenant_record": "dynasties/house_silverthorn.json",
+  "physiology": {
+    "name": "Silverthorn Physiology",
+    "record": "magic/hereditary/silverthorn_physiology.json",
+    "status": "Fully integrated; permanent and hereditary"
+  },
+  "eyes": {
+    "name": "Silverthorn Eyes",
+    "record": "magic/hereditary/silverthorn_eyes.json",
+    "status": "Both operational; voluntary activation",
+    "current_state": "Dormant after examination"
+  },
+  "new_natural_affinities": [
+    "Gravity",
+    "Spatial",
+    "Regeneration"
+  ],
+  "previous_affinities": "Preserved; list unreconciled",
+  "rank": "Existing rank unchanged; not reconciled in available records",
+  "mana_capacity": "Improved; unquantified",
+  "health_assessment": {
+    "examiner": "King Azra Franks",
+    "recipient": "Lord Alistair Silverthorn",
+    "day": 2577,
+    "time": "14:36:22",
+    "method": "Non-invasive simultaneous Genesis Eye and Nexus Eye magical examination and voluntary low-intensity functional checks",
+    "findings": {
+      "structural_anatomy": "Human identity and rejuvenated adult appearance preserved; enhanced muscles, skeleton, connective tissues and coordination integrated; no deformity or foreign growth.",
+      "organ_function": "Internal organs, heartbeat, circulation and respiration stable; healthy and synchronized to the augmented mana network.",
+      "cellular_regeneration": "Controlled stable regenerative activity; no uncontrolled growth, mutation, tissue rejection or mana depletion. Requires available mana and biological resources.",
+      "neurological_architecture": "Integrated bilateral optic pathways and sensory processing synchronized with neural and mana architecture; no immediate strain or persistent disorientation.",
+      "mana_architecture": "Improved capacity, circulation, channel integrity, precision and efficiency; no leaks, blockages or unstable resonance. Exact quantitative changes unmeasured.",
+      "magical_affinities": "Gravity, Spatial and Regeneration: natural, individually responsive, no interference; pre-existing affinities retained, individual list unreconciled.",
+      "ocular_integrity": "Both eyes healthy; voluntary activation and deactivation, normal dormant appearance; no damage or involuntary activation.",
+      "ocular_functions": "Advanced mana perception, dimensional and spatial anomaly detection, gravitational field perception, biological vitality assessment, arcane structural analysis and combined processing responsive in controlled checks.",
+      "hereditary_architecture": "Permanent hereditary magical imprint integrated with original human foundation, intended natural transmission of physiology and bilateral eyes. Modeled inheritance validated; actual offspring and multigenerational outcomes not observed.",
+      "stability": "No immediate abnormalities, harmful resonance, unwanted draconic traits, incompatibility or rejection observed."
+    },
+    "overall": "Healthy; successful immediate full integration and functional validation. No complications detected.",
+    "limitations": "No deliberate injuries, destructive tests, reproductive testing, numerical statistics, lifespan claim, rank promotion or automatic spell mastery. Long-term performance and actual hereditary transmission remain to be observed."
+  },
+  "memories": [
+    {
+      "day": 2577,
+      "time": "14:36:22",
+      "private": true,
+      "subject": "Founder enhancement",
+      "entry": "Azra returned from the Chronos Laboratory and implemented the promised hereditary physiology and eyes with consent. Alistair perceived mana in the inscriptions and expressed astonishment; examination found no immediate problems."
+    }
+  ]
+}

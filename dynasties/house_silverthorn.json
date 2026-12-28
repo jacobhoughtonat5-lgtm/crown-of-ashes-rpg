@@ -1,0 +1,39 @@
+{
+  "id": "house_silverthorn",
+  "name": "House Silverthorn",
+  "realm": "Kingdom of Dravenhold",
+  "founder": "Lord Alistair Silverthorn",
+  "head_record": "characters/alistair_silverthorn.json",
+  "established_day": 2577,
+  "status": "Noble house; founder physiology and eyes implemented",
+  "covenant": {
+    "accepted": true,
+    "loyalty": "Eternal loyalty to and protection of House Franks and Dravenhold",
+    "marriage": "Marriages into House Silverthorn",
+    "scope_note": "Preserve the established covenant; no additional clauses or named spouses invented."
+  },
+  "hereditary_physiology": "magic/hereditary/silverthorn_physiology.json",
+  "hereditary_eyes": "magic/hereditary/silverthorn_eyes.json",
+  "hereditary_affinities": [
+    "Gravity",
+    "Spatial",
+    "Regeneration"
+  ],
+  "heredity": {
+    "permanent": true,
+    "house": "House Silverthorn",
+    "preserves_human_identity": true,
+    "existing_affinities_retained": true,
+    "all_three_affinities_inheritable": true,
+    "bilateral_eyes_inheritable": true,
+    "natural_reproductive_compatibility": true,
+    "natural_maturation": true,
+    "ocular_activation_voluntary": true,
+    "progressive_genetic_deterioration_prevented_by_design": true,
+    "uncontrolled_mutation_prevented_by_design": true,
+    "mutual_compatibility": true,
+    "actual_descendant_validation": "Not observed; research models and founder imprint validated."
+  },
+  "other_recipients": [],
+  "descendants": "None newly established by this action"
+}
