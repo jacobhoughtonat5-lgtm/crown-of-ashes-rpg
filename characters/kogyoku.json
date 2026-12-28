@@ -1,0 +1,141 @@
+{
+  "id": "kogyoku",
+  "name": "Kōgyoku (皇玉)",
+  "titles": [
+    "Nine-Tailed Sovereign",
+    "Tsukuyomi no Kōgyoku — Imperial Jewel of the Moon"
+  ],
+  "permanent": true,
+  "sapient": true,
+  "independent": true,
+  "species": "Primordial Ascendant Kitsune",
+  "sex": "female",
+  "age_estimate": "over 12000 years",
+  "rank_estimate": "SSS, untested",
+  "home": {
+    "territory": "Forest of Eternal Moonlight (Eigetsu no Mori), Tsukihara",
+    "area_km2": 12000,
+    "residence": "private lakeside palace, six guest chambers, library, gardens, private onsen"
+  },
+  "appearance": {
+    "humanoid": "Tall elegant woman, moon-white hair past waist, golden concentric-ring eyes, white fox ears, nine luxurious moon-white tails with golden light, ivory kimono with gold crescents and silver floral embroidery",
+    "true_form": {
+      "body_length_m": 86,
+      "shoulder_height_m": 34,
+      "individual_tail_length_m": 110,
+      "tail_count": 9,
+      "fur": "moon-white with golden markings",
+      "aura": "silver-white foxfire and golden spiritual mana"
+    },
+    "complete_human": "genuine transformation without visible ears or tails"
+  },
+  "personality": "Scholarly, independent, graceful, playful, affectionate, hospitable, protective of sacred territory and privacy; enjoys whisky, cooking, grooming and companionship",
+  "affinities": [
+    "Spiritual",
+    "Illusion",
+    "Fire",
+    "Spatial",
+    "Regeneration",
+    "Temporal"
+  ],
+  "eyes": {
+    "name": "Primordial Lunar Sovereign Eyes",
+    "origin": "natural hereditary",
+    "activation": "voluntary; golden rings illuminate with lunar crescents",
+    "primary": [
+      "Spiritual",
+      "Illusion",
+      "Temporal"
+    ],
+    "secondary": [
+      "Spatial",
+      "Fire"
+    ],
+    "abilities": [
+      "Primordial Spiritual Perception",
+      "Lunar Illusion Authority",
+      "Sovereign Mental Clarity",
+      "Lunar Temporal Perception",
+      "Primordial Spatial Perception",
+      "Ninefold Ocular Resonance",
+      "Eternal Ocular Regeneration",
+      "Lunar Mana Refinement"
+    ]
+  },
+  "physiology": {
+    "born_tails": 3,
+    "current_tails": 9,
+    "maximum_tails": 9,
+    "reservoirs": "central core plus nine independent tail reservoirs",
+    "cultivation": "Ninefold Lunar Cultivation",
+    "stages": [
+      "Lunar Mana Circulation",
+      "Spiritual Core Refinement",
+      "Primordial Tail Ascension",
+      "Ninefold Sovereign Resonance",
+      "Eternal Lunar Cultivation"
+    ],
+    "transfiguration": "Primordial Kitsune Transfiguration; true fox, Kitsune humanoid and complete human forms preserve identity, affinities and mana capacity"
+  },
+  "relationships": {
+    "azra": "Close affectionate friendship and mutual scholarly trust; independent guest and friend, not spouse, familiar or subordinate; invited to castle, no visit scheduled",
+    "vaelthar": "Met approximately 7000 years ago; discussed dimensional magic and spiritual consciousness",
+    "nytharion": "Heard historical accounts; personal meeting not established"
+  },
+  "memories": [
+    {
+      "day": 2600,
+      "events": [
+        "Azra arrived respectfully at southern shrine after meeting Master Genryū, offered one 700 ml Royal Single Malt Whisky and cultivated using Primordial Draconic Cultivation for 58 minutes.",
+        "Recognised Vaelthar's cultivation, welcomed Azra, shared whisky, exchanged accounts of Vaelthar and Nytharion.",
+        "Mutually consented to ocular examination; saw Genesis and Nexus Eyes, learned Azra created them and four hereditary bloodlines; Azra examined her Lunar Sovereign Eyes.",
+        "Explained birth with three tails, progressive nine-tail cultivation and genuine transfiguration; demonstrated true form, permitted gentle fur and ear contact.",
+        "Hosted dinner, learned Azra is King of Dravenhold, age 22, approximately seven years of rule, his account of agricultural restoration and prosperity, three intended princess marriages, natural ageing preference and youth restoration technique.",
+        "Shared private onsen respectfully, Azra brushed nine tails and groomed ears with permission; invited to Dravenhold castle; shared chamber, Azra slept hugging a tail."
+      ]
+    },
+    {
+      "day": 2601,
+      "events": [
+        "Breakfast and six hours studying Ancient Spiritual and Consciousness Magic with her guidance; theory only, no mastery."
+      ]
+    },
+    {
+      "days": "2601–2605",
+      "events": [
+        "Four days of scholarly exchange, cultivation comparisons, sanctuary tour, leisure, meals, whisky, grooming and affectionate companionship.",
+        "Discussed Voss Warseer, Frostward Primordial, Dawnward and Silverthorn bloodlines; no samples or modifications."
+      ]
+    },
+    {
+      "day": 2605,
+      "events": [
+        "Granted permission for concealed Eternal Moonlight Spatial Anchor in private lakeside garden pavilion beneath silver-leaved cherry tree, Azra only, mana supplied on activation, stable; location private.",
+        "Ninefold Farewell: nine-tail embrace and blessing, affection and trust, not marriage or binding.",
+        "Azra gifted ten additional 700 ml Royal Single Malt Whisky bottles, embraced her, kissed forehead, said 'May your health and beauty remain for eternity', then teleported away; destination unspecified."
+      ]
+    }
+  ],
+  "research_disciplines": [
+    "Primordial Spiritual Architecture",
+    "Consciousness Projection",
+    "Spiritual Manifestation",
+    "Sovereign Consciousness Preservation",
+    "Spiritual Restoration",
+    "Consciousness Resonance",
+    "Primordial Spiritual Inscription",
+    "Spiritual Dimensional Architecture"
+  ],
+  "research_status": "Theoretical understanding expanded; no automatic mastery, resurrection, samples or upgrades.",
+  "inventory_delta": {
+    "royal_single_malt_whisky_700ml_gifted_total": 11,
+    "departure_gift": 10,
+    "remaining_stock": "unknown; reconcile against inventory without double counting"
+  },
+  "last_seen": {
+    "day": 2605,
+    "time": "09:07",
+    "location": "private lakeside garden"
+  },
+  "canon_notes": "Exact age, mana capacity and combat rank unverified; no marriage covenant. Preserve memories and independent agency. Destination after departure unspecified."
+}
