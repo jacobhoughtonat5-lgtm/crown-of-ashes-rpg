@@ -1,0 +1,50 @@
+{
+  "day": 2577,
+  "time": "11:07",
+  "owner": "Azra Franks",
+  "species": "Primordial Astral Dragon",
+  "rank": "SSS",
+  "origin": "Dravenhold Grand Dungeon Floor 94",
+  "distinct_from": "Historical Primordial Astral Dragon hunted Day 2099",
+  "length_m": 148,
+  "wingspan_m": 264,
+  "wings": 6,
+  "affinities": [
+    "Astral",
+    "Gravity",
+    "Spatial"
+  ],
+  "status": "defeated, complete specimen stored",
+  "storage": "Sovereign Spatial Treasury",
+  "preservation": "complete spatial stasis",
+  "organs": [
+    "Primordial Astral Mana Heart",
+    "Astral Convergence Organ",
+    "Spatial Resonance Organ",
+    "Gravitational Regulation Organ",
+    "Both primordial eyes",
+    "Neural tissue",
+    "Reproductive cells",
+    "Mana-bearing crystalline tissues",
+    "Blood",
+    "Scales",
+    "Bones",
+    "Musculature",
+    "Celestial wing architecture"
+  ],
+  "research_findings": [
+    "Multi-affinity crystalline heart chambers",
+    "Passive astral assimilation",
+    "Distributed supplementary mana reservoirs"
+  ],
+  "research_applications": "Proposed only; no enhancements implemented",
+  "samples_extracted": 0,
+  "acquisition_cost_G": 0,
+  "estimated_value_G": [
+    200000000,
+    450000000
+  ],
+  "valuation_status": "provisional, not realised revenue",
+  "player_health": "uninjured",
+  "treasury_change_G": 0
+}
