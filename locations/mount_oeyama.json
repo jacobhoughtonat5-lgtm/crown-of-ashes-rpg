@@ -1,0 +1,21 @@
+{
+  "id": "mount_oeyama",
+  "name": "Mount Ōeyama",
+  "permanent": true,
+  "continent": "Tsukihara",
+  "resident_ruler": "shuten_doji",
+  "description": "Mountain domain with oni settlements, shrines, forests and magical barrier; approximately 185 km northwest of Azra's departure point on Day 2614",
+  "palace": "Dark timber, crimson lacquer, black tiles; reception hall, courtyard wrestling arena, private residential wing, tatami guest chambers, painted sliding doors",
+  "sites": [
+    "Private mountain veranda overlooking valley",
+    "Private western outdoor onsen with stone edges, crimson maples and lanterns",
+    "Private garden",
+    "Ancient shrines and forests"
+  ],
+  "spatial_anchor": {
+    "status": "authorised, not installed",
+    "proposed_site": "secluded private garden"
+  },
+  "access": "Friendly reception by oni guardians; Azra invited to return",
+  "memory_file": "memories/day_2614_shuten_doji.json"
+}
