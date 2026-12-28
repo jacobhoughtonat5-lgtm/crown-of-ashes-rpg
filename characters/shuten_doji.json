@@ -1,0 +1,36 @@
+{
+  "id": "shuten_doji",
+  "name": "Shuten-dōji",
+  "permanent": true,
+  "race": "Ancient Oni",
+  "classification": "Sovereign",
+  "age": "over 2000 years",
+  "height_cm": 185,
+  "appearance": "Feminine athletic physique, long crimson hair, golden eyes, ivory skin, two horns, elongated canines",
+  "personality": "Proud, playful, fearless, hospitable, affectionate, curious; enjoys wrestling and alcohol",
+  "affinities": [
+    "Fire",
+    "Earth"
+  ],
+  "physiology": "Dense mana-enriched muscles, reinforced skeleton and connective tissue, advanced regeneration, negligible ageing, resilient metabolism, developed mana circulation; horn tips low sensitivity, middle mild, base high sensitivity; horns regrow over several weeks",
+  "home": "mount_oeyama",
+  "relationship": {
+    "azra": "Growing mutual affection and trust; independent, no marriage or commitment",
+    "nicknames": [
+      "handsome",
+      "young wolf"
+    ],
+    "knowledge": "See memories/day_2614_shuten_doji.json",
+    "permissions": "Non-invasive magical examination completed; private garden spatial anchor authorised but not installed",
+    "plans": "Visit Dravenhold, breweries, dungeon, Aethyrium if invited; guest chamber proposed, not allocated"
+  },
+  "first_met": {
+    "day": 2614,
+    "time": "09:40"
+  },
+  "last_seen": {
+    "day": 2615,
+    "time": "07:31"
+  },
+  "memory_file": "memories/day_2614_shuten_doji.json"
+}
