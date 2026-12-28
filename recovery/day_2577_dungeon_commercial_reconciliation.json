@@ -1,0 +1,103 @@
+{
+  "day": 2577,
+  "time": "10:05",
+  "status": "authorized",
+  "central_treasury_before": 1044761026,
+  "additional_working_capital": 235000000,
+  "central_treasury_after": 809761026,
+  "debt": 0,
+  "working_capital": {
+    "total": 250000000,
+    "F_C": 15000000,
+    "B_Aplus": 35000000,
+    "S_Splus": 75000000,
+    "SS_SSplus": 100000000,
+    "exceptional": 25000000
+  },
+  "valuation_ranges_G": {
+    "F": [
+      1,
+      10
+    ],
+    "E": [
+      10,
+      50
+    ],
+    "D": [
+      50,
+      250
+    ],
+    "C": [
+      250,
+      1500
+    ],
+    "B": [
+      1500,
+      10000
+    ],
+    "A": [
+      10000,
+      100000
+    ],
+    "A+": [
+      100000,
+      500000
+    ],
+    "S": [
+      500000,
+      3000000
+    ],
+    "S+": [
+      3000000,
+      15000000
+    ],
+    "SS": [
+      15000000,
+      50000000
+    ],
+    "SS+": [
+      50000000,
+      150000000
+    ],
+    "SSS": [
+      150000000,
+      1000000000
+    ]
+  },
+  "note": "SSS upper reference not cap; appraisal required. Prior central treasury reconstructed from adopted accrual model, not audited receipts. No historical guild surplus credited. Forecast not actual sales.",
+  "purchase_percent": {
+    "F": 85,
+    "E": 85,
+    "D": 80,
+    "C": 80,
+    "B": 75,
+    "A": 75,
+    "S": 70,
+    "SS": 65,
+    "SSS": "appraisal"
+  },
+  "commissions": {
+    "market": 5,
+    "auction": 8,
+    "wholesale": 3
+  },
+  "forecast": {
+    "market_turnover": 432000000,
+    "crown_sales": 216000000,
+    "cost_of_sales": 151200000,
+    "commissions": 10800000,
+    "full_rent": 7357500,
+    "guild_expenses": 3826000,
+    "guild_net": 79131500,
+    "kingdom_net": 359786507
+  },
+  "ledger": {
+    "authorized": true,
+    "real_time": true,
+    "monthly_report_day": 2607,
+    "historical_actuals": "pending",
+    "oversight": "Marcelle",
+    "commerce": "Sebastian Ashford",
+    "guild": "Alistair Silverthorn"
+  }
+}
