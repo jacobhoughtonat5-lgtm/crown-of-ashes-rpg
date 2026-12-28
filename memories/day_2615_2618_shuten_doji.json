@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "canon_status": "permanent",
+  "character_id": "shuten_doji",
+  "previous_memory": "memories/day_2614_shuten_doji.json",
+  "period": {
+    "start": "2615 07:40",
+    "end": "2618 09:15"
+  },
+  "events": [
+    {
+      "day": 2615,
+      "details": "Breakfast, private garden tour. At 08:33 Azra installed an operational permanent spatial anchor five metres from the garden pavilion, with Shuten's permission, concealed within her barrier. Oni settlement, shrine, forest and waterfall tour; introduced as personal friend, royal identity private. Picnic, drinks, hair brushing, scalp massage, dinner and onsen; affectionate goodnight."
+    },
+    {
+      "day": 2616,
+      "details": "05:00 morning workout, shared onsen and breakfast. Shuten gifted two black silk yukata, two casual kimono/hakama sets, training trousers, undergarments and sandals. Azra offered capital clothing. Wrestling rematch 08:10–09:17, 67 minutes, no magic or injuries; Shuten won by pin, record 1–1. Earned private Dravenhold shopping/sightseeing/dinner/drinks date and kiss, kiss fulfilled. She voluntarily offered swimsuit selection despite his defeat, subject to comfort. Onsen, lunch, garden relaxation, hair brushing, dinner and evening onsen. Azra announced departure Day 2618; playful locked-door joke, slept peacefully."
+    },
+    {
+      "day": 2617,
+      "details": "Breakfast, visited Shuten's private Heavenly Mirror Valley, discovered by her around 1700 years earlier; Azra first man invited according to her. Lake swimming, waterfalls, luminous crystal cavern, picnic, hot springs, cherry blossoms, nap and sunset. Azra promised return and independent travel means, not yet created. Farewell dinner, discussed capital, formal clan duels and Onmyodo. Azra discussed possible future marriage after three princesses; Shuten openly expressed romantic interest without formal commitment. Azra rated courtship 8.5/10. Shuten described human-yokai compatibility: oni, kitsune and yuki-onna compatible, tengu lineage-dependent, humanoid dragons physiology-dependent, incorporeal spirits generally incompatible, others species-dependent; possible mixed hereditary traits, not guaranteed. This is NPC testimony, not independently verified research."
+    },
+    {
+      "day": 2618,
+      "details": "Farewell breakfast, gifts presented: six century-aged sake bottles, twelve premium mountain sake bottles, two oni silk kimono sets, 500 g Heavenly Mirror Valley tea, crimson maple hairbrush. Map offered and advice on Tsukimiyako, onmyoji, archives, noble estates and formal duels. Azra joked about shrine maiden outfit, kissed forehead, said goodbye and teleported to secluded Tsukimiyako outskirts at 08:47; royal identity undisclosed. Gift presentation recorded; inventory reconciliation not independently confirmed."
+    }
+  ],
+  "npc_only": {
+    "day": 2618,
+    "time": "08:47–09:15",
+    "details": "Shuten missed Azra after departure, privately recalled their time together, visited anchor, instructed attendants to permanently reserve his guest chamber, maintain clothing and bedding, preserve anchor privacy, notify her on return and acquire shrine maiden outfits. Intends to continue courting naturally. Azra does not know these private thoughts or instructions."
+  },
+  "relationship": {
+    "affection": "strong mutual romantic affection",
+    "trust": "very high",
+    "formal_marriage_or_courtship_commitment": false
+  },
+  "pending": [
+    "Dravenhold private date",
+    "Guest chamber for Shuten in Dravenhold",
+    "Independent travel device for Shuten; possible Kogyoku equivalent discussed",
+    "Capital clothing and swimsuit selection",
+    "Future wrestling decider",
+    "Separate character/location/inventory reconciliation"
+  ],
+  "location_discovery": {
+    "name": "Heavenly Mirror Valley",
+    "features": [
+      "concealed barrier",
+      "crystalline lake",
+      "waterfalls",
+      "luminous mana crystal cavern",
+      "perennial cherry blossoms",
+      "white and violet magical flowers",
+      "natural hot springs",
+      "shoreline pavilion"
+    ],
+    "access": "Shuten granted visit; no independent anchor established there"
+  },
+  "scope": "Encounter memories only; no global checkpoint or treasury overwrite."
+}
