@@ -1,0 +1,53 @@
+{
+  "day": 2577,
+  "time": "12:57",
+  "owner": "Azra Franks",
+  "species": "Primordial Chronos Serpent",
+  "rank": "SSS",
+  "origin": "Dravenhold Grand Dungeon Floor 96",
+  "length_m": 285,
+  "maximum_body_diameter_m": 14,
+  "eyes": 2,
+  "affinities": [
+    "Temporal",
+    "Spatial"
+  ],
+  "sentient": false,
+  "status": "defeated, complete specimen stored",
+  "storage": "Sovereign Spatial Treasury",
+  "preservation": "complete spatial stasis",
+  "organs": [
+    "Primordial Temporal Mana Heart",
+    "Chronos Regulation Organ",
+    "Temporal Stabilisation Organ",
+    "Spatial Resonance Organ",
+    "Both Primordial Chronos Eyes",
+    "Temporal Neural Architecture",
+    "Chronos Cellular Architecture",
+    "Reproductive cells",
+    "Temporal Crystalline Reservoirs",
+    "Temporally Reinforced Mana Channels",
+    "Blood",
+    "Scales",
+    "Skeletal tissue",
+    "Muscular tissue",
+    "Mana-bearing tissues"
+  ],
+  "research_findings": [
+    "Independent Temporal and Spatial mana refinement",
+    "Biological cellular time regulation",
+    "Accelerated neural processing",
+    "Temporal perception",
+    "Distributed Temporal mana storage"
+  ],
+  "research_applications": "Proposed only: Primordial Sovereign Mana Core, Genesis Eye refinement, longevity, temporal cultivation stability, parallel cognitive processing with Fate Chimera. No enhancements implemented.",
+  "samples_extracted": 0,
+  "acquisition_cost_G": 0,
+  "estimated_value_G": [
+    400000000,
+    800000000
+  ],
+  "valuation_status": "provisional, not realised revenue",
+  "player_health": "uninjured",
+  "treasury_change_G": 0
+}
