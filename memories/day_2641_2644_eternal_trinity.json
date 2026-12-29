@@ -1,0 +1,53 @@
+{
+  "permanent": true,
+  "period": {
+    "start": "Day 2641 00:35",
+    "end": "Day 2644 00:35",
+    "calendar_days": 3,
+    "completion_day": 2643
+  },
+  "prior_memory": "memories/day_2640_2641_imperial_family.json",
+  "events": [
+    {
+      "day": 2641,
+      "action": "Privately entered Chronos Laboratory for one internal day; refined materials and forged three equal Empyreanium/Astralium bands with individual settings, prepared autonomous crystal cores."
+    },
+    {
+      "day": 2642,
+      "action": "Privately spent second internal day cutting, setting and polishing three sovereign diamonds with 36 white diamonds, individually engraved decorative and romantic details, embedded ring inscriptions and prepared Eternal Union."
+    },
+    {
+      "day": 2643,
+      "action": "Privately spent third internal day completing all inscriptions and controlled validation, handcrafted three matching presentation boxes, stored completed rings in Sovereign Spatial Treasury. Wedding date engraving reserved until date established."
+    }
+  ],
+  "temporal": {
+    "ratio": "1:10000",
+    "internal_days": 3,
+    "total_external_lab_seconds": 25.92,
+    "calendar_interpretation": "Three days in world, three private accelerated crafting sessions; no unspecified events enacted."
+  },
+  "records": [
+    "items/eternal_trinity.json",
+    "assets/sovereign_spatial_treasury.json"
+  ],
+  "current_scene": {
+    "day": 2644,
+    "time": "00:35",
+    "location": "Dravenhold, private Chronos Laboratory",
+    "status": "Three rings completed, boxed and stored. Await next player action.",
+    "eyes": "Dormant after validation",
+    "kage": "Concealed in shadow",
+    "secrecy": "Aurelia, Anastasia and Victoria have not been told. Parents and Adrian know intention and granted blessings, not completion. No proposals, engagements, marriages or ring transfers have occurred."
+  },
+  "pending": [
+    "Three individual surprise proposals",
+    "Wedding date engraving and voluntary wearer activation",
+    "Adrian visit and family naval games unscheduled",
+    "Elven royal visit itinerary pending",
+    "Royal Spatial Playground not yet built",
+    "Current central economy, military and calendar ledger not reconciled"
+  ],
+  "scope": "Authoritative day-based narrative overlay; historical numbered turn unknown. No treasury balance or other kingdom-state change inferred.",
+  "inventory_note": "Material debit posted to vault; 18.076 kg Empyreanium remaining from recorded acquisition after Kage and rings. Other starting balances unavailable. Box material quantities not provided."
+}
