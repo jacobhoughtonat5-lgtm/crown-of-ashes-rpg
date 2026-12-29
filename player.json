@@ -160,7 +160,8 @@
     "Eternal Halberd",
     "Nexus Eye (one; permanently implanted in right eye)",
     "Original natural right eye (removed intact; privately arcane-preserved in Chronos Laboratory)",
-    "Azra's Heavy Cloak"
+    "Azra's Heavy Cloak",
+    "The Eternal Trinity — three completed Primordial Royal Wedding Rings, privately boxed in Sovereign Spatial Treasury; unpresented"
   ],
   "relationships": {
     "Aurelia": "Romantic partner; individual date Day2113 gardens, lunch, candlelit dinner, dancing; first overnight together; joined Azra again night Day2116/2117.; remains permanent castle resident, mutually in love; no engagement.",
@@ -269,7 +270,8 @@
       "supplemental_inventory_records": [
         "inventory/hunters_guild_purchase_turn_1840.json",
         "inventory/wandering_isle_samples_turn_1681.json",
-        "inventory/nytharion_samples_turn_1768.json"
+        "inventory/nytharion_samples_turn_1768.json",
+        "items/eternal_trinity.json"
       ]
     },
     "mercenary_contracts": {
@@ -355,6 +357,13 @@
       "original_right_eye": "Preserved in Chronos Laboratory",
       "completed_turn": 1841,
       "completed_day": 2329
+    },
+    "eternal_trinity": {
+      "record": "items/eternal_trinity.json",
+      "completed_day": 2643,
+      "quantity": 3,
+      "storage": "Sovereign Spatial Treasury",
+      "status": "Secret; not presented; proposals pending"
     }
   },
   "languages": {
