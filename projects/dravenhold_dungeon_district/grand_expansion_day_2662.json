@@ -1,0 +1,93 @@
+{
+  "name": "Dravenhold Dungeon District — Grand Expansion",
+  "authority": "King Azra Franks",
+  "day": 2662,
+  "approved_option": 2,
+  "status": "Authorised; commencement ordered",
+  "budget_G": 295000000,
+  "financial_status": "Allocated once; treasury reconciliation pending",
+  "area_km2": {
+    "original": 7,
+    "additional": 14,
+    "final": 21
+  },
+  "land_ha": {
+    "dungeon": 8,
+    "guild_HQ": 10,
+    "plaza": 2,
+    "independent_guilds": 340,
+    "residential": 360,
+    "commercial": 255,
+    "hospitality": 195,
+    "research": 150,
+    "manufacturing": 195,
+    "exchange": 135,
+    "training": 135,
+    "medical": 60,
+    "transport": 105,
+    "civic": 150
+  },
+  "guild_estates": {
+    "grand": 30,
+    "large": 60,
+    "standard": 120,
+    "small": 180,
+    "total": 390
+  },
+  "housing": {
+    "standard_apartments": 24000,
+    "premium_apartments": 9000,
+    "luxury_apartments": 3000,
+    "standard_townhouses": 3000,
+    "luxury_townhouses": 1200,
+    "private_estates": 300,
+    "total": 40500,
+    "capacity": [
+      105000,
+      135000
+    ]
+  },
+  "facilities": {
+    "commercial": 2820,
+    "hotels_inns_hostels": 600,
+    "restaurants": 450,
+    "taverns": 300,
+    "manufacturing": 1800,
+    "research_institutes": 27,
+    "training": 420,
+    "hospitals": 15,
+    "clinics": 30
+  },
+  "budget_breakdown_G": {
+    "guilds": 9000000,
+    "residential": 60000000,
+    "commercial": 25000000,
+    "hospitality": 35000000,
+    "research": 21000000,
+    "manufacturing": 17000000,
+    "exchange": 19000000,
+    "training": 19000000,
+    "medical": 13000000,
+    "transport": 23000000,
+    "civic": 17000000,
+    "magical": 10000000,
+    "contingency": 27000000
+  },
+  "workforce": {
+    "assigned": 10000,
+    "divisions": 40,
+    "total_RACC": 30000,
+    "other_residential_project": 20000,
+    "unallocated": 0
+  },
+  "schedule": {
+    "start_day": 2662,
+    "target_day": 2932,
+    "duration_days": 270,
+    "estimate": true,
+    "acceleration_after_day_2752": "Requires separate reassignment approval"
+  },
+  "materials": "Crown mines, forestry, industrial facilities and railway; existing payroll not duplicated",
+  "scope": "Preserve existing central dungeon, guild HQ and plaza; no internal dungeon changes. Crown land ownership and private guild self-funded buildings retained.",
+  "capacity_accounting": "Additional district capacity 70000–90000; do not double count with separate residential expansion; combined capital baseline requires reconciliation."
+}
