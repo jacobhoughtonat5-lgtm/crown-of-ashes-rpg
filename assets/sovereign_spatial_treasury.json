@@ -85,9 +85,8 @@
   "compartments": {
     "magical_beast_corpses": {
       "contents": [
-        "ancient_highland_behemoth_day1497",
-        "greater_mountain_wyvern_day1497",
-        "primordial_celestial_ravager_day2329"
+        "primordial_celestial_ravager_day2329",
+        "primordial_astral_dragon_floor94_day2577"
       ],
       "stasis": true,
       "isolated": true
@@ -103,7 +102,14 @@
         "primordial_celestial_oracle_dragon_eye_day2630",
         "primordial_astral_celestial_serpent_neural_tissue_day2630",
         "primordial_empyrean_sovereign_chimera_blood_day2630",
-        "primordial_divine_celestial_dragon_reproductive_cell_sample_day2630"
+        "primordial_divine_celestial_dragon_reproductive_cell_sample_day2630",
+        "primordial_kitsune_neural_tissue_day2630",
+        "primordial_kitsune_ocular_tissue_day2630",
+        "primordial_kitsune_reproductive_cell_sample_day2630",
+        "primordial_oni_blood_day2630",
+        "primordial_oni_muscular_tissue_day2630",
+        "primordial_oni_bone_marrow_day2630",
+        "primordial_empyrean_dragon_cultivation_core_day2633"
       ],
       "stasis": true,
       "isolated": true
@@ -117,7 +123,9 @@
       "isolated": true
     },
     "raw_minerals": {
-      "contents": [],
+      "contents": [
+        "primordial_empyreanium_day2633"
+      ],
       "stasis": true,
       "isolated": true
     },
@@ -132,7 +140,9 @@
       "isolated": true
     },
     "magical_artefacts": {
-      "contents": [],
+      "contents": [
+        "primordial_celestial_artificers_hammer_day2633"
+      ],
       "stasis": true,
       "isolated": true
     },
@@ -1139,6 +1149,162 @@
       "whole_specimens_consumed": 0,
       "deposited_day": 2633,
       "deposited_time": "20:18"
+    },
+    {
+      "classification": "Primordial",
+      "owner": "Azra Franks",
+      "current_storage": "Sovereign Spatial Treasury",
+      "temporal_stasis": true,
+      "isolated": true,
+      "deposited_day": 2633,
+      "deposited_time": "21:22",
+      "acquisition": {
+        "seller": "Lord Kurogane Masato",
+        "house": "House Kurogane",
+        "intermediary": "Fujimoto Kaede",
+        "location": "Heavenly Beast Emporium, Tsukimiyako, Tsukihara",
+        "day": 2633,
+        "time": "21:20",
+        "payment_method": "Exchange credit",
+        "invoice_id": "house_kurogane_purchase_day2633_2120",
+        "individual_paid_price_ryo": null,
+        "combined_purchase_price_ryo": 85000000,
+        "seller_original_asking_price_ryo": 25000000
+      },
+      "identification": {
+        "method": "Private non-destructive appraisal using Genesis Eye and Nexus Eye",
+        "day": 2633,
+        "merchant_knows_exact_identity": false,
+        "examination_complete": "21:15",
+        "items_undamaged": true,
+        "examination_started": "20:26",
+        "identified": "20:41"
+      },
+      "id": "primordial_empyreanium_day2633",
+      "name": "Primordial Empyreanium",
+      "former_label": "Unidentified Iridescent Metal",
+      "type": "Extremely rare naturally occurring primordial magical metal",
+      "quantity": 18.6,
+      "unit": "kg",
+      "mass_kg": 18.6,
+      "quantity_acquired": 18.6,
+      "quantity_remaining": 18.6,
+      "purity_percent": 99.96,
+      "age_years_estimated": 87400,
+      "appearance": "Dark silver with shifting violet, golden and azure reflections",
+      "source_affinities": [
+        "Celestial",
+        "Astral",
+        "Spatial",
+        "Temporal",
+        "Spiritual"
+      ],
+      "origin": "Unknown; recovered from an ancient mountain ruin; held by House Kurogane approximately 1700 years",
+      "condition": "Pristine, unrefined, undamaged",
+      "artificial_enchantments": [],
+      "compartment": "raw_minerals",
+      "arcane_characteristics": {
+        "Multidimensional Structural Architecture": "Natural crystalline structure extends across multiple spatial dimensions.",
+        "Primordial Arcane Conductivity": "Exceptional transmission of magical energy with minimal dissipation.",
+        "Multi-Affinity Harmonisation": "Naturally accommodates different compatible magical affinities.",
+        "Temporal Stability": "Exceptional resistance to ageing and temporal deterioration.",
+        "Spiritual Resonance": "Responds to consciousness and spiritual mana.",
+        "Adaptive Mana Resonance": "Adjusts its magical resonance to compatible mana signatures.",
+        "Primordial Structural Integrity": "Exceptional natural durability.",
+        "Internal Inscription Compatibility": "Supports complex three-dimensional magical inscriptions.",
+        "Arcane Memory": "Retains established magical resonance patterns.",
+        "Mana Retention": "Naturally preserves infused magical energy."
+      },
+      "comparison_with_existing_materials": {
+        "Primordial Netherium": "Spatial, gravitational and void resonance",
+        "Primordial Astralium": "Astral resonance and exceptional arcane properties",
+        "Primordial Voidsteel": "Dimensional stability and void affinity",
+        "Primordial Empyreanium": "Multidimensional architecture, spiritual resonance and multi-affinity harmonisation"
+      },
+      "research_note": "Particularly relevant to internal arcane architecture in Primordial Celestial Forging Scripture; compatibility with existing primordial metals untested.",
+      "quantity_consumed_kg": 0
+    },
+    {
+      "classification": "Primordial",
+      "owner": "Azra Franks",
+      "current_storage": "Sovereign Spatial Treasury",
+      "temporal_stasis": true,
+      "isolated": true,
+      "deposited_day": 2633,
+      "deposited_time": "21:22",
+      "acquisition": {
+        "seller": "Lord Kurogane Masato",
+        "house": "House Kurogane",
+        "intermediary": "Fujimoto Kaede",
+        "location": "Heavenly Beast Emporium, Tsukimiyako, Tsukihara",
+        "day": 2633,
+        "time": "21:20",
+        "payment_method": "Exchange credit",
+        "invoice_id": "house_kurogane_purchase_day2633_2120",
+        "individual_paid_price_ryo": null,
+        "combined_purchase_price_ryo": 85000000,
+        "seller_original_asking_price_ryo": 35000000
+      },
+      "identification": {
+        "method": "Private non-destructive appraisal using Genesis Eye and Nexus Eye",
+        "day": 2633,
+        "merchant_knows_exact_identity": false,
+        "examination_complete": "21:15",
+        "items_undamaged": true,
+        "examination_started": "20:43",
+        "identified_by": "21:09"
+      },
+      "id": "primordial_celestial_artificers_hammer_day2633",
+      "name": "Primordial Celestial Artificer's Hammer",
+      "former_label": "Unidentified Ancient Blacksmith's Hammer",
+      "type": "Primordial magical crafting artefact",
+      "quantity": 1,
+      "unit": "artefact",
+      "quantity_acquired": 1,
+      "quantity_remaining": 1,
+      "age_years_estimated": 76800,
+      "length_cm": 64,
+      "mass_kg": 12.8,
+      "appearance": "Obsidian-black hammerhead with intricate golden inscriptions",
+      "hammerhead": "Primordial Empyreanium and Primordial Celestial Adamantine alloy",
+      "handle": "Primordial Spiritwood",
+      "inscription_language": "Ancient Celestial Script",
+      "creator": "Unknown",
+      "structural_integrity_percent": 99.8,
+      "inscription_integrity_percent": 99.4,
+      "sentient": false,
+      "ownership_restrictions": "None detected",
+      "condition": "Undamaged; original structure and inscriptions preserved",
+      "compartment": "magical_artefacts",
+      "provenance": "Held within House Kurogane ancestral vault for approximately 3200 years",
+      "embedded_magical_abilities": {
+        "Celestial Material Perception": "Provides magical feedback concerning material composition and structural irregularities.",
+        "Primordial Material Harmonisation": "Assists in harmonising compatible magical materials during crafting.",
+        "Arcane Precision": "Enhances the precision of magical energy applied during craftsmanship.",
+        "Internal Architecture Resonance": "Allows the wielder to perceive and interact with internal magical structures.",
+        "Spiritual Crafting Synchronisation": "Synchronises the artefact with the wielder's consciousness and mana.",
+        "Dimensional Crafting Stability": "Stabilises spatially complex magical materials during crafting.",
+        "Inscription Preservation": "Protects existing compatible inscriptions during magical material refinement.",
+        "Primordial Preservation": "Protects the hammer itself from natural deterioration.",
+        "Adaptive Mana Regulation": "Regulates mana supplied to its embedded crafting enchantments.",
+        "Celestial Crafting Memory": "Retains magical resonance patterns from previous crafting processes."
+      },
+      "internal_knowledge_archive": {
+        "location": "Concealed crystalline information structure at the centre of the hammerhead",
+        "estimated_pages": 1280,
+        "disciplines": [
+          "Primordial magical metallurgy",
+          "Multidimensional material architecture",
+          "Spiritual crafting synchronisation",
+          "Internal arcane inscription theory",
+          "Magical material preservation",
+          "Primordial artefact restoration"
+        ],
+        "condition": "Substantially intact",
+        "study_status": "Detected but complete contents not yet studied",
+        "separate_inventory_item": false
+      },
+      "civilisation_association": "Several inscriptions resemble ancient magical architecture encountered in Aethyrium; Aethyrium origin or another civilisation with similar traditions cannot be conclusively established."
     }
   ],
   "transactions": [
@@ -1792,6 +1958,69 @@
       "item_id": "primordial_empyrean_dragon_cultivation_core_day2633",
       "quantity": 1,
       "temporal_stasis": true
+    },
+    {
+      "id": "house_kurogane_purchase_day2633_2120",
+      "type": "purchase",
+      "day": 2633,
+      "time": "21:20",
+      "seller": "Lord Kurogane Masato",
+      "intermediary": "Fujimoto Kaede",
+      "currency": "Ryō",
+      "items": [
+        {
+          "item_id": "primordial_empyreanium_day2633",
+          "quantity": 18.6,
+          "unit": "kg",
+          "source_stock_delta": -18.6
+        },
+        {
+          "item_id": "primordial_celestial_artificers_hammer_day2633",
+          "quantity": 1,
+          "unit": "artefact",
+          "source_stock_delta": -1
+        }
+      ],
+      "original_intended_combined_price_ryo": 60000000,
+      "agreed_total_ryo": 85000000,
+      "individual_paid_prices_allocated": false,
+      "payment_method": "Exchange credit",
+      "ownership_transfer_complete": true,
+      "prior_exchange_credit_ryo": 207500000,
+      "remaining_exchange_credit_ryo": 122500000,
+      "personal_currency_balance_ryo": 100320000,
+      "total_purchasing_power_ryo": 222820000,
+      "royal_treasury_debit_g": 0,
+      "cumulative_day2633_spend_ryo": 155000000,
+      "relationship_note": "House Kurogane invites Azra to visit its ancestral forge and discuss metallurgical traditions; exact identities and properties of acquisitions remain undisclosed."
+    },
+    {
+      "id": "deposit_primordial_empyreanium_day2633",
+      "type": "deposit",
+      "day": 2633,
+      "time": "21:22",
+      "item_id": "primordial_empyreanium_day2633",
+      "quantity": 18.6,
+      "unit": "kg",
+      "destination": "raw_minerals",
+      "source": "House Kurogane via Heavenly Beast Emporium",
+      "invoice_id": "house_kurogane_purchase_day2633_2120",
+      "temporal_stasis": true,
+      "ownership_transferred": true
+    },
+    {
+      "id": "deposit_primordial_celestial_artificers_hammer_day2633",
+      "type": "deposit",
+      "day": 2633,
+      "time": "21:22",
+      "item_id": "primordial_celestial_artificers_hammer_day2633",
+      "quantity": 1,
+      "unit": "artefact",
+      "destination": "magical_artefacts",
+      "source": "House Kurogane via Heavenly Beast Emporium",
+      "invoice_id": "house_kurogane_purchase_day2633_2120",
+      "temporal_stasis": true,
+      "ownership_transferred": true
     }
   ],
   "integration_rules": [
