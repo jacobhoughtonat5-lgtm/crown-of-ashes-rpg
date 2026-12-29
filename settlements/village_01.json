@@ -1,7 +1,7 @@
 {
   "id": "village_01",
   "name": "Brackenford",
-  "population": 52840,
+  "population": 15453,
   "type": "Town",
   "livelihoods": "Grain and river crossing",
   "condition": "Redeveloped; completion Day 1982",
@@ -13,7 +13,7 @@
     "Brakenhold"
   ],
   "population_as_of_day": 2662,
-  "population_provenance": "Newly simulated Day 2662 census; historical estimate 24850 in recovery/checkpoint_turn_1632.json; no independent current historical return.",
+  "population_provenance": "Player-authorised correction Day 2662; supersedes simulated census figure 52840.",
   "historical_population": [
     {
       "population": 1330,
@@ -26,5 +26,13 @@
     }
   ],
   "name_restored_day": 2662,
-  "canonical_name_rule": "Brackenford is the permanent current name. Brackenhold and Brakenhold are historical aliases for the same settlement; never count separately."
+  "canonical_name_rule": "Brackenford is the permanent current name. Brackenhold and Brakenhold are historical aliases for the same settlement; never count separately.",
+  "census_correction": {
+    "previous": 52840,
+    "current": 15453,
+    "delta": -37387,
+    "day": 2662,
+    "central_total": 313853,
+    "national_total": 1357473
+  }
 }
