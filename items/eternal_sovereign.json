@@ -1,0 +1,190 @@
+{
+  "id": "eternal_sovereign",
+  "name": "Eternal Sovereign",
+  "permanent": true,
+  "classification": "Primordial Royal Wedding Ring",
+  "creator": "King Azra Franks",
+  "owner": "King Azra Franks",
+  "wearer": "King Azra Franks",
+  "quantity": 1,
+  "collection": "The Eternal Trinity",
+  "purpose": "Marriage, eternal devotion and spiritual connection; equal love for Aurelia, Anastasia and Victoria",
+  "creation": {
+    "day": 2680,
+    "time": "08:30:08.64",
+    "location": "Chronos Laboratory",
+    "ratio": "1:10000",
+    "internal_days": 1,
+    "external_seconds": 8.64,
+    "personal_handcraft": true,
+    "tools": [
+      "Primordial Celestial Artificer's Hammer",
+      "Primordial Celestial Forging Scripture",
+      "Primordial Scripture of Divine Yin–Yang Equilibrium",
+      "Sovereign Inscription Fingers",
+      "Genesis Eye",
+      "Nexus Eye",
+      "Sovereign Transcendent State"
+    ],
+    "disciplines": [
+      "Advanced Primordial magical metallurgy",
+      "Creation Magic",
+      "Spiritual Magic",
+      "Spatial Magic",
+      "Dimensional Magic",
+      "Temporal Magic"
+    ],
+    "stages": [
+      "refinement",
+      "alloy harmonisation",
+      "forging",
+      "gemstone cutting",
+      "setting",
+      "Damascus pattern development",
+      "engraving",
+      "polishing",
+      "inscription",
+      "presentation box manufacture"
+    ]
+  },
+  "physical": {
+    "band_width_mm": 8,
+    "band_thickness_mm": 2.5,
+    "primary": "Primordial Empyreanium",
+    "secondary": "Primordial Astralium",
+    "colour": "Polished obsidian black",
+    "secondary_colour": "Platinum-white",
+    "finish": "Polished floral Damascus",
+    "design": "Masculine royal band; symmetrical; platinum-white borders; crowned white eagle opposite gemstones; three intertwined celestial branches; concealed internal inscriptions",
+    "gemstones": [
+      {
+        "name": "Sovereign Golden Diamond",
+        "carats": 1,
+        "cut": "Round brilliant",
+        "setting": "Flush-set",
+        "represents": "Aurelia",
+        "symbolism": "Warmth, elegance and eternal devotion"
+      },
+      {
+        "name": "Sovereign Azure Diamond",
+        "carats": 1,
+        "cut": "Round brilliant",
+        "setting": "Flush-set",
+        "represents": "Anastasia",
+        "symbolism": "Strength, determination and unwavering loyalty"
+      },
+      {
+        "name": "Sovereign Rose Diamond",
+        "carats": 1,
+        "cut": "Round brilliant",
+        "setting": "Flush-set",
+        "represents": "Victoria",
+        "symbolism": "Affection, freedom and everlasting companionship"
+      }
+    ],
+    "equal_gemstone_dimensions_quality_prominence": true
+  },
+  "materials_consumed": {
+    "grams": {
+      "Primordial Empyreanium": 16,
+      "Primordial Astralium": 4,
+      "Sovereign Mana Crystal": 2,
+      "Platinum": 2
+    },
+    "gemstones": [
+      {
+        "name": "Sovereign Golden Diamond",
+        "quantity": 1,
+        "carats_each": 1
+      },
+      {
+        "name": "Sovereign Azure Diamond",
+        "quantity": 1,
+        "carats_each": 1
+      },
+      {
+        "name": "Sovereign Rose Diamond",
+        "quantity": 1,
+        "carats_each": 1
+      }
+    ],
+    "total_ring_material_g": 24.6,
+    "box_material_quantities": "Unspecified; no invented debit",
+    "crown_gold_debit": 0
+  },
+  "alloy_architecture": [
+    "Exceptional structural integrity",
+    "Primordial mana conductivity",
+    "Multidimensional inscription compatibility",
+    "Spiritual resonance",
+    "Multi-affinity harmonisation",
+    "Resistance to magical deterioration",
+    "Permanent inscription preservation",
+    "Concealed Sovereign Mana Crystal independent supply"
+  ],
+  "inscriptions": {
+    "Eternal Indestructibility": "Protects ring, gemstones and engravings from physical and magical damage, wear and deterioration",
+    "Sovereign Arcane Conduit": "Exceptional conductivity, efficient circulation, synchronisation, minimal dissipation",
+    "Sovereign Mana Generation": "Continuous autonomous generation, regulation and redistribution; no continuous wearer expenditure",
+    "Eternal Preservation": "Original appearance, brilliance, no tarnish/discolouration/contamination, self-cleansing, polished surfaces and engravings preserved",
+    "Eternal Comfort": "Perfect adaptive fit, continuous comfort, unchanged design, voluntary removal and replacement",
+    "Sovereign Soul Recognition": "Recognises Azra's evolving spiritual signature permanently; exclusive personal functions; prevents unauthorised activation",
+    "Eternal Communication": "Voluntary individual/shared communication across vast distances and compatible dimensions; autonomous supply",
+    "Sovereign Royal Scripture": "Protects, maintains, harmonises and autonomously restores inscriptions; prevents unauthorised modification; long-term stability",
+    "Eternal Union": "Permanent compatible architecture linking all four rings; live participation voluntary"
+  },
+  "unique_enchantment": {
+    "name": "Heart of the Eternal Trinity",
+    "participants": {
+      "eternal_sovereign": "Azra",
+      "eternal_radiance": "Aurelia",
+      "eternal_resolve": "Anastasia",
+      "eternal_moonlight": "Victoria"
+    },
+    "capabilities": [
+      "Individual and shared spiritual communication",
+      "Unique spiritual presence recognition",
+      "Voluntary sharing of emotional warmth and affection",
+      "Emergency notifications in genuine danger",
+      "Voluntary mana transfer",
+      "Compatible separate dimensions",
+      "Synchronisation with princesses' protective enchantments",
+      "Permanent preservation of shared connection",
+      "Independent autonomous mana supply of each ring"
+    ],
+    "limitations": "Never interferes with independence, emotions, thoughts, privacy or free will; no involuntary access; live synchronisation requires each wearer's consent",
+    "status": "Architecture completed and tested with simulated signatures; live activation pending consent"
+  },
+  "engravings": [
+    "Aurelia · Anastasia · Victoria",
+    "My Sun, My Strength, My Joy.",
+    "Three Hearts, One Eternity.",
+    "Above All, Sovereign.",
+    "Four intertwined celestial stars",
+    "Crowned white eagle of House Franks",
+    "Day 2709 — scheduled combined royal wedding"
+  ],
+  "presentation_box": {
+    "appearance": "Polished obsidian-black exterior, platinum crowned white eagle, ivory-white velvet interior, platinum edging, golden, azure and rose-gold detailing, fitted compartment, concealed inscriptions",
+    "inscriptions": [
+      "Eternal Indestructibility",
+      "Eternal Preservation",
+      "Sovereign Royal Scripture"
+    ]
+  },
+  "validation": {
+    "alloy_stability": "passed",
+    "gemstone_integrity": "passed",
+    "craftsmanship": "passed",
+    "autonomous_generation": "passed",
+    "inscription_compatibility": "passed",
+    "communication": "passed simulated",
+    "eternal_union": "passed simulated",
+    "heart": "passed simulated",
+    "soul_recognition": "Azra verified",
+    "long_term_stability": "passed magical assessment"
+  },
+  "storage": "Sovereign Spatial Treasury, personal_belongings, presentation box, until wedding",
+  "status": "Completed; stored; not worn",
+  "symbolism": "One sovereign, three beloved wives, four hearts united for eternity."
+}
