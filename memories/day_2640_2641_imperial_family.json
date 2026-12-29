@@ -1,0 +1,76 @@
+{
+  "permanent": true,
+  "period": {
+    "start": "Day 2640 07:00",
+    "end": "Day 2641 00:35"
+  },
+  "events": [
+    [
+      "2640 08:35",
+      "After breakfast and authorising informal Euralith princess visit, Azra teleported to imperial palace. Discussed Arthur's recreational naval battles and proposed Royal Spatial Playground; imperial parents interested in four-ship family game, unscheduled."
+    ],
+    [
+      "09:30",
+      "Azra affirmed platonic friendship with elven princesses and dedication to imperial daughters. Sincerely requested both parents' blessings to marry Aurelia, Anastasia and Victoria. Both wholeheartedly granted, subject to daughters' free consent; no political conditions."
+    ],
+    [
+      "09:37–09:55",
+      "Plans individual surprise proposals, personally crafted rings and intended Franks surname subject to agreement. Parents promise secrecy. Requested meeting eldest son. Discussed Tsukihara acquisitions including Mumei 24600 years old and dragon emperor sample donor312600 years old."
+    ],
+    [
+      "09:58–10:14",
+      "Introduced Kage to Emperor and Lysandra; independent consciousness, SSS classification, autonomous cultivation, current mana described approximately SS dragon (not measured), shadow dimension and guardian role for House Franks. Both welcomed him. Azra wants observe development before creating siblings. Kage dismissed to shadow before Adrian arrived."
+    ],
+    [
+      "10:15–10:34",
+      "Met Crown Prince Adrian, exchanged introductions and handshakes, disclosed marriage intentions and parental blessings. Adrian voluntarily granted brotherly blessing, promised confidentiality and permanent informal invitation; Emperor also offered sanctuary. Azra accepted. Shared jokes about three daughters resembling Lysandra."
+    ],
+    [
+      "10:34–13:20",
+      "Morning conversation and family lunch 12:05; shared governance, magic, swordsmanship, academy alias and childhood stories. Friendship grew; Adrian interested in visiting Dravenhold."
+    ],
+    [
+      "13:25–13:54",
+      "Tour imperial martial hall, sparring arena, archery grounds, arcane chambers, equestrian grounds and private courtyard. Victoria escaped etiquette lessons for archery, Anastasia preferred magic, Aurelia negotiated with instructors. Retrieved Mumei from spatial treasury."
+    ],
+    [
+      "13:55–15:15",
+      "80-minute friendly instructional pure swordsmanship spar with Adrian, protective arena enchantments, eyes dormant, no offensive magic, no injuries. Azra gained familiarity with Mumei; Adrian improved composure, balance and fluidity. No formal promotions."
+    ],
+    [
+      "15:15–15:36",
+      "Azra agreed to teach Adrian during future visit; suggested Garran, Grandmaster soldiers, Heavy Spellknights, Northern Vanguard, Royal Rangers and sibling dungeon expedition. Adrian proposed week-long visit, unscheduled, avoiding proposal surprises. Discussed Aurelia Master after 2–3 months, refined magic but limited combat experience, voluntarily assists council; Grandmaster potential if she chooses. Anastasia and Victoria Grandmaster. Azra respects all three's independent choices; no formal appointments."
+    ],
+    [
+      "18:30–Day2641 00:15",
+      "Family dinner, gifted 10 bottles Royal Single Malt Whisky 700ml 43% ABV, opened one, nine unopened remain with imperial family. Talked until late, close brotherly friendship with Adrian. No new Crown expenditure."
+    ],
+    [
+      "2641 00:18–00:35",
+      "Farewell hugs and teleport home, joined three princesses in bed. Told them about Adrian friendship and possible visit, naval games and playground discussion. They were delighted and interested in sibling dungeon and family naval games. Proposals and blessings remain secret from them."
+    ]
+  ],
+  "current_scene": {
+    "day": 2641,
+    "time": "00:35",
+    "location": "Dravenhold Royal Castle private royal chambers",
+    "present": [
+      "Azra",
+      "Aurelia",
+      "Anastasia",
+      "Victoria"
+    ],
+    "kage": "Concealed in shadow",
+    "eyes": "Dormant",
+    "status": "Relaxing in bed, conversation quietening; sleep not yet explicitly enacted"
+  },
+  "pending": [
+    "Individual proposals and ring creation; no engagements yet",
+    "Adrian visit and four-ship family game unscheduled",
+    "Euralith visit itinerary pending",
+    "Royal Spatial Playground concept only",
+    "Whisky personal stock reconciliation: minus10 bottles; retail value20 G; no Crown expenditure",
+    "Midnight financial posting pending reconciliation"
+  ],
+  "scope": "Supplemental memory record; does not replace global checkpoint or reconcile central inventory/treasury."
+}
