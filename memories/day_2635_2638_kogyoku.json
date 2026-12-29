@@ -1,0 +1,46 @@
+{
+  "character": "Kōgyoku",
+  "player": "Azra Franks",
+  "visit": 2,
+  "days": [
+    2635,
+    2636,
+    2637,
+    2638
+  ],
+  "events": [
+    {
+      "day": 2635,
+      "time": "21:51",
+      "details": "Azra returned via private garden spatial anchor after thirty days. Warm reunion, embrace and forehead kiss. Recounted Mizunashi peace, Shuten-dōji visit, wrestling, gifts, Heavenly Mirror Valley and travel promises. Kōgyoku expressed interest in meeting Shuten. All nine tails brushed; private onsen and discussion of primordial specimens and scriptures."
+    },
+    {
+      "day": 2636,
+      "details": "Kage introduced as independent artificial spiritual companion; Kōgyoku welcomed him and expressed interest in consensual non-invasive study, not performed. Azra explained creation and education. Breakfast, woodland walk and picnic at Moonblossom Meadow, stream and flowering tree. Discussed godson, hereditary Warseer Eyes and Voss physiology, nonhereditary Genesis and Nexus Eyes, future family possibilities without commitment, Crimson Fox acquaintances and unnamed Ice Queen. Kōgyoku expressed genuine affection and interest in visiting Dravenhold. Returned 17:35, dinner, tail grooming and gentle massage, slept together on sofa around 21:24."
+    },
+    {
+      "day": 2637,
+      "details": "Woke 07:35, affectionate morning, cooked breakfast together. Explored Ancient Spiritwood Grove, Silverwater Falls and Hilltop Pavilion; shared lunch and tea. Returned 17:45. Azra announced morning departure to kingdom and princesses. Hair brushing, farewell dinner and private onsen. Kōgyoku requested timely return and independent travel artefact, peaceful garden-view guest chamber."
+    },
+    {
+      "day": 2638,
+      "details": "Breakfast prepared together, cleaned kitchen. Kitsune farewell tradition: affectionate kisses on lips for safe travels, good fortune and swift return; second kiss personal. At garden pavilion Azra embraced and kissed her, whispered 'Your lips are the tastiest part', teleported to Dravenhold castle 09:08. Kōgyoku privately amused and looking forward to visiting; Azra does not know her private reaction."
+    }
+  ],
+  "relationship": {
+    "status": "Mutual romantic affection and close companionship; no formal marriage or courtship agreement",
+    "promises_pending": [
+      "Independent travel artefact",
+      "Reserved guest chamber in Dravenhold"
+    ],
+    "knowledge": "Kōgyoku knows Azra's royal identity, three princesses, Kage and disclosed adventures; private memories not automatically shared with other NPCs."
+  },
+  "locations": [
+    "Moonblossom Meadow",
+    "Ancient Spiritwood Grove",
+    "Silverwater Falls",
+    "Hilltop Pavilion"
+  ],
+  "inventory_note": "Shared previously gifted whisky; exact remaining quantity unknown. No new specimen collection or modification.",
+  "scope": "Supplemental encounter memory; does not replace global checkpoint or character profile."
+}
