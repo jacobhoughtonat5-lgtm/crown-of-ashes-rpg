@@ -1,0 +1,127 @@
+{
+  "id": "eternal_sovereign_wedding_attire",
+  "name": "The Eternal Sovereign",
+  "permanent": true,
+  "classification": "Royal Ceremonial Wedding Attire",
+  "owner": "King Azra Franks",
+  "wearer": "King Azra Franks",
+  "house": "House Franks",
+  "occasion": "Royal weddings to Aurelia, Anastasia and Victoria",
+  "creation": {
+    "day": 2680,
+    "time": "08:35:08.64",
+    "location": "Chronos Laboratory",
+    "ratio": "1:10000",
+    "internal_days": 1,
+    "external_seconds": 8.64,
+    "creator": "Azra Franks"
+  },
+  "colour_scheme": [
+    "Pure white",
+    "Platinum",
+    "Silver"
+  ],
+  "design_theme": "Sovereignty, divine elegance and eternal devotion",
+  "garments": {
+    "coat": {
+      "length": "Below knees",
+      "fabric": "Pure-white luxury ceremonial fabric",
+      "features": [
+        "Perfect tailoring",
+        "Structured high collar",
+        "Intricate platinum floral embroidery across chest, collar, cuffs and borders",
+        "Silver celestial branch embroidery",
+        "Polished platinum ornamental buttons",
+        "Decorative platinum shoulder epaulettes",
+        "Delicate ornamental platinum chains across upper chest",
+        "Subtle crowned white eagle embroidered over left breast",
+        "Fitted waist and structured shoulders accentuating athletic physique",
+        "Perfectly symmetrical craftsmanship",
+        "Military-inspired royal silhouette, not combat armour"
+      ]
+    },
+    "undergarments": {
+      "shirt": "Pure-white luxury silk dress shirt with refined high-neck collar",
+      "waistcoat": "Fitted white silk waistcoat with delicate platinum buttons and subtle silver border embroidery",
+      "trousers": "Perfectly tailored white ceremonial trousers with fine platinum embroidery along outer seams",
+      "appearance": "Refined cohesive appearance without excessive ornamentation"
+    },
+    "cape": {
+      "length": "Full-length, just above ground",
+      "exterior": "Pure-white luxury ceremonial fabric",
+      "interior": "Lustrous silver silk lining",
+      "features": [
+        "Large crowned white eagle across back in raised white and platinum threads",
+        "Intricate platinum floral embroidery along entire border",
+        "Delicate celestial patterns surrounding crest",
+        "Elegant platinum shoulder clasps",
+        "Refined ornamental platinum fastening chain",
+        "Graceful flowing silhouette",
+        "Balanced draping across both shoulders"
+      ]
+    },
+    "boots": {
+      "material": "Pure-white premium leather",
+      "features": [
+        "Knee-high ceremonial design",
+        "Perfectly fitted construction",
+        "Polished platinum decorative fittings",
+        "Subtle silver embroidery around upper borders",
+        "Refined elegant silhouette",
+        "Pristine polished finish"
+      ]
+    }
+  },
+  "accessories": [
+    "Eternal Sovereign Primordial royal wedding ring, worn following marriage ceremony; separate item items/eternal_sovereign.json",
+    "Platinum ornamental shoulder chains",
+    "Platinum crowned eagle cape clasps",
+    "Platinum cufflinks bearing House Franks crest"
+  ],
+  "headwear": "None; natural white hair unobstructed",
+  "inscriptions": {
+    "Eternal Preservation": [
+      "Permanent original appearance",
+      "Prevents discolouration, fading and deterioration",
+      "Maintains embroidery and fittings"
+    ],
+    "Eternal Indestructibility": [
+      "Protects garments against tearing and physical damage",
+      "Preserves ornamental components",
+      "Prevents material degradation"
+    ],
+    "Eternal Comfort": [
+      "Automatic perfect fit",
+      "Comfort and freedom of movement",
+      "Internal temperature regulation",
+      "Prevents prolonged wear discomfort"
+    ],
+    "Sovereign Self-Cleansing": [
+      "Automatically removes dirt, dust, stains and moisture",
+      "Maintains pristine fabric and polished surfaces",
+      "Preserves purity of white garments"
+    ],
+    "Sovereign Royal Scripture": [
+      "Protects and maintains inscriptions",
+      "Harmonises magical architecture",
+      "Prevents unauthorised modification",
+      "Permanent inscription stability"
+    ]
+  },
+  "magical_operation": "Concealed autonomous inscriptions without continuous mana expenditure from Azra; appearance, texture, flexibility and natural movement unchanged",
+  "overall_appearance": "Divine elegance, masculine refinement, royal sovereignty; complements natural white hair and white eyes; subtle platinum and silver contrast; distinctly royal not religious; ceremonial grandeur and romantic elegance",
+  "crest": "Crowned white eagle",
+  "motto": "Above All, Sovereign",
+  "materials": [
+    "Pure-white luxury ceremonial fabric",
+    "White luxury silk",
+    "Silver silk lining",
+    "Premium white leather",
+    "Platinum buttons, fittings, clasps, chains and cufflinks",
+    "White, platinum and silver embroidery threads"
+  ],
+  "material_quantities": "Not specified; exact consumption and costs unverified; no invented ledger debit",
+  "validation": "Completed in-game; fit, drape, flexibility, appearance and autonomous inscription operation verified in laboratory",
+  "storage": "Azra's royal wardrobe until wedding ceremony",
+  "status": "Completed; stored; not worn to wedding yet"
+}
