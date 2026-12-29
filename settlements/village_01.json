@@ -1,11 +1,30 @@
 {
   "id": "village_01",
   "name": "Brackenford",
-  "population": 1330,
-  "type": "Village",
+  "population": 52840,
+  "type": "Town",
   "livelihoods": "Grain and river crossing",
-  "condition": "Poor; infrastructure repair needed",
+  "condition": "Redeveloped; completion Day 1982",
   "buildings": [],
   "projects": [],
-  "governance": "Subject to the crown; local administrators and obligations to be surveyed"
+  "governance": "Subject to the crown; local administrators and obligations to be surveyed",
+  "former_names": [
+    "Brackenhold",
+    "Brakenhold"
+  ],
+  "population_as_of_day": 2662,
+  "population_provenance": "Newly simulated Day 2662 census; historical estimate 24850 in recovery/checkpoint_turn_1632.json; no independent current historical return.",
+  "historical_population": [
+    {
+      "population": 1330,
+      "source": "Original village record"
+    },
+    {
+      "population": 24850,
+      "source": "recovery/checkpoint_turn_1632.json",
+      "status": "estimate"
+    }
+  ],
+  "name_restored_day": 2662,
+  "canonical_name_rule": "Brackenford is the permanent current name. Brackenhold and Brakenhold are historical aliases for the same settlement; never count separately."
 }
