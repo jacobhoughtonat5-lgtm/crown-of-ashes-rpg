@@ -1040,6 +1040,105 @@
       },
       "deposited_day": 2630,
       "deposited_time": "19:14"
+    },
+    {
+      "id": "primordial_empyrean_dragon_cultivation_core_day2633",
+      "name": "Primordial Empyrean Dragon Cultivation Core",
+      "former_label": "Unidentified Ancient Biological Core",
+      "classification": "Primordial",
+      "type": "Extremely rare specialised biological organ",
+      "source_species": "Primordial Empyrean Dragon",
+      "source_age_years_estimated": 96400,
+      "specimen_age_years_estimated": 48700,
+      "diameter_cm": 28,
+      "mass_kg": 19.6,
+      "integrity_percent": 99.91,
+      "residual_mana_percent": 38.4,
+      "appearance": "Pearlescent white with seven concentric crystalline layers",
+      "source_affinities": [
+        "Celestial",
+        "Astral",
+        "Spatial",
+        "Temporal",
+        "Spiritual",
+        "Life",
+        "Light"
+      ],
+      "quantity": 1,
+      "unit": "complete organ",
+      "quantity_acquired": 1,
+      "quantity_remaining": 1,
+      "condition": "Complete, preserved, unmodified, unconsumed; original vessel undamaged",
+      "arcane_characteristics": {
+        "Autonomous Mana Cultivation": "Naturally cultivates mana independently of conscious effort within a living host",
+        "Primordial Mana Refinement": "Refines absorbed mana into exceptionally pure concentrated personal mana",
+        "Sevenfold Cultivation Architecture": "Seven interconnected biological layers perform distinct cultivation functions simultaneously",
+        "Adaptive Mana Assimilation": "Processes compatible external magical energies",
+        "Dimensional Mana Circulation": "Circulates mana through naturally occurring internal spatial channels",
+        "Cultivation Synchronisation": "Coordinates with primary mana heart and existing cultivation systems",
+        "Primordial Mana Compression": "Increases mana density while maintaining biological stability",
+        "Continuous Biological Development": "Gradually reinforces the organ's own cultivation efficiency",
+        "Cultivation Equilibrium": "Automatically regulates cultivation intensity to maintain physiological stability",
+        "Primordial Regeneration": "Naturally repairs damage to crystalline biological architecture"
+      },
+      "sevenfold_architecture": [
+        "Ambient mana absorption",
+        "Mana filtration and purification",
+        "Multi-affinity harmonisation",
+        "Mana refinement and compression",
+        "Dimensional mana circulation",
+        "Autonomous cultivation",
+        "Cultivation regulation and synchronisation"
+      ],
+      "primary_function": "Continuous cultivation, refinement and circulation, distinct from a conventional mana heart primarily generating or storing mana",
+      "potential_research": {
+        "Artificial Cultivation Organ": "Independent biological mana cultivation",
+        "Draconic Cultivation Integration": "Supplement existing continuous draconic cultivation",
+        "Hereditary Cultivation Physiology": "Naturally inherited cultivation architecture",
+        "Secondary Mana Heart Integration": "Coordinate mana generation, storage and refinement",
+        "Sovereign Transcendent State Integration": "Synchronise cultivation with unified consciousness",
+        "Biological Mana Refinement": "Improve personal mana purity and density"
+      },
+      "complementary_specimens": {
+        "Primordial Abyssal Void Dragon Mana Heart": "Dimensional mana storage and continuous mana generation",
+        "Primordial Divine Celestial Dragon Reproductive Cell Sample": "Hereditary celestial cultivation architecture",
+        "Primordial Empyrean Sovereign Chimera Blood": "Multi-affinity harmonisation and physiological stability",
+        "Primordial Astral Celestial Serpent Neural Tissue": "Arcane neurological synchronisation"
+      },
+      "research_status": "Theoretical only; no compatibility testing, consumption, implantation, or new abilities granted",
+      "identification": {
+        "method": "Private non-destructive Genesis and Nexus Eye examination",
+        "day": 2633,
+        "started": "19:35",
+        "identified": "19:53",
+        "research_assessment": "20:08",
+        "completed": "20:12",
+        "merchant_knows_exact_identity": false
+      },
+      "acquisition": {
+        "seller": "Lady Amatsuki Reika",
+        "house": "House Amatsuki",
+        "intermediary": "Fujimoto Kaede",
+        "location": "Heavenly Beast Emporium, Tsukimiyako, Tsukihara",
+        "provenance": "Preserved in Amatsuki ancestral vault for over 2400 years; earlier origin unknown",
+        "day": 2633,
+        "time": "20:16",
+        "cost_ryo": 70000000,
+        "payment_method": "Exchange credit",
+        "seller_original_valuation_ryo": 30000000
+      },
+      "cost_ryo": 70000000,
+      "owner": "Azra Franks",
+      "current_storage": "Sovereign Spatial Treasury",
+      "compartment": "biological_research_specimens",
+      "temporal_stasis": true,
+      "isolated": true,
+      "original_preservation_vessel": true,
+      "consumed": false,
+      "tissue_consumed_g": 0,
+      "whole_specimens_consumed": 0,
+      "deposited_day": 2633,
+      "deposited_time": "20:18"
     }
   ],
   "transactions": [
@@ -1669,6 +1768,30 @@
         "House Ryūzaki"
       ],
       "note": "No global checkpoint reconciliation; this transaction supersedes earlier provisional exchange figures. No research applications implemented."
+    },
+    {
+      "id": "purchase_primordial_empyrean_dragon_cultivation_core_day2633",
+      "type": "purchase",
+      "day": 2633,
+      "time": "20:16",
+      "item_id": "primordial_empyrean_dragon_cultivation_core_day2633",
+      "quantity": 1,
+      "cost_ryo": 70000000,
+      "payment_method": "Exchange credit",
+      "prior_exchange_credit_ryo": 277500000,
+      "remaining_exchange_credit_ryo": 207500000,
+      "personal_currency_balance_ryo": 100320000,
+      "total_purchasing_power_ryo": 307820000,
+      "royal_treasury_debit_g": 0
+    },
+    {
+      "id": "deposit_primordial_empyrean_dragon_cultivation_core_day2633",
+      "type": "deposit",
+      "day": 2633,
+      "time": "20:18",
+      "item_id": "primordial_empyrean_dragon_cultivation_core_day2633",
+      "quantity": 1,
+      "temporal_stasis": true
     }
   ],
   "integration_rules": [
