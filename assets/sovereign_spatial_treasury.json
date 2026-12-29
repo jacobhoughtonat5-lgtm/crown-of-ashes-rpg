@@ -141,7 +141,8 @@
     },
     "magical_artefacts": {
       "contents": [
-        "primordial_celestial_artificers_hammer_day2633"
+        "primordial_celestial_artificers_hammer_day2633",
+        "primordial_celestial_observatory_sphere_day2633"
       ],
       "stasis": true,
       "isolated": true
@@ -1305,6 +1306,87 @@
         "separate_inventory_item": false
       },
       "civilisation_association": "Several inscriptions resemble ancient magical architecture encountered in Aethyrium; Aethyrium origin or another civilisation with similar traditions cannot be conclusively established."
+    },
+    {
+      "id": "primordial_celestial_observatory_sphere_day2633",
+      "name": "Primordial Celestial Observatory Sphere",
+      "former_label": "Unidentified Crystalline Sphere",
+      "classification": "Primordial",
+      "type": "Primordial astronomical and dimensional research artefact",
+      "age_years_estimated": 112600,
+      "diameter_cm": 21,
+      "mass_kg": 8.4,
+      "composition": "Primordial Astral Memory Crystal",
+      "appearance": "Crystalline sphere containing moving points of golden light",
+      "structural_integrity_percent": 99.7,
+      "inscription_integrity_percent": 98.9,
+      "magical_affinities": [
+        "Astral",
+        "Celestial",
+        "Spatial",
+        "Temporal"
+      ],
+      "creator": "Unknown",
+      "sentient": false,
+      "quantity": 1,
+      "unit": "artefact",
+      "quantity_acquired": 1,
+      "quantity_remaining": 1,
+      "condition": "Undamaged; original structure, inscriptions and archive preserved",
+      "embedded_magical_abilities": {
+        "Celestial Cartography": "Records and projects astronomical observations as three-dimensional magical representations.",
+        "Dimensional Cartography": "Records observed dimensional boundaries, spatial anomalies and dimensional coordinates.",
+        "Astral Observation": "Enhances magical observation of distant celestial phenomena.",
+        "Temporal Astronomical Reconstruction": "Reconstructs historical celestial configurations using recorded observations.",
+        "Spatial Coordinate Preservation": "Permanently preserves recorded spatial coordinates.",
+        "Celestial Navigation": "Determines geographical and astronomical positioning using celestial reference points.",
+        "Adaptive Knowledge Recording": "Incorporates new astronomical and dimensional observations.",
+        "Primordial Preservation": "Protects the artefact and its stored information from deterioration."
+      },
+      "internal_astronomical_archive": {
+        "celestial_bodies": 184620,
+        "historical_celestial_configurations": 8420,
+        "dimensional_anomalies": 1286,
+        "recorded_dimensional_coordinates": 347,
+        "ancient_astronomical_manuscripts": 86,
+        "coordinate_validation": "Historical dimensional coordinates remain untested. Several appear to correspond to locations beyond the world's conventional spatial boundaries.",
+        "study_status": "Archive identified and quantities established; detailed contents not yet studied or mastered.",
+        "separate_inventory_item": false
+      },
+      "research_note": "Potential benefit to dimensional exploration and astronomical research; no new abilities or destinations unlocked, tested or visited.",
+      "provenance": "Recovered from an ancient subterranean observatory; held by House Hoshino approximately 2600 years; original creator unknown.",
+      "identification": {
+        "method": "Private non-destructive appraisal using Genesis Eye and Nexus Eye",
+        "day": 2633,
+        "examination_started": "21:25",
+        "identified_by": "21:43",
+        "overall_session_completed": "22:35",
+        "both_eyes_deactivated": "22:36",
+        "seller_and_intermediary_know_true_identity": false,
+        "artefact_undamaged": true
+      },
+      "acquisition": {
+        "seller": "Lord Hoshino Akihiro",
+        "house": "House Hoshino",
+        "intermediary": "Fujimoto Kaede",
+        "location": "Heavenly Beast Emporium, Tsukimiyako, Sovereign Isles of Tsukihara",
+        "day": 2633,
+        "time": "22:39",
+        "seller_original_valuation_ryo": 18000000,
+        "cost_ryo": 50000000,
+        "payment_method": "Exchange credit",
+        "invoice_id": "house_hoshino_observatory_sphere_purchase_day2633_2239",
+        "ownership_transferred": true
+      },
+      "cost_ryo": 50000000,
+      "owner": "Azra Franks",
+      "current_storage": "Sovereign Spatial Treasury",
+      "compartment": "magical_artefacts",
+      "temporal_stasis": true,
+      "isolated": true,
+      "consumed": false,
+      "deposited_day": 2633,
+      "deposited_time": "22:40"
     }
   ],
   "transactions": [
@@ -2019,6 +2101,52 @@
       "destination": "magical_artefacts",
       "source": "House Kurogane via Heavenly Beast Emporium",
       "invoice_id": "house_kurogane_purchase_day2633_2120",
+      "temporal_stasis": true,
+      "ownership_transferred": true
+    },
+    {
+      "id": "house_hoshino_observatory_sphere_purchase_day2633_2239",
+      "type": "purchase",
+      "day": 2633,
+      "time": "22:39",
+      "seller": "Lord Hoshino Akihiro",
+      "intermediary": "Fujimoto Kaede",
+      "currency": "Ryō",
+      "items": [
+        {
+          "item_id": "primordial_celestial_observatory_sphere_day2633",
+          "quantity": 1,
+          "unit": "artefact",
+          "source_stock_delta": -1
+        }
+      ],
+      "seller_original_valuation_ryo": 18000000,
+      "agreed_total_ryo": 50000000,
+      "payment_method": "Exchange credit",
+      "ownership_transfer_complete": true,
+      "prior_exchange_credit_ryo": 122500000,
+      "remaining_exchange_credit_ryo": 72500000,
+      "personal_currency_balance_ryo": 100320000,
+      "total_purchasing_power_ryo": 172820000,
+      "cumulative_day2633_spend_ryo": 205000000,
+      "royal_treasury_debit_g": 0,
+      "relationship_note": "Hoshino appreciates Azra's generous offer and expressed interest in exchanging astronomical knowledge someday; true identity and archive contents remain undisclosed.",
+      "other_examined_items_not_purchased": [
+        "Primordial Celestial Leviathan Dimensional Organ",
+        "Primordial Scripture of Dimensional Architecture"
+      ]
+    },
+    {
+      "id": "deposit_primordial_celestial_observatory_sphere_day2633",
+      "type": "deposit",
+      "day": 2633,
+      "time": "22:40",
+      "item_id": "primordial_celestial_observatory_sphere_day2633",
+      "quantity": 1,
+      "unit": "artefact",
+      "source": "House Hoshino via Heavenly Beast Emporium",
+      "destination": "magical_artefacts",
+      "invoice_id": "house_hoshino_observatory_sphere_purchase_day2633_2239",
       "temporal_stasis": true,
       "ownership_transferred": true
     }
