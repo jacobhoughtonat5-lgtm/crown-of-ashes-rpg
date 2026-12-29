@@ -5,7 +5,7 @@
   "classification": "Primordial Royal Jewellery",
   "creator": "King Azra Franks",
   "quantity": 3,
-  "status": "Completed and tested; unpresented; secret",
+  "status": "Presented and accepted Day 2665; worn as engagement rings; weddings scheduled",
   "creation": {
     "start_day": 2641,
     "completion_day": 2643,
@@ -40,9 +40,13 @@
         "Decorative precious metals": 1
       },
       "storage_capacity_m3": 1000,
-      "owner": "Azra Franks pending voluntary presentation",
-      "presented": false,
-      "box_complete": true
+      "owner": "Aurelia",
+      "presented": true,
+      "box_complete": true,
+      "presented_day": 2665,
+      "soul_recognition": "Synchronised",
+      "current_storage": "Worn on left ring finger",
+      "wedding_day": 2696
     },
     {
       "id": "eternal_resolve",
@@ -66,9 +70,13 @@
         "Decorative precious metals": 1
       },
       "storage_capacity_m3": 1000,
-      "owner": "Azra Franks pending voluntary presentation",
-      "presented": false,
-      "box_complete": true
+      "owner": "Anastasia",
+      "presented": true,
+      "box_complete": true,
+      "presented_day": 2665,
+      "soul_recognition": "Synchronised",
+      "current_storage": "Worn on left ring finger",
+      "wedding_day": 2698
     },
     {
       "id": "eternal_moonlight",
@@ -92,9 +100,13 @@
         "Decorative precious metals": 1
       },
       "storage_capacity_m3": 1000,
-      "owner": "Azra Franks pending voluntary presentation",
-      "presented": false,
-      "box_complete": true
+      "owner": "Victoria",
+      "presented": true,
+      "box_complete": true,
+      "presented_day": 2665,
+      "soul_recognition": "Synchronised",
+      "current_storage": "Worn on left ring finger",
+      "wedding_day": 2700
     }
   ],
   "materials_consumed": {
@@ -153,7 +165,9 @@
       "Victoria"
     ],
     "consent": "Voluntary communication, affection and mana sharing. No compulsion, surveillance or interference with privacy, thoughts, emotions or free will.",
-    "status": "Architecture complete and validated with simulated signatures; wearer-specific activation and live shared communication await voluntary acceptance; no current connection imposed"
+    "status": "Four-ring architecture completed Day 2680; live shared activation awaits voluntary consent",
+    "linked_item": "items/eternal_sovereign.json",
+    "extension": "Heart of the Eternal Trinity"
   },
   "inscriptions": {
     "shared": "Three Hearts, One Eternity.",
@@ -165,7 +179,7 @@
       "Individual personal engraving"
     ],
     "wedding_date": null,
-    "wedding_date_note": "Reserved engraving area; date to be completed once known, no fabricated date"
+    "wedding_date_note": "Individual weddings scheduled Days 2696,2698,2700; combined Day 2709; engraving on princesses' rings not yet confirmed"
   },
   "spatial_return": "Prepared for authorized royal residence anchors; use subject to wearer consent and compatible dimensional barriers",
   "presentation_boxes": {
@@ -181,7 +195,7 @@
     "all_design_tests": "Passed in laboratory using controlled simulated signatures and non-wearer test conditions; actual wearer activation pending",
     "no_automatic_proposal_or_marriage": true
   },
-  "storage": "Azra's Sovereign Spatial Treasury — three individual presentation boxes",
-  "secrecy": "Azra alone knows completed rings and details. Imperial parents and Adrian know proposal intention only. Princesses remain unaware.",
+  "storage": "Rings worn by respective owners; presentation box locations unverified",
+  "secrecy": "Engagements public Day 2667; Eternal Sovereign creation private",
   "source_design_verbatim": "# The Eternal Trinity — Primordial Royal Wedding Rings\n\n**Creator:** King Azra Franks  \n**Classification:** Primordial Royal Jewellery  \n**Quantity:** Three individually handcrafted wedding rings  \n**Intended Wearers:** Princess Aurelia, Princess Anastasia and Princess Victoria  \n**Purpose:** Marriage, eternal devotion, magical protection and spiritual connection  \n**Craftsmanship:** Personally forged, polished and inscribed by Azra Franks  \n\nCreate three exceptional Primordial wedding rings, each possessing a unique appearance reflecting the personality of its intended wearer while maintaining equal material value, craftsmanship and magical capabilities.\n\n## 1. Aurelia — Eternal Radiance\n\n**Design Theme:** Imperial elegance, warmth and eternal devotion.\n\n| Attribute | Specification |\n|---|---|\n| Primary material | Primordial Empyreanium |\n| Finish | Polished platinum-white with golden detailing |\n| Central gemstone | 5-carat Sovereign Golden Diamond |\n| Gemstone cut | Oval brilliant |\n| Secondary gemstones | 12 flawless white diamonds |\n| Band width | 3 mm |\n| Setting | Elegant celestial sunburst |\n| Personal engraving | My Sun, My Heart, My Eternity |\n\n### Appearance\n\n- Elegant platinum-white band with delicate golden detailing.\n- Magnificent golden diamond secured within a celestial sunburst setting.\n- Twelve flawless white diamonds surrounding the central gemstone.\n- Intricate golden floral engravings.\n- Two intertwined branches extending towards the central gemstone.\n- Seamlessly integrated magical inscriptions.\n- Perfectly symmetrical royal craftsmanship.\n\nThe golden diamond symbolises Aurelia's warmth, grace, elegance and imperial dignity.\n\n## 2. Anastasia — Eternal Resolve\n\n**Design Theme:** Strength, determination and unwavering devotion.\n\n| Attribute | Specification |\n|---|---|\n| Primary material | Primordial Empyreanium |\n| Finish | Polished platinum-white with silver detailing |\n| Central gemstone | 5-carat Sovereign Azure Diamond |\n| Gemstone cut | Emerald cut |\n| Secondary gemstones | 12 flawless white diamonds |\n| Band width | 3 mm |\n| Setting | Geometric celestial crown |\n| Personal engraving | My Strength, My Equal, My Eternity |\n\n### Appearance\n\n- Refined platinum-white band with polished silver detailing.\n- Magnificent deep azure diamond secured within a geometric celestial crown setting.\n- Twelve flawless white diamonds arranged symmetrically around the central gemstone.\n- Intricate engravings resembling intertwined sword blades and laurel branches.\n- Elegant geometric detailing.\n- Seamlessly integrated magical inscriptions.\n- Perfectly symmetrical royal craftsmanship.\n\nThe azure diamond symbolises Anastasia's determination, martial dedication, independence and strength of character.\n\n## 3. Victoria — Eternal Moonlight\n\n**Design Theme:** Affection, freedom and everlasting companionship.\n\n| Attribute | Specification |\n|---|---|\n| Primary material | Primordial Empyreanium |\n| Finish | Polished platinum-white with rose-gold detailing |\n| Central gemstone | 5-carat Sovereign Rose Diamond |\n| Gemstone cut | Pear brilliant |\n| Secondary gemstones | 12 flawless white diamonds |\n| Band width | 3 mm |\n| Setting | Delicate crescent and floral setting |\n| Personal engraving | My Joy, My Light, My Eternity |\n\n### Appearance\n\n- Elegant platinum-white band with delicate rose-gold detailing.\n- Magnificent rose-coloured diamond secured within a crescent-shaped floral setting.\n- Twelve flawless white diamonds surrounding the central gemstone.\n- Intricate intertwined vines and miniature blossoms.\n- Delicate crescent-shaped decorative engravings.\n- Seamlessly integrated magical inscriptions.\n- Perfectly symmetrical royal craftsmanship.\n\nThe rose diamond symbolises Victoria's affectionate nature, adventurous spirit and the happiness she brings Azra.\n\n## 4. Creation Materials\n\nUtilise the following materials to personally manufacture all three wedding rings.\n\n| Material | Per ring | Total required |\n|---|---:|---:|\n| Primordial Empyreanium | 8 g | 24 g |\n| Primordial Astralium | 1 g | 3 g |\n| Sovereign Mana Crystal | 1 g | 3 g |\n| Sovereign Golden Diamond | — | 1 × 5 carats |\n| Sovereign Azure Diamond | — | 1 × 5 carats |\n| Sovereign Rose Diamond | — | 1 × 5 carats |\n| Flawless white diamonds | 12 | 36 |\n| Decorative precious metals | 1 g | 3 g |\n\n### Primordial Alloy Architecture\n\nCombine Primordial Empyreanium and Primordial Astralium into a perfectly harmonised magical alloy possessing:\n\n- Exceptional structural integrity.\n- Primordial mana conductivity.\n- Multidimensional inscription compatibility.\n- Spiritual resonance.\n- Creation Magic compatibility.\n- Multi-affinity harmonisation.\n- Exceptional resistance to magical deterioration.\n- Permanent preservation of intricate internal inscriptions.\n\nIntegrate the Sovereign Mana Crystal invisibly within each ring's internal magical architecture, providing an independent source of mana for its permanent enchantments.\n\n## 5. Permanent Magical Inscriptions\n\nAll three wedding rings shall possess identical magical inscriptions and capabilities.\n\n### Eternal Indestructibility\n\n- Protects the ring against physical damage.\n- Protects the ring against magical deterioration.\n- Preserves the integrity of all gemstones and internal inscriptions.\n- Prevents natural wear and structural degradation.\n\n### Sovereign Arcane Conduit\n\n- Exceptional mana conductivity.\n- Efficient magical energy circulation.\n- Synchronisation of all embedded inscriptions.\n- Minimal mana dissipation.\n\n### Sovereign Mana Generation\n\n- Continuous autonomous mana generation.\n- Independent mana supply for embedded enchantments.\n- Automatic mana regulation and redistribution.\n- No continuous mana expenditure required from the wearer.\n\n### Sovereign Spatial Treasury\n\nCreate an independent personal storage dimension within each wedding ring.\n\n**Internal dimensions:** 10 × 10 × 10 metres.  \n**Total storage capacity:** 1,000 m³ per ring.\n\n- Voluntary storage and retrieval.\n- Spatial preservation of stored possessions.\n- Exclusive access by the intended wearer.\n- Independent dimensional stabilisation.\n- Permanent protection of stored possessions.\n\n### Sovereign Spatial Return\n\n- Voluntary teleportation to designated safe locations.\n- Permanent spatial anchoring to authorised royal residences.\n- Automatic spatial coordinate stabilisation.\n- Safe transportation through compatible dimensional barriers.\n\n### Sovereign Guardian\n\n- Autonomous protective barrier manifestation during genuine emergencies.\n- Protection against physical and magical threats.\n- Automatic mana allocation according to protective requirements.\n- Voluntary activation and dismissal.\n- Emergency notification through Eternal Union.\n\n### Sovereign Vitality\n\n- Supports natural biological recovery.\n- Enhances natural regeneration.\n- Assists recovery from physical exhaustion.\n- Supports physiological stability and general wellbeing.\n\n### Sovereign Mana Recovery\n\n- Supplements natural mana regeneration.\n- Assists recovery from magical exhaustion.\n- Supports stable mana circulation.\n- Automatically regulates supplementary mana according to the wearer's requirements.\n\n### Eternal Communication\n\n- Voluntary spiritual communication between Azra and the three princesses.\n- Communication across vast geographical distances.\n- Communication across compatible separate dimensions.\n- Individual or shared conversations.\n- Independent operation through the ring's autonomous mana supply.\n\n### Sovereign Soul Recognition\n\n- Permanent recognition of the intended wearer's unique spiritual signature.\n- Exclusive access to personal magical functions.\n- Prevention of unauthorised magical activation.\n- Preservation of spiritual recognition throughout natural magical development.\n\n### Eternal Comfort\n\n- Automatically adjusts the ring's dimensions for a perfect fit.\n- Maintains exceptional comfort during continuous wear.\n- Preserves the original external design.\n- Allows voluntary removal and replacement.\n\n### Eternal Preservation\n\n- Permanently preserves the ring's original appearance.\n- Maintains gemstone brilliance.\n- Prevents discolouration, tarnishing and contamination.\n- Autonomous self-cleansing.\n- Preserves decorative engravings and polished surfaces.\n\n### Sovereign Royal Scripture\n\n- Protects and maintains all integrated magical inscriptions.\n- Harmonises the ring's complete magical architecture.\n- Prevents unauthorised modification of embedded enchantments.\n- Maintains long-term magical stability.\n- Supports autonomous inscription restoration.\n\n## 6. Eternal Union\n\nEstablish a unique shared spiritual enchantment connecting all three wedding rings with Azra's spiritual signature.\n\n### Permanent Capabilities\n\n- Voluntary spiritual communication between Azra, Aurelia, Anastasia and Victoria.\n- Voluntary sharing of emotional warmth and affection.\n- Recognition of each individual's unique spiritual presence.\n- Emergency notifications when a connected individual is in genuine danger.\n- Voluntary mana transfer between connected individuals.\n- Spiritual communication across compatible separate dimensions.\n- Permanent preservation of the spiritual connection.\n- Independent mana supply through the wedding rings.\n\nEternal Union shall symbolise their mutual love, devotion and marriage.\n\nThe enchantment shall never interfere with their independence, emotions, thoughts, free will or personal privacy.\n\n## 7. Royal Engravings and Symbolism\n\nEach wedding ring shall possess the following concealed engravings along the interior of its band:\n\n- The crowned white eagle of House Franks.\n- The respective princess's name.\n- Azra Franks.\n- Three intertwined celestial stars.\n- The date of their eventual wedding.\n- The respective personal romantic engraving.\n- The shared inscription: **Three Hearts, One Eternity.**\n\n### Individual Romantic Engravings\n\n**Aurelia:** My Sun, My Heart, My Eternity.\n\n**Anastasia:** My Strength, My Equal, My Eternity.\n\n**Victoria:** My Joy, My Light, My Eternity.\n\nAll three rings shall possess equal craftsmanship, magical capabilities and symbolic significance, with no distinction in status between their intended wearers.\n\n## 8. Royal Jewellery Boxes\n\nPersonally manufacture three matching handcrafted presentation boxes.\n\n### Appearance\n\n- Polished obsidian-black exterior.\n- Platinum crowned white eagle of House Franks.\n- Ivory-white velvet interior.\n- Delicate platinum edging.\n- Perfectly fitted ring compartment.\n- Concealed magical inscriptions.\n\n### Individual Decorative Detailing\n\n- Aurelia — Golden detailing.\n- Anastasia — Azure detailing.\n- Victoria — Rose-gold detailing.\n\n### Magical Inscriptions\n\n- Eternal Preservation.\n- Eternal Indestructibility.\n- Sovereign Royal Scripture.\n\n## 9. Forging and Creation Process\n\nPersonally manufacture all three wedding rings within Azra's Chronos Laboratory using the established temporal ratio of 1:10000.\n\nUtilise:\n\n- Primordial Celestial Artificer's Hammer.\n- Primordial Celestial Forging Scripture.\n- Primordial Scripture of Divine Yin–Yang Equilibrium.\n- Sovereign Inscription Fingers.\n- Genesis Eye.\n- Nexus Eye.\n- Advanced Primordial magical metallurgy.\n- Creation Magic.\n- Spiritual Magic.\n- Spatial Magic.\n- Dimensional Magic.\n- Temporal Magic.\n\nPersonally complete all stages of material refinement, alloy creation, forging, gemstone cutting, gemstone setting, decorative engraving, polishing and magical inscription.\n\nVerify:\n\n- Primordial alloy stability.\n- Gemstone structural integrity.\n- Perfect craftsmanship.\n- Autonomous mana generation.\n- Magical inscription compatibility.\n- Spatial storage stability.\n- Spatial transportation safety.\n- Protective barrier functionality.\n- Spiritual communication.\n- Eternal Union compatibility.\n- Sovereign Soul Recognition.\n- Long-term magical stability.\n\nEach wedding ring shall be personally handcrafted by Azra rather than manufactured through an automated process.\n\n## 10. Permanent Implementation and Registration\n\nUpon successful completion, permanently register all three wedding rings within the Crown of Ashes RPG GitHub repository.\n\nRecord their complete material composition, consumed quantities, gemstone specifications, appearance, magical inscriptions, individual capabilities, spiritual connections, intended ownership and creation date.\n\nStore the completed wedding rings within their respective presentation boxes in Azra's Sovereign Spatial Treasury until their presentation to the princesses.\n\n---\n\n**Collective Name:** The Eternal Trinity  \n**Classification:** Primordial Royal Wedding Rings  \n**Creator:** King Azra Franks  \n**Quantity:** Three  \n**Aurelia:** Eternal Radiance  \n**Anastasia:** Eternal Resolve  \n**Victoria:** Eternal Moonlight  \n**Shared Enchantment:** Eternal Union  \n**Shared Inscription:** Three Hearts, One Eternity  \n**Craftsmanship:** Personally handcrafted by Azra Franks  \n**Magical Sustainability:** Permanent and autonomous  \n**Symbolism:** Eternal love, equal devotion and everlasting marriage."
 }
