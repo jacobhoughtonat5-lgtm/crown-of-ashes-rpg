@@ -111,7 +111,8 @@
         "primordial_oni_muscular_tissue_day2630",
         "primordial_oni_bone_marrow_day2630",
         "primordial_empyrean_dragon_cultivation_core_day2633",
-        "primordial_empyrean_spirit_dragon_eye_day2634"
+        "primordial_empyrean_spirit_dragon_eye_day2634",
+        "primordial_celestial_dragon_emperor_reproductive_cell_sample_day2634"
       ],
       "stasis": true,
       "isolated": true
@@ -121,7 +122,8 @@
         "primordial_origin_dragon_mana_heart_day2329_turn1840",
         "primordial_abyssal_void_dragon_mana_heart_day2630",
         "primordial_divine_empyrean_dragon_spiritual_core_day2634",
-        "primordial_divine_astral_dragon_mana_heart_day2634"
+        "primordial_divine_astral_dragon_mana_heart_day2634",
+        "primordial_divine_genesis_dragon_origin_core_day2634"
       ],
       "stasis": true,
       "isolated": true
@@ -146,7 +148,8 @@
     "magical_artefacts": {
       "contents": [
         "primordial_celestial_artificers_hammer_day2633",
-        "primordial_celestial_observatory_sphere_day2633"
+        "primordial_celestial_observatory_sphere_day2633",
+        "primordial_scripture_of_eternal_draconic_ascension_day2634"
       ],
       "stasis": true,
       "isolated": true
@@ -2014,6 +2017,200 @@
         "Primordial Empyrean Celestial Dragon": "Extensive primordial biological research material"
       },
       "research_status": "Theoretical central regulatory organ coordinating specialised magical organs without replacing individual functions. Distinct from mana heart, cultivation core and spiritual core. Compatibility untested; no integration, consumption or abilities granted."
+    },
+    {
+      "classification": "Primordial",
+      "owner": "Azra Franks",
+      "current_storage": "Sovereign Spatial Treasury",
+      "quantity": 1,
+      "quantity_acquired": 1,
+      "quantity_remaining": 1,
+      "consumed": false,
+      "temporal_stasis": true,
+      "isolated": true,
+      "original_preservation_vessel": true,
+      "deposited_day": 2634,
+      "deposited_time": "06:13",
+      "acquisition": {
+        "seller": "Lord Ryūzaki Takahiro",
+        "house": "House Ryūzaki",
+        "intermediary": "Fujimoto Kaede",
+        "location": "Heavenly Beast Emporium, Tsukimiyako, Sovereign Isles of Tsukihara",
+        "day": 2634,
+        "offer_time": "06:07",
+        "time": "06:12",
+        "payment_method": "Exchange credit",
+        "invoice_id": "house_ryuzaki_purchase_day2634_0612",
+        "combined_purchase_price_ryo": 100000000,
+        "ownership_transferred": true,
+        "individual_paid_price_ryo": 35000000,
+        "seller_original_asking_price_ryo": null
+      },
+      "identification": {
+        "day": 2634,
+        "method": "Private non-destructive examination using Genesis Eye and Nexus Eye",
+        "location": "Private Examination Chamber, Heavenly Beast Emporium",
+        "privacy_barriers_active": true,
+        "identification_private": true,
+        "specimen_undamaged": true,
+        "overall_session_completed": "06:05",
+        "started": "04:52",
+        "completed": "05:34",
+        "seller_and_intermediary_know_true_identity": false
+      },
+      "id": "primordial_scripture_of_eternal_draconic_ascension_day2634",
+      "name": "Primordial Scripture of Eternal Draconic Ascension",
+      "former_label": "Unidentified Ancient Draconic Artefact",
+      "type": "Primordial Knowledge Artefact",
+      "unit": "artefact",
+      "compartment": "magical_artefacts",
+      "age_years_estimated": 246800,
+      "dimensions_cm": [
+        28,
+        28,
+        16
+      ],
+      "mass_kg": 9.8,
+      "material": "Primordial Draconic Memory Crystal",
+      "appearance": "Twelve-sided translucent violet crystalline artefact with golden internal inscriptions and overlapping magical information networks; faint spatial, temporal and spiritual fluctuations",
+      "language": "Primordial High Draconic",
+      "structural_integrity_percent": 99.94,
+      "information_integrity_percent": 99.89,
+      "creator": "Unknown",
+      "sentient": false,
+      "ownership_restrictions": "None",
+      "equivalent_knowledge_pages": 18720,
+      "recorded_knowledge_pages": {
+        "Fundamental Primordial Draconic Cultivation": 1840,
+        "Autonomous Biological Cultivation": 2160,
+        "Primordial Mana Organ Architecture": 2480,
+        "Multidimensional Mana Circulation": 1960,
+        "Draconic Spiritual Cultivation": 1840,
+        "Hereditary Draconic Development": 2240,
+        "Primordial Affinity Harmonisation": 1680,
+        "Celestial and Astral Energy Assimilation": 1520,
+        "Temporal Biological Preservation": 1360,
+        "Integrated Draconic Ascension": 1640
+      },
+      "principal_cultivation_theories": {
+        "Eternal Autonomous Draconic Cultivation": "Continuous cultivation integrated into natural physiological processes.",
+        "Multi-Organ Cultivation Architecture": "Synchronisation of independent specialised magical organs.",
+        "Primordial Draconic Mana Refinement": "Progressive improvement of personal mana purity and quality.",
+        "Multidimensional Biological Mana Circulation": "Natural circulation through internal dimensional structures.",
+        "Hereditary Cultivation Architecture": "Biological inheritance of specialised cultivation characteristics.",
+        "Spiritual Draconic Ascension": "Development of spiritual architecture alongside physical and magical cultivation.",
+        "Adaptive Primordial Physiology": "Gradual biological development through sustained cultivation.",
+        "Integrated Mana Equilibrium": "Coordination of mana generation, absorption, refinement, storage and circulation.",
+        "Primordial Biological Longevity": "Preservation and continued development of specialised magical physiology.",
+        "Unified Draconic Existence": "Theoretical harmonisation of physical, magical, neurological and spiritual development."
+      },
+      "embedded_magical_abilities": {
+        "Multidimensional Knowledge Storage": "Preserves extensive knowledge within overlapping dimensional layers.",
+        "Draconic Architecture Projection": "Displays recorded magical biological structures.",
+        "Cultivation Knowledge Projection": "Visualises recorded cultivation principles.",
+        "Adaptive Information Presentation": "Adjusts presentation to the reader's magical perception.",
+        "Spiritual Knowledge Interface": "Supports compatible spiritual information access.",
+        "Primordial Information Preservation": "Maintains the integrity of recorded knowledge.",
+        "Autonomous Artefact Preservation": "Protects the artefact's internal magical architecture."
+      },
+      "provenance": "Recovered alongside the unidentified metallic material approximately 3600 years ago; House Ryūzaki ancestral collection. Earlier origin unknown. Family had not accessed its contents before Azra's examination.",
+      "condition": "Undamaged, unmodified, original preservation container retained; information architecture preserved.",
+      "cost_ryo": 35000000,
+      "research_status": "Only principal sections deciphered. Full knowledge not studied or mastered. Principles comparable to Azra's existing continuous draconic cultivation; additional advanced theories remain untested. No new abilities or implementations granted."
+    },
+    {
+      "classification": "Primordial",
+      "owner": "Azra Franks",
+      "current_storage": "Sovereign Spatial Treasury",
+      "quantity": 1,
+      "quantity_acquired": 1,
+      "quantity_remaining": 1,
+      "consumed": false,
+      "temporal_stasis": true,
+      "isolated": true,
+      "original_preservation_vessel": true,
+      "deposited_day": 2634,
+      "deposited_time": "06:13",
+      "acquisition": {
+        "seller": "Lord Ryūzaki Takahiro",
+        "house": "House Ryūzaki",
+        "intermediary": "Fujimoto Kaede",
+        "location": "Heavenly Beast Emporium, Tsukimiyako, Sovereign Isles of Tsukihara",
+        "day": 2634,
+        "offer_time": "06:07",
+        "time": "06:12",
+        "payment_method": "Exchange credit",
+        "invoice_id": "house_ryuzaki_purchase_day2634_0612",
+        "combined_purchase_price_ryo": 100000000,
+        "ownership_transferred": true,
+        "individual_paid_price_ryo": 65000000,
+        "seller_original_asking_price_ryo": 65000000
+      },
+      "identification": {
+        "day": 2634,
+        "method": "Private non-destructive examination using Genesis Eye and Nexus Eye",
+        "location": "Private Examination Chamber, Heavenly Beast Emporium",
+        "privacy_barriers_active": true,
+        "identification_private": true,
+        "specimen_undamaged": true,
+        "overall_session_completed": "06:05",
+        "started": "05:35",
+        "completed": "06:02",
+        "merchant_knows_species_label": true,
+        "private_detailed_findings": true
+      },
+      "id": "primordial_celestial_dragon_emperor_reproductive_cell_sample_day2634",
+      "name": "Primordial Celestial Dragon Emperor Reproductive Cell Sample",
+      "type": "Primordial biological research specimen",
+      "unit": "sample",
+      "compartment": "biological_research_specimens",
+      "source_species": "Primordial Celestial Dragon Emperor",
+      "source_individual": "Unknown",
+      "source_sex": "male",
+      "source_age_years_estimated": 312600,
+      "specimen_age_years_estimated": 146800,
+      "integrity_percent": 99.99,
+      "hereditary_integrity_percent": 100,
+      "genetic_condition": "Naturally developed, unmodified",
+      "source_affinities": [
+        "Celestial",
+        "Astral",
+        "Spatial",
+        "Temporal",
+        "Gravity",
+        "Spiritual",
+        "Life",
+        "Light",
+        "Creation",
+        "Regeneration"
+      ],
+      "hereditary_biological_characteristics": {
+        "Celestial Dragon Emperor Physiology": "Exceptionally advanced primordial draconic biological architecture.",
+        "Imperial Draconic Cultivation": "Naturally inherited autonomous cultivation characteristics.",
+        "Primordial Physical Architecture": "Advanced muscular, skeletal and connective tissue characteristics.",
+        "Multidimensional Cellular Architecture": "Natural dimensional properties within specialised biological structures.",
+        "Hereditary Mana Organ Development": "Genetic information governing specialised magical organs.",
+        "Primordial Neurological Architecture": "Advanced magical perception and neurological processing.",
+        "Celestial Energy Assimilation": "Natural compatibility with celestial and astral energy absorption.",
+        "Primordial Mana Circulation": "Exceptionally advanced biological mana distribution.",
+        "Hereditary Affinity Harmonisation": "Stable expression of multiple hereditary magical affinities.",
+        "Spiritual Biological Architecture": "Natural synchronisation of spiritual and physical existence.",
+        "Temporal Biological Stability": "Exceptional resistance to age-related deterioration.",
+        "Primordial Cellular Regeneration": "Advanced restoration of specialised biological tissues.",
+        "Adaptive Physiological Development": "Continued biological development through cultivation.",
+        "Hereditary Ocular Architecture": "Genetic information governing specialised draconic magical eyes.",
+        "Primordial Genetic Stability": "Exceptional preservation of hereditary characteristics.",
+        "Imperial Draconic Longevity": "Extraordinary natural lifespan."
+      },
+      "condition": "Complete preserved reproductive cell sample, intact and unmodified; no material removed",
+      "tissue_consumed_g": 0,
+      "whole_specimens_consumed": 0,
+      "separately_harvestable_organs": false,
+      "separately_harvestable_ocular_tissue": false,
+      "provenance": "House Ryūzaki ancestral collection; earlier origin unknown.",
+      "cost_ryo": 65000000,
+      "research_note": "Oldest original biological donor encountered during the collectors' gathering. Hereditary information exceptionally comprehensive; no separately harvestable organs or ocular tissue. May support theoretical artificial primordial physiology research.",
+      "research_status": "No compatibility testing, harvesting, consumption, biological modification or abilities granted."
     }
   ],
   "transactions": [
@@ -3000,6 +3197,115 @@
       "destination": "mana_cores_and_magical_organs",
       "temporal_stasis": true,
       "isolated": true
+    },
+    {
+      "id": "mana_crystal_exchange_day2634_0612",
+      "type": "exchange",
+      "day": 2634,
+      "time": "06:12",
+      "item": "Strong Mana Crystals",
+      "quantity_removed": 48,
+      "unit_value_ryo": 2000000,
+      "credit_received_ryo": 96000000,
+      "prior_exchange_credit_ryo": 5000000,
+      "available_exchange_credit_ryo": 101000000,
+      "cumulative_day2634_crystals_exchanged": 68,
+      "intermediary": "Fujimoto Kaede",
+      "stock_reconciliation": "Exact historical remaining crystal balance unverified; debit only, do not double count earlier 20 crystals."
+    },
+    {
+      "id": "house_ryuzaki_purchase_day2634_0612",
+      "type": "purchase",
+      "day": 2634,
+      "time": "06:12",
+      "offer_time": "06:07",
+      "seller": "Lord Ryūzaki Takahiro",
+      "house": "House Ryūzaki",
+      "intermediary": "Fujimoto Kaede",
+      "location": "Heavenly Beast Emporium, Tsukimiyako, Sovereign Isles of Tsukihara",
+      "currency": "Ryō",
+      "items": [
+        {
+          "item_id": "primordial_scripture_of_eternal_draconic_ascension_day2634",
+          "quantity": 1,
+          "unit": "artefact",
+          "agreed_price_ryo": 35000000,
+          "source_stock_delta": -1
+        },
+        {
+          "item_id": "primordial_celestial_dragon_emperor_reproductive_cell_sample_day2634",
+          "quantity": 1,
+          "unit": "sample",
+          "agreed_price_ryo": 65000000,
+          "source_stock_delta": -1
+        }
+      ],
+      "agreed_total_ryo": 100000000,
+      "payment_method": "Exchange credit",
+      "ownership_transfer_complete": true,
+      "prior_exchange_credit_ryo": 101000000,
+      "exchange_credit_applied_ryo": 100000000,
+      "remaining_exchange_credit_ryo": 1000000,
+      "royal_treasury_debit_g": 0,
+      "unidentified_artefact_identity_disclosed": false,
+      "other_collection_items_not_purchased": [
+        {
+          "name": "Primordial Heavenly Sovereign Dragon Blood",
+          "quantity": 500,
+          "unit": "ml",
+          "asking_price_ryo": 28000000
+        },
+        {
+          "name": "Primordial Eternal Dragon Neural Tissue",
+          "quantity": 350,
+          "unit": "g",
+          "asking_price_ryo": 48000000
+        },
+        {
+          "name": "Primordial Eternal Empyrean Dragon Assimilation Core",
+          "quantity": 1,
+          "asking_price_ryo": null
+        },
+        {
+          "name": "Primordial Genesisium",
+          "quantity": 26.4,
+          "unit": "kg",
+          "asking_price_ryo": null
+        }
+      ],
+      "scope_note": "Inventory-specific save; earlier gold conversion reconciliation and global checkpoint unchanged."
+    },
+    {
+      "id": "deposit_primordial_scripture_of_eternal_draconic_ascension_day2634",
+      "type": "deposit",
+      "day": 2634,
+      "time": "06:13",
+      "item_id": "primordial_scripture_of_eternal_draconic_ascension_day2634",
+      "quantity": 1,
+      "unit": "artefact",
+      "source": "House Ryūzaki via Heavenly Beast Emporium",
+      "destination": "magical_artefacts",
+      "invoice_id": "house_ryuzaki_purchase_day2634_0612",
+      "temporal_stasis": true,
+      "isolated": true,
+      "original_preservation_vessel": true,
+      "ownership_transferred": true
+    },
+    {
+      "id": "deposit_primordial_celestial_dragon_emperor_reproductive_cell_sample_day2634",
+      "type": "deposit",
+      "day": 2634,
+      "time": "06:13",
+      "item_id": "primordial_celestial_dragon_emperor_reproductive_cell_sample_day2634",
+      "quantity": 1,
+      "unit": "sample",
+      "source": "House Ryūzaki via Heavenly Beast Emporium",
+      "destination": "biological_research_specimens",
+      "invoice_id": "house_ryuzaki_purchase_day2634_0612",
+      "temporal_stasis": true,
+      "isolated": true,
+      "original_preservation_vessel": true,
+      "ownership_transferred": true
     }
   ],
   "integration_rules": [
