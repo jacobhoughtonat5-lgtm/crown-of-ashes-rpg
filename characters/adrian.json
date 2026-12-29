@@ -1,0 +1,60 @@
+{
+  "name": "Adrian",
+  "title": "Crown Prince of Varkessia",
+  "permanent": true,
+  "first_meeting": {
+    "day": 2640,
+    "time": "10:15",
+    "location": "Imperial Palace private gardens"
+  },
+  "family": {
+    "father": "Emperor of Varkessia",
+    "mother": "Empress Lysandra",
+    "younger_sisters": [
+      "Aurelia",
+      "Anastasia",
+      "Victoria"
+    ]
+  },
+  "appearance": "Tall, well-built, composed bearing; dark imperial military uniform at first meeting.",
+  "personality": [
+    "disciplined",
+    "responsible",
+    "caring older brother",
+    "friendly",
+    "humorous",
+    "receptive to instruction"
+  ],
+  "responsibilities": "Imperial administration and regional affairs; exact appointment unknown.",
+  "skills": "Extensive martial and magical education; disciplined swordsmanship. Exact age, affinities and proficiency rank unverified.",
+  "relationship_with_azra": {
+    "status": "Close brotherly friendship; prospective brother-in-law",
+    "blessing": "Voluntarily granted Day 2640 10:24",
+    "invitation": "Permanent informal welcome; proposed seven-day Dravenhold visit, unscheduled",
+    "interests": [
+      "training with Azra",
+      "meeting Garran and Arthur",
+      "Northern Vanguard",
+      "Heavy Spellknights",
+      "Royal Rangers",
+      "railway",
+      "dungeon expedition with sisters",
+      "recreational naval games"
+    ]
+  },
+  "knowledge": [
+    "Azra intends to marry all three sisters; parental blessings granted; proposals confidential",
+    "Aurelia voluntarily assists council and is Master; Anastasia and Victoria Grandmaster",
+    "Azra respects sisters' independence",
+    "Mumei and Tsukiharan swordsmanship"
+  ],
+  "training": {
+    "day": 2640,
+    "start": "13:55",
+    "end": "15:15",
+    "duration_minutes": 80,
+    "discipline": "controlled pure swordsmanship with Azra using Mumei",
+    "outcome": "Improved composure, balance and fluidity; no injuries or formal rank promotion"
+  },
+  "provenance": "Name and crown prince title newly established in Day 2640 play, not recovered from earlier records."
+}
