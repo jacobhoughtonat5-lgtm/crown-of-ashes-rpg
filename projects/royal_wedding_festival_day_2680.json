@@ -1,0 +1,85 @@
+{
+  "id": "royal_wedding_festival_day_2680",
+  "permanent": true,
+  "authorised_by": "King Azra Franks",
+  "authorised_day": 2680,
+  "authorised_time": "09:20",
+  "event_day": 2709,
+  "status": "Authorised; procurement pending",
+  "venue": "Dravenhold capital; ceremony Royal Castle; existing arena magical broadcasting",
+  "budget_G": 5000000,
+  "allocation_status": "Committed once; actual disbursements and treasury reconciliation pending",
+  "budget_breakdown_G": {
+    "Free public meals and refreshments": 1200000,
+    "Brewery production and distribution allowance": 450000,
+    "Citywide decorations and floral arrangements": 350000,
+    "Musicians performers and entertainment": 250000,
+    "Arena broadcasting and additional viewing facilities": 400000,
+    "Temporary festival facilities and sanitation": 300000,
+    "Public transport and additional railway services": 250000,
+    "Foreign guest accommodation and hospitality": 450000,
+    "Royal Castle ceremony and banquet": 600000,
+    "Grand magical illumination display": 200000,
+    "Medical services and public safety logistics": 150000,
+    "Contingency reserve": 400000
+  },
+  "provisions": {
+    "estimated_attendees": 400000,
+    "free_meal_portions": 1200000,
+    "food_stations": 200,
+    "stages": 30,
+    "additional_viewing_screens": 50,
+    "medical_stations": 40,
+    "brewery": {
+      "premium_lager_kegs": 14000,
+      "amber_lager_kegs": 6000,
+      "keg_litres": 50,
+      "total_litres": 1000000,
+      "already_reserved": true,
+      "adult_distribution": true,
+      "retail_value_G": 1020000,
+      "production_and_distribution_allowance_in_budget": true
+    }
+  },
+  "tax_holiday": {
+    "status": "Authorised with festival proposal",
+    "start_day": 2709,
+    "end_day_inclusive": 2738,
+    "duration_days": 30,
+    "suspended": [
+      "Personal taxation",
+      "Domestic business taxation",
+      "Agricultural taxation",
+      "Property taxation"
+    ],
+    "unchanged": [
+      "Crown commercial revenue",
+      "Foreign tribute",
+      "International treaty revenue",
+      "Public salaries and services"
+    ],
+    "revenue_forgone_G": null,
+    "assessment_pending": true
+  },
+  "responsibilities": {
+    "Marcelle": "Financial oversight, procurement and tax assessment",
+    "Rowan": "Department coordination, diplomacy and festival arrangements",
+    "Garran": "Public safety, medical personnel and logistics"
+  },
+  "wedding_schedule": {
+    "Aurelia": 2696,
+    "Anastasia": 2698,
+    "Victoria": 2700,
+    "combined": 2709
+  },
+  "special_guests": {
+    "intended": [
+      "Vaelthar",
+      "Vaeltharion",
+      "Nytharion"
+    ],
+    "tsukihara_guests": "One or two; selection pending",
+    "personal_invitations": "Not delivered"
+  },
+  "notes": "Planning estimates simulated in council; no invented current treasury balance or double debit; no global save reconciliation."
+}
