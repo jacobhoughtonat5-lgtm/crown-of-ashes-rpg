@@ -86,7 +86,8 @@
     "magical_beast_corpses": {
       "contents": [
         "primordial_celestial_ravager_day2329",
-        "primordial_astral_dragon_floor94_day2577"
+        "primordial_astral_dragon_floor94_day2577",
+        "primordial_empyrean_celestial_dragon_day2634"
       ],
       "stasis": true,
       "isolated": true
@@ -119,7 +120,8 @@
       "contents": [
         "primordial_origin_dragon_mana_heart_day2329_turn1840",
         "primordial_abyssal_void_dragon_mana_heart_day2630",
-        "primordial_divine_empyrean_dragon_spiritual_core_day2634"
+        "primordial_divine_empyrean_dragon_spiritual_core_day2634",
+        "primordial_divine_astral_dragon_mana_heart_day2634"
       ],
       "stasis": true,
       "isolated": true
@@ -1582,6 +1584,337 @@
       },
       "research_note": "Could form the foundation of a new artificial magical organ.",
       "research_status": "Theoretical only; no compatibility tests, consumption, implantation, biological modifications or new abilities granted to Azra."
+    },
+    {
+      "id": "primordial_divine_astral_dragon_mana_heart_day2634",
+      "name": "Primordial Divine Astral Dragon Mana Heart",
+      "former_label": "Unidentified Crystalline Biological Organ",
+      "classification": "Primordial",
+      "owner": "Azra Franks",
+      "current_storage": "Sovereign Spatial Treasury",
+      "temporal_stasis": true,
+      "isolated": true,
+      "quantity": 1,
+      "quantity_acquired": 1,
+      "quantity_remaining": 1,
+      "consumed": false,
+      "tissue_consumed_g": 0,
+      "whole_specimens_consumed": 0,
+      "deposited_day": 2634,
+      "deposited_time": "02:28",
+      "type": "Complete primordial magical biological mana heart",
+      "unit": "complete heart",
+      "source_species": "Primordial Divine Astral Dragon",
+      "source_individual": "Unknown; distinct from the acquired Primordial Empyrean Celestial Dragon",
+      "source_age_years_estimated": 142800,
+      "specimen_age_years_estimated": 72600,
+      "dimensions_cm": {
+        "length": 46,
+        "width": 32,
+        "height": 28
+      },
+      "mass_kg": 38.6,
+      "integrity_percent": 99.97,
+      "residual_mana_percent": 68.4,
+      "appearance": "Translucent white crystalline tissue with interconnected golden and violet mana channels",
+      "source_affinities": [
+        "Astral",
+        "Celestial",
+        "Spatial",
+        "Temporal",
+        "Life",
+        "Spiritual",
+        "Light"
+      ],
+      "condition": "Complete, preserved, undamaged, unmodified and unconsumed",
+      "original_preservation_vessel": true,
+      "compartment": "mana_cores_and_magical_organs",
+      "provenance": "Recovered from a sealed subterranean chamber approximately 1800 years ago; earlier provenance unknown.",
+      "identification": {
+        "day": 2634,
+        "method": "Private non-destructive examination using Genesis Eye and Nexus Eye",
+        "location": "300 × 200 × 100 metre private appraisal hall; privacy barriers active",
+        "identification_private": true,
+        "seller_and_intermediary_know_true_identity": false,
+        "merchant_knows_exact_identity": false,
+        "specimen_undamaged": true,
+        "overall_session_completed": "02:21",
+        "started": "00:58",
+        "completed": "01:24"
+      },
+      "acquisition": {
+        "seller": "Grandmaster Ishida Noboru",
+        "seller_role": "Chairman of the Imperial Retired Hunters' Association",
+        "intermediary": "Fujimoto Kaede",
+        "location": "Heavenly Beast Emporium, Grand Specimen Appraisal Hall, Tsukimiyako, Sovereign Isles of Tsukihara",
+        "day": 2634,
+        "offer_time": "02:22",
+        "agreement_recorded": "02:25",
+        "personal_currency_exchange_authorised": "02:27",
+        "transfer_time": "02:28",
+        "payment_method": "Existing exchange credit, existing personal Ryō and authorised additional personal Dravenhold gold exchange",
+        "invoice_id": "imperial_retired_hunters_association_purchase_day2634_0225",
+        "combined_purchase_price_ryo": 190000000,
+        "individual_paid_price_ryo": null,
+        "ownership_transferred": true,
+        "financial_reconciliation_status": "Exact additional personal gold debit pending verified G-to-Ryō conversion rate; no royal treasury expenditure. Physical transfer accepted against authorised personal settlement.",
+        "seller_original_asking_price_ryo": 40000000
+      },
+      "primary_function": "Sophisticated biological mana generation, circulation, storage, purity and adaptive regulation.",
+      "arcane_characteristics": {
+        "Autonomous Mana Generation": "Continuously generates personal mana within a living organism.",
+        "Primordial Mana Compression": "Maintains exceptionally dense mana without destabilising surrounding biological structures.",
+        "Multidimensional Mana Reservoir": "Stores mana within naturally developed internal dimensional chambers.",
+        "Sevenfold Mana Circulation": "Seven independent circulatory networks operate simultaneously.",
+        "Astral Energy Assimilation": "Absorbs and converts compatible astral energies into personal mana.",
+        "Celestial Mana Purification": "Naturally removes incompatible magical impurities.",
+        "Adaptive Mana Production": "Adjusts mana generation according to physiological requirements.",
+        "Temporal Mana Preservation": "Resists natural deterioration and dissipation of stored mana.",
+        "Spiritual Mana Synchronisation": "Harmonises generated mana with the individual's spiritual architecture.",
+        "Continuous Mana Heart Development": "Gradually improves generation and storage capacity through cultivation.",
+        "Primordial Cardiac Regeneration": "Restores damaged specialised mana-heart tissue.",
+        "Autonomous Mana Equilibrium": "Maintains stable generation, storage and circulation."
+      },
+      "specialised_biological_architecture": {
+        "Central Astral Mana Nucleus": "Continuous mana generation",
+        "Sevenfold Crystalline Circulatory Network": "Independent mana circulation",
+        "Multidimensional Reservoir Chambers": "Expanded internal mana storage",
+        "Celestial Purification Membrane": "Mana filtration and purification",
+        "Astral Assimilation Cells": "External energy conversion",
+        "Temporal Preservation Network": "Mana retention",
+        "Spiritual Resonance Cells": "Spiritual synchronisation",
+        "Adaptive Regulatory Architecture": "Automatic mana regulation",
+        "Primordial Regenerative Tissue": "Biological restoration"
+      },
+      "complementary_specimens": {
+        "Primordial Abyssal Void Dragon Mana Heart": "Dimensional storage and mana generation",
+        "Primordial Empyrean Dragon Cultivation Core": "Autonomous cultivation and refinement",
+        "Primordial Divine Empyrean Dragon Spiritual Core": "Spiritual cultivation and consciousness synchronisation"
+      },
+      "research_note": "The four distinct organs could theoretically form the foundation of an entirely new magical biological mana system. Compatibility remains untested.",
+      "research_status": "Theoretical only; no compatibility tests, harvesting, consumption, implantation, modifications or new abilities granted to Azra."
+    },
+    {
+      "id": "primordial_empyrean_celestial_dragon_day2634",
+      "name": "Primordial Empyrean Celestial Dragon",
+      "former_label": "Unidentified Ancient Monster Specimen",
+      "classification": "Primordial",
+      "owner": "Azra Franks",
+      "current_storage": "Sovereign Spatial Treasury",
+      "temporal_stasis": true,
+      "isolated": true,
+      "quantity": 1,
+      "quantity_acquired": 1,
+      "quantity_remaining": 1,
+      "consumed": false,
+      "tissue_consumed_g": 0,
+      "whole_specimens_consumed": 0,
+      "deposited_day": 2634,
+      "deposited_time": "02:28",
+      "type": "Complete primordial dragon corpse",
+      "unit": "complete corpse",
+      "source_species": "Primordial Empyrean Celestial Dragon",
+      "original_individual": "Unknown",
+      "source_sex": "male",
+      "sentience_during_life": "Sapient",
+      "rank": "SSS+",
+      "rank_note": "Estimated classification, not confirmed",
+      "age_years_estimated": 186400,
+      "specimen_age_years_estimated": 94800,
+      "length_m": 112,
+      "wingspan_m": 248,
+      "wings": 6,
+      "mass_tonnes_estimated": 8420,
+      "mass_kg_estimated": 8420000,
+      "integrity_percent": 99.82,
+      "residual_mana_percent": 31.6,
+      "affinities": [
+        "Celestial",
+        "Astral",
+        "Spatial",
+        "Temporal",
+        "Gravity",
+        "Spiritual",
+        "Life",
+        "Light"
+      ],
+      "appearance": "Silver-white scales containing natural golden crystalline formations; six enormous wings containing independent magical circulatory networks; four swept-back crystalline horns; golden eyes with concentric violet rings; long heavily reinforced draconic tail; naturally occurring celestial mana channels throughout the body.",
+      "condition": "Deceased, complete, preserved, undamaged, no previous harvesting detected, unmodified and unconsumed",
+      "compartment": "magical_beast_corpses",
+      "harvested": false,
+      "research_materials_separately_counted": false,
+      "provenance": "Inherited by the Imperial Retired Hunters' Association from an ancient hunting family; three generations of appraisers failed to identify its species. Prior individual identity and original recovery site unknown.",
+      "prior_storage": "Specialised spatial containment artefact; artefact not separately purchased or added to treasury.",
+      "identification": {
+        "day": 2634,
+        "method": "Private non-destructive examination using Genesis Eye and Nexus Eye",
+        "location": "300 × 200 × 100 metre private appraisal hall; privacy barriers active",
+        "identification_private": true,
+        "seller_and_intermediary_know_true_identity": false,
+        "merchant_knows_exact_identity": false,
+        "specimen_undamaged": true,
+        "overall_session_completed": "02:21",
+        "started": "01:25",
+        "completed": "02:18"
+      },
+      "acquisition": {
+        "seller": "Grandmaster Ishida Noboru",
+        "seller_role": "Chairman of the Imperial Retired Hunters' Association",
+        "intermediary": "Fujimoto Kaede",
+        "location": "Heavenly Beast Emporium, Grand Specimen Appraisal Hall, Tsukimiyako, Sovereign Isles of Tsukihara",
+        "day": 2634,
+        "offer_time": "02:22",
+        "agreement_recorded": "02:25",
+        "personal_currency_exchange_authorised": "02:27",
+        "transfer_time": "02:28",
+        "payment_method": "Existing exchange credit, existing personal Ryō and authorised additional personal Dravenhold gold exchange",
+        "invoice_id": "imperial_retired_hunters_association_purchase_day2634_0225",
+        "combined_purchase_price_ryo": 190000000,
+        "individual_paid_price_ryo": null,
+        "ownership_transferred": true,
+        "financial_reconciliation_status": "Exact additional personal gold debit pending verified G-to-Ryō conversion rate; no royal treasury expenditure. Physical transfer accepted against authorised personal settlement.",
+        "seller_original_asking_price_ryo": 80000000
+      },
+      "arcane_characteristics": {
+        "Empyrean Draconic Cultivation": "Continuous autonomous cultivation of compatible mana",
+        "Primordial Celestial Physiology": "Exceptional physical and magical biological architecture",
+        "Multidimensional Mana Circulation": "Natural circulation through internal spatial structures",
+        "Sixfold Wing Resonance": "Independent magical coordination of all six wings",
+        "Gravitational Adaptation": "Natural physiological adaptation to changing gravitational environments",
+        "Celestial Energy Assimilation": "Absorption and conversion of celestial energies",
+        "Temporal Biological Stability": "Exceptional resistance to natural ageing",
+        "Primordial Cellular Regeneration": "Restoration of specialised biological structures",
+        "Spiritual Consciousness Architecture": "Advanced spiritual and neurological synchronisation",
+        "Multidimensional Perception": "Natural perception of overlapping spatial dimensions",
+        "Adaptive Biological Development": "Gradual physiological improvement through cultivation",
+        "Multi-Affinity Harmonisation": "Stable coexistence of its eight natural magical affinities",
+        "Primordial Mana Refinement": "Production of exceptionally pure personal mana",
+        "Empyrean Longevity": "Extraordinary natural lifespan"
+      },
+      "intact_research_materials": [
+        {
+          "name": "Primordial Empyrean Celestial Dragon Eyes",
+          "quantity": 2,
+          "unit": "complete eyes"
+        },
+        {
+          "name": "Mana Heart",
+          "quantity": 1,
+          "unit": "organ"
+        },
+        {
+          "name": "Cultivation Core",
+          "quantity": 1,
+          "unit": "organ"
+        },
+        {
+          "name": "Spiritual Core",
+          "quantity": 1,
+          "unit": "organ"
+        },
+        {
+          "name": "Dimensional Regulation Organ",
+          "quantity": 1,
+          "unit": "organ"
+        },
+        {
+          "name": "Gravitational Regulation Organs",
+          "quantity": 2,
+          "unit": "organs"
+        },
+        {
+          "name": "Celestial Energy Assimilation Organs",
+          "quantity": 6,
+          "unit": "organs"
+        },
+        {
+          "name": "Temporal Resonance Organ",
+          "quantity": 1,
+          "unit": "organ"
+        },
+        {
+          "name": "Complete Brain",
+          "quantity": 1,
+          "unit": "complete brain"
+        },
+        {
+          "name": "Reproductive Cell Samples",
+          "quantity": null,
+          "availability": "Available in intact corpse; exact quantity not established"
+        },
+        {
+          "name": "Neural Tissue",
+          "quantity": null,
+          "availability": "Available in intact corpse; exact quantity not established"
+        },
+        {
+          "name": "Ocular Tissue",
+          "quantity": null,
+          "availability": "Available in intact corpse; exact quantity not established"
+        },
+        {
+          "name": "Mana-Bearing Tissue",
+          "quantity": null,
+          "availability": "Available in intact corpse; exact quantity not established"
+        },
+        {
+          "name": "Regenerative Tissue",
+          "quantity": null,
+          "availability": "Available in intact corpse; exact quantity not established"
+        },
+        {
+          "name": "Blood",
+          "quantity": null,
+          "availability": "Available in intact corpse; exact quantity not established"
+        },
+        {
+          "name": "Muscular Tissue",
+          "quantity": null,
+          "availability": "Available in intact corpse; exact quantity not established"
+        },
+        {
+          "name": "Bone Marrow",
+          "quantity": null,
+          "availability": "Available in intact corpse; exact quantity not established"
+        },
+        {
+          "name": "Skeletal Tissue",
+          "quantity": null,
+          "availability": "Available in intact corpse; exact quantity not established"
+        },
+        {
+          "name": "Connective Tissue",
+          "quantity": null,
+          "availability": "Available in intact corpse; exact quantity not established"
+        },
+        {
+          "name": "Primordial Crystalline Scales",
+          "quantity": null,
+          "availability": "Available in intact corpse; exact quantity not established"
+        },
+        {
+          "name": "Crystalline Horns",
+          "quantity": 4,
+          "unit": "complete horns"
+        },
+        {
+          "name": "Wing Tissue",
+          "quantity": 6,
+          "unit": "complete wings"
+        }
+      ],
+      "materials_accounting": "All identified organs and materials remain within the single complete corpse; no harvesting, independent stock registration or consumption.",
+      "potential_research": [
+        "Artificial Primordial Physiology",
+        "Hereditary Draconic Cultivation",
+        "Autonomous Biological Mana Systems",
+        "Advanced Artificial Magical Eyes",
+        "Multidimensional Biological Architecture",
+        "Spiritual and Neurological Synchronisation",
+        "Primordial Longevity and Regeneration",
+        "Hereditary Multi-Affinity Harmonisation"
+      ],
+      "research_status": "Theoretical only. No compatibility testing, harvesting, modification, consumption, implantation or abilities granted."
     }
   ],
   "transactions": [
@@ -2423,6 +2756,114 @@
       "isolated": true,
       "original_preservation_vessel": true,
       "ownership_transferred": true
+    },
+    {
+      "id": "imperial_retired_hunters_association_purchase_day2634_0225",
+      "type": "purchase",
+      "day": 2634,
+      "time": "02:28",
+      "agreement_time": "02:25",
+      "seller": "Grandmaster Ishida Noboru",
+      "seller_role": "Chairman of the Imperial Retired Hunters' Association",
+      "intermediary": "Fujimoto Kaede",
+      "location": "Heavenly Beast Emporium, Grand Specimen Appraisal Hall, Tsukimiyako, Sovereign Isles of Tsukihara",
+      "currency": "Ryō",
+      "items": [
+        {
+          "item_id": "primordial_divine_astral_dragon_mana_heart_day2634",
+          "quantity": 1,
+          "unit": "complete heart",
+          "source_stock_delta": -1,
+          "seller_original_asking_price_ryo": 40000000,
+          "individual_paid_price_ryo": null
+        },
+        {
+          "item_id": "primordial_empyrean_celestial_dragon_day2634",
+          "quantity": 1,
+          "unit": "complete corpse",
+          "source_stock_delta": -1,
+          "seller_original_asking_price_ryo": 80000000,
+          "individual_paid_price_ryo": null
+        }
+      ],
+      "seller_original_asking_total_ryo": 120000000,
+      "agreed_total_ryo": 190000000,
+      "voluntary_offer_above_original_asking_ryo": 70000000,
+      "payment_method": "Existing exchange credit, existing personal Ryō and authorised additional personal Dravenhold gold exchange",
+      "ownership_transfer_complete": true,
+      "prior_exchange_credit_ryo": 2500000,
+      "exchange_credit_applied_ryo": 2500000,
+      "remaining_exchange_credit_ryo": 0,
+      "prior_personal_currency_balance_ryo": 100320000,
+      "personal_ryo_applied": 100320000,
+      "personal_currency_balance_ryo": 0,
+      "additional_personal_currency_exchange_required_ryo": 87180000,
+      "additional_personal_currency_exchange_authorised": true,
+      "personal_gold_exchange_rate_ryo_per_g": null,
+      "additional_personal_gold_debit_g": null,
+      "additional_personal_gold_debit_recorded": false,
+      "remaining_personal_gold_balance_g": null,
+      "outstanding_equivalent_pending_reconciliation_ryo": 87180000,
+      "payment_settlement_status": "Existing Ryō and credit applied; remaining 87,180,000 Ryō-equivalent authorised against personal gold only. Exact gold conversion and debit pending verification; do not repeat the confirmed Ryō/credit debits or assume an exchange rate.",
+      "prior_total_purchasing_power_ryo": 102820000,
+      "total_purchasing_power_ryo": 0,
+      "cumulative_day2633_spend_ryo": 205000000,
+      "cumulative_day2634_agreed_purchase_value_ryo": 260000000,
+      "cumulative_collectors_gathering_agreed_purchase_value_ryo": 465000000,
+      "royal_treasury_debit_g": 0,
+      "seller_and_intermediary_know_true_identity": false,
+      "other_collection_items_not_purchased": [
+        {
+          "name": "Primordial Heavenly Dragon Mana Heart",
+          "quantity": 1,
+          "asking_price_ryo": 35000000
+        },
+        {
+          "name": "Primordial Celestial Titan Reproductive Cell Sample",
+          "quantity": 1,
+          "asking_price_ryo": 42000000
+        },
+        {
+          "name": "Primordial Eternal Phoenix Regenerative Tissue",
+          "quantity": 400,
+          "unit": "g",
+          "asking_price_ryo": 28000000
+        }
+      ],
+      "relationship_note": "Ishida was delighted by the voluntary 190 million Ryō offer; accepted it and reserved both specimens. Physical ownership transfer and deposit follow the authorised personal currency arrangement; exact conversion remains to be reconciled.",
+      "scope_note": "Inventory-specific save. The numbered global checkpoint is historical; no missing turns invented or global checkpoint advanced."
+    },
+    {
+      "id": "deposit_primordial_divine_astral_dragon_mana_heart_day2634",
+      "type": "deposit",
+      "day": 2634,
+      "time": "02:28",
+      "item_id": "primordial_divine_astral_dragon_mana_heart_day2634",
+      "quantity": 1,
+      "unit": "complete heart",
+      "source": "Imperial Retired Hunters' Association via Heavenly Beast Emporium",
+      "destination": "mana_cores_and_magical_organs",
+      "invoice_id": "imperial_retired_hunters_association_purchase_day2634_0225",
+      "temporal_stasis": true,
+      "isolated": true,
+      "ownership_transferred": true,
+      "harvested": false
+    },
+    {
+      "id": "deposit_primordial_empyrean_celestial_dragon_day2634",
+      "type": "deposit",
+      "day": 2634,
+      "time": "02:28",
+      "item_id": "primordial_empyrean_celestial_dragon_day2634",
+      "quantity": 1,
+      "unit": "complete corpse",
+      "source": "Imperial Retired Hunters' Association via Heavenly Beast Emporium",
+      "destination": "magical_beast_corpses",
+      "invoice_id": "imperial_retired_hunters_association_purchase_day2634_0225",
+      "temporal_stasis": true,
+      "isolated": true,
+      "ownership_transferred": true,
+      "harvested": false
     }
   ],
   "integration_rules": [
