@@ -1,0 +1,61 @@
+{
+  "title": "Euralith princesses — extended visit to Dravenhold",
+  "arrival_day": 2645,
+  "departure_day": 2664,
+  "duration_elapsed_days": 19,
+  "participants": [
+    "Azra Franks",
+    "Aurelia",
+    "Anastasia",
+    "Victoria",
+    "Euralith eldest princess",
+    "Euralith middle princess",
+    "Euralith youngest princess"
+  ],
+  "identity_note": "Elven princesses' names not recovered; titles retained. Euralith spelling follows player usage; relationship to historical Elarith registry unresolved.",
+  "relationship": "Warm platonic friendship; no courtship or formal treaty",
+  "events": [
+    {
+      "day": 2645,
+      "details": "Informal arrival, welcome by imperial sisters, guest suites, capital district tours, private terrace lunch, Grand Dungeon District and Alistair Silverthorn tour."
+    },
+    {
+      "day": 2646,
+      "details": "Joint recreational dungeon expedition floors 1,15,25,35,45,47,50,55; Aurelia Water/Light Master, Anastasia Gravity/Spatial/Earth/Wind Grandmaster pure mage (no swords), Victoria Light/Wind/Fire Grandmaster hybrid ranger. Mumei and Aetherion demonstrations; Kage authorised independent dungeon cultivation and specimen preservation. Five princesses defeated floor 50 boss and floor 55 monsters. Thirteen specimens sold for 776000 G split seven ways: Azra, middle and youngest elven princesses 110857G14S28C each; Aurelia, Anastasia, Victoria and eldest elven princess 110857G14S29C each. Personal proceeds. Gilded Wyvern meals, exact bills unknown."
+    },
+    {
+      "day": 2647,
+      "details": "Westhaven tour and Eternal Sovereign voyage with Harbinger; secluded island beach excursion, swimming, friendly competitions, controlled magical naval exhibition without casualties, waterfront dinner and return to castle. Azra discussed possible future fleet expansion, not authorised."
+    },
+    {
+      "day": 2648,
+      "details": "Imperial sisters entertained elven guests while Azra attended council. Academy/Rangers itinerary proposed, exact visits not established."
+    },
+    {
+      "day": 2662,
+      "details": "Shared dinner after Azra explained approved residential and dungeon district expansions and completed earthworks. Elven guests expressed research and guild interests. Azra granted one final full day before departure."
+    },
+    {
+      "day": 2663,
+      "details": "Azra and six princesses visited Magnus Frostward, Northern Vanguard headquarters (650 qualified,680 recruits,170 remaining), hunted game recreationally in northern forests, woodland lunch, mountain lake and settlement visits, Frostward farewell banquet, returned castle. No exact game inventory established."
+    },
+    {
+      "day": 2664,
+      "time": "09:30",
+      "details": "Final breakfast and warm farewell at castle entrance. Eldest extended reciprocal invitation to Azra and imperial sisters to Euralith; middle expressed interest in scholarly cooperation; youngest and Victoria intend future hunting competition. All three departed with attendants. No formal treaty or romantic commitment."
+    }
+  ],
+  "npc_memories": {
+    "eldest": "Capital development, hospitality, northern clan autonomy, friendship and reciprocal invitation.",
+    "middle": "Magical books, dungeon research, magical ecology, interest in future research branches.",
+    "youngest": "Dungeon expeditions, beach competitions, hunting equipment, Northern Vanguard, northern hunt and friendly rivalry with Victoria.",
+    "imperial_sisters": "Welcomed and befriended all three guests; shared dungeon, naval and northern excursions and farewell."
+  },
+  "state": {
+    "day": 2664,
+    "time": "09:30",
+    "location": "Dravenhold Royal Castle",
+    "guests_departed": true
+  },
+  "notes": "Earlier dialogue described seventeen days; elapsed date difference is nineteen. No invented intervening activities, names, costs or treaty commitments. Separate construction and military updates not included as standalone reconciliations."
+}
