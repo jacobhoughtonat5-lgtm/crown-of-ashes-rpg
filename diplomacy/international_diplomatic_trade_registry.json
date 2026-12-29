@@ -14,12 +14,14 @@
     {
       "name": "Kingdom of Valmere",
       "status": "Tributary state under Queen Adelaide Vaelmont; domestic autonomy",
-      "tribute_G_monthly": 15000000,
+      "tribute_G_monthly": 20000000,
       "initial_six_months_G_monthly": 5000000,
       "railway": "Integrated",
       "development_funding_share": 0.5,
       "communications_network": true,
-      "actual_receipts": "Unverified"
+      "actual_receipts": "Unverified",
+      "tribute_G_annual": 240000000,
+      "tribute_note": "Player confirmed previously agreed rate on Day 2638; supersedes 15m reference; effective historical date not recovered."
     },
     {
       "name": "Kingdom of Aurelmont",
