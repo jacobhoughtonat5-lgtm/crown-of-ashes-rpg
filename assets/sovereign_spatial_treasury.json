@@ -169,123 +169,6 @@
   },
   "inventory": [
     {
-      "id": "ancient_highland_behemoth_day1497",
-      "name": "Ancient Highland Behemoth",
-      "rank": "S+",
-      "quantity": 1,
-      "mass_kg_estimated": 190000,
-      "age_years_estimated": 687,
-      "length_m": 24.6,
-      "shoulder_height_m": 11.8,
-      "affinities": [
-        "Earth",
-        "Mineral manipulation"
-      ],
-      "condition": "Complete slain corpse, joints damaged, core and crystalline reservoirs intact, blood and reproductive cell sample selectively harvested; all other materials intact",
-      "compartment": "magical_beast_corpses",
-      "temporal_stasis": true,
-      "owner": "Azra Franks",
-      "deposited_day": 1497,
-      "deposited_time": "11:57",
-      "research_materials": [
-        "mana core",
-        "crystalline mana reservoirs",
-        "living mineral armour",
-        "muscle",
-        "skeletal tissue",
-        "connective tissue",
-        "mineral assimilation organ",
-        "blood",
-        "reproductive cells",
-        "seismic mana organ"
-      ],
-      "research_materials_separately_counted": false,
-      "harvest_history": [
-        {
-          "day": 1649,
-          "blood_ml": 100,
-          "reproductive_cell_samples": 1,
-          "purpose": "dawnward_physiology",
-          "consumed": true
-        }
-      ]
-    },
-    {
-      "id": "greater_mountain_wyvern_day1497",
-      "name": "Greater Mountain Wyvern",
-      "rank": "S",
-      "quantity": 1,
-      "mass_kg_estimated": 14600,
-      "age_years_estimated_min": 280,
-      "length_m": 19.4,
-      "wingspan_m": 36.8,
-      "affinities": [
-        "Wind",
-        "Lightning"
-      ],
-      "mana_core": {
-        "quantity": 1,
-        "type": "Natural integrated dual-affinity core",
-        "condition": "Intact",
-        "separately_harvested": false
-      },
-      "condition": "Complete slain corpse, wings and specialised organs intact, blood and reproductive cell sample selectively harvested; all other materials intact",
-      "compartment": "magical_beast_corpses",
-      "temporal_stasis": true,
-      "owner": "Azra Franks",
-      "deposited_day": 1497,
-      "deposited_time": "13:46",
-      "research_materials": [
-        "dual-affinity mana core",
-        "atmospheric mana absorption organ",
-        "storm breath organ",
-        "flight musculature",
-        "reinforced lightweight skeleton",
-        "metallic scales",
-        "electrically resistant neural tissue",
-        "reproductive cells",
-        "blood"
-      ],
-      "research_materials_separately_counted": false,
-      "harvest_history": [
-        {
-          "day": 1649,
-          "blood_ml": 100,
-          "reproductive_cell_samples": 1,
-          "purpose": "dawnward_physiology",
-          "consumed": true
-        }
-      ]
-    },
-    {
-      "name": "Primordial Astral Behemoth",
-      "day": 1981,
-      "turn": 1353,
-      "quantity": 1,
-      "id": "primordial_astral_behemoth_day1981",
-      "compartment": "magical_beast_corpses",
-      "owner": "Azra Franks",
-      "temporal_stasis": true,
-      "harvested": false,
-      "research_materials_separately_counted": false
-    },
-    {
-      "name": "Primordial Astral Dragon",
-      "day": 2099,
-      "quantity": 1,
-      "length_m_estimated": 94,
-      "wingspan_m_estimated": 186,
-      "age_estimated": 11400,
-      "residual_mana_percent_estimated": 42,
-      "heart_intact": true,
-      "id": "primordial_astral_dragon_day2099",
-      "compartment": "magical_beast_corpses",
-      "owner": "Azra Franks",
-      "temporal_stasis": true,
-      "harvested": false,
-      "research_materials_separately_counted": false
-    },
-    {
       "id": "primordial_celestial_ravager_day2329",
       "name": "Primordial Celestial Ravager",
       "rank": "SS+",
@@ -833,6 +716,330 @@
         "merchant_knows_exact_identity": false,
         "notes": "Documented arcane properties are specimen observations; research applications remain untested. No new abilities or modifications granted to Azra."
       }
+    },
+    {
+      "id": "primordial_kitsune_neural_tissue_day2630",
+      "name": "Primordial Lunar Nine-Tailed Kitsune Neural Tissue",
+      "source_species": "Primordial Lunar Nine-Tailed Kitsune",
+      "source_sex": "female",
+      "source_age_years_estimated": 19600,
+      "specimen_age_years_estimated": 31400,
+      "source_affinities": [
+        "Spiritual",
+        "Illusion",
+        "Fire",
+        "Light",
+        "Temporal",
+        "Regeneration"
+      ],
+      "source_tail_count": 9,
+      "donor_identity": "Unknown historical individual; Kōgyoku excluded by ocular analysis; related lineage, direct ancestry and current status unknown",
+      "provenance": "Acquired together 183 years earlier from antiquities merchant claiming abandoned underground sanctuary; claim unverified",
+      "source_attribution": "Non-destructive Genesis and Nexus Eye examination",
+      "quantity": 1,
+      "unit": "sample",
+      "quantity_acquired": 1,
+      "quantity_remaining": 1,
+      "mass_g": 250,
+      "integrity_percent": 99.2,
+      "appearance": "Pale ivory with golden mana-bearing filaments",
+      "arcane_characteristics": [
+        "Advanced spiritual consciousness processing",
+        "Resistance to mental interference",
+        "Parallel neurological processing",
+        "Illusion and spiritual magic synchronisation",
+        "Ninefold mana reservoir coordination",
+        "Neurological regeneration",
+        "Memory retention and cognitive longevity"
+      ],
+      "classification": "Primordial biological research specimen",
+      "condition": "Intact, unmodified, unconsumed",
+      "owner": "Azra Franks",
+      "current_storage": "Sovereign Spatial Treasury",
+      "compartment": "biological_research_specimens",
+      "temporal_stasis": true,
+      "isolated": true,
+      "consumed": false,
+      "tissue_consumed_g": 0,
+      "whole_specimens_consumed": 0,
+      "list_price_ryo": 24000000,
+      "acquisition": {
+        "merchant": "Fujimoto Kaede",
+        "source": "Heavenly Beast Emporium, Tsukimiyako, Tsukihara",
+        "invoice_id": "heavenly_beast_emporium_settlement_day2630",
+        "method": "Exchange credit; discounted lot, individual net prices not allocated"
+      },
+      "deposited_day": 2630,
+      "deposited_time": "19:14"
+    },
+    {
+      "id": "primordial_kitsune_ocular_tissue_day2630",
+      "name": "Primordial Lunar Nine-Tailed Kitsune Ocular Tissue",
+      "source_species": "Primordial Lunar Nine-Tailed Kitsune",
+      "source_sex": "female",
+      "source_age_years_estimated": 19600,
+      "specimen_age_years_estimated": 31400,
+      "source_affinities": [
+        "Spiritual",
+        "Illusion",
+        "Fire",
+        "Light",
+        "Temporal",
+        "Regeneration"
+      ],
+      "source_tail_count": 9,
+      "donor_identity": "Unknown historical individual; Kōgyoku excluded by ocular analysis; related lineage, direct ancestry and current status unknown",
+      "provenance": "Acquired together 183 years earlier from antiquities merchant claiming abandoned underground sanctuary; claim unverified",
+      "source_attribution": "Non-destructive Genesis and Nexus Eye examination",
+      "quantity": 1,
+      "unit": "sample",
+      "quantity_acquired": 1,
+      "quantity_remaining": 1,
+      "mass_g": 25,
+      "integrity_percent": null,
+      "appearance": "Golden ocular tissue with silver lunar patterns",
+      "arcane_characteristics": [
+        "Primordial spiritual perception",
+        "Advanced illusion perception and manipulation",
+        "Lunar mana perception",
+        "Temporal echo perception",
+        "Spiritual consciousness recognition",
+        "Ocular regeneration",
+        "Ninefold ocular mana resonance",
+        "Spiritual and physical sensory synchronisation"
+      ],
+      "integrity_percent_candidates": [
+        99.5,
+        99.3
+      ],
+      "note": "One of two 25g samples purchased; selected vessel not specified. Ocular architecture distinct from Kōgyoku.",
+      "classification": "Primordial biological research specimen",
+      "condition": "Intact, unmodified, unconsumed",
+      "owner": "Azra Franks",
+      "current_storage": "Sovereign Spatial Treasury",
+      "compartment": "biological_research_specimens",
+      "temporal_stasis": true,
+      "isolated": true,
+      "consumed": false,
+      "tissue_consumed_g": 0,
+      "whole_specimens_consumed": 0,
+      "list_price_ryo": 20000000,
+      "acquisition": {
+        "merchant": "Fujimoto Kaede",
+        "source": "Heavenly Beast Emporium, Tsukimiyako, Tsukihara",
+        "invoice_id": "heavenly_beast_emporium_settlement_day2630",
+        "method": "Exchange credit; discounted lot, individual net prices not allocated"
+      },
+      "deposited_day": 2630,
+      "deposited_time": "19:14"
+    },
+    {
+      "id": "primordial_kitsune_reproductive_cell_sample_day2630",
+      "name": "Primordial Lunar Nine-Tailed Kitsune Reproductive Cell Sample",
+      "source_species": "Primordial Lunar Nine-Tailed Kitsune",
+      "source_sex": "female",
+      "source_age_years_estimated": 19600,
+      "specimen_age_years_estimated": 31400,
+      "source_affinities": [
+        "Spiritual",
+        "Illusion",
+        "Fire",
+        "Light",
+        "Temporal",
+        "Regeneration"
+      ],
+      "source_tail_count": 9,
+      "donor_identity": "Unknown historical individual; Kōgyoku excluded by ocular analysis; related lineage, direct ancestry and current status unknown",
+      "provenance": "Acquired together 183 years earlier from antiquities merchant claiming abandoned underground sanctuary; claim unverified",
+      "source_attribution": "Non-destructive Genesis and Nexus Eye examination",
+      "quantity": 1,
+      "unit": "sample",
+      "quantity_acquired": 1,
+      "quantity_remaining": 1,
+      "mass_g": null,
+      "integrity_percent": 99.7,
+      "appearance": null,
+      "arcane_characteristics": [
+        "Ninefold independent mana reservoirs",
+        "Primordial cellular longevity",
+        "Natural regeneration",
+        "Lunar mana cultivation",
+        "Hereditary spiritual and illusion affinities",
+        "Genuine biological transfiguration",
+        "Progressive tail development through cultivation",
+        "Spiritual and neurological architecture",
+        "Hereditary magical eye development"
+      ],
+      "hereditary_integrity_percent": 100,
+      "classification": "Primordial biological research specimen",
+      "condition": "Intact, unmodified, unconsumed",
+      "owner": "Azra Franks",
+      "current_storage": "Sovereign Spatial Treasury",
+      "compartment": "biological_research_specimens",
+      "temporal_stasis": true,
+      "isolated": true,
+      "consumed": false,
+      "tissue_consumed_g": 0,
+      "whole_specimens_consumed": 0,
+      "list_price_ryo": 28000000,
+      "acquisition": {
+        "merchant": "Fujimoto Kaede",
+        "source": "Heavenly Beast Emporium, Tsukimiyako, Tsukihara",
+        "invoice_id": "heavenly_beast_emporium_settlement_day2630",
+        "method": "Exchange credit; discounted lot, individual net prices not allocated"
+      },
+      "deposited_day": 2630,
+      "deposited_time": "19:14"
+    },
+    {
+      "id": "primordial_oni_blood_day2630",
+      "name": "Primordial Celestial Oni Blood",
+      "source_species": "Primordial Celestial Oni",
+      "source_sex": "male",
+      "source_age_years_estimated": 8700,
+      "specimen_age_years_estimated": 14200,
+      "source_affinities": [
+        "Fire",
+        "Earth",
+        "Gravity",
+        "Celestial"
+      ],
+      "donor_identity": "Unknown; not Shuten-dōji",
+      "provenance": "Private collection acquired approximately 70 years earlier; merchant reports same donor for blood, muscle and marrow",
+      "source_attribution": "Merchant attribution only; specimen-specific analysis pending",
+      "quantity": 1,
+      "unit": "sample",
+      "quantity_acquired": 1,
+      "quantity_remaining": 1,
+      "mass_g": null,
+      "integrity_percent": null,
+      "appearance": null,
+      "arcane_characteristics": [],
+      "classification": "Primordial biological research specimen",
+      "condition": "Intact, unmodified, unconsumed",
+      "owner": "Azra Franks",
+      "current_storage": "Sovereign Spatial Treasury",
+      "compartment": "biological_research_specimens",
+      "temporal_stasis": true,
+      "isolated": true,
+      "consumed": false,
+      "tissue_consumed_g": 0,
+      "whole_specimens_consumed": 0,
+      "list_price_ryo": 12000000,
+      "acquisition": {
+        "merchant": "Fujimoto Kaede",
+        "source": "Heavenly Beast Emporium, Tsukimiyako, Tsukihara",
+        "invoice_id": "heavenly_beast_emporium_settlement_day2630",
+        "method": "Exchange credit; discounted lot, individual net prices not allocated"
+      },
+      "deposited_day": 2630,
+      "deposited_time": "19:14"
+    },
+    {
+      "id": "primordial_oni_muscular_tissue_day2630",
+      "name": "Primordial Celestial Oni Muscular Tissue",
+      "source_species": "Primordial Celestial Oni",
+      "source_sex": "male",
+      "source_age_years_estimated": 8700,
+      "specimen_age_years_estimated": 14200,
+      "source_affinities": [
+        "Fire",
+        "Earth",
+        "Gravity",
+        "Celestial"
+      ],
+      "donor_identity": "Unknown; not Shuten-dōji",
+      "provenance": "Private collection acquired approximately 70 years earlier; merchant reports same donor for blood, muscle and marrow",
+      "source_attribution": "Merchant attribution only; specimen-specific analysis pending",
+      "quantity": 1,
+      "unit": "sample",
+      "quantity_acquired": 1,
+      "quantity_remaining": 1,
+      "mass_g": null,
+      "integrity_percent": null,
+      "appearance": null,
+      "arcane_characteristics": [],
+      "classification": "Primordial biological research specimen",
+      "condition": "Intact, unmodified, unconsumed",
+      "owner": "Azra Franks",
+      "current_storage": "Sovereign Spatial Treasury",
+      "compartment": "biological_research_specimens",
+      "temporal_stasis": true,
+      "isolated": true,
+      "consumed": false,
+      "tissue_consumed_g": 0,
+      "whole_specimens_consumed": 0,
+      "list_price_ryo": 15000000,
+      "acquisition": {
+        "merchant": "Fujimoto Kaede",
+        "source": "Heavenly Beast Emporium, Tsukimiyako, Tsukihara",
+        "invoice_id": "heavenly_beast_emporium_settlement_day2630",
+        "method": "Exchange credit; discounted lot, individual net prices not allocated"
+      },
+      "deposited_day": 2630,
+      "deposited_time": "19:14"
+    },
+    {
+      "id": "primordial_oni_bone_marrow_day2630",
+      "name": "Primordial Celestial Oni Bone Marrow",
+      "source_species": "Primordial Celestial Oni",
+      "source_sex": "male",
+      "source_age_years_estimated": 8700,
+      "specimen_age_years_estimated": 14200,
+      "source_affinities": [
+        "Fire",
+        "Earth",
+        "Gravity",
+        "Celestial"
+      ],
+      "donor_identity": "Unknown; not Shuten-dōji",
+      "provenance": "Private collection acquired approximately 70 years earlier; merchant reports same donor for blood, muscle and marrow",
+      "source_attribution": "Non-destructive Genesis and Nexus Eye examination",
+      "quantity": 1,
+      "unit": "sample",
+      "quantity_acquired": 1,
+      "quantity_remaining": 1,
+      "mass_g": 200,
+      "integrity_percent": 99.6,
+      "appearance": "Deep crimson marrow with golden crystalline formations",
+      "arcane_characteristics": [
+        "Primordial Skeletal Architecture: dense mana-enriched skeleton",
+        "Celestial Haematopoiesis: mana-conductive blood cells",
+        "Gravitational Adaptation",
+        "Primordial Skeletal Regeneration",
+        "Adaptive Structural Reinforcement through exertion and cultivation",
+        "Celestial Mana Integration",
+        "Hereditary Structural Stability",
+        "Primordial Marrow Vitality"
+      ],
+      "potential_research": [
+        "Skeletal enhancement",
+        "Blood production and mana conductivity",
+        "Gravitational adaptation",
+        "Hereditary Oni physiology",
+        "Draconic architecture integration",
+        "Skeletal regeneration and longevity"
+      ],
+      "compatibility": "Theoretical, untested; Shuten-dōji has fire and earth affinities, not confirmed gravity or celestial",
+      "classification": "Primordial biological research specimen",
+      "condition": "Intact, unmodified, unconsumed",
+      "owner": "Azra Franks",
+      "current_storage": "Sovereign Spatial Treasury",
+      "compartment": "biological_research_specimens",
+      "temporal_stasis": true,
+      "isolated": true,
+      "consumed": false,
+      "tissue_consumed_g": 0,
+      "whole_specimens_consumed": 0,
+      "list_price_ryo": 18000000,
+      "acquisition": {
+        "merchant": "Fujimoto Kaede",
+        "source": "Heavenly Beast Emporium, Tsukimiyako, Tsukihara",
+        "invoice_id": "heavenly_beast_emporium_settlement_day2630",
+        "method": "Exchange credit; discounted lot, individual net prices not allocated"
+      },
+      "deposited_day": 2630,
+      "deposited_time": "19:14"
     }
   ],
   "transactions": [
@@ -1201,7 +1408,14 @@
           "credit_ryo": 225000000
         }
       ],
-      "note": "The five specimens are transferred and stored in stasis at Azra's instruction. The three offered corpses remain Azra's property pending final settlement, physically displayed in Grand Specimen Appraisal Hall. The complete 11,400-year-old Primordial Astral Dragon from Day 2099 is separately offered for possible sale; not sold or transferred; not the sampled Floor 94 dragon. No royal treasury debit, confirmed cash settlement or usable credit balance inferred."
+      "note": "The five specimens are transferred and stored in stasis at Azra's instruction. The three offered corpses remain Azra's property pending final settlement, physically displayed in Grand Specimen Appraisal Hall. The complete 11,400-year-old Primordial Astral Dragon from Day 2099 is separately offered for possible sale; not sold or transferred; not the sampled Floor 94 dragon. No royal treasury debit, confirmed cash settlement or usable credit balance inferred.",
+      "settlement": {
+        "status": "paid in full",
+        "day": 2630,
+        "time": "19:14",
+        "invoice_id": "heavenly_beast_emporium_settlement_day2630",
+        "amount_ryo": 200000000
+      }
     },
     {
       "id": "merchant_memory_day2630_fujimoto_kaede_specimens",
@@ -1211,6 +1425,250 @@
       "npc": "Fujimoto Kaede",
       "memory": "Azra voluntarily raised the accepted price of the unidentified five-specimen lot from 70 million to 200 million Ryō. Kaede considers him an exceptional trustworthy client and offers priority access to future unidentified stock. He stated he also owns a complete pristine 11,400-year-old Primordial Astral Dragon and is open to selling it. She has not inspected that dragon nor learned the precise identities of the five specimens.",
       "note": "NPC's knowledge restricted to what was shared."
+    },
+    {
+      "id": "deposit_primordial_kitsune_neural_tissue_day2630",
+      "type": "deposit",
+      "day": 2630,
+      "time": "19:14",
+      "item_id": "primordial_kitsune_neural_tissue_day2630",
+      "quantity": 1,
+      "invoice_id": "heavenly_beast_emporium_settlement_day2630"
+    },
+    {
+      "id": "deposit_primordial_kitsune_ocular_tissue_day2630",
+      "type": "deposit",
+      "day": 2630,
+      "time": "19:14",
+      "item_id": "primordial_kitsune_ocular_tissue_day2630",
+      "quantity": 1,
+      "invoice_id": "heavenly_beast_emporium_settlement_day2630"
+    },
+    {
+      "id": "deposit_primordial_kitsune_reproductive_cell_sample_day2630",
+      "type": "deposit",
+      "day": 2630,
+      "time": "19:14",
+      "item_id": "primordial_kitsune_reproductive_cell_sample_day2630",
+      "quantity": 1,
+      "invoice_id": "heavenly_beast_emporium_settlement_day2630"
+    },
+    {
+      "id": "deposit_primordial_oni_blood_day2630",
+      "type": "deposit",
+      "day": 2630,
+      "time": "19:14",
+      "item_id": "primordial_oni_blood_day2630",
+      "quantity": 1,
+      "invoice_id": "heavenly_beast_emporium_settlement_day2630"
+    },
+    {
+      "id": "deposit_primordial_oni_muscular_tissue_day2630",
+      "type": "deposit",
+      "day": 2630,
+      "time": "19:14",
+      "item_id": "primordial_oni_muscular_tissue_day2630",
+      "quantity": 1,
+      "invoice_id": "heavenly_beast_emporium_settlement_day2630"
+    },
+    {
+      "id": "deposit_primordial_oni_bone_marrow_day2630",
+      "type": "deposit",
+      "day": 2630,
+      "time": "19:14",
+      "item_id": "primordial_oni_bone_marrow_day2630",
+      "quantity": 1,
+      "invoice_id": "heavenly_beast_emporium_settlement_day2630"
+    },
+    {
+      "id": "sale_ancient_highland_behemoth_day1497_day2630",
+      "type": "sale",
+      "day": 2630,
+      "time": "19:14",
+      "item_id": "ancient_highland_behemoth_day1497",
+      "quantity": 1,
+      "exchange_credit_ryo": 35000000,
+      "buyer": "Fujimoto Kaede",
+      "prior_inventory_record": {
+        "id": "ancient_highland_behemoth_day1497",
+        "name": "Ancient Highland Behemoth",
+        "rank": "S+",
+        "quantity": 1,
+        "mass_kg_estimated": 190000,
+        "age_years_estimated": 687,
+        "length_m": 24.6,
+        "shoulder_height_m": 11.8,
+        "affinities": [
+          "Earth",
+          "Mineral manipulation"
+        ],
+        "condition": "Complete slain corpse, joints damaged, core and crystalline reservoirs intact, blood and reproductive cell sample selectively harvested; all other materials intact",
+        "compartment": "magical_beast_corpses",
+        "temporal_stasis": true,
+        "owner": "Azra Franks",
+        "deposited_day": 1497,
+        "deposited_time": "11:57",
+        "research_materials": [
+          "mana core",
+          "crystalline mana reservoirs",
+          "living mineral armour",
+          "muscle",
+          "skeletal tissue",
+          "connective tissue",
+          "mineral assimilation organ",
+          "blood",
+          "reproductive cells",
+          "seismic mana organ"
+        ],
+        "research_materials_separately_counted": false,
+        "harvest_history": [
+          {
+            "day": 1649,
+            "blood_ml": 100,
+            "reproductive_cell_samples": 1,
+            "purpose": "dawnward_physiology",
+            "consumed": true
+          }
+        ]
+      },
+      "invoice_id": "heavenly_beast_emporium_settlement_day2630"
+    },
+    {
+      "id": "sale_greater_mountain_wyvern_day1497_day2630",
+      "type": "sale",
+      "day": 2630,
+      "time": "19:14",
+      "item_id": "greater_mountain_wyvern_day1497",
+      "quantity": 1,
+      "exchange_credit_ryo": 17500000,
+      "buyer": "Fujimoto Kaede",
+      "prior_inventory_record": {
+        "id": "greater_mountain_wyvern_day1497",
+        "name": "Greater Mountain Wyvern",
+        "rank": "S",
+        "quantity": 1,
+        "mass_kg_estimated": 14600,
+        "age_years_estimated_min": 280,
+        "length_m": 19.4,
+        "wingspan_m": 36.8,
+        "affinities": [
+          "Wind",
+          "Lightning"
+        ],
+        "mana_core": {
+          "quantity": 1,
+          "type": "Natural integrated dual-affinity core",
+          "condition": "Intact",
+          "separately_harvested": false
+        },
+        "condition": "Complete slain corpse, wings and specialised organs intact, blood and reproductive cell sample selectively harvested; all other materials intact",
+        "compartment": "magical_beast_corpses",
+        "temporal_stasis": true,
+        "owner": "Azra Franks",
+        "deposited_day": 1497,
+        "deposited_time": "13:46",
+        "research_materials": [
+          "dual-affinity mana core",
+          "atmospheric mana absorption organ",
+          "storm breath organ",
+          "flight musculature",
+          "reinforced lightweight skeleton",
+          "metallic scales",
+          "electrically resistant neural tissue",
+          "reproductive cells",
+          "blood"
+        ],
+        "research_materials_separately_counted": false,
+        "harvest_history": [
+          {
+            "day": 1649,
+            "blood_ml": 100,
+            "reproductive_cell_samples": 1,
+            "purpose": "dawnward_physiology",
+            "consumed": true
+          }
+        ]
+      },
+      "invoice_id": "heavenly_beast_emporium_settlement_day2630"
+    },
+    {
+      "id": "sale_primordial_astral_behemoth_day1981_day2630",
+      "type": "sale",
+      "day": 2630,
+      "time": "19:14",
+      "item_id": "primordial_astral_behemoth_day1981",
+      "quantity": 1,
+      "exchange_credit_ryo": 225000000,
+      "buyer": "Fujimoto Kaede",
+      "prior_inventory_record": {
+        "name": "Primordial Astral Behemoth",
+        "day": 1981,
+        "turn": 1353,
+        "quantity": 1,
+        "id": "primordial_astral_behemoth_day1981",
+        "compartment": "magical_beast_corpses",
+        "owner": "Azra Franks",
+        "temporal_stasis": true,
+        "harvested": false,
+        "research_materials_separately_counted": false
+      },
+      "invoice_id": "heavenly_beast_emporium_settlement_day2630"
+    },
+    {
+      "id": "sale_primordial_astral_dragon_day2099_day2630",
+      "type": "sale",
+      "day": 2630,
+      "time": "19:14",
+      "item_id": "primordial_astral_dragon_day2099",
+      "quantity": 1,
+      "exchange_credit_ryo": 400000000,
+      "buyer": "Fujimoto Kaede",
+      "prior_inventory_record": {
+        "name": "Primordial Astral Dragon",
+        "day": 2099,
+        "quantity": 1,
+        "length_m_estimated": 94,
+        "wingspan_m_estimated": 186,
+        "age_estimated": 11400,
+        "residual_mana_percent_estimated": 42,
+        "heart_intact": true,
+        "id": "primordial_astral_dragon_day2099",
+        "compartment": "magical_beast_corpses",
+        "owner": "Azra Franks",
+        "temporal_stasis": true,
+        "harvested": false,
+        "research_materials_separately_counted": false
+      },
+      "invoice_id": "heavenly_beast_emporium_settlement_day2630"
+    },
+    {
+      "id": "heavenly_beast_emporium_settlement_day2630",
+      "type": "commercial_settlement",
+      "day": 2630,
+      "time": "19:14",
+      "merchant": "Fujimoto Kaede",
+      "exchange_credit_ryo": 677500000,
+      "prior_invoice_paid_ryo": 200000000,
+      "new_six_specimens_list_price_ryo": 117000000,
+      "discount_ryo": 17000000,
+      "new_invoice_paid_ryo": 100000000,
+      "currency_received_ryo": 100000000,
+      "remaining_exchange_credit_ryo": 277500000,
+      "personal_currency_balance_ryo": 100320000,
+      "royal_treasury_debit_g": 0,
+      "credit_cash_conversion": "Full value within 30 days, no commission",
+      "private_collectors_meeting_day": 2633,
+      "location": "Heavenly Beast Emporium",
+      "collectors": [
+        "House Amatsuki",
+        "House Kurogane",
+        "Lord Hoshino",
+        "Lady Fujihara",
+        "Imperial Retired Hunters' Association",
+        "Master Seimei",
+        "House Ryūzaki"
+      ],
+      "note": "No global checkpoint reconciliation; this transaction supersedes earlier provisional exchange figures. No research applications implemented."
     }
   ],
   "integration_rules": [
