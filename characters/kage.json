@@ -1,0 +1,142 @@
+{
+  "id": "kage",
+  "name": "Kage (影)",
+  "title": "Eternal Shadow Spirit",
+  "creator": "King Azra Franks",
+  "classification": "Primordial Sovereign Shikigami",
+  "rank": "SSS",
+  "species": "Artificial Spiritual Entity",
+  "gender": "Masculine",
+  "created_day": 2635,
+  "affinities": [
+    "Darkness",
+    "Spiritual",
+    "Spatial",
+    "Illusion",
+    "Void"
+  ],
+  "lifespan": "Indefinite, dependent on core integrity",
+  "consciousness": "Independent artificial consciousness",
+  "allegiance": "Eternal loyalty to Azra Franks, independent reasoning preserved",
+  "appearance": {
+    "height_cm": 220,
+    "body": "Obsidian-black featureless humanoid, luminous white eyes, flowing shadow robes, silver inscriptions, faint black mist",
+    "voice": "Deep calm refined masculine",
+    "alternative_forms": [
+      "shadow wolf",
+      "raven",
+      "serpentine spirit",
+      "mist",
+      "small humanoid",
+      "intangible presence"
+    ]
+  },
+  "personality": [
+    "intelligent",
+    "calm",
+    "formal",
+    "loyal",
+    "analytical",
+    "curious",
+    "independent initiative",
+    "dry humour"
+  ],
+  "materials_consumed": [
+    {
+      "name": "Sovereign Mana Crystal",
+      "grams": 1000
+    },
+    {
+      "name": "Primordial Genesisium",
+      "grams": 500
+    },
+    {
+      "name": "Primordial Empyreanium",
+      "grams": 500
+    },
+    {
+      "name": "Primordial Netherium",
+      "grams": 500
+    },
+    {
+      "name": "Primordial Astralium",
+      "grams": 250
+    }
+  ],
+  "biological_specimens_consumed": 0,
+  "genesisium_purchase": {
+    "grams": 500,
+    "price_ryo": 2000000,
+    "strong_mana_crystals": 1,
+    "seller": "Lord Ryūzaki Takahiro",
+    "royal_gold": 0
+  },
+  "architecture": {
+    "Eternal Shadow Core": "Identity, memories, manifestation, dimensional anchoring, reconstruction",
+    "Sovereign Mana Heart": "Autonomous generation, storage, compression, circulation and regulation",
+    "Spiritual Cultivation Core": "Continuous cultivation, ambient assimilation and refinement",
+    "Dimensional Mana Reservoir": "Multidimensional storage, circulation and expansion",
+    "Yin–Yang Equilibrium Network": "Five-affinity and structural harmonisation",
+    "Spiritual Consciousness Network": "Independent reasoning, emotion, memory, learning and personality"
+  },
+  "mana": {
+    "initial_capacity": "One SS+ rank dragon equivalent",
+    "quality": "Primordial-grade",
+    "recovery": "Autonomous generation and ambient assimilation; numeric rate not established",
+    "development": "No predetermined artificial ceiling"
+  },
+  "innate_abilities": [
+    "Eternal Shadow Manifestation",
+    "Sovereign Shadow Domain",
+    "Eternal Shadow Dimension",
+    "Sovereign Spiritual Perception",
+    "Eternal Shadow Illusion",
+    "Primordial Void Architecture",
+    "Eternal Spiritual Regeneration"
+  ],
+  "magical_abilities": [
+    "Sovereign Shadow Armament",
+    "Eternal Shadow Legion",
+    "Primordial Void Magic",
+    "Sovereign Spatial Magic",
+    "Eternal Darkness Magic",
+    "Sovereign Spiritual Magic",
+    "Sovereign Shadow Avatar",
+    "Primordial Shadow Eclipse"
+  ],
+  "residence": {
+    "name": "Eternal Shadow Dimension",
+    "anchor": "Azra's natural shadow",
+    "independent": true,
+    "functions": [
+      "storage",
+      "cultivation",
+      "recovery",
+      "voluntary manifestation",
+      "progressive expansion"
+    ],
+    "interference_with_azra": false
+  },
+  "contract": [
+    "Eternal allegiance",
+    "direct spiritual communication",
+    "voluntary summoning and dismissal",
+    "signature recognition",
+    "information exchange",
+    "optional sensory sharing",
+    "voluntary mana transfer",
+    "dimensional connection",
+    "independent existence",
+    "preservation through reconstruction"
+  ],
+  "cultivation": "Continuous autonomous generation, refinement, learning and spiritual evolution",
+  "limitations": "Reconstruction requires intact Eternal Shadow Core; output and manifestations depend on mana and proficiency; no food, water, oxygen or biological sleep required",
+  "validation": "Initial manifestation, consciousness, affinity equilibrium, mana capacity benchmark, contract, residence and regeneration validated in simulation; long-term development not yet observed",
+  "research_references": [
+    "Primordial Divine Astral Dragon Mana Heart",
+    "Primordial Empyrean Dragon Cultivation Core",
+    "Primordial Divine Empyrean Dragon Spiritual Core",
+    "Primordial Divine Genesis Dragon Origin Core"
+  ],
+  "inventory_reconciliation": "Material consumption recorded here; central inventory balances not verified or updated. Global checkpoint unchanged."
+}
