@@ -175,7 +175,11 @@
       "isolated": true
     },
     "personal_belongings": {
-      "contents": [],
+      "contents": [
+        "eternal_radiance",
+        "eternal_resolve",
+        "eternal_moonlight"
+      ],
       "stasis": true,
       "isolated": true
     },
@@ -1192,11 +1196,11 @@
       "name": "Primordial Empyreanium",
       "former_label": "Unidentified Iridescent Metal",
       "type": "Extremely rare naturally occurring primordial magical metal",
-      "quantity": 18.6,
+      "quantity": 18.076,
       "unit": "kg",
-      "mass_kg": 18.6,
+      "mass_kg": 18.076,
       "quantity_acquired": 18.6,
-      "quantity_remaining": 18.6,
+      "quantity_remaining": 18.076,
       "purity_percent": 99.96,
       "age_years_estimated": 87400,
       "appearance": "Dark silver with shifting violet, golden and azure reflections",
@@ -1229,8 +1233,20 @@
         "Primordial Voidsteel": "Dimensional stability and void affinity",
         "Primordial Empyreanium": "Multidimensional architecture, spiritual resonance and multi-affinity harmonisation"
       },
-      "research_note": "Particularly relevant to internal arcane architecture in Primordial Celestial Forging Scripture; compatibility with existing primordial metals untested.",
-      "quantity_consumed_kg": 0
+      "research_note": "Used successfully in Kage and in Eternal Trinity Empyreanium/Astralium alloy; remaining stock based on recorded consumption only.",
+      "quantity_consumed_kg": 0.524,
+      "consumption_history": [
+        {
+          "record": "characters/kage.json",
+          "quantity_kg": 0.5,
+          "note": "Previously recorded creation debit not posted in this vault's quantity; reconciled once."
+        },
+        {
+          "record": "items/eternal_trinity.json",
+          "day": 2643,
+          "quantity_kg": 0.024
+        }
+      ]
     },
     {
       "classification": "Primordial",
@@ -2211,6 +2227,57 @@
       "cost_ryo": 65000000,
       "research_note": "Oldest original biological donor encountered during the collectors' gathering. Hereditary information exceptionally comprehensive; no separately harvestable organs or ocular tissue. May support theoretical artificial primordial physiology research.",
       "research_status": "No compatibility testing, harvesting, consumption, biological modification or abilities granted."
+    },
+    {
+      "id": "eternal_radiance",
+      "name": "Eternal Radiance",
+      "classification": "Primordial Royal Jewellery",
+      "owner": "Azra Franks",
+      "intended_wearer": "Aurelia",
+      "quantity": 1,
+      "unit": "ring in matching presentation box",
+      "quantity_remaining": 1,
+      "record": "items/eternal_trinity.json",
+      "created_day": 2643,
+      "compartment": "personal_belongings",
+      "current_storage": "Sovereign Spatial Treasury",
+      "status": "Complete; unpresented; private",
+      "temporal_stasis": true,
+      "isolated": true
+    },
+    {
+      "id": "eternal_resolve",
+      "name": "Eternal Resolve",
+      "classification": "Primordial Royal Jewellery",
+      "owner": "Azra Franks",
+      "intended_wearer": "Anastasia",
+      "quantity": 1,
+      "unit": "ring in matching presentation box",
+      "quantity_remaining": 1,
+      "record": "items/eternal_trinity.json",
+      "created_day": 2643,
+      "compartment": "personal_belongings",
+      "current_storage": "Sovereign Spatial Treasury",
+      "status": "Complete; unpresented; private",
+      "temporal_stasis": true,
+      "isolated": true
+    },
+    {
+      "id": "eternal_moonlight",
+      "name": "Eternal Moonlight",
+      "classification": "Primordial Royal Jewellery",
+      "owner": "Azra Franks",
+      "intended_wearer": "Victoria",
+      "quantity": 1,
+      "unit": "ring in matching presentation box",
+      "quantity_remaining": 1,
+      "record": "items/eternal_trinity.json",
+      "created_day": 2643,
+      "compartment": "personal_belongings",
+      "current_storage": "Sovereign Spatial Treasury",
+      "status": "Complete; unpresented; private",
+      "temporal_stasis": true,
+      "isolated": true
     }
   ],
   "transactions": [
@@ -3306,6 +3373,62 @@
       "isolated": true,
       "original_preservation_vessel": true,
       "ownership_transferred": true
+    },
+    {
+      "id": "kage_prior_empyreanium_reconciliation",
+      "type": "historical_material_consumption_reconciliation",
+      "item_id": "primordial_empyreanium_day2633",
+      "quantity_removed_kg": 0.5,
+      "record": "characters/kage.json",
+      "note": "Already consumed during Kage creation; not a second use."
+    },
+    {
+      "id": "eternal_trinity_creation_day2643",
+      "type": "crafting_consumption_and_deposit",
+      "day": 2643,
+      "record": "items/eternal_trinity.json",
+      "consumed": {
+        "grams": {
+          "Primordial Empyreanium": 24,
+          "Primordial Astralium": 3,
+          "Sovereign Mana Crystal": 3,
+          "Decorative precious metals": 3
+        },
+        "gemstones": [
+          {
+            "name": "Sovereign Golden Diamond",
+            "quantity": 1,
+            "carats_each": 5
+          },
+          {
+            "name": "Sovereign Azure Diamond",
+            "quantity": 1,
+            "carats_each": 5
+          },
+          {
+            "name": "Sovereign Rose Diamond",
+            "quantity": 1,
+            "carats_each": 5
+          },
+          {
+            "name": "Flawless white diamonds",
+            "quantity": 36
+          }
+        ],
+        "primordial_genesium": 0,
+        "box_material_quantities": "Not specified separately; no invented stock debit",
+        "crown_gold_debit": 0
+      },
+      "created_item_ids": [
+        "eternal_radiance",
+        "eternal_resolve",
+        "eternal_moonlight"
+      ],
+      "created_presentation_boxes": 3,
+      "empyreanium_remaining_kg": 18.076,
+      "other_material_balances": "Exact opening balances not independently established; consumption recorded once here, no invented remaining quantities.",
+      "crown_treasury_debit_G": 0,
+      "private": true
     }
   ],
   "integration_rules": [
@@ -3345,6 +3468,7 @@
     "inventory/primordial_celestial_ravager.json",
     "research/silverthorn_hereditary_project_day_2577.json",
     "inventory/primordial_fate_chimera_floor96_day2577.json",
-    "inventory/primordial_chronos_serpent_floor96_day2577.json"
+    "inventory/primordial_chronos_serpent_floor96_day2577.json",
+    "items/eternal_trinity.json"
   ]
 }
