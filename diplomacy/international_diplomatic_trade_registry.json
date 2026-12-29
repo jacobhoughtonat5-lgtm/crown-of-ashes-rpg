@@ -1,0 +1,90 @@
+{
+  "day": 2638,
+  "authority": "Royal Council of Dravenhold",
+  "oversight": {
+    "diplomacy": "Rowan",
+    "commerce": "Marcelle"
+  },
+  "partners": [
+    {
+      "name": "Varkessian Empire",
+      "status": "Established imperial and international treaty partner",
+      "communications_network": true
+    },
+    {
+      "name": "Kingdom of Valmere",
+      "status": "Tributary state under Queen Adelaide Vaelmont; domestic autonomy",
+      "tribute_G_monthly": 15000000,
+      "initial_six_months_G_monthly": 5000000,
+      "railway": "Integrated",
+      "development_funding_share": 0.5,
+      "communications_network": true,
+      "actual_receipts": "Unverified"
+    },
+    {
+      "name": "Kingdom of Aurelmont",
+      "capital": "Auremont",
+      "monarch": "King Frederick IV",
+      "representative": "Princess Seraphina Aurelmont",
+      "status": "Independent ratified treaty partner",
+      "commodity_treaty": {
+        "signed_day": 2335,
+        "duration_years": 20,
+        "annual_gross_G": 215000000,
+        "actual_receipts": "Unverified"
+      },
+      "railway": {
+        "length_km": 3800,
+        "dravenhold_ownership_percent": 100,
+        "progress": "Unverified"
+      },
+      "other": [
+        "Permanent Westhaven trading quarter",
+        "Direct maritime routes",
+        "Reciprocal preferential tariffs"
+      ],
+      "communications_network": {
+        "regional_relays": 4,
+        "terminals": 150,
+        "implementation": "Unverified"
+      },
+      "source": "characters/seraphina_aurelmont.json"
+    },
+    {
+      "name": "Kingdom of Everwinter",
+      "capital": "Winterspire",
+      "monarch": "Queen Isolde Everwinter",
+      "house": "Everwinter",
+      "status": "Independent established international treaty partner",
+      "area_km2": 1860000,
+      "population": 14800000,
+      "annual_revenue_G": 2650000000,
+      "treasury_G": 8400000000,
+      "industries": [
+        "Enchanted metallurgy",
+        "Crystals",
+        "Alchemy",
+        "Cold-climate agriculture",
+        "Maritime commerce",
+        "Textiles"
+      ],
+      "communications_network": true,
+      "exact_treaty_terms": "Not recovered",
+      "source": "Prior campaign conversation records; not independently verified in repository"
+    },
+    {
+      "name": "Sovereign Isles of Tsukihara",
+      "capital": "Tsukimiyako",
+      "status": "Informal contacts and private commerce; no formal national treaty",
+      "population": 18000000,
+      "area_km2": 620000
+    }
+  ],
+  "other_known_polities": [
+    "Dominion of Elarith",
+    "Holy Kingdom of Solthar",
+    "Northern Iron Clans"
+  ],
+  "other_status": "Current treaty status not reconciled; historical nation files may be stale.",
+  "rules": "Registry records existing relations only. No new treaty, alliance, revenue credit or expenditure authorised. National statistics are historical reference figures, not newly audited. Does not replace global checkpoint."
+}
