@@ -1,0 +1,75 @@
+{
+  "name": "Grand Residential District — Grand Expansion",
+  "day": 2662,
+  "authority": "King Azra Franks",
+  "status": "Authorised; commencement ordered",
+  "budget_G": 65000000,
+  "financial_status": "Allocated once; central treasury balance reconciliation pending",
+  "additional_capacity": 400000,
+  "capital_capacity_planning_baseline": 300000,
+  "capital_capacity_target": 700000,
+  "area_km2": 50,
+  "workforce": {
+    "total_RACC": 30000,
+    "assigned": 20000,
+    "available": 10000,
+    "divisions": 80,
+    "residential": 12000,
+    "commercial_public": 3000,
+    "transport": 2000,
+    "utilities": 2000,
+    "logistics": 1000
+  },
+  "housing": {
+    "affordable_family": 30000,
+    "standard_family": 25000,
+    "townhouses": 15000,
+    "apartment_buildings": 1000,
+    "premium": 5000
+  },
+  "facilities": {
+    "primary_schools": 80,
+    "secondary_schools": 40,
+    "clinics": 40,
+    "hospitals": 4,
+    "marketplaces": 40,
+    "commercial_centres": 20,
+    "parks": 80,
+    "recreation_complexes": 20,
+    "railway_stations": 12,
+    "emergency_centres": 16
+  },
+  "land_km2": {
+    "residential": 24,
+    "commercial": 4,
+    "education_health": 3,
+    "parks": 5,
+    "transport_utilities": 9,
+    "reserve": 5
+  },
+  "budget_breakdown_G": {
+    "housing": 34000000,
+    "commercial": 4200000,
+    "education": 3600000,
+    "health": 4500000,
+    "transport": 5400000,
+    "utilities": 5800000,
+    "parks": 1500000,
+    "contingency": 6000000
+  },
+  "suppliers": [
+    "Ashen Basin Royal Mining and Metalworks",
+    "Ironhollow Mine",
+    "Royal Southern Forestry",
+    "Royal Industrial District",
+    "Royal Arcane Railway"
+  ],
+  "cost_policy": "Existing payroll not charged twice; internal materials at production and logistics cost; no internal profit margin",
+  "schedule": {
+    "start_day": 2662,
+    "target_day": 2752,
+    "duration_days": 90,
+    "estimate": true
+  },
+  "note": "Capital capacity baseline is current council planning assumption; older records may differ. No unrelated construction authorised. Military rural aid engineers unaffected."
+}
