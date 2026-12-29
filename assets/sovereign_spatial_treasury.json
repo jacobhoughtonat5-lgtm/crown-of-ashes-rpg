@@ -99,14 +99,19 @@
         "primordial_world_dragon_eye_day2329_turn1840",
         "primordial_spirit_dragon_eye_day2329_turn1840",
         "primordial_fate_serpent_eye_day2329_turn1840",
-        "primordial_eclipse_phoenix_eye_day2329_turn1840"
+        "primordial_eclipse_phoenix_eye_day2329_turn1840",
+        "primordial_celestial_oracle_dragon_eye_day2630",
+        "primordial_astral_celestial_serpent_neural_tissue_day2630",
+        "primordial_empyrean_sovereign_chimera_blood_day2630",
+        "primordial_divine_celestial_dragon_reproductive_cell_sample_day2630"
       ],
       "stasis": true,
       "isolated": true
     },
     "mana_cores_and_magical_organs": {
       "contents": [
-        "primordial_origin_dragon_mana_heart_day2329_turn1840"
+        "primordial_origin_dragon_mana_heart_day2329_turn1840",
+        "primordial_abyssal_void_dragon_mana_heart_day2630"
       ],
       "stasis": true,
       "isolated": true
@@ -543,6 +548,291 @@
         "record": "research/silverthorn_hereditary_project_day_2577.json"
       },
       "record": "inventory/primordial_astral_dragon_floor94_day2577.json"
+    },
+    {
+      "id": "primordial_celestial_oracle_dragon_eye_day2630",
+      "name": "Primordial Celestial Oracle Dragon Eye",
+      "former_label": "Golden Ocular Specimen",
+      "unit": "eye",
+      "quantity": 1,
+      "diameter_cm": 34,
+      "source_age_years_estimated": 28400,
+      "specimen_age_years_estimated": 12600,
+      "integrity_percent": 99.4,
+      "appearance": "Golden iris, six violet rings, white diamond-shaped pupil",
+      "source_affinities": [
+        "Temporal",
+        "Spatial",
+        "Celestial",
+        "Spiritual"
+      ],
+      "arcane_characteristics": [
+        "Foresight resonance",
+        "Dimensional and spiritual vision",
+        "Temporal echo perception",
+        "Illusion discernment",
+        "Multidimensional awareness"
+      ],
+      "condition": "Complete preserved eye; intact and unmodified; no tissue removed",
+      "cost_ryo": 40000000,
+      "compartment": "biological_research_specimens",
+      "classification": "Primordial biological research specimen",
+      "quantity_acquired": 1,
+      "quantity_remaining": 1,
+      "tissue_consumed_g": 0,
+      "whole_specimens_consumed": 0,
+      "consumed": false,
+      "owner": "Azra Franks",
+      "current_storage": "Sovereign Spatial Treasury",
+      "temporal_stasis": true,
+      "isolated": true,
+      "deposited_day": 2630,
+      "deposited_time": "17:07",
+      "acquisition": {
+        "merchant": "Fujimoto Kaede",
+        "source": "Heavenly Beast Emporium — Private Biological Research Chamber",
+        "city": "Tsukimiyako (Moon Capital)",
+        "region": "Sovereign Isles of Tsukihara",
+        "method": "Agreed purchase; transfer to Azra authorised",
+        "invoice_id": "heavenly_beast_emporium_five_specimens_day2630"
+      },
+      "identification": {
+        "method": "Non-destructive examination using Azra's Genesis and Nexus Eyes",
+        "identification_private": true,
+        "merchant_knows_exact_identity": false,
+        "notes": "Documented arcane properties are specimen observations; research applications remain untested. No new abilities or modifications granted to Azra."
+      }
+    },
+    {
+      "id": "primordial_astral_celestial_serpent_neural_tissue_day2630",
+      "name": "Primordial Astral Celestial Serpent Neural Tissue",
+      "former_label": "Crystalline Neural Tissue",
+      "unit": "g",
+      "quantity": 350,
+      "mass_g": 350,
+      "source_age_years_estimated": 42700,
+      "specimen_age_years_estimated": 18300,
+      "integrity_percent": 99.8,
+      "appearance": "Translucent crystalline tissue with silver and golden mana pathways",
+      "source_affinities": [
+        "Astral",
+        "Spatial",
+        "Celestial",
+        "Lightning"
+      ],
+      "arcane_characteristics": [
+        "Parallel cognition",
+        "Multidimensional cognition",
+        "Memory retention",
+        "Magical synchronisation",
+        "Regenerative properties",
+        "Sensory stability"
+      ],
+      "condition": "Entire acquired 350 g sample intact and unmodified; none consumed",
+      "cost_ryo": 35000000,
+      "compartment": "biological_research_specimens",
+      "classification": "Primordial biological research specimen",
+      "quantity_acquired": 350,
+      "quantity_remaining": 350,
+      "tissue_consumed_g": 0,
+      "whole_specimens_consumed": 0,
+      "consumed": false,
+      "owner": "Azra Franks",
+      "current_storage": "Sovereign Spatial Treasury",
+      "temporal_stasis": true,
+      "isolated": true,
+      "deposited_day": 2630,
+      "deposited_time": "17:07",
+      "acquisition": {
+        "merchant": "Fujimoto Kaede",
+        "source": "Heavenly Beast Emporium — Private Biological Research Chamber",
+        "city": "Tsukimiyako (Moon Capital)",
+        "region": "Sovereign Isles of Tsukihara",
+        "method": "Agreed purchase; transfer to Azra authorised",
+        "invoice_id": "heavenly_beast_emporium_five_specimens_day2630"
+      },
+      "identification": {
+        "method": "Non-destructive examination using Azra's Genesis and Nexus Eyes",
+        "identification_private": true,
+        "merchant_knows_exact_identity": false,
+        "notes": "Documented arcane properties are specimen observations; research applications remain untested. No new abilities or modifications granted to Azra."
+      }
+    },
+    {
+      "id": "primordial_abyssal_void_dragon_mana_heart_day2630",
+      "name": "Primordial Abyssal Void Dragon Mana Heart",
+      "former_label": "Black Mana Heart",
+      "unit": "heart",
+      "quantity": 1,
+      "dimensions_cm": [
+        84,
+        62,
+        58
+      ],
+      "mass_kg": 286,
+      "source_age_years_estimated": 56800,
+      "specimen_age_years_estimated": 24600,
+      "integrity_percent": 99.6,
+      "residual_mana_percent": 67.8,
+      "appearance": "Black mana heart containing internal dimensional mana chambers",
+      "source_affinities": [
+        "Void",
+        "Spatial",
+        "Gravity",
+        "Darkness"
+      ],
+      "arcane_characteristics": [
+        "Dimensional mana chambers",
+        "Mana generation in living source organism",
+        "Mana concealment",
+        "Mana assimilation",
+        "Mana stabilisation"
+      ],
+      "condition": "Complete preserved mana heart; intact and unmodified; no material removed",
+      "cost_ryo": 55000000,
+      "compartment": "mana_cores_and_magical_organs",
+      "classification": "Primordial biological research specimen",
+      "quantity_acquired": 1,
+      "quantity_remaining": 1,
+      "tissue_consumed_g": 0,
+      "whole_specimens_consumed": 0,
+      "consumed": false,
+      "owner": "Azra Franks",
+      "current_storage": "Sovereign Spatial Treasury",
+      "temporal_stasis": true,
+      "isolated": true,
+      "deposited_day": 2630,
+      "deposited_time": "17:07",
+      "acquisition": {
+        "merchant": "Fujimoto Kaede",
+        "source": "Heavenly Beast Emporium — Private Biological Research Chamber",
+        "city": "Tsukimiyako (Moon Capital)",
+        "region": "Sovereign Isles of Tsukihara",
+        "method": "Agreed purchase; transfer to Azra authorised",
+        "invoice_id": "heavenly_beast_emporium_five_specimens_day2630"
+      },
+      "identification": {
+        "method": "Non-destructive examination using Azra's Genesis and Nexus Eyes",
+        "identification_private": true,
+        "merchant_knows_exact_identity": false,
+        "notes": "Documented arcane properties are specimen observations; research applications remain untested. No new abilities or modifications granted to Azra."
+      }
+    },
+    {
+      "id": "primordial_empyrean_sovereign_chimera_blood_day2630",
+      "name": "Primordial Empyrean Sovereign Chimera Blood",
+      "former_label": "Iridescent Blood Sample",
+      "unit": "ml",
+      "quantity": 500,
+      "volume_ml": 500,
+      "source_age_years_estimated": 38500,
+      "specimen_age_years_estimated": 21200,
+      "integrity_percent": 99.9,
+      "appearance": "Iridescent blood containing harmonious multi-affinity mana signatures",
+      "source_affinities": [
+        "Fire",
+        "Water",
+        "Earth",
+        "Wind",
+        "Lightning",
+        "Light",
+        "Darkness",
+        "Spatial",
+        "Gravity",
+        "Spiritual",
+        "Life",
+        "Astral"
+      ],
+      "arcane_characteristics": [
+        "Twelve-affinity harmonisation",
+        "Stable adaptive vitality",
+        "Multi-affinity mana compatibility"
+      ],
+      "condition": "Entire 500 ml sample preserved; no material removed",
+      "cost_ryo": 25000000,
+      "compartment": "biological_research_specimens",
+      "classification": "Primordial biological research specimen",
+      "quantity_acquired": 500,
+      "quantity_remaining": 500,
+      "tissue_consumed_g": 0,
+      "whole_specimens_consumed": 0,
+      "consumed": false,
+      "owner": "Azra Franks",
+      "current_storage": "Sovereign Spatial Treasury",
+      "temporal_stasis": true,
+      "isolated": true,
+      "deposited_day": 2630,
+      "deposited_time": "17:07",
+      "acquisition": {
+        "merchant": "Fujimoto Kaede",
+        "source": "Heavenly Beast Emporium — Private Biological Research Chamber",
+        "city": "Tsukimiyako (Moon Capital)",
+        "region": "Sovereign Isles of Tsukihara",
+        "method": "Agreed purchase; transfer to Azra authorised",
+        "invoice_id": "heavenly_beast_emporium_five_specimens_day2630"
+      },
+      "identification": {
+        "method": "Non-destructive examination using Azra's Genesis and Nexus Eyes",
+        "identification_private": true,
+        "merchant_knows_exact_identity": false,
+        "notes": "Documented arcane properties are specimen observations; research applications remain untested. No new abilities or modifications granted to Azra."
+      }
+    },
+    {
+      "id": "primordial_divine_celestial_dragon_reproductive_cell_sample_day2630",
+      "name": "Primordial Divine Celestial Dragon Reproductive Cell Sample",
+      "former_label": "Ancient Biological Vessel",
+      "unit": "sample",
+      "quantity": 1,
+      "source_age_years_estimated": 74200,
+      "specimen_age_years_estimated": 36800,
+      "integrity_percent": 99.97,
+      "hereditary_integrity_percent": 100,
+      "source_affinities": [
+        "Celestial",
+        "Astral",
+        "Spatial",
+        "Temporal",
+        "Gravity",
+        "Light",
+        "Spiritual",
+        "Life"
+      ],
+      "arcane_characteristics": [
+        "Hereditary information preserved",
+        "Magical longevity architecture",
+        "Mana architecture",
+        "Magical physical architecture"
+      ],
+      "condition": "Preserved sample intact, unmodified and unconsumed",
+      "cost_ryo": 45000000,
+      "compartment": "biological_research_specimens",
+      "classification": "Primordial biological research specimen",
+      "quantity_acquired": 1,
+      "quantity_remaining": 1,
+      "tissue_consumed_g": 0,
+      "whole_specimens_consumed": 0,
+      "consumed": false,
+      "owner": "Azra Franks",
+      "current_storage": "Sovereign Spatial Treasury",
+      "temporal_stasis": true,
+      "isolated": true,
+      "deposited_day": 2630,
+      "deposited_time": "17:07",
+      "acquisition": {
+        "merchant": "Fujimoto Kaede",
+        "source": "Heavenly Beast Emporium — Private Biological Research Chamber",
+        "city": "Tsukimiyako (Moon Capital)",
+        "region": "Sovereign Isles of Tsukihara",
+        "method": "Agreed purchase; transfer to Azra authorised",
+        "invoice_id": "heavenly_beast_emporium_five_specimens_day2630"
+      },
+      "identification": {
+        "method": "Non-destructive examination using Azra's Genesis and Nexus Eyes",
+        "identification_private": true,
+        "merchant_knows_exact_identity": false,
+        "notes": "Documented arcane properties are specimen observations; research applications remain untested. No new abilities or modifications granted to Azra."
+      }
     }
   ],
   "transactions": [
@@ -779,6 +1069,148 @@
       ],
       "whole_specimens_consumed": 0,
       "note": "One previously narrated debit; not charged again at implantation. World Dragon Eye cumulative 2g including earlier 1g Nexus research. No Vaelthar or Nytharion."
+    },
+    {
+      "id": "deposit_primordial_celestial_oracle_dragon_eye_day2630",
+      "type": "deposit",
+      "item_id": "primordial_celestial_oracle_dragon_eye_day2630",
+      "quantity": 1,
+      "unit": "eye",
+      "day": 2630,
+      "time": "17:07",
+      "source": "Heavenly Beast Emporium; Fujimoto Kaede",
+      "destination": "biological_research_specimens",
+      "invoice_id": "heavenly_beast_emporium_five_specimens_day2630",
+      "ownership_transferred": true
+    },
+    {
+      "id": "deposit_primordial_astral_celestial_serpent_neural_tissue_day2630",
+      "type": "deposit",
+      "item_id": "primordial_astral_celestial_serpent_neural_tissue_day2630",
+      "quantity": 350,
+      "unit": "g",
+      "day": 2630,
+      "time": "17:07",
+      "source": "Heavenly Beast Emporium; Fujimoto Kaede",
+      "destination": "biological_research_specimens",
+      "invoice_id": "heavenly_beast_emporium_five_specimens_day2630",
+      "ownership_transferred": true
+    },
+    {
+      "id": "deposit_primordial_abyssal_void_dragon_mana_heart_day2630",
+      "type": "deposit",
+      "item_id": "primordial_abyssal_void_dragon_mana_heart_day2630",
+      "quantity": 1,
+      "unit": "heart",
+      "day": 2630,
+      "time": "17:07",
+      "source": "Heavenly Beast Emporium; Fujimoto Kaede",
+      "destination": "mana_cores_and_magical_organs",
+      "invoice_id": "heavenly_beast_emporium_five_specimens_day2630",
+      "ownership_transferred": true
+    },
+    {
+      "id": "deposit_primordial_empyrean_sovereign_chimera_blood_day2630",
+      "type": "deposit",
+      "item_id": "primordial_empyrean_sovereign_chimera_blood_day2630",
+      "quantity": 500,
+      "unit": "ml",
+      "day": 2630,
+      "time": "17:07",
+      "source": "Heavenly Beast Emporium; Fujimoto Kaede",
+      "destination": "biological_research_specimens",
+      "invoice_id": "heavenly_beast_emporium_five_specimens_day2630",
+      "ownership_transferred": true
+    },
+    {
+      "id": "deposit_primordial_divine_celestial_dragon_reproductive_cell_sample_day2630",
+      "type": "deposit",
+      "item_id": "primordial_divine_celestial_dragon_reproductive_cell_sample_day2630",
+      "quantity": 1,
+      "unit": "sample",
+      "day": 2630,
+      "time": "17:07",
+      "source": "Heavenly Beast Emporium; Fujimoto Kaede",
+      "destination": "biological_research_specimens",
+      "invoice_id": "heavenly_beast_emporium_five_specimens_day2630",
+      "ownership_transferred": true
+    },
+    {
+      "id": "heavenly_beast_emporium_five_specimens_day2630",
+      "type": "purchase",
+      "day": 2630,
+      "time": "17:07",
+      "source": "Heavenly Beast Emporium — Fujimoto Kaede",
+      "buyer": "Azra Franks",
+      "currency": "Ryō",
+      "items": [
+        {
+          "item_id": "primordial_celestial_oracle_dragon_eye_day2630",
+          "quantity": 1,
+          "unit": "eye",
+          "agreed_price_ryo": 40000000,
+          "source_stock_delta": -1
+        },
+        {
+          "item_id": "primordial_astral_celestial_serpent_neural_tissue_day2630",
+          "quantity": 350,
+          "unit": "g",
+          "agreed_price_ryo": 35000000,
+          "source_stock_delta": -350
+        },
+        {
+          "item_id": "primordial_abyssal_void_dragon_mana_heart_day2630",
+          "quantity": 1,
+          "unit": "heart",
+          "agreed_price_ryo": 55000000,
+          "source_stock_delta": -1
+        },
+        {
+          "item_id": "primordial_empyrean_sovereign_chimera_blood_day2630",
+          "quantity": 500,
+          "unit": "ml",
+          "agreed_price_ryo": 25000000,
+          "source_stock_delta": -500
+        },
+        {
+          "item_id": "primordial_divine_celestial_dragon_reproductive_cell_sample_day2630",
+          "quantity": 1,
+          "unit": "sample",
+          "agreed_price_ryo": 45000000,
+          "source_stock_delta": -1
+        }
+      ],
+      "original_bulk_quote_ryo": 70000000,
+      "agreed_total_ryo": 200000000,
+      "ownership_transfer_complete": true,
+      "settlement_status": "Accepted invoice; payment method and final barter transfer not yet confirmed",
+      "proposed_exchange_credit_ryo": 277500000,
+      "provisional_remaining_credit_after_invoice_ryo": 77500000,
+      "existing_local_cash_ryo": 320000,
+      "proposed_exchange_items": [
+        {
+          "item_id": "ancient_highland_behemoth_day1497",
+          "credit_ryo": 35000000
+        },
+        {
+          "item_id": "greater_mountain_wyvern_day1497",
+          "credit_ryo": 17500000
+        },
+        {
+          "item_id": "primordial_astral_behemoth_day1981",
+          "credit_ryo": 225000000
+        }
+      ],
+      "note": "The five specimens are transferred and stored in stasis at Azra's instruction. The three offered corpses remain Azra's property pending final settlement, physically displayed in Grand Specimen Appraisal Hall. The complete 11,400-year-old Primordial Astral Dragon from Day 2099 is separately offered for possible sale; not sold or transferred; not the sampled Floor 94 dragon. No royal treasury debit, confirmed cash settlement or usable credit balance inferred."
+    },
+    {
+      "id": "merchant_memory_day2630_fujimoto_kaede_specimens",
+      "type": "acquisition_context",
+      "day": 2630,
+      "time": "17:07",
+      "npc": "Fujimoto Kaede",
+      "memory": "Azra voluntarily raised the accepted price of the unidentified five-specimen lot from 70 million to 200 million Ryō. Kaede considers him an exceptional trustworthy client and offers priority access to future unidentified stock. He stated he also owns a complete pristine 11,400-year-old Primordial Astral Dragon and is open to selling it. She has not inspected that dragon nor learned the precise identities of the five specimens.",
+      "note": "NPC's knowledge restricted to what was shared."
     }
   ],
   "integration_rules": [
