@@ -1,0 +1,106 @@
+{
+  "day": 2665,
+  "end_time": "23:35",
+  "title": "The Eternal Trinity — Three engagements",
+  "player": "Azra Franks",
+  "timeline": [
+    [
+      "06:15–06:51",
+      "Retrieved Eternal Moonlight, woke Victoria, visited garden of earlier confession. Kissed, requested secrecy, proposed at 06:45; Victoria accepted tearfully. Ring placed on left ring finger at 06:46, kissed ring, embraced. Soul Recognition synchronised."
+    ],
+    [
+      "06:52–11:20",
+      "Explained plan to propose to sisters separately. Private Westhaven breakfast, hillside cuddling, kisses, reminiscing, future family. Half hour kissing from 10:46. Victoria chose to remain in Westhaven shopping, lunch and reading to preserve surprise. Azra told her Lysandra cried when granting blessing."
+    ],
+    [
+      "11:23–13:43",
+      "Returned to castle, found Anastasia studying Sovereign Transcendent State in library. Invited romantic lunch and walk. She chose Noble District private terrace and garden of their earlier dance/confession. Midnight-blue silver dress, romantic lunch, returned garden."
+    ],
+    [
+      "13:44–13:52",
+      "Azra requested secrecy from Aurelia, declared love, knelt and proposed with Eternal Resolve. Anastasia accepted tearfully, especially moved by engraving My Strength, My Equal, My Eternity. Ring placed left ring finger, kissed ring, embraced and kissed. Soul Recognition synchronised."
+    ],
+    [
+      "13:53–16:42",
+      "Confirmed Victoria's engagement and parental blessings. Anastasia chose secluded western island; relaxed, kissed, discussed ring craftsmanship and enchantments, future research, training and children. Chose to join Victoria in Westhaven."
+    ],
+    [
+      "16:44–17:04",
+      "Found Victoria at waterfront cafe with shopping bags and book. Sisters embraced, compared rings and agreed to wait together. Azra declared love, complimented both, kissed them and returned castle."
+    ],
+    [
+      "17:06–20:03",
+      "Found Aurelia reviewing administrative documents in sitting room. Suggested romantic dinner and garden of earlier confession and courtship. She chose candlelit dinner, garden dance and recalled castle rooftop. Ivory gown with gold embroidery. Private Noble District dinner, sunset, returned gardens 19:45, danced under moonlight."
+    ],
+    [
+      "20:04–20:17",
+      "Teased about loving her more, kissed and declared love, knelt and asked Aurelia my Sun and my heart, will you marry me. Aurelia accepted tearfully. Eternal Radiance placed on left ring finger at 20:09, kissed ring, embraced and kissed. Soul Recognition synchronised. Aurelia unaware of sisters' engagements."
+    ],
+    [
+      "20:18–22:15",
+      "Told Aurelia her mother cried at blessing and father mostly remained composed, requested discretion. Slow dance and affectionate kisses. Princess carry to castle rooftop, lay together watching stars, talking and kissing for 90 minutes from 20:45. Discussed wedding, family and preserving private time."
+    ],
+    [
+      "22:16–22:23",
+      "Returned Aurelia to sitting room, teleported to Westhaven, informed Victoria and Anastasia of acceptance. Sisters planned simultaneous ring reveal."
+    ],
+    [
+      "22:24–22:38",
+      "Teleported sisters to castle. Aurelia announced engagement; Victoria and Anastasia revealed their rings together. All three embraced, laughed and cried, compared engravings, recounted proposals and embraced Azra. Proposed surprise visit to imperial parents tomorrow."
+    ],
+    [
+      "22:39–23:35",
+      "Azra agreed, joked that father might shed a tear. All retired to royal bedchamber, affectionate cuddling and conversation, fell asleep together at 23:35."
+    ]
+  ],
+  "relationships": [
+    {
+      "character": "Victoria",
+      "status": "engaged",
+      "accepted": "06:45",
+      "ring": "Eternal Moonlight",
+      "engraving": "My Joy, My Light, My Eternity.",
+      "ring_bestowed": "06:46"
+    },
+    {
+      "character": "Anastasia",
+      "status": "engaged",
+      "accepted": "13:44",
+      "ring": "Eternal Resolve",
+      "engraving": "My Strength, My Equal, My Eternity.",
+      "ring_bestowed": "13:46"
+    },
+    {
+      "character": "Aurelia",
+      "status": "engaged",
+      "accepted": "20:04",
+      "ring": "Eternal Radiance",
+      "engraving": "My Sun, My Heart, My Eternity.",
+      "ring_bestowed": "20:09"
+    }
+  ],
+  "ring_state": {
+    "ownership": "Each ring transferred from Azra's Sovereign Spatial Treasury to respective fiancée; all worn on left ring fingers.",
+    "soul_recognition": "Synchronised for all three",
+    "protective_restorative_spatial_enchantments": "Available",
+    "eternal_union": "Not activated; voluntary"
+  },
+  "npc_memory": {
+    "Victoria": "Private morning proposal, Westhaven breakfast and hillside, secrecy kept, reunited with Anastasia and revealed rings to Aurelia.",
+    "Anastasia": "Private lunch and garden proposal, island afternoon and ring explanation, secrecy kept, Westhaven reunion and shared reveal.",
+    "Aurelia": "Private dinner, garden dance and proposal, rooftop stargazing, surprise discovery of sisters' engagements.",
+    "imperial_parents": "Previously granted blessings; not yet informed of completed engagements."
+  },
+  "next_day": {
+    "day": 2666,
+    "plan": "Surprise visit to Imperial Palace together to announce engagements",
+    "wedding_dates": "Not finalised",
+    "public_announcement": "Pending"
+  },
+  "end_state": {
+    "location": "Dravenhold Royal Castle private royal bedchamber",
+    "Azra": "Asleep with three fiancées",
+    "Kage": "Concealed within Eternal Shadow Dimension"
+  },
+  "reconciliation": "Standalone authoritative memory record for Day 2665. Separate character profiles, item registry, inventory and global save state not modified by this commit. Meal and shopping costs unspecified; no invented deductions."
+}
