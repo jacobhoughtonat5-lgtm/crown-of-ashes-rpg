@@ -1,0 +1,108 @@
+{
+  "id": "primordial_royal_furniture_collection",
+  "canonical": true,
+  "owner": "Azra Franks",
+  "location": "Dravenhold Royal Castle — Private Royal Lounge",
+  "installed": {
+    "day": 2710,
+    "time": "13:42"
+  },
+  "status": "installed and operational",
+  "creator": "Azra Franks",
+  "assistant": "Kage",
+  "design_contributor": "Kōgyoku",
+  "items": [
+    {
+      "id": "primordial_sovereign_cloud_sofa",
+      "name": "Primordial Sovereign Cloud Sofa",
+      "quantity": 1,
+      "grade": "Primordial",
+      "dimensions_cm": {
+        "width": 800,
+        "depth": 400,
+        "backrest_height": 110,
+        "cushion_depth": 60
+      },
+      "configuration": "U-shaped",
+      "capacity_seated": "12–16 adults",
+      "appearance": "Pure white primordial upholstery, platinum floral embroidery, crowned white eagle of House Franks",
+      "frame": "Reinforced royal spiritwood",
+      "fleece_kg": 100
+    },
+    {
+      "id": "primordial_kitsune_tail_pillows",
+      "name": "Primordial Kitsune-Tail Pillows",
+      "quantity": 9,
+      "grade": "Primordial",
+      "each_dimensions_cm": {
+        "length": 200,
+        "max_diameter": 60
+      },
+      "appearance": "Natural curvature, taper, flexibility and coloration modelled on Kōgyoku's tails",
+      "filling": "Primordial Spiritual Cloud Filling",
+      "fleece_total_kg": 54,
+      "softness_relative_to_kogyoku_percent": 95,
+      "assessment": "Kōgyoku personally compared the pillows to her natural tails on Day 2710 at 13:38"
+    }
+  ],
+  "enchantments_per_artefact": {
+    "Eternal Indestructibility": "Permanent structural durability",
+    "Eternal Preservation": "Prevents deterioration",
+    "Sovereign Self-Cleansing": "Removes dirt stains and odours",
+    "Eternal Thermal Comfort": "Maintains comfortable temperatures",
+    "Sovereign Adaptive Cushioning": "Adjusts support and softness per occupant",
+    "Eternal Spiritual Fluffiness": "Continuous spiritual circulation and loft",
+    "Sovereign Shape Restoration": "Automatically restores shape",
+    "Sovereign Mana Generation": "Independent self-sustaining power",
+    "Sovereign Royal Scripture": "Integrates and stabilises inscription network"
+  },
+  "total_active_enchantments": 90,
+  "crafting": {
+    "day": 2710,
+    "start": "13:33",
+    "end": "13:33:26",
+    "location": "Secret Chronos Laboratory",
+    "temporal_ratio": "1:10000",
+    "internal_days": 3,
+    "external_seconds": 25.92,
+    "methods": [
+      "Genesis Eye",
+      "Nexus Eye",
+      "Sovereign Inscription Fingers",
+      "Distributed fibre-level spiritual mana circulation"
+    ],
+    "refined_materials": [
+      "Primordial Sovereign Cloud Fabric",
+      "Primordial Spiritual Cloud Filling"
+    ]
+  },
+  "fleece_transaction": {
+    "source": "Healthy adult non-sapient Primordial Heavenly Cloud Beast",
+    "rank": "SSS",
+    "length_m": 16.4,
+    "affinities": [
+      "Wind",
+      "Light",
+      "Spiritual"
+    ],
+    "location": "Dungeon Floor 92, floating celestial meadow",
+    "collected_by": "Kage",
+    "day": 2710,
+    "time": "13:21",
+    "purity_percent": 99.6,
+    "acquired_kg": 180,
+    "consumed_kg": 154,
+    "remaining_kg": 26,
+    "creature_status": "Alive, healthy and unharmed",
+    "gold_cost": 0,
+    "ledger_status": "Canonical transaction delta; central inventory reconciliation pending; do not duplicate acquisition or consumption"
+  },
+  "auxiliary_materials": {
+    "reinforced_royal_spiritwood_kg": 220,
+    "platinum_decorative_thread_g": 350,
+    "reconciliation": "Availability and deductions pending verification; no additional gold expenditure recorded"
+  },
+  "previous_furniture": "Retained in Sovereign Spatial Treasury, not destroyed; quantities unspecified",
+  "memories": "Aurelia, Anastasia, Victoria and Kōgyoku welcomed and tested the installed furniture. Kōgyoku offered design advice and expressed interest in commissioning pillows. Arthur inspired the tail pillow concept. Kage collected fleece without killing the creature.",
+  "recovery_scope": "Furniture and related transaction only; not a full campaign checkpoint"
+}
