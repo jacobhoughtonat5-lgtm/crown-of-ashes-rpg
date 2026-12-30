@@ -1,0 +1,113 @@
+{
+  "canonical": true,
+  "day": 2698,
+  "recovery": {
+    "day": 2699,
+    "time": "08:15",
+    "location": "Dravenhold Royal Castle — private chambers",
+    "scene": "Azra and Anastasia awaken together; private day reserved for Anastasia. No further action taken.",
+    "turn": null
+  },
+  "marriage": {
+    "spouses": [
+      "Azra Franks",
+      "Anastasia Franks"
+    ],
+    "status": "legally married",
+    "ceremony": "10:25",
+    "registration": "11:12",
+    "recognised_by": [
+      "Varkessian Empire",
+      "Dravenhold"
+    ],
+    "title": "Queen Anastasia Franks",
+    "consent": {
+      "azra": "I do, now and forever",
+      "anastasia": "I do. Now, forever and without hesitation."
+    },
+    "best_man": "Garran Voss",
+    "ring_bearer": "Arthur Voss",
+    "witnesses": [
+      "Garran Voss",
+      "Adrian"
+    ],
+    "rings": [
+      "Eternal Resolve",
+      "Eternal Sovereign"
+    ],
+    "eternal_union": "not activated",
+    "aurelia_marriage": "unchanged"
+  },
+  "timeline": [
+    [
+      "06:45–09:45",
+      "Woke with Aurelia, returned to imperial palace, family breakfast, preparations, public broadcast across five territories, Arthur ring bearer, Garran best man."
+    ],
+    [
+      "10:00–10:22",
+      "Anastasia escorted by Emperor, ivory-white sapphire and silver bridal gown, tiara and veil. Aurelia and Victoria bridesmaids. Azra complimented her as a goddess. Mutual heartfelt vows respecting love, independence and ambitions. Arthur presented ring cushion."
+    ],
+    [
+      "10:23–10:30",
+      "Mutual consent, rings reaffirmed, pronounced married, deeply romantic first kiss, family applause and congratulations."
+    ],
+    [
+      "11:00–11:15",
+      "Both sovereign marriage documents signed, witnessed and sealed. Anastasia adopted Franks surname and queen title."
+    ],
+    [
+      "11:30–12:20",
+      "Official and romantic couple portraits, imperial family, three sisters, Voss family and Arthur, extended friends and ring close-ups. Private kiss portrait intended for chambers. Reproductions pending."
+    ],
+    [
+      "12:30–15:00",
+      "Seven-course wedding luncheon, Emperor toasted Anastasia's determination and independence, six-tier sapphire and silver wedding cake."
+    ],
+    [
+      "15:00–17:55",
+      "Private suite affection, cuddling and conversation. Anastasia recalled reaching Master and later Grandmaster, wishes to continue spatial and gravity research with Azra. No research authorised. Sapphire evening gown with silver embroidery."
+    ],
+    [
+      "17:58–18:20",
+      "Affectionate private flirtation before reception; both looked forward to wedding night and private day."
+    ],
+    [
+      "18:30–20:13",
+      "Wedding dinner, family anecdotes, speeches by Garran, Adrian, Lysandra and Anastasia celebrating love, independence and shared ambitions."
+    ],
+    [
+      "20:15–20:25",
+      "Azra knelt, kissed Eternal Resolve and invited Anastasia to dance as he had Aurelia. Romantic first dance under sapphire and silver lights, ending in dip and kiss."
+    ],
+    [
+      "20:30–22:30",
+      "Celebrated with family and friends, drinks and dancing. Public broadcast concluded."
+    ],
+    [
+      "22:40–night",
+      "Teleported together to Dravenhold private chambers, affectionate wedding night in privacy, slept together."
+    ],
+    [
+      "Day 2699 08:15",
+      "Awoke together, Anastasia affectionate and looking forward to private day."
+    ]
+  ],
+  "relationships": {
+    "anastasia": "Mutual love, legally married, independence and Grandmaster mastery unchanged; Gravity, Spatial, Earth, Wind affinities.",
+    "aurelia": "Supportive wife, marriage Day 2696 unchanged.",
+    "victoria": "Excited for her wedding Day 2700.",
+    "imperial_family": "Warm congratulations and familial affection.",
+    "garran": "Best man and brotherly friendship.",
+    "arthur": "Second successful ring bearer appearance, affectionate godson."
+  },
+  "upcoming": {
+    "2699": "Private Anastasia day",
+    "2700": "Victoria wedding",
+    "2701": "Private Victoria day",
+    "2702": "Imperial family day",
+    "2707": "Primordial guests arrival",
+    "2709": "Combined Dravenhold wedding"
+  },
+  "finance": "Imperial hospitality; no new quantified Dravenhold expenditure.",
+  "limitations": "Exact turn unknown. Standalone canonical memory/recovery record; separate character, item and global save-state files not modified."
+}
