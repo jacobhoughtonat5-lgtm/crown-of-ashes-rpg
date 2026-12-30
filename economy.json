@@ -3,7 +3,7 @@
     "unit": "gold",
     "smaller_units": "100 copper = 1 silver; 100 silver = 1 gold"
   },
-  "treasury_gold": 358611232,
+  "treasury_gold": 1889474229,
   "debt_gold": 0,
   "debt_accounts": [
     {
@@ -133,6 +133,69 @@
         "customs": 3000000,
         "licences": 608000
       }
+    },
+    "forecast_as_of_day": 2149,
+    "forecast_status": "Historical projection; superseded for current consolidated reporting by latest_reconciliation and current_consolidated_forecast",
+    "current_consolidated_forecast": {
+      "old_gross_G": 335756841,
+      "old_cost_G": 55101834,
+      "old_net_G": 280655007,
+      "old_brewery_gross_G": 65146041,
+      "old_brewery_explicit_incremental_cost_G": 4231000,
+      "old_brewery_base_cost_note": "Original baseline brewery cost not separately identified; retained all remaining baseline expenditures conservatively to avoid understating costs.",
+      "other_monthly_gross_G": 270610800,
+      "other_monthly_cost_G": 50870834,
+      "brewery": {
+        "annual_capacity_L": 2500000000,
+        "whisky_700ml_G": 7,
+        "annual_full_capacity_gross_G": 2029289995,
+        "annual_cost_assumption_fraction": 0.1,
+        "annual_full_capacity_cost_G": 202928999.5,
+        "annual_full_capacity_net_G": 1826360995.5,
+        "monthly_gross_G": 169107499.58333334,
+        "monthly_cost_G": 16910749.958333336,
+        "monthly_net_G": 152196749.625,
+        "contracted_annual_volume_last_verified_L": 1123000000,
+        "contracted_product_mix_L": {
+          "premium": 635000000,
+          "amber": 415000000,
+          "whisky": 73000000
+        },
+        "last_known_contract_annual_gross_at_current_prices_G": 743392998,
+        "last_known_contract_monthly_net_G": 55754474.85,
+        "capacity_utilisation_by_last_known_contracts_percent": 44.92,
+        "actual_deliveries_unverified": true
+      },
+      "guild": {
+        "monthly_crown_sales_G": 216000000,
+        "monthly_commissions_G": 10800000,
+        "monthly_rents_G": 7357500,
+        "monthly_gross_G": 234157500,
+        "monthly_cost_of_sales_G": 151200000,
+        "monthly_operating_expenses_G": 3826000,
+        "monthly_net_G": 79131500,
+        "actual_receipts_unverified": true,
+        "market_turnover_not_total_crown_revenue_G": 432000000
+      },
+      "full_capacity_excluding_guild": {
+        "monthly_gross_G": 439718299.5833334,
+        "monthly_cost_G": 67781583.95833334,
+        "monthly_net_G": 371936715.625,
+        "daily_net_G": 12397890.520833334
+      },
+      "full_capacity_including_projected_guild": {
+        "monthly_gross_G": 673875799.5833334,
+        "monthly_cost_G": 222807583.95833334,
+        "monthly_net_G": 451068215.625,
+        "daily_net_G": 15035607.1875,
+        "annual_net_G": 5412818587.5
+      },
+      "last_known_contracts_including_projected_guild": {
+        "monthly_net_G": 354625940.85,
+        "daily_net_G": 11820864.695
+      },
+      "accrual_policy": "No retroactive credit at updated price or new full-capacity forecast. Previously adopted daily accrual remains pending actual trading statements; new model is prospective forecast only.",
+      "valmere_monthly_tribute_G": 20000000
     }
   },
   "expenses": {
@@ -156,91 +219,25 @@
   "construction_projects": [],
   "trade_agreements": [],
   "latest_reconciliation": {
-    "as_of_day": 2149,
-    "available_treasury_estimate_G": 358611232,
+    "as_of_day": 2686,
+    "available_treasury_estimate_G": 1889474229,
     "national_debt_G": 0,
     "estimate_not_audited": true,
-    "known_receipts_already_reflected": {
-      "consortium_G": 156000000,
-      "first_tribute_G": 5000000,
-      "guild_advance_G": 902187.5,
-      "dragon_contract_G": 60000000
+    "source": "recovery/financial_reconciliation_day_2686.json",
+    "last_daily_accrual_day": 2686,
+    "next_daily_accrual_day": 2687,
+    "adopted_recurring_daily_net_G": 9355167,
+    "approved_commitments_accounted_once_G": 365000000,
+    "receipts_accounted_once_G": 425000000,
+    "previous_projection_variant_G": 2176985356,
+    "forecasts": {
+      "monthly_gross_G": 673875799.5833334,
+      "monthly_cost_G": 222807583.95833334,
+      "monthly_net_G": 451068215.625,
+      "daily_net_G": 15035607.1875,
+      "annual_net_G": 5412818587.5
     },
-    "consortium_estimated_outstanding_as_of_day2021_G": 106000000,
-    "later_receipts_unverified": true,
-    "monthly_forecast_G": {
-      "domestic_railway": 22500000,
-      "imperial_railway": 32000000,
-      "valmerian_railway": 13500000,
-      "railway_cost": 16800000,
-      "railway_profit": 51200000,
-      "products": 35712800,
-      "brewery": 22836041,
-      "commercial": 14930000,
-      "taxation": 11758000,
-      "tribute": 5000000,
-      "gross": 158236841,
-      "expenses": 28585000,
-      "surplus": 129651841,
-      "after_tribute_increase": 139651841,
-      "after_tribute_and_brewery": 177730841,
-      "railway": {
-        "domestic": {
-          "gross": 22500000,
-          "cost": 5400000,
-          "profit": 17100000
-        },
-        "imperial": {
-          "gross": 32000000,
-          "cost": 7200000,
-          "profit": 24800000
-        },
-        "valmerian": {
-          "gross": 13500000,
-          "cost": 4200000,
-          "profit": 9300000
-        }
-      },
-      "products_detail": {
-        "royal_panacea": 16872800,
-        "mana_recovery": 14400000,
-        "moonveil": 840000,
-        "agricultural_exports": 3600000
-      },
-      "brewery_detail": {
-        "premium_lager": 1067500,
-        "amber": 935208,
-        "whisky": 20833333
-      },
-      "commercial_detail": {
-        "trade_district": 6400000,
-        "industrial_district": 3800000,
-        "westhaven_harbour": 2800000,
-        "ironhollow": 680000,
-        "leases": 1250000
-      },
-      "tax_detail": {
-        "personal": 2400000,
-        "business": 3200000,
-        "agricultural": 1450000,
-        "land": 1100000,
-        "customs": 3000000,
-        "licences": 608000
-      }
-    },
-    "treasury_bridge": {
-      "day2117": 281315935,
-      "day2119": 233959391,
-      "day2149": 358611232,
-      "day2119_southreach_additional_commitment": 5000000,
-      "month_surplus_estimated": 129651841
-    },
-    "notes": [
-      "Treasury is a working available-funds estimate, not a fully audited cash ledger; no new cash credited during reconciliation.",
-      "Historical receipts already counted, not new credits. Subsequent tribute and recovered assets unverified.",
-      "Forecast versus historical actual production and operating costs unresolved. Brewery base forecast uses inconsistent historical revenue and capacity assumptions; retained as simulation forecast, not an audited receipt.",
-      "Tribute rises from 5M to 15M per month after initial six months, around Day2160; no new payment booked."
-    ]
+    "forecast_not_actual": true
   },
   "opening_balance_fields": {
     "treasury_gold": 1850,
@@ -348,16 +345,16 @@
     "contractor": "Royal Arcane Construction Company",
     "budget": 56000000,
     "land_hectares_planned": 500,
-    "current_capacity_l": 500000000,
+    "current_capacity_l": 2500000000,
     "target_capacity_l": 1250000000,
     "target_day": 2179,
     "workforce_target": 1500,
     "workforce_status": "mobilisation pending",
     "future_capacity_provision_l": 5000000000,
     "product_capacity_l": {
-      "premium_lager": 700000000,
-      "amber_lager": 450000000,
-      "single_malt_whisky": 100000000
+      "premium_lager": 1400000000,
+      "amber_lager": 900000000,
+      "single_malt_whisky": 200000000
     },
     "existing_contracted_l": 473000000,
     "new_contracts": [
@@ -419,7 +416,42 @@
       "bottle_fraction": 0.7,
       "keg_fraction": 0.3
     },
-    "land_note": "500 ha planned reservation conflicts with historical 25000ha facility + 25000ha reserve references; do not treat as total or changed ownership without verification."
+    "land_note": "500 ha planned reservation conflicts with historical 25000ha facility + 25000ha reserve references; do not treat as total or changed ownership without verification.",
+    "previous_capacity_snapshot_day_2149": {
+      "current_capacity_l": 500000000,
+      "target_capacity_l": 1250000000,
+      "product_capacity_l": {
+        "premium_lager": 700000000,
+        "amber_lager": 450000000,
+        "single_malt_whisky": 100000000
+      },
+      "as_of_day": 2149
+    },
+    "capacity_as_of_day": 2686,
+    "current_capacity_source": "recovery/brewery_reconciliation_day_2686.json",
+    "forecast_full_capacity": {
+      "annual_capacity_L": 2500000000,
+      "whisky_700ml_G": 7,
+      "annual_full_capacity_gross_G": 2029289995,
+      "annual_cost_assumption_fraction": 0.1,
+      "annual_full_capacity_cost_G": 202928999.5,
+      "annual_full_capacity_net_G": 1826360995.5,
+      "monthly_gross_G": 169107499.58333334,
+      "monthly_cost_G": 16910749.958333336,
+      "monthly_net_G": 152196749.625,
+      "contracted_annual_volume_last_verified_L": 1123000000,
+      "contracted_product_mix_L": {
+        "premium": 635000000,
+        "amber": 415000000,
+        "whisky": 73000000
+      },
+      "last_known_contract_annual_gross_at_current_prices_G": 743392998,
+      "last_known_contract_monthly_net_G": 55754474.85,
+      "capacity_utilisation_by_last_known_contracts_percent": 44.92,
+      "actual_deliveries_unverified": true
+    },
+    "historical_contracts_status": "Day2149 known signed volume; no later delivery or contract reconciliation verified",
+    "historical_expansion_fields": "Historical phase II targets and incremental profitability; not current capacity."
   },
   "ashen_basin": {
     "name": "Ashen Basin Royal Mining and Metalworks",
@@ -527,5 +559,92 @@
       ],
       "relations": "Friendly; existing defensive pact and approved courtship; no engagement yet"
     }
+  },
+  "historical_reconciliation_day_2149": {
+    "as_of_day": 2149,
+    "available_treasury_estimate_G": 358611232,
+    "national_debt_G": 0,
+    "estimate_not_audited": true,
+    "known_receipts_already_reflected": {
+      "consortium_G": 156000000,
+      "first_tribute_G": 5000000,
+      "guild_advance_G": 902187.5,
+      "dragon_contract_G": 60000000
+    },
+    "consortium_estimated_outstanding_as_of_day2021_G": 106000000,
+    "later_receipts_unverified": true,
+    "monthly_forecast_G": {
+      "domestic_railway": 22500000,
+      "imperial_railway": 32000000,
+      "valmerian_railway": 13500000,
+      "railway_cost": 16800000,
+      "railway_profit": 51200000,
+      "products": 35712800,
+      "brewery": 22836041,
+      "commercial": 14930000,
+      "taxation": 11758000,
+      "tribute": 5000000,
+      "gross": 158236841,
+      "expenses": 28585000,
+      "surplus": 129651841,
+      "after_tribute_increase": 139651841,
+      "after_tribute_and_brewery": 177730841,
+      "railway": {
+        "domestic": {
+          "gross": 22500000,
+          "cost": 5400000,
+          "profit": 17100000
+        },
+        "imperial": {
+          "gross": 32000000,
+          "cost": 7200000,
+          "profit": 24800000
+        },
+        "valmerian": {
+          "gross": 13500000,
+          "cost": 4200000,
+          "profit": 9300000
+        }
+      },
+      "products_detail": {
+        "royal_panacea": 16872800,
+        "mana_recovery": 14400000,
+        "moonveil": 840000,
+        "agricultural_exports": 3600000
+      },
+      "brewery_detail": {
+        "premium_lager": 1067500,
+        "amber": 935208,
+        "whisky": 20833333
+      },
+      "commercial_detail": {
+        "trade_district": 6400000,
+        "industrial_district": 3800000,
+        "westhaven_harbour": 2800000,
+        "ironhollow": 680000,
+        "leases": 1250000
+      },
+      "tax_detail": {
+        "personal": 2400000,
+        "business": 3200000,
+        "agricultural": 1450000,
+        "land": 1100000,
+        "customs": 3000000,
+        "licences": 608000
+      }
+    },
+    "treasury_bridge": {
+      "day2117": 281315935,
+      "day2119": 233959391,
+      "day2149": 358611232,
+      "day2119_southreach_additional_commitment": 5000000,
+      "month_surplus_estimated": 129651841
+    },
+    "notes": [
+      "Treasury is a working available-funds estimate, not a fully audited cash ledger; no new cash credited during reconciliation.",
+      "Historical receipts already counted, not new credits. Subsequent tribute and recovered assets unverified.",
+      "Forecast versus historical actual production and operating costs unresolved. Brewery base forecast uses inconsistent historical revenue and capacity assumptions; retained as simulation forecast, not an audited receipt.",
+      "Tribute rises from 5M to 15M per month after initial six months, around Day2160; no new payment booked."
+    ]
   }
 }
