@@ -2390,6 +2390,120 @@
       "harvested_materials": [],
       "valuation_G": null,
       "notes": "New fictional encounter data; exact tissue yields and sale value unmeasured. No separate organ inventory entries to avoid double counting."
+    },
+    {
+      "id": "primordial_cataclysm_dragon_red_threat_day2690",
+      "name": "Primordial Cataclysm Dragon — Red Threat Variant",
+      "classification": "Enhanced primordial non-sapient dungeon manifestation; Red Threat",
+      "species": "Primordial Cataclysm Dragon",
+      "rank": "SSS+",
+      "sex": "Male",
+      "quantity": 1,
+      "quantity_remaining": 1,
+      "unit": "complete unharvested corpse",
+      "owner": "Azra Franks",
+      "acquired_day": 2690,
+      "acquired_time": "15:27",
+      "source": "Royal Dungeon of Dravenhold, Floor 95, Primordial Dominion",
+      "current_storage": "Sovereign Spatial Treasury",
+      "temporal_stasis": true,
+      "status": "Preserved complete; no harvesting or research implementation",
+      "length_m": 86,
+      "wingspan_m": 174,
+      "estimated_mass_tonnes": 3850,
+      "biological_integrity_percent": 96.4,
+      "residual_mana_percent": 37.8,
+      "affinities": [
+        "Fire",
+        "Earth",
+        "Gravity",
+        "Astral"
+      ],
+      "appearance": "Enormous draconic creature with obsidian scales interspersed with glowing golden fissures, immense curved horns and heavily armoured head; two enormous golden eyes with concentric crimson rings and black diamond-shaped pupils",
+      "encounter": {
+        "detected": "14:02",
+        "territorial": true,
+        "victor": "Shuten-dōji",
+        "battle_start": "14:04",
+        "battle_end": "14:42",
+        "duration_minutes": 38,
+        "champion_condition": "No serious injuries; substantial mana expenditure during expedition",
+        "examination_start": "14:46",
+        "examination_end": "15:25",
+        "examiners": [
+          "Azra Franks"
+        ],
+        "method": "Non-destructive examination using Genesis Eye and Nexus Eye",
+        "ownership": "Voluntary gift from Shuten-dōji in appreciation of previous evening; accepted by Azra, who explained findings before storing. Shuten requested updates on interesting Fire and Earth affinity discoveries."
+      },
+      "biological_characteristics": [
+        {
+          "name": "Primordial Cataclysm Mana Heart",
+          "details": "Single integrated mana heart with four interconnected affinity chambers; independent Fire, Earth, Gravity and Astral mana circulation, autonomous magical energy generation, exceptional mana compression and storage, natural equilibrium between different elemental energies, adaptive mana distribution according to physiological demand. Distinct from Chimera's three independent cores."
+        },
+        {
+          "name": "Primordial Gravitational Physiology",
+          "details": "Innate magical relationship with gravity throughout body; autonomous gravitational regulation, exceptional structural stability, natural resistance to gravitational disturbances, reduced physiological strain associated with enormous mass, integrated gravitational mana channels."
+        },
+        {
+          "name": "Cataclysmic Ocular Architecture",
+          "details": "Two enormous golden eyes with concentric crimson rings and black diamond-shaped pupils; gravitational field perception, thermal and elemental mana perception, astral energy perception, multilayered magical vision, exceptional resistance to environmental visual interference."
+        },
+        {
+          "name": "Primordial Magmatic Blood",
+          "details": "Naturally circulating Fire and Earth mana; exceptional thermal stability, accelerated magical tissue recovery, high-density mana transportation, natural resistance to extreme temperatures, autonomous internal temperature regulation."
+        },
+        {
+          "name": "Astral Obsidian Skeletal Architecture",
+          "details": "Magically reinforced crystalline obsidian-like skeletal structure; extraordinary structural durability, natural gravitational stabilisation, high mana conductivity, continuous magical reinforcement, exceptional resistance to physical deformation."
+        },
+        {
+          "name": "Primordial Cataclysm Muscular Architecture",
+          "details": "Muscular and connective tissues with naturally integrated magical reinforcement; exceptional physical strength, high muscular energy efficiency, autonomous magical reinforcement, accelerated recovery from physical exertion, natural coordination with gravitational physiology."
+        },
+        {
+          "name": "Fourfold Elemental Assimilation System",
+          "details": "Four specialised magical organs independently assimilate ambient energy associated with innate affinities; supports continuous cultivation, mana recovery and internal magical equilibrium."
+        },
+        {
+          "name": "Primordial Cataclysm Scales",
+          "details": "Obsidian-black scales with naturally occurring golden magical channels; thermal resistance, magical conductivity, gravitational stability and autonomous magical reinforcement."
+        }
+      ],
+      "recoverable_materials": {
+        "eyes": 2,
+        "primordial_cataclysm_mana_heart": 1,
+        "elemental_assimilation_organs": 4,
+        "gravitational_regulation_organs": 2,
+        "brain": 1,
+        "horns": 4,
+        "wings": 2,
+        "unquantified_available": [
+          "Neural tissue",
+          "Ocular tissue",
+          "Mana-bearing tissue",
+          "Reproductive cell samples",
+          "Magmatic blood",
+          "Bone marrow",
+          "Muscular tissue",
+          "Connective tissue",
+          "Regenerative tissue",
+          "Astral obsidian skeletal material",
+          "Primordial Cataclysm scales"
+        ]
+      },
+      "potential_research_applications": {
+        "Hereditary physiology": "Gravitational regulation and biological reinforcement",
+        "Artificial magical eyes": "Gravitational and elemental perception",
+        "Artificial mana organs": "Fourfold affinity equilibrium",
+        "Cultivation architecture": "Autonomous elemental assimilation",
+        "Shikigami creation": "Fire, Earth, Gravity and Astral spiritual architecture",
+        "Magical metallurgy": "Naturally reinforced crystalline materials",
+        "Regenerative physiology": "Magical tissue recovery and thermal stability"
+      },
+      "harvested_materials": [],
+      "valuation_G": null,
+      "notes": "Exact tissue yields and market valuation unmeasured. No separate organ inventory entries to avoid double counting. Other three expedition specimens not deposited. No research initiated."
     }
   ],
   "transactions": [
@@ -3595,6 +3709,17 @@
       "item_id": "primordial_astral_sovereign_chimera_red_threat_day2688",
       "quantity": 1,
       "from": "Kōgyoku",
+      "to": "Azra Franks",
+      "crown_treasury_debit_G": 0
+    },
+    {
+      "id": "deposit_primordial_cataclysm_dragon_red_threat_day2690",
+      "day": 2690,
+      "time": "15:27",
+      "type": "gift_and_deposit",
+      "item_id": "primordial_cataclysm_dragon_red_threat_day2690",
+      "quantity": 1,
+      "from": "Shuten-dōji",
       "to": "Azra Franks",
       "crown_treasury_debit_G": 0
     }
