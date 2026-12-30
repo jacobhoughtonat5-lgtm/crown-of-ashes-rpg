@@ -2291,6 +2291,105 @@
       "current_storage": "Sovereign Spatial Treasury",
       "temporal_stasis": true,
       "status": "Completed; stored until wedding"
+    },
+    {
+      "id": "primordial_astral_sovereign_chimera_red_threat_day2688",
+      "name": "Primordial Astral Sovereign Chimera — Red Threat Variant",
+      "classification": "Enhanced primordial non-sapient dungeon manifestation; Red Threat",
+      "rank": "SSS+",
+      "quantity": 1,
+      "quantity_remaining": 1,
+      "unit": "complete unharvested corpse",
+      "owner": "Azra Franks",
+      "acquired_day": 2688,
+      "acquired_time": "14:56",
+      "source": "Royal Dungeon of Dravenhold, Floor 95, Primordial Dominion",
+      "current_storage": "Sovereign Spatial Treasury",
+      "temporal_stasis": true,
+      "status": "Preserved complete; no harvesting or research implementation",
+      "length_m": 38,
+      "shoulder_height_m": 14,
+      "estimated_mass_tonnes": 186,
+      "biological_integrity_percent": 97.8,
+      "residual_mana_percent": 42.6,
+      "affinities": [
+        "Astral",
+        "Gravity",
+        "Lightning",
+        "Spiritual"
+      ],
+      "appearance": "Colossal six-legged draconic lion, dark crystalline scales, three pairs of luminous violet eyes, flowing astral mane",
+      "encounter": {
+        "detected": "13:38",
+        "initial_distance_m": 120,
+        "territorial": true,
+        "exceeds_floor_scaling": true,
+        "victor": "Kōgyoku",
+        "battle_start": "13:44",
+        "battle_end": "14:06",
+        "duration_minutes": 22,
+        "champion_condition": "Uninjured, moderate mana expenditure",
+        "examination_start": "14:15",
+        "examination_end": "14:55",
+        "examiners": [
+          "Azra Franks",
+          "Vaelthar",
+          "Kōgyoku"
+        ],
+        "method": "Non-destructive Genesis and Nexus Eyes, dimensional and spiritual perception",
+        "ownership": "Voluntary gift from Kōgyoku, accepted by Azra; Kōgyoku requested participation in future research"
+      },
+      "biological_characteristics": [
+        {
+          "name": "Primordial Trinity Mana Core System",
+          "details": "Three interconnected independently circulating cores functioning as unified mana system; primary Astral, secondary Gravitational and Spiritual; automatic redistribution and equilibrium, independent storage and recovery"
+        },
+        {
+          "name": "Sixfold Sovereign Ocular Architecture",
+          "details": "Six distinct interconnected eyes; upper pair astral and spatial perception, middle mana and spiritual perception, lower gravitational and kinetic perception; unified multidimensional sensory network"
+        },
+        {
+          "name": "Primordial Crystalline Skeletal Architecture",
+          "details": "Natural mana-bearing crystalline skeletal structures; exceptional durability, magical conductivity and gravitational resilience"
+        },
+        {
+          "name": "Astral Regenerative Physiology",
+          "details": "Distributed specialised regenerative network supported by residual mana and astral energy"
+        },
+        {
+          "name": "Dual Mana Circulatory System",
+          "details": "Two complementary mana circulation networks independent of ordinary blood circulation, continuous distribution and magical equilibrium"
+        },
+        {
+          "name": "Autonomous Astral Assimilation",
+          "details": "Specialised structures naturally absorb and refine ambient astral energy"
+        },
+        {
+          "name": "Sovereign Neural Architecture",
+          "details": "Simultaneous processing of six eyes, three mana cores and multiple magical sensory systems"
+        }
+      ],
+      "recoverable_materials": {
+        "eyes": 6,
+        "primary_astral_mana_core": 1,
+        "gravitational_mana_core": 1,
+        "spiritual_mana_core": 1,
+        "astral_assimilation_organs": 4,
+        "unquantified_available": [
+          "Neural tissue",
+          "Ocular tissue",
+          "Mana-bearing tissue",
+          "Blood",
+          "Bone marrow",
+          "Crystalline skeletal tissue",
+          "Reproductive cell samples",
+          "Regenerative tissue",
+          "Muscular and connective tissue"
+        ]
+      },
+      "harvested_materials": [],
+      "valuation_G": null,
+      "notes": "New fictional encounter data; exact tissue yields and sale value unmeasured. No separate organ inventory entries to avoid double counting."
     }
   ],
   "transactions": [
@@ -3486,6 +3585,17 @@
       },
       "empyreanium_remaining_kg": 18.06,
       "other_balances": "Unverified; consumption recorded once; box quantities unspecified",
+      "crown_treasury_debit_G": 0
+    },
+    {
+      "id": "deposit_primordial_astral_sovereign_chimera_red_threat_day2688",
+      "day": 2688,
+      "time": "14:56",
+      "type": "gift_and_deposit",
+      "item_id": "primordial_astral_sovereign_chimera_red_threat_day2688",
+      "quantity": 1,
+      "from": "Kōgyoku",
+      "to": "Azra Franks",
       "crown_treasury_debit_G": 0
     }
   ],
