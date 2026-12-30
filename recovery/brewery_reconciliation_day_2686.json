@@ -1,0 +1,55 @@
+{
+  "effective_day": 2686,
+  "authority": "Player explicitly reconciled to 2.5 billion litres",
+  "source": "recovery/checkpoint_turn_2024.json",
+  "ownership": "Royal Crown 100%",
+  "status": "Expanded capacity canonical; actual utilisation and receipts not verified",
+  "annual_capacity_L": {
+    "premium": 1400000000,
+    "amber": 900000000,
+    "whisky": 200000000,
+    "total": 2500000000
+  },
+  "allocation_basis": "Double latest verified 1.25 billion litre product mix; supersedes older capacity figures",
+  "expansion": {
+    "historical_approved_G": 24000000,
+    "racc": 1500,
+    "target_day": 2421,
+    "no_new_debit": true
+  },
+  "prices": [
+    {
+      "product": "premium",
+      "volume_ml": 350,
+      "price_C": 40
+    },
+    {
+      "product": "amber",
+      "volume_ml": 350,
+      "price_C": 60
+    },
+    {
+      "product": "premium",
+      "volume_L": 50,
+      "price_S": 45
+    },
+    {
+      "product": "amber",
+      "volume_L": 50,
+      "price_S": 65
+    },
+    {
+      "product": "whisky",
+      "volume_ml": 700,
+      "price_G": 2
+    }
+  ],
+  "abv_percent": {
+    "premium": 5,
+    "amber": 5.4,
+    "whisky": 43
+  },
+  "wedding_reserved_L": 1000000,
+  "wedding_share_percent": 0.04,
+  "accounting": "No automatic revenue, treasury credit, or construction expenditure; sales mix and actual contracts require separate reconciliation. Historical checkpoints preserved."
+}
