@@ -1,0 +1,115 @@
+{
+  "canonical": true,
+  "period": {
+    "start": 2685,
+    "end": 2693
+  },
+  "participants": [
+    "Azra Franks",
+    "Vaelthar",
+    "Kōgyoku",
+    "Shuten-dōji"
+  ],
+  "events": [
+    {
+      "day": 2685,
+      "memories": [
+        "Azra collected Vaelthar from Wandering Isle and Kōgyoku from her private garden. Both accepted visit and combined wedding invitation. Introduced to fiancées, luxury guest suites, lunch and capital district tours."
+      ]
+    },
+    {
+      "day": 2686,
+      "memories": [
+        "Royal Military Academy visit; Eleanor entrusted Arthur to Azra for excursion. Arthur called Kōgyoku fluffy, stroked her tails with permission and was held by her. Railway to Southreach, brewery tour, discussion of possible Tsukiharan trade quarter, Dawnward family lunch and mining complex tour. Arthur slept under Kōgyoku's tails; returned to Voss estate."
+      ]
+    },
+    {
+      "day": 2687,
+      "memories": [
+        "Westhaven tour, Eternal Sovereign and Harbinger excursions, speed and magical exhibitions, lunch at sea, dinner and ice cream promenade."
+      ]
+    },
+    {
+      "day": 2688,
+      "memories": [
+        "Dungeon District tour with Alistair; all ten biomes. Kōgyoku defeated Primordial Astral Sovereign Chimera red threat in 22 minutes, gifted complete specimen to Azra, requested research participation. Vaelthar and Kōgyoku interested in independent dungeon access, not granted. Tail brushing at castle."
+      ],
+      "inventory_reference": "primordial_astral_sovereign_chimera_red_threat_day2688"
+    },
+    {
+      "day": 2689,
+      "memories": [
+        "Azra collected Shuten from Mount Ōeyama. She accepted wedding invitation and agreed to respect reduced romantic contact before weddings. Introductions and guest suite; private social gathering with women; Azra and Vaelthar discussed Draconian Chaos and Temporal theory. Capital tour, shopping and candlelit dinner fulfilled wrestling wager. Shopping 810 G 80 S, personal deduction pending; dinner cost unknown."
+      ]
+    },
+    {
+      "day": 2690,
+      "memories": [
+        "Shuten toured dungeon and defeated three high-rank monsters and Primordial Cataclysm Dragon red threat in 38 minutes. Gifted dragon to Azra, requested Fire and Earth research updates. Three other specimens sold for 650 million G to royal treasury in exchange for lifetime replenishment of three royal beverages. Azra delivered 300 premium lager kegs, 300 amber lager kegs and 500 whisky bottles to Mount Ōeyama. Celebration until next morning."
+      ],
+      "inventory_reference": "primordial_cataclysm_dragon_red_threat_day2690",
+      "transaction": {
+        "royal_treasury_receipt_G": 650000000,
+        "status": "in-game completed; financial ledger reconciliation pending; do not duplicate",
+        "beverages_remaining_after_celebration": {
+          "premium_kegs": 252,
+          "amber_kegs": 238,
+          "whisky_bottles": 416
+        }
+      }
+    },
+    {
+      "day": 2691,
+      "memories": [
+        "Breakfast at Mount Ōeyama, returned to castle 07:10. Shuten recounted celebrations to guests and princesses; Azra rested."
+      ]
+    },
+    {
+      "day": 2692,
+      "memories": [
+        "Princesses departed for imperial wedding preparations. Azra took Shuten to Westhaven, commercial harbour and both capital ships, toured all ten flagship decks. Both ships demonstrated established maximum speeds; lunch at sea and magical exhibitions of both ships. Shuten preferred Harbinger and Inferno ammunition. Returned to harbour 18:20, teleported castle, dinner with Kōgyoku and Vaelthar. Discussed contrasting primordial mana architectures and deferred research until after weddings. All accepted return on Day 2707."
+      ]
+    },
+    {
+      "day": 2693,
+      "memories": [
+        "Azra took Shuten to Southreach Royal Brewery 08:45, toured brewing, distillation, maturation and distribution. Discussed stronger whisky, rum and sake as preliminary ideas only; Shuten volunteered tasting. Returned 11:45, group garden lunch at noon. After lunch returned Vaelthar to Wandering Isle 13:35, Kōgyoku to private garden 13:48, Shuten to Mount Ōeyama 14:02. Azra returned castle 14:15."
+      ]
+    }
+  ],
+  "persistent_relationships": {
+    "Vaelthar": [
+      "Warm friendship and scholarly collaboration",
+      "Appreciates Dravenhold engineering and hospitality",
+      "Plans wedding gift"
+    ],
+    "Kōgyoku": [
+      "Close affectionate friendship, no formal romantic commitment",
+      "Fond of Arthur and royal family",
+      "Enjoys tail grooming",
+      "Interested in joint specimen research"
+    ],
+    "Shuten-dōji": [
+      "Close playful affectionate friendship, no formal courtship",
+      "Wrestling wager fulfilled",
+      "Respects pre-wedding boundaries",
+      "Lifetime beverage replenishment agreement active",
+      "Wants future wrestling rematch and naval excursions",
+      "Interested in Fire and Earth research and beverage tasting"
+    ]
+  },
+  "future_arrangements": {
+    "return_day": 2707,
+    "combined_wedding_day": 2709,
+    "accepted_by": [
+      "Vaelthar",
+      "Kōgyoku",
+      "Shuten-dōji"
+    ],
+    "guest_suites": "reserved for return",
+    "transport": "Azra personal teleportation; independent artefacts not created",
+    "research": "not authorised",
+    "other_invitations": "Vaeltharion and Nytharion outstanding"
+  },
+  "scope_note": "Consolidated character memory record from campaign continuity; does not modify global save, individual character files, or financial/inventory ledgers. Existing saved red threat records are references, not new acquisitions. Unquantified expenses remain pending."
+}
