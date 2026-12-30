@@ -1,0 +1,117 @@
+{
+  "canonical": true,
+  "day": 2697,
+  "time": "22:00",
+  "location": "Dravenhold Royal Castle, royal bedchamber",
+  "player": "Azra Franks",
+  "marriage": {
+    "spouse": "Aurelia Franks",
+    "status": "legally married",
+    "ceremony": {
+      "day": 2696,
+      "time": "10:25",
+      "location": "Varkessian Imperial Palace",
+      "mutual_consent": true,
+      "best_man": "Garran Voss",
+      "ring_bearer": "Arthur Voss"
+    },
+    "registration": {
+      "time": "11:12",
+      "recognized_by": [
+        "Dravenhold",
+        "Varkessian Empire"
+      ],
+      "witnesses": [
+        "Garran Voss",
+        "Adrian"
+      ],
+      "both_records_signed_and_sealed": true
+    },
+    "rings": {
+      "aurelia": "Eternal Radiance",
+      "azra": "Eternal Sovereign",
+      "equipped": true,
+      "eternal_union": "pending voluntary activation"
+    }
+  },
+  "memories": [
+    {
+      "day": 2696,
+      "events": [
+        "07:00 breakfast with Garran, Adrian, Eleanor and Arthur; wedding preparations and white Eternal Sovereign attire.",
+        "09:30 nationwide public broadcast begins across five territories; imperial permission granted for public portions.",
+        "10:00 Aurelia arrives in ivory and gold bridal gown escorted by Emperor; sisters bridesmaids.",
+        "10:10–10:19 mutual heartfelt vows; Arthur delivers rings with Eleanor's assistance.",
+        "10:23–10:25 both freely consent; Eternal Radiance reaffirmed and Eternal Sovereign placed on Azra's left ring finger; marriage pronounced.",
+        "10:26 passionate fairy-tale wedding kiss; public applause.",
+        "10:30–10:39 couple tease Emperor over tears; enchanted handkerchief joke, no artifact created; warm family embrace.",
+        "10:45 congratulations from Frostwards, Dawnwards, Silverthorns, council and Vosses.",
+        "11:00–11:12 legal registration in both realms.",
+        "11:30–12:20 official couple, imperial family, Voss, extended friends and private portraits captured in-game; reproductions pending.",
+        "12:30–15:00 seven-course luncheon, Emperor's toast, six-tier wedding cake.",
+        "15:05–18:00 private suite relaxation, affectionate conversation and kisses; Aurelia changes to ivory-gold evening gown.",
+        "18:00–19:45 reception and dinner with family and friends.",
+        "19:47 Garran best-man speech honoring brotherhood and Arthur's godfather; 19:55 Lysandra speech; 20:05 Aurelia speech expressing love and independence.",
+        "20:15 Azra kneels, kisses ring and asks 'My sun and my love, would you please grace your husband with a dance'; slow romantic first dance, ending in kiss.",
+        "20:30–22:30 relaxed drinks watching family dance; Aurelia admires rings; reception and broadcast conclude.",
+        "22:40 teleport together to Dravenhold; rooftop drinks and affection until 23:10; bridal carry and teleport to bedroom 23:12; private wedding night."
+      ]
+    },
+    {
+      "day": 2697,
+      "events": [
+        "08:15 wake together, affectionate reassurance, gentle massage and care.",
+        "08:46–09:50 Azra personally prepares breakfast and shares it in bed.",
+        "09:50–11:00 gentle massages, shared bath and mutual care.",
+        "11:05–13:00 private garden picnic and affectionate relaxation.",
+        "13:00 Aurelia discusses interest in education, culture, scholarships, libraries and charitable support for children; no appointment or programme authorized.",
+        "14:30 garden stroll, fountain kiss, cuddling and scalp massage.",
+        "16:45 afternoon tea and enchanted handkerchief joke.",
+        "18:30 private pavilion dinner; 20:00 sunset affection and ring admiration.",
+        "21:17 moonlit private dance; 21:30 discuss Anastasia's wedding and early rest; Aurelia encourages Azra to make Anastasia equally happy.",
+        "21:45 retire to bedroom; asleep together 22:00."
+      ]
+    }
+  ],
+  "relationships": {
+    "aurelia": "wife; mutual love, trust, independence and affection; wishes to contribute to kingdom meaningfully",
+    "anastasia": "fiancée",
+    "victoria": "fiancée",
+    "imperial_family": "warm familial relationship",
+    "garran": "brotherly best man",
+    "arthur": "godson and ring bearer"
+  },
+  "schedule": [
+    {
+      "day": 2698,
+      "event": "Anastasia wedding, Varkessian Imperial Palace"
+    },
+    {
+      "day": 2699,
+      "event": "Private day Anastasia"
+    },
+    {
+      "day": 2700,
+      "event": "Victoria wedding"
+    },
+    {
+      "day": 2701,
+      "event": "Private day Victoria"
+    },
+    {
+      "day": 2702,
+      "event": "Imperial family day"
+    },
+    {
+      "day": 2709,
+      "event": "Combined Dravenhold wedding"
+    }
+  ],
+  "constraints": {
+    "no_new_financial_authorizations": true,
+    "imperial_hospitality_cost_unquantified": true,
+    "exact_turn_unknown": true,
+    "portraits_fictional": true
+  },
+  "resume": "Day 2697 22:00 asleep beside Aurelia; next morning Day 2698 Anastasia wedding. Do not advance until player directs."
+}
