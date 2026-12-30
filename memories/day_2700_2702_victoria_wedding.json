@@ -1,0 +1,118 @@
+{
+  "title": "Victoria Franks imperial wedding and subsequent household memories",
+  "canonical": true,
+  "day_start": 2700,
+  "day_end": 2702,
+  "recovery": {
+    "day": 2702,
+    "time": "09:22",
+    "location": "Dravenhold Royal Castle, private royal chambers",
+    "turn": null
+  },
+  "events": [
+    {
+      "day": 2700,
+      "time": "06:45–09:45",
+      "memory": "Azra woke with Anastasia, teleported to imperial palace at 07:00, breakfast with Victoria and family. Victoria awake since 05:00, enthusiastic kiss. Emperor joked about three handkerchiefs. Azra wore white Eternal Sovereign wedding attire; Garran best man, Adrian present, Arthur ring bearer assisted by Eleanor. Victoria wore ivory-white gown with rose-gold floral embroidery, pale pink accents, diamond tiara, veil and Eternal Moonlight. Sisters bridesmaids. Public broadcast began 09:30."
+    },
+    {
+      "day": 2700,
+      "time": "10:00–10:30",
+      "memory": "Emperor escorted Victoria, who nearly hurried down aisle. Azra called her a goddess. Victoria's vows celebrated adventure, happiness, independence and courage. Azra gave heartfelt vows with humour about her sprinting and peaceful retirement. Arthur delivered rings. Azra said I do; Victoria said I do! Absolutely, wholeheartedly and forever! Eternal Moonlight and Eternal Sovereign reaffirmed. Pronounced married 10:25; romantic dip kiss, white and pink petals, applause, sisters embraced her. Eternal Union not yet activated."
+    },
+    {
+      "day": 2700,
+      "time": "11:00–11:12",
+      "memory": "Both marriage documents signed and sealed, Garran and Adrian witnesses. Marriage legally recognised by both Varkessian Empire and Dravenhold. Queen Victoria Franks. Aurelia and Anastasia marriages unaffected."
+    },
+    {
+      "day": 2700,
+      "time": "11:30–12:20",
+      "memory": "Official couple portraits, romantic embraces and kisses, ring portraits, imperial family and all three queens beneath House Franks eagle, Voss family and Arthur, Frostwards, Dawnwards, Silverthorns and council. Victoria requested copies of everything and bedroom portrait of romantic kiss. Garran requested Arthur portraits from all three weddings. Reproductions pending."
+    },
+    {
+      "day": 2700,
+      "time": "12:30–15:00",
+      "memory": "Seven-course luncheon, Emperor toast celebrating Victoria's spirit and genuine happiness. Six-tier rose-gold floral cake; Victoria playfully put icing on Azra's nose."
+    },
+    {
+      "day": 2700,
+      "time": "15:00–17:57",
+      "memory": "Private suite affection and pampering, reminisced academy, Westhaven, Royal Rangers and Arthur naval games. Victoria wants continued archery, swordsmanship, magic and adventures, no new programme authorised. Admired Eternal Moonlight. Changed to rose-pink evening gown with white floral embroidery and rose-gold jewellery. Azra lifted and kissed her passionately."
+    },
+    {
+      "day": 2700,
+      "time": "18:00–20:15",
+      "memory": "Reception and dinner. Garran, Adrian, Lysandra, Emperor and Victoria gave speeches. Garran joked about charging treasury, Adrian about Azra joining Victoria in trouble, parents celebrated her independence and joy. Victoria called Azra her greatest adventure and happiness."
+    },
+    {
+      "day": 2700,
+      "time": "20:15–20:25",
+      "memory": "Azra knelt, kissed Eternal Moonlight and requested dance as with sisters. Romantic first dance, dip kiss at 20:22 beneath rose-gold stars and petals. Sisters applauded and embraced her."
+    },
+    {
+      "day": 2700,
+      "time": "20:30–23:10",
+      "memory": "Celebrated with family, reception ended 22:30, farewells, teleported home 22:45. Private consensual wedding night, slept together."
+    },
+    {
+      "day": 2701,
+      "time": "08:15–20:15",
+      "memory": "Private romantic day: breakfast in bed, pampering, bath, royal gardens, secluded western coastal picnic, hair stroking, playful races, affectionate conversation about future children and adventures, candlelit garden pavilion dinner and dance. No new commitments authorised."
+    },
+    {
+      "day": 2701,
+      "time": "20:15–20:40",
+      "memory": "Returning imperial family, council and friends arrived by Royal Arcane Railway, carriages to castle. Aurelia and Anastasia reunited with Azra and Victoria. Arthur greeted Azra. Marcelle offered report; family day protected from council duties."
+    },
+    {
+      "day": 2701,
+      "time": "20:41–day 2702 00:45",
+      "memory": "Azra shared Shuten-dōji sake and stated Century-Aged Sake value 65000 G per bottle. One century-aged and two premium mountain bottles opened; estimated remaining five and ten respectively, plus six Akari sake, assuming original stock intact. No treasury expenditure. Family discussed Tsukihara, schools, yōkai and future holidays. Drinks, laughter, Arthur slept in Eleanor's arms."
+    },
+    {
+      "day": 2702,
+      "time": "01:00–09:15",
+      "memory": "Goodnights, Azra slept with all three wives in private chambers. Woke 09:15."
+    },
+    {
+      "day": 2702,
+      "time": "09:16–09:22",
+      "memory": "Azra initiated Eternal Union. Aurelia, Anastasia and Victoria individually accepted voluntarily. Fully activated 09:17, stable four independent spiritual signatures, Eternal Sovereign central coordinating artefact. Existing private/shared spiritual communication, presence recognition, voluntary affection, emergency notifications, voluntary mana transfer, dimensional compatibility, guardian synchronisation and independent mana architecture active. No thought exposure, coercion, soul merging or new enchantments. Victoria first sent love message, sisters responded and shared voluntary affection. Zero G expenditure."
+    }
+  ],
+  "marriage": {
+    "spouse": "Queen Victoria Franks",
+    "ceremony": {
+      "day": 2700,
+      "time": "10:25"
+    },
+    "registration": {
+      "day": 2700,
+      "time": "11:12"
+    },
+    "ring": "Eternal Moonlight",
+    "witnesses": [
+      "Garran Voss",
+      "Crown Prince Adrian"
+    ],
+    "best_man": "Garran Voss",
+    "ring_bearer": "Arthur Voss"
+  },
+  "household": {
+    "wives": [
+      "Queen Aurelia Franks",
+      "Queen Anastasia Franks",
+      "Queen Victoria Franks"
+    ],
+    "eternal_union": "active, unanimous consent",
+    "activation_day": 2702,
+    "activation_time": "09:17"
+  },
+  "upcoming": {
+    "family_day": 2702,
+    "primordial_guest_return": 2707,
+    "combined_wedding": 2709
+  },
+  "persistence_note": "Canonical chronological memory and recovery delta; separate character, item, inventory and global save state files not updated by this record. Exact turn and remaining sake stock unverified. Imperial hospitality expenditure not quantified."
+}
