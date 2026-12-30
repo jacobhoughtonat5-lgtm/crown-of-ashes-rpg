@@ -51,5 +51,42 @@
   },
   "wedding_reserved_L": 1000000,
   "wedding_share_percent": 0.04,
-  "accounting": "No automatic revenue, treasury credit, or construction expenditure; sales mix and actual contracts require separate reconciliation. Historical checkpoints preserved."
+  "accounting": "No automatic revenue, treasury credit, or construction expenditure; sales mix and actual contracts require separate reconciliation. Historical checkpoints preserved.",
+  "pricing_reconciliation": {
+    "currency": "100 C = 1 S; 100 S = 1 G",
+    "basis": "Crown wholesale; whisky 2 G supersedes historical 7 G; retail prices not newly authorised",
+    "beer_bottled_fraction": 0.7,
+    "beer_keg_fraction": 0.3,
+    "annual_packaging": [
+      {
+        "product": "premium bottle",
+        "units": 2800000000,
+        "gross_G": 11200000
+      },
+      {
+        "product": "amber bottle",
+        "units": 1800000000,
+        "gross_G": 10800000
+      },
+      {
+        "product": "premium keg",
+        "units": 8400000,
+        "gross_G": 3780000
+      },
+      {
+        "product": "amber keg",
+        "units": 5400000,
+        "gross_G": 3510000
+      },
+      {
+        "product": "whisky bottle",
+        "units": 285714285,
+        "gross_G": 571428570
+      }
+    ],
+    "annual_gross_G": 600718570,
+    "whisky_unbottled_L": 0.5,
+    "full_sales_projection": true,
+    "actual_receipts": false
+  }
 }
