@@ -1,0 +1,157 @@
+{
+  "day": 2686,
+  "currency": "G",
+  "status": "Reconstructed campaign balance; not an audited cash ledger",
+  "authority": "Player requested total financial reconciliation; updated brewery capacity and wholesale whisky price explicitly confirmed",
+  "sources": [
+    "recovery/day_2577_dungeon_commercial_reconciliation.json",
+    "recovery/checkpoint_turn_2224.json",
+    "recovery/checkpoint_turn_1728.json",
+    "economy.json (historical Day 2149 forecast and contracted product mix)",
+    "recovery/brewery_reconciliation_day_2686.json",
+    "projects/grand_residential_expansion_day_2662.json",
+    "projects/dravenhold_dungeon_district/grand_expansion_day_2662.json",
+    "projects/royal_wedding_festival_day_2680.json",
+    "Day 2680 narrated Imperial Hunters' Guild receipt to Marcelle",
+    "Day 2638 provisional reconciliation recovered from campaign conversation"
+  ],
+  "treasury": {
+    "opening_day": 2577,
+    "opening_available_G": 809761026,
+    "days_accrued": 109,
+    "accrual_first_day": 2578,
+    "accrual_last_day": 2686,
+    "adopted_daily_net_G": 9355167,
+    "accrual_G": 1019713203,
+    "known_receipts": [
+      {
+        "day": 2680,
+        "name": "Imperial Hunters' Guild: SS Astral Void Behemoth",
+        "G": 25000000
+      },
+      {
+        "day": 2680,
+        "name": "Imperial Hunters' Guild: SSS Primordial Celestial Thunder Dragon",
+        "G": 400000000
+      }
+    ],
+    "total_receipts_G": 425000000,
+    "commitments": [
+      {
+        "day": 2662,
+        "name": "Grand Residential District",
+        "G": 65000000
+      },
+      {
+        "day": 2662,
+        "name": "Grand Adventurers' District",
+        "G": 295000000
+      },
+      {
+        "day": 2680,
+        "name": "Royal wedding festival",
+        "G": 5000000
+      }
+    ],
+    "total_commitments_G": 365000000,
+    "balance_before_new_commitments_G": 2254474229,
+    "available_estimate_G": 1889474229,
+    "debt_G": 0,
+    "guild_working_capital_separate_G": 250000000,
+    "prior_projection_variant": {
+      "day2638_available_G": 1541326924,
+      "days_since": 48,
+      "daily_projected_G": 11992884,
+      "available_after_receipts_and_commitments_G": 2176985356,
+      "reason": "Includes unverified dungeon projected income; not adopted as cash balance"
+    },
+    "unverified_historical_income_G": 40267512,
+    "notes": [
+      "Unverified income and further unitemised costs not credited/debited. Day2577 central treasury already excludes guild capital allocation.",
+      "No personal specimen split, prospective fleet expansion, auction inspection, internal manufacturing, speculative construction savings or future full-capacity profit booked. No new time advanced.",
+      "Day 2686 daily credit included once; next daily accrual Day 2687."
+    ]
+  },
+  "monthly_model": {
+    "old_gross_G": 335756841,
+    "old_cost_G": 55101834,
+    "old_net_G": 280655007,
+    "old_brewery_gross_G": 65146041,
+    "old_brewery_explicit_incremental_cost_G": 4231000,
+    "old_brewery_base_cost_note": "Original baseline brewery cost not separately identified; retained all remaining baseline expenditures conservatively to avoid understating costs.",
+    "other_monthly_gross_G": 270610800,
+    "other_monthly_cost_G": 50870834,
+    "brewery": {
+      "annual_capacity_L": 2500000000,
+      "whisky_700ml_G": 7,
+      "annual_full_capacity_gross_G": 2029289995,
+      "annual_cost_assumption_fraction": 0.1,
+      "annual_full_capacity_cost_G": 202928999.5,
+      "annual_full_capacity_net_G": 1826360995.5,
+      "monthly_gross_G": 169107499.58333334,
+      "monthly_cost_G": 16910749.958333336,
+      "monthly_net_G": 152196749.625,
+      "contracted_annual_volume_last_verified_L": 1123000000,
+      "contracted_product_mix_L": {
+        "premium": 635000000,
+        "amber": 415000000,
+        "whisky": 73000000
+      },
+      "last_known_contract_annual_gross_at_current_prices_G": 743392998,
+      "last_known_contract_monthly_net_G": 55754474.85,
+      "capacity_utilisation_by_last_known_contracts_percent": 44.92,
+      "actual_deliveries_unverified": true
+    },
+    "guild": {
+      "monthly_crown_sales_G": 216000000,
+      "monthly_commissions_G": 10800000,
+      "monthly_rents_G": 7357500,
+      "monthly_gross_G": 234157500,
+      "monthly_cost_of_sales_G": 151200000,
+      "monthly_operating_expenses_G": 3826000,
+      "monthly_net_G": 79131500,
+      "actual_receipts_unverified": true,
+      "market_turnover_not_total_crown_revenue_G": 432000000
+    },
+    "full_capacity_excluding_guild": {
+      "monthly_gross_G": 439718299.5833334,
+      "monthly_cost_G": 67781583.95833334,
+      "monthly_net_G": 371936715.625,
+      "daily_net_G": 12397890.520833334
+    },
+    "full_capacity_including_projected_guild": {
+      "monthly_gross_G": 673875799.5833334,
+      "monthly_cost_G": 222807583.95833334,
+      "monthly_net_G": 451068215.625,
+      "daily_net_G": 15035607.1875,
+      "annual_net_G": 5412818587.5
+    },
+    "last_known_contracts_including_projected_guild": {
+      "monthly_net_G": 354625940.85,
+      "daily_net_G": 11820864.695
+    },
+    "accrual_policy": "No retroactive credit at updated price or new full-capacity forecast. Previously adopted daily accrual remains pending actual trading statements; new model is prospective forecast only.",
+    "valmere_monthly_tribute_G": 20000000
+  },
+  "festival": {
+    "tax_holiday_days": [
+      2709,
+      2738
+    ],
+    "historic_monthly_suspended_tax_reference_G": 8150000,
+    "current_actual_forgone_tax_G": null,
+    "beer_kegs": 20000,
+    "beer_L": 1000000,
+    "wholesale_opportunity_value_G": 10200,
+    "notes": "Festival retail value historical estimate conflicts with corrected wholesale prices; separate retail valuation not reconciled. Production and distribution provision included in committed budget, not another deduction. Tax holiday not yet commenced."
+  },
+  "pending": [
+    "Current actual dungeon ledger and remittances; separate guild account 12,397,200 G opening surplus not credited centrally",
+    "Actual brewery contract deliveries, utilization and operating costs",
+    "Exact recent recruitment costs and any unrecorded purchases",
+    "Verify earthquake/earthworks savings before releasing project commitments",
+    "Current eligible domestic tax base for 30-day tax holiday",
+    "Monthly financial report Day2697"
+  ],
+  "supersedes": "Historical treasury and brewery forecasts, without rewriting historic checkpoint receipts."
+}
