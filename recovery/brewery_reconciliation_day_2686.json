@@ -41,7 +41,7 @@
     {
       "product": "whisky",
       "volume_ml": 700,
-      "price_G": 2
+      "price_G": 7
     }
   ],
   "abv_percent": {
@@ -54,7 +54,7 @@
   "accounting": "No automatic revenue, treasury credit, or construction expenditure; sales mix and actual contracts require separate reconciliation. Historical checkpoints preserved.",
   "pricing_reconciliation": {
     "currency": "100 C = 1 S; 100 S = 1 G",
-    "basis": "Crown wholesale; whisky 2 G supersedes historical 7 G; retail prices not newly authorised",
+    "basis": "Crown wholesale; player explicitly confirmed whisky 7 G on Day 2686, superseding erroneous 2 G reconciliation; retail prices not newly authorised",
     "beer_bottled_fraction": 0.7,
     "beer_keg_fraction": 0.3,
     "annual_packaging": [
@@ -81,10 +81,10 @@
       {
         "product": "whisky bottle",
         "units": 285714285,
-        "gross_G": 571428570
+        "gross_G": 1999999995
       }
     ],
-    "annual_gross_G": 600718570,
+    "annual_gross_G": 2029289995,
     "whisky_unbottled_L": 0.5,
     "full_sales_projection": true,
     "actual_receipts": false
