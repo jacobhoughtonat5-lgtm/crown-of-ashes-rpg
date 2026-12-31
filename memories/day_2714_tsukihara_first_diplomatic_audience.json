@@ -1,0 +1,209 @@
+{
+  "day": 2714,
+  "time": "23:05",
+  "permanent": true,
+  "location": "Tsukimiyako Imperial Palace, private guest residence",
+  "characters": [
+    {
+      "id": "tsukihito",
+      "name": "Emperor Tsukihito",
+      "title": "Tennō of Tsukihara",
+      "age": 57,
+      "reign_years": 26,
+      "affinities": [
+        "Light",
+        "Spiritual"
+      ],
+      "proficiency": "Master",
+      "appearance": "Black hair with silver temples, dark brown eyes, ivory and gold imperial silk robes",
+      "personality": "Thoughtful, pragmatic, curious, composed, appreciates informality",
+      "relationship": "Warm emerging friendship"
+    },
+    {
+      "id": "sayaka",
+      "name": "Empress Sayaka",
+      "age": 54,
+      "affinities": [
+        "Water",
+        "Life"
+      ],
+      "proficiency": "Master",
+      "personality": "Elegant, warm-hearted, perceptive",
+      "interests": [
+        "medicinal magic",
+        "education",
+        "gardens",
+        "traditional arts"
+      ],
+      "relationship": "Welcoming and approving"
+    },
+    {
+      "id": "haruto",
+      "name": "Crown Prince Haruto",
+      "age": 28,
+      "affinities": [
+        "Lightning",
+        "Wind"
+      ],
+      "proficiency": "Master",
+      "personality": "Disciplined, approachable",
+      "interests": [
+        "administration",
+        "swordsmanship",
+        "military affairs"
+      ],
+      "relationship": "Friendly and curious"
+    },
+    {
+      "id": "miyuki",
+      "name": "Imperial Princess Miyuki",
+      "age": 25,
+      "affinities": [
+        "Spiritual",
+        "Light",
+        "Spatial"
+      ],
+      "proficiency": "Master",
+      "personality": "Intelligent, composed, scholarly",
+      "interests": [
+        "magical research",
+        "inscriptions",
+        "ancient artefacts"
+      ],
+      "relationship": "Personally and intellectually intrigued"
+    },
+    {
+      "id": "hikari",
+      "name": "Imperial Princess Hikari",
+      "age": 21,
+      "affinities": [
+        "Fire",
+        "Wind"
+      ],
+      "proficiency": "Advanced",
+      "personality": "Cheerful, adventurous, competitive",
+      "interests": [
+        "horseback riding",
+        "archery",
+        "swordsmanship",
+        "exploration"
+      ],
+      "relationship": "Enthusiastic and charmed"
+    },
+    {
+      "id": "fujiwara_masayoshi",
+      "name": "Lord Fujiwara Masayoshi",
+      "role": "Minister of Foreign Affairs",
+      "appearance": "Late fifties, black and silver hair, dark violet robes",
+      "personality": "Composed diplomatic",
+      "relationship": "Respectful and receptive"
+    },
+    {
+      "id": "minamoto_takahiro",
+      "name": "Lord Minamoto Takahiro",
+      "role": "Minister of Commerce",
+      "appearance": "Early sixties, dark green silk robes with gold embroidery",
+      "expertise": "Trade, taxation and merchant affairs",
+      "relationship": "Commercially interested"
+    },
+    {
+      "id": "tokugawa_yoshinobu",
+      "name": "Lord Tokugawa Yoshinobu",
+      "role": "Minister of Maritime Affairs",
+      "appearance": "Broad shouldered, early fifties, navy-blue ceremonial robes",
+      "expertise": "Harbours, shipping and maritime infrastructure",
+      "relationship": "Friendly and interested"
+    },
+    {
+      "id": "hoshino_akemi",
+      "name": "Lady Hoshino Akemi",
+      "role": "Grandmaster of Tsukihara Merchant Guild",
+      "encounter": "Mentioned only; not met"
+    }
+  ],
+  "family": {
+    "parents": [
+      "tsukihito",
+      "sayaka"
+    ],
+    "children": [
+      "haruto",
+      "miyuki",
+      "hikari"
+    ]
+  },
+  "events": [
+    [
+      "08:30–12:00",
+      "Tsukihara Monster Hunters' Guild (Yōma Shuryō Kumiai); Primordial Heavenly Calamity Dragon hunt 47 minutes; retained four eyes and mana heart; sold remainder, personal earnings 1.55 billion Ryō. Existing treasury transaction authoritative; no duplicate credit."
+    ],
+    [
+      "12:16–13:32",
+      "Requested meeting through guild appraiser; introduction letter; first audience with Fujiwara at Ministry of Foreign Affairs."
+    ],
+    [
+      "13:35–14:05",
+      "Introduced as Azra Franks representing Dravenhold; presented Royal Premium Lager, Amber Lager, Single Malt Whisky, Royal Panacea, Mana Recovery Potion and mana crystals. Declared over 3 billion G annual crown export revenue, 2.5 billion litres annual brewery capacity, spare mineral and pharmaceutical capacity; 1 Ryō=1 copper, 100 copper=1 silver, 100 silver=1 gold. Revenue declaration not audited."
+    ],
+    [
+      "14:05–14:30",
+      "Explained 32000 km distance, Varkessian Empire, Valmere, Aurelmont, Everwinter partnerships; proposed new merchant ships, ten days each way, monthly round trip, approximately 72 knots average. Minamoto and Tokugawa joined. Discussed tariffs, trading districts, embassies, distribution and harbour facilities; no agreement."
+    ],
+    [
+      "14:30–14:55",
+      "Revealed royal identity: 'Well I am Dravenholds King afterall'. Requested informal treatment, prefers agricultural work and fighting to ceremony. Imperial audience arranged."
+    ],
+    [
+      "16:00–16:52",
+      "First meeting with Tsukihito in private gardens, tea with three ministers. Recounted early debt, 180 soldiers, agricultural recovery, education, railway, construction, pharmaceuticals, brewery, Westhaven, Southreach, dungeon, welfare, marriages and tax holiday. Emperor expressed desire to visit."
+    ],
+    [
+      "16:52–17:15",
+      "Azra stated approximately 22, king seven years; described friendships with Shuten-dōji and Kōgyoku and their desire to revisit. Offered teleportation to Dravenhold tomorrow and invited whole family. Emperor proposed five days and three ministers; family profiles introduced."
+    ],
+    [
+      "18:25–19:25",
+      "Warm first greetings with Sayaka, Haruto, Miyuki, Hikari. Traditional dinner: seasonal appetisers, sashimi, wagyu, tempura, grilled fish, eel, matsutake rice, wagashi, matcha, aged sake. Azra explained device raises ambient mana fifteenfold, goal of self-sustaining kingdom, full bellies and healthy lives, wealth byproduct. Miyuki requested observation of infrastructure without confidential research; Sayaka interested in schools, farms, medicine."
+    ],
+    [
+      "19:25–19:42",
+      "Recounted Day2712 family recreational naval competition: four 20m Harbinger replicas, men Azra Garran Arthur Emperor Adrian vs women Aurelia Anastasia Victoria Eleanor Lysandra, Kage referee, men won 2–1, 85 minutes, no injuries. Also 30m ice slide, 220m longest course, raced Adrian with Arthur. Hikari and Haruto enthusiastic about possible rematch."
+    ],
+    [
+      "19:42–22:40",
+      "Shared several bottles of both royal lagers and whisky; Haruto liked Amber, Tsukihito whisky. Exact consumption unknown. Discussed Tsukiharan sword schools Masanori and Kenshin, culture, travel, dungeon and wives. Confirmed family and three ministers ready after breakfast. Escorted to guest residence."
+    ],
+    [
+      "23:05",
+      "Azra asleep, excellent physical condition, no injuries, stable mana."
+    ]
+  ],
+  "next": {
+    "day": 2715,
+    "departure": "after breakfast",
+    "destination": "Dravenhold Royal Castle",
+    "transport": "Azra teleportation",
+    "guests": [
+      "tsukihito",
+      "sayaka",
+      "haruto",
+      "miyuki",
+      "hikari",
+      "fujiwara_masayoshi",
+      "minamoto_takahiro",
+      "tokugawa_yoshinobu"
+    ],
+    "duration_days_proposed": 5,
+    "duration_confirmed": false,
+    "interests": "Westhaven ships, pharmaceutical and mineral industries, schools, farms, medical institutions, magical infrastructure, dungeon, recreational naval competition"
+  },
+  "constraints": [
+    "No binding treaty, ship construction, technology transfer or expenditure authorised.",
+    "No romantic commitment with imperial daughters.",
+    "Independent travel gates not built.",
+    "No exact beverage inventory deduction.",
+    "Global save and numbered turn not reconciled."
+  ],
+  "existing_inventory_reference": "assets/sovereign_spatial_treasury.json",
+  "existing_hunt_commit": "e3146ebf2f7ea97128c050da707a36936f2996c3"
+}
