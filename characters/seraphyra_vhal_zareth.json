@@ -1,0 +1,81 @@
+{
+  "id": "seraphyra_vhal_zareth",
+  "name": "Seraphyra Vhal'Zareth",
+  "permanent": true,
+  "independent_npc": true,
+  "title": "Demon Empress of the Ashen Dominion",
+  "race": "Pure-blooded Primordial Archdemon",
+  "gender": "female",
+  "age": "several millennia; exact unknown",
+  "reign": "several millennia",
+  "rank": null,
+  "affinities": [
+    "Fire",
+    "Darkness",
+    "Chaos (observed, not necessarily exhaustive)"
+  ],
+  "ancestry": "no draconic ancestry",
+  "marital_status": "unmarried",
+  "appearance": {
+    "humanoid": {
+      "height_cm": 188,
+      "hair": "long obsidian black",
+      "eyes": "luminous crimson",
+      "horns": "swept-back obsidian",
+      "clothing": "elegant black and gold imperial gown; black/crimson silk and golden horn ornaments at breakfast"
+    },
+    "primordial": {
+      "height_cm": 285,
+      "wingspan_m": 9,
+      "tail_length_m": 3.4,
+      "horns": "enlarged obsidian with golden markings",
+      "eyes": "crimson with golden concentric rings",
+      "hair": "black with faint crimson luminescence",
+      "armour": "living black crystalline plates with crimson channels",
+      "face": "recognisable elegant feminine features",
+      "voice": "deeper magical resonance"
+    }
+  },
+  "physiology": {
+    "cores": 1,
+    "forms": 2,
+    "transition_seconds_observed": 8,
+    "transition": "voluntary activation of preserved secondary configuration, mana-supported additional mass, no sustained spell, continuous consciousness, reversible, indefinite duration",
+    "features": [
+      "mana-reinforced muscle and bones",
+      "adaptive reinforcement",
+      "innate regeneration",
+      "integrated mana core and circulation",
+      "horn sensory and regulatory pathways",
+      "selective living armour manifestation",
+      "functional mana-assisted wings",
+      "flexible sensory tail",
+      "heat and hostile mana resistance"
+    ]
+  },
+  "personality": "elegant, playful, scholarly, curious, proud, hospitable, independently minded; dislikes opportunistic suitors and tedious court proceedings",
+  "relationship_with_azra": {
+    "status": "friendly, flirtatious personal guest; no declared love or romance commitment",
+    "first_contact": "Day 2783 21:34 spiritual communication; introduced 21:35",
+    "memories": [
+      "Azra complimented voice and horns, questioned succubus honey traps, spoke Primordial Demon Language and described Aethyrium",
+      "Hosted him in palace; heard about Dravenhold's recovery from 18000 to approximately 1.5 million, age 22, Edric Turnwell, winter ball, three wives and Lysandra",
+      "Received whisky, rum and one case each of four premixes; case sizes unknown",
+      "Discussed artificial eyes, hereditary physiology and ancient dragon sample; respected secrecy",
+      "Offered guest suite, breakfast, archives and consensual physiological examination",
+      "Day 2784 examined humanoid and primordial forms, armour, wings, tail and horns; enjoyed massages",
+      "Offered samples; Azra declined; no samples acquired",
+      "Discussed shikigami concepts and witnessed 27 manuscripts studied in three external minutes",
+      "Explicitly said attraction and enjoyable company do not constitute love; respects wives"
+    ]
+  },
+  "beverage_ratings": {
+    "Royal Single Malt Whisky": 9,
+    "Royal Dark Rum": 10,
+    "Tropical Gold": 8.5,
+    "Crimson Sunset": 9.5,
+    "Dark Orchard": 9,
+    "Oni's Delight": 9.5
+  },
+  "permissions": "personal guest, public palace chambers, physiological research collections; consensual examination; no general ownership or unrestricted access to all state secrets"
+}
