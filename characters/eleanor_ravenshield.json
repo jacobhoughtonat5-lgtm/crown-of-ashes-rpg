@@ -1,7 +1,7 @@
 {
   "id": "eleanor_ravenshield",
   "name": "Eleanor Ravenshield",
-  "age": 31,
+  "age": 35,
   "race": "Human",
   "nationality": "Varkessian",
   "height_cm": 181,
@@ -138,7 +138,7 @@
     "individual_consent": "Both rejuvenation and physiology voluntarily completed"
   },
   "biological_age": 25,
-  "chronological_age_recorded": 31,
+  "chronological_age_recorded": 35,
   "rejuvenation": {
     "day": 1187,
     "method": "Sovereign Eternal Youth Architecture — Biological Age Regression and Cellular Rejuvenation",
@@ -257,5 +257,15 @@
     "godfather": "azra_franks",
     "private_memory": "Healthy mother of Arthur, knows intended journey and marriage plans; close trusted friend."
   },
-  "location": "Voss Manor — Private Bedroom"
+  "location": "Voss Manor — Private Bedroom",
+  "age_reconciliation": {
+    "as_of_day": 2723,
+    "chronological_age_estimate": 35,
+    "baseline_age": 31,
+    "baseline_day": 1187,
+    "year_length_assumed_days": 365,
+    "exact_birthday_unknown": true,
+    "biological_age_last_recorded": 25,
+    "biological_age_note": "Rejuvenated biological age retained; no new examination performed."
+  }
 }
