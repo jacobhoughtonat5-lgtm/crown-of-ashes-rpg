@@ -6,7 +6,7 @@
   "classification": "Premium Distilled Spirit",
   "category": "Aged Dark Rum",
   "day": 2760,
-  "status": "Product developed; industrial expansion proposed, not authorised",
+  "status": "Production facility completed and commissioned Day 2763; commercial production subject to feedstock and orders",
   "research": {
     "location": "Chronos Laboratory",
     "internal_days": 7,
@@ -93,7 +93,7 @@
       "warehouses_rail": 6000000,
       "labs_utilities": 5000000
     },
-    "authorised": false
+    "authorised": true
   },
   "forecast": {
     "basis": "Full capacity and sell-through; fictional planning estimates, 10% operating cost assumption",
@@ -110,5 +110,16 @@
     "actual_revenue_G": 0,
     "profit_destination": "Royal Treasury"
   },
-  "notes": "No construction budget or workforce allocation authorised. Supply agreements and actual costs pending. Existing beverage capacity unchanged."
+  "notes": "No construction budget or workforce allocation authorised. Supply agreements and actual costs pending. Existing beverage capacity unchanged.",
+  "completion": {
+    "day": 2763,
+    "start_day": 2760,
+    "external_days": 3,
+    "temporal_ratio": "1:10000",
+    "maximum_field_internal_days": 30000,
+    "method": "Azra personally constructed using targeted temporal fields; no RACC allocation",
+    "progress_percent": 100,
+    "commissioned_annual_litres": 200000000,
+    "financial_status": "60 million G original planning estimate; actual material expenditure pending audit, no automatic cash debit or savings claim"
+  }
 }
