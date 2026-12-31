@@ -20,8 +20,16 @@
     "utilities": 2000,
     "logistics": 1000,
     "current_assigned": 0,
-    "current_RACC_unallocated": 20000,
-    "current_other_project_assigned": 10000
+    "current_RACC_unallocated": 0,
+    "current_other_project_assigned": 30000,
+    "current_allocation": {
+      "day": 2730,
+      "total_personnel": 30000,
+      "grand_residential_district": 0,
+      "grand_adventurers_district": 25000,
+      "atlas_construction": 5000,
+      "available_unassigned": 0
+    }
   },
   "housing": {
     "affordable_family": 30000,
