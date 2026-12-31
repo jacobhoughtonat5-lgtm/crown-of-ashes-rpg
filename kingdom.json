@@ -82,7 +82,7 @@
       "northern_administrative_preparation": 100,
       "western_legion": 100,
       "western_royal_military_complex": 100,
-      "grand_residential_district": 78,
+      "grand_residential_district": 100,
       "royal_mana_fruit_tree_orchard": 58
     },
     "keep": {
@@ -300,6 +300,24 @@
         "Royal Arcane Railway freight",
         "Tsukihara trade route"
       ]
+    },
+    "grand_residential_district_expansion": {
+      "record": "projects/grand_residential_expansion_day_2662.json",
+      "completion_day": 2730,
+      "progress_percent": 100,
+      "status": "Completed and commissioned",
+      "additional_population_capacity": 400000,
+      "capital_planning_capacity": 700000,
+      "area_km2": 50,
+      "approved_budget_G": 65000000,
+      "workers_released": 20000
+    },
+    "RACC_current_allocation": {
+      "day": 2730,
+      "total_personnel": 30000,
+      "grand_residential_district": 0,
+      "grand_adventurers_district": 10000,
+      "available_unassigned": 20000
     }
   },
   "latest_project_status": {
