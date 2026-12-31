@@ -99,8 +99,45 @@
       "Mana capacity",
       "Personal mastery"
     ],
-    "instruction_completed": false
+    "instruction_completed": true,
+    "first_master": "Garran Voss"
   },
   "creator_credit": "Azra Franks permanently recognised as original creator",
-  "accounting": "One calendar day of research; no new quantified expenditure or materials established."
+  "accounting": "One calendar day of research; no new quantified expenditure or materials established.",
+  "training_history": [
+    {
+      "teacher": "Azra Franks",
+      "student": "Garran Voss",
+      "technique": "Thunderpiercer",
+      "start_day": 2723,
+      "end_day": 2730,
+      "completed_time": "17:00",
+      "hours": 56,
+      "days": 8,
+      "initial": "Unlearned",
+      "final": "Master",
+      "daily_progress": [
+        "Beginner",
+        "Intermediate",
+        "Advanced",
+        "Advanced",
+        "Expert",
+        "Expert",
+        "Master",
+        "Master"
+      ],
+      "validated": [
+        "Chantless manifestation",
+        "Magical containment",
+        "Mana regulation",
+        "Warseer Eye synchronisation",
+        "Hereditary compatibility",
+        "Independent activation and dismissal",
+        "Sustained magical control"
+      ],
+      "qualified_to_teach_house_voss": true,
+      "confidentiality": "Azra and House Voss; no outside instruction without permission",
+      "grandmaster": false
+    }
+  ]
 }
