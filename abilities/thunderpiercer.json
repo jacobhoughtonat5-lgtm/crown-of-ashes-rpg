@@ -1,0 +1,106 @@
+{
+  "name": "Thunderpiercer",
+  "creator": "Azra Franks",
+  "created_day": 2722,
+  "completed_time": "17:00",
+  "status": "Completed; permanent magical repertoire entry",
+  "rank": "S",
+  "affinity": "Lightning",
+  "type": "Close-range offensive magic",
+  "activation": "Chantless",
+  "description": "Fictional concentrated lightning mana manifests as a luminous compact mass around either hand, with exceptional magical piercing and a deafening chorus resembling a thousand birds.",
+  "appearance": [
+    "Intensely luminous white core",
+    "Branching pale-blue arcs around hand and fingers",
+    "Natural blue-white coloration",
+    "Rapid irregular magical electrical discharges",
+    "Luminosity increases with mana supplied",
+    "Intermittent blue-white flashes illuminate surroundings"
+  ],
+  "acoustics": {
+    "signature": "KRRRZZZ—CHIRIRIRIRIRIRI—KZZZT!",
+    "activation": [
+      "Abrupt sharp snap",
+      "Rising high-pitched whine",
+      "Intensifying chirping",
+      "Thunderous crack on manifestation"
+    ],
+    "sustained": [
+      "Deafening overlapping birdlike chirps",
+      "Irregular crackling and popping",
+      "Metallic screeching",
+      "Deep buzzing",
+      "Intermittent thunderclaps",
+      "Pitch and intensity vary with magical output"
+    ],
+    "movement": [
+      "Continuous chirping",
+      "Sharp snapping through air",
+      "Rising shriek during rapid movement"
+    ],
+    "discharge": [
+      "Loud thunderous crack",
+      "Brief intense roar",
+      "Residual pops",
+      "Diminishing crackling"
+    ],
+    "deactivation": [
+      "Diminishing chirping",
+      "Descending whine",
+      "Residual snaps then silence"
+    ],
+    "recognisable_across_casters": true
+  },
+  "properties": [
+    "Exceptional magical piercing",
+    "Effectiveness against enchanted armour and magical barriers depends on their strength",
+    "Concentrated magical discharge upon contact",
+    "Adjustable mana consumption and output",
+    "Chantless activation",
+    "Stable magical containment",
+    "Caster protected from own spell energy"
+  ],
+  "ocular_compatibility": {
+    "Genesis Eye": [
+      "Enhanced magical perception",
+      "Spatial awareness",
+      "Precise mana control"
+    ],
+    "Nexus Eye": [
+      "Advanced lightning mana perception",
+      "Magical structural analysis",
+      "Enhanced sensory processing"
+    ],
+    "Warseer Eyes": [
+      "Enhanced magical perception",
+      "Improved visual and neurological processing",
+      "Lightning Magic synchronisation",
+      "Enhanced magical awareness",
+      "Compatibility with Voss Warseer Physiology",
+      "Improved perception of magical stability"
+    ]
+  },
+  "ocular_activation_required": false,
+  "prerequisites": "Sufficient Lightning Magic proficiency and mana control",
+  "house_voss": {
+    "authorised": true,
+    "instruction": "Azra may personally teach Garran Voss and suitable House Voss members; qualified members may teach future generations through formal magical instruction.",
+    "compatibility": [
+      "Hereditary Warseer Eyes",
+      "Voss Warseer Physiology",
+      "Voss Warseer Physiology V2",
+      "Hereditary Lightning Magic affinity",
+      "Enhanced neurological and magical architecture"
+    ],
+    "automatically_inherited": false,
+    "proficiency_depends_on": [
+      "Education",
+      "Training",
+      "Mana capacity",
+      "Personal mastery"
+    ],
+    "instruction_completed": false
+  },
+  "creator_credit": "Azra Franks permanently recognised as original creator",
+  "accounting": "One calendar day of research; no new quantified expenditure or materials established."
+}
