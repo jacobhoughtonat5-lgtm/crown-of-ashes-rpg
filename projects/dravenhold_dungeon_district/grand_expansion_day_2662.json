@@ -80,12 +80,12 @@
     "other_residential_project": 20000,
     "unallocated": 0,
     "current_allocation": {
-      "day": 2730,
+      "day": 2760,
       "assigned": 25000,
       "divisions": 100,
       "other_residential_project": 0,
-      "atlas_construction": 5000,
-      "unallocated": 0,
+      "atlas_construction": 0,
+      "unallocated": 5000,
       "total_RACC": 30000
     }
   },
@@ -105,5 +105,11 @@
   },
   "materials": "Crown mines, forestry, industrial facilities and railway; existing payroll not duplicated",
   "scope": "Preserve existing central dungeon, guild HQ and plaza; no internal dungeon changes. Crown land ownership and private guild self-funded buildings retained.",
-  "capacity_accounting": "Additional district capacity 70000–90000; do not double count with separate residential expansion; combined capital baseline requires reconciliation."
+  "capacity_accounting": "Additional district capacity 70000–90000; do not double count with separate residential expansion; combined capital baseline requires reconciliation.",
+  "progress_report": {
+    "day": 2760,
+    "progress_percent_estimated": 57,
+    "target_day": 2811,
+    "basis": "Linear estimate from Day 2730 revised schedule"
+  }
 }
