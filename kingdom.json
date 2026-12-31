@@ -286,20 +286,21 @@
       "home_port": "Westhaven",
       "prototype_count": 1,
       "commissioned_count": 0,
-      "serial_production_orders": 0,
+      "serial_production_orders": 2,
       "prototype_registration": "ATLAS-001",
-      "status": "Completed Chronos Laboratory prototype; awaiting deployment and open-ocean trials",
+      "status": "Two additional vessels authorised; prototype sea trials pending",
       "maximum_cargo_tonnes_per_vessel": 500000,
       "expanded_cargo_volume_m3_per_vessel": 1000000,
       "crew_per_vessel": 60,
       "manufacturer": "Royal Arcane Construction Company",
-      "budget_status": "Planning estimates only; prototype materials pending ledger reconciliation; further construction not authorised",
+      "budget_status": "50 million G estimated commitment; cash disbursement pending reconciliation",
       "integration": [
         "International and intercontinental commercial freight",
         "Westhaven commercial warehouses",
         "Royal Arcane Railway freight",
         "Tsukihara trade route"
-      ]
+      ],
+      "target_day": 2802
     },
     "grand_residential_district_expansion": {
       "record": "projects/grand_residential_expansion_day_2662.json",
@@ -316,8 +317,16 @@
       "day": 2730,
       "total_personnel": 30000,
       "grand_residential_district": 0,
-      "grand_adventurers_district": 10000,
-      "available_unassigned": 20000
+      "grand_adventurers_district": 25000,
+      "atlas_construction": 5000,
+      "available_unassigned": 0
+    },
+    "grand_adventurers_district_expansion": {
+      "record": "projects/dravenhold_dungeon_district/grand_expansion_day_2662.json",
+      "workers": 25000,
+      "progress_percent_estimated": 32,
+      "target_day_estimated": 2811,
+      "budget_G": 295000000
     }
   },
   "latest_project_status": {
