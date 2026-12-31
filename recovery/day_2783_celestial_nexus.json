@@ -1,0 +1,28 @@
+{
+  "id": "day_2783_celestial_nexus",
+  "classification": "Supplemental campaign recovery checkpoint",
+  "day": 2783,
+  "time": "21:20",
+  "player": "Azra Franks",
+  "current_location": "locations/sovereign_celestial_dimension_aethyrium.json",
+  "active_eyes": [
+    "Genesis Eye (left)",
+    "Nexus Eye (right)"
+  ],
+  "events": [
+    "Examined Dimensional magic and coordinates within Primordial Celestial Observatory Sphere.",
+    "Visited one recorded coordinate, explored the original dimension and repository with both eyes active.",
+    "Entered concealed lower chamber and encountered Asterion.",
+    "Discussed Aethyrium, Caelthar and artificial dungeon research; Asterion voluntarily agreed to relocate.",
+    "Transferred entire Celestial Nexus Repository to independent precinct in Sovereign Celestial Dimension, 20:45–21:15, all systems intact.",
+    "Asterion reunited with Caelthar; both began scholarly conversation."
+  ],
+  "gold_change": 0,
+  "permanent_records": [
+    "locations/celestial_nexus_repository.json",
+    "characters/asterion.json",
+    "locations/sovereign_celestial_dimension_aethyrium.json",
+    "characters/caelthar.json"
+  ],
+  "continuity": "Resume at Day 2783 21:20 without advancing time; this supplemental checkpoint does not replace unrelated master save data. The capital relocation occurred before this scene, exact earlier date unknown."
+}
