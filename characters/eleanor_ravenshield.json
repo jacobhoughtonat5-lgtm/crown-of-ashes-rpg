@@ -137,7 +137,7 @@
     "warseer_eyes": "Not implanted; separate",
     "individual_consent": "Both rejuvenation and physiology voluntarily completed"
   },
-  "biological_age": 25,
+  "biological_age": 29,
   "chronological_age_recorded": 35,
   "rejuvenation": {
     "day": 1187,
@@ -265,7 +265,17 @@
     "baseline_day": 1187,
     "year_length_assumed_days": 365,
     "exact_birthday_unknown": true,
-    "biological_age_last_recorded": 25,
-    "biological_age_note": "Rejuvenated biological age retained; no new examination performed."
+    "biological_age_last_recorded": 29,
+    "biological_age_note": "Calculated assuming normal biological ageing after Day 1187 rejuvenation; exact ageing rate not independently established."
+  },
+  "biological_age_reconciliation": {
+    "as_of_day": 2723,
+    "treatment_day": 1187,
+    "post_treatment_age": 25,
+    "elapsed_days": 1536,
+    "elapsed_years": 4,
+    "remaining_days": 76,
+    "biological_age": 29,
+    "assumption": "365-day year and normal post-treatment ageing; historical treatment ages preserved"
   }
 }
