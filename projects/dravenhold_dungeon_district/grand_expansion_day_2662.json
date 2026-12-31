@@ -78,7 +78,15 @@
     "divisions": 40,
     "total_RACC": 30000,
     "other_residential_project": 20000,
-    "unallocated": 0
+    "unallocated": 0,
+    "current_allocation": {
+      "day": 2730,
+      "assigned": 10000,
+      "other_residential_project": 0,
+      "unallocated": 20000,
+      "total_RACC": 30000,
+      "note": "Residential expansion completed; no reassignment authorised."
+    }
   },
   "schedule": {
     "start_day": 2662,
