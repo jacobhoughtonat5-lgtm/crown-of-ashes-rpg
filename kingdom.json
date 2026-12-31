@@ -285,10 +285,10 @@
       "owner": "Crown of Dravenhold",
       "home_port": "Westhaven",
       "prototype_count": 1,
-      "commissioned_count": 0,
+      "commissioned_count": 3,
       "serial_production_orders": 2,
       "prototype_registration": "ATLAS-001",
-      "status": "Two additional vessels authorised; prototype sea trials pending",
+      "status": "All three completed and commissioned Day 2760; crew assignment pending",
       "maximum_cargo_tonnes_per_vessel": 500000,
       "expanded_cargo_volume_m3_per_vessel": 1000000,
       "crew_per_vessel": 60,
@@ -300,7 +300,8 @@
         "Royal Arcane Railway freight",
         "Tsukihara trade route"
       ],
-      "target_day": 2802
+      "target_day": 2802,
+      "completion_day": 2760
     },
     "grand_residential_district_expansion": {
       "record": "projects/grand_residential_expansion_day_2662.json",
@@ -314,19 +315,20 @@
       "workers_released": 20000
     },
     "RACC_current_allocation": {
-      "day": 2730,
+      "day": 2760,
       "total_personnel": 30000,
       "grand_residential_district": 0,
       "grand_adventurers_district": 25000,
-      "atlas_construction": 5000,
-      "available_unassigned": 0
+      "atlas_construction": 0,
+      "available_unassigned": 5000
     },
     "grand_adventurers_district_expansion": {
       "record": "projects/dravenhold_dungeon_district/grand_expansion_day_2662.json",
       "workers": 25000,
-      "progress_percent_estimated": 32,
+      "progress_percent_estimated": 57,
       "target_day_estimated": 2811,
-      "budget_G": 295000000
+      "budget_G": 295000000,
+      "progress_day": 2760
     }
   },
   "latest_project_status": {
