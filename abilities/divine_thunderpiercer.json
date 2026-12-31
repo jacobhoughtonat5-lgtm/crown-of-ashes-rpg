@@ -1,0 +1,133 @@
+{
+  "name": "Divine Thunderpiercer",
+  "creator": "King Azra Franks",
+  "development_day": 2764,
+  "rank": "SS+",
+  "classification": "Compound Elemental Magic",
+  "type": "Close-Range Offensive Magic",
+  "affinities": [
+    "Lightning",
+    "Light"
+  ],
+  "activation": "Chantless",
+  "predecessor": "Thunderpiercer",
+  "replaces_predecessor": false,
+  "description": "Unified fictional white-gold magical manifestation surrounding either hand, surpassing Thunderpiercer in magical piercing, mana density and elemental synchronisation.",
+  "appearance": [
+    "Intensely luminous pure-white core surrounding hand",
+    "Golden lightning around fingers and wrist",
+    "Interwoven white and golden arcs",
+    "Continuous radiant particles",
+    "Intermittent white-gold flashes",
+    "Luminosity scales with magical output",
+    "Illuminates surrounding surfaces",
+    "Celestial appearance"
+  ],
+  "acoustics": {
+    "signature": "KRRRZZZZ—CHIRIRIRIRIRIRI—VMMMM—KRAK!",
+    "activation": [
+      "Sharp electrical snap",
+      "Ascending electrical whine",
+      "Overlapping birdlike chirps",
+      "Crystalline harmonic resonance",
+      "Thunderous crack"
+    ],
+    "sustained": [
+      "Deafening electrical chirping",
+      "Irregular crackling and popping",
+      "Metallic screech",
+      "Deep thunderous vibration",
+      "Crystalline resonance",
+      "Intermittent thunderclaps",
+      "Intensity scales with output"
+    ],
+    "movement": [
+      "Continuous chirping",
+      "Electrical snapping",
+      "Rising shriek",
+      "Resonating harmonic tone"
+    ],
+    "discharge": [
+      "Thunderous crack",
+      "Electrical roar",
+      "Brief crystalline resonance",
+      "Residual pops",
+      "Diminishing crackling"
+    ],
+    "deactivation": [
+      "Diminishing chirping",
+      "Descending harmonic whine",
+      "Residual snaps then silence"
+    ]
+  },
+  "magical_properties": [
+    "Exceptional magical piercing",
+    "Concentrated Lightning and Light mana",
+    "Exceptionally high mana density",
+    "Unified compound manifestation",
+    "Intense luminosity",
+    "Contact magical discharge",
+    "Adjustable output and mana consumption",
+    "Stable containment",
+    "Caster protection",
+    "Chantless activation and voluntary deactivation"
+  ],
+  "sovereign_lightning_light_synchronisation": [
+    "Seamless elemental harmonisation",
+    "Reduced elemental interference",
+    "Enhanced mana circulation",
+    "Stable simultaneous elemental manipulation",
+    "Improved magical efficiency",
+    "Adjustable elemental balance",
+    "Preserves original signature characteristics"
+  ],
+  "ocular_compatibility": {
+    "required": false,
+    "Genesis": [
+      "Magical perception",
+      "Spatial awareness",
+      "Precise mana control",
+      "Structural analysis"
+    ],
+    "Nexus": [
+      "Lightning and Light mana perception",
+      "Compound elemental analysis",
+      "Magical sensory processing",
+      "Simultaneous perception",
+      "Genesis–Nexus synchronisation"
+    ],
+    "Warseer": [
+      "Magical perception",
+      "Accelerated visual and neurological processing",
+      "Lightning synchronisation",
+      "Voss Warseer Physiology V2 compatibility"
+    ]
+  },
+  "house_voss": "Members with both Lightning and Light affinities may learn through appropriate instruction. V2 physiology alone does not guarantee Light affinity.",
+  "comparison": {
+    "original_rank": "S",
+    "original_affinity": "Lightning",
+    "original_colour": "Blue-white",
+    "original_density": "High",
+    "original_architecture": "Single affinity",
+    "original_sound": "Thousand chirping birds",
+    "new_colour": "Brilliant white-gold",
+    "new_architecture": "Compound affinity",
+    "both_activation": "Chantless"
+  },
+  "development": {
+    "location": "Chronos Laboratory",
+    "initial_manifestation": "Day 2764 12:28, private training grounds",
+    "validation": [
+      "Elemental compatibility",
+      "Magical stability",
+      "Mana consumption",
+      "Ocular synchronisation",
+      "Repeatable manifestation"
+    ],
+    "status": "Completed in fictional campaign",
+    "proficiency": "Mastered by Azra",
+    "quantified_mana_cost": null,
+    "other_practitioners": []
+  }
+}
