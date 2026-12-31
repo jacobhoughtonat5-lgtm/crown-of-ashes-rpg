@@ -329,6 +329,14 @@
       "target_day_estimated": 2811,
       "budget_G": 295000000,
       "progress_day": 2760
+    },
+    "royal_dark_rum": {
+      "record": "assets/royal_dark_rum.json",
+      "day": 2760,
+      "status": "Product developed; industrial expansion proposed, not authorised",
+      "export_price_G": 7,
+      "proposed_annual_litres": 200000000,
+      "actual_revenue_G": 0
     }
   },
   "latest_project_status": {
