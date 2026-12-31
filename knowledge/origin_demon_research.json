@@ -1,0 +1,136 @@
+{
+  "id": "origin_demon_research",
+  "permanent": true,
+  "owner": "Azra Franks",
+  "source": "Lord Malachar Vael'Zorath",
+  "source_record": "characters/malachar_vael_zorath.json",
+  "related_knowledge": "knowledge/primordial_demonic_research.json",
+  "acquired": {
+    "day": 2785,
+    "time": "09:51",
+    "location": "Malachar's Estate — Private Research Library",
+    "study_start": "09:45",
+    "ratio": "1:10000",
+    "external_seconds": 360,
+    "internal_seconds": 3600000,
+    "internal_duration": "41 days 16 hours",
+    "comprehension": "100% of supplied personal manuscripts, diagrams and crystalline records; exact count unspecified"
+  },
+  "direct_observation": {
+    "day": 2785,
+    "interval": "08:56–09:40",
+    "method": "Consensual synchronised Genesis and Nexus Eye analysis of humanoid and complete Origin manifestations",
+    "findings": [
+      "Single Origin Mana Core",
+      "Persistent spiritual template",
+      "Dynamic configurable physiology rather than only two predetermined forms",
+      "Voluntary partial and complete manifestation",
+      "Twelve-second full transformation observed",
+      "235 cm to 420 cm; four wings, 16 m wingspan, six horns, 5.8 m tail",
+      "Living obsidian crystalline armour",
+      "Independent alteration of wings, horns, armour and musculature",
+      "Continuous consciousness and reversible mana-supported mass",
+      "Adaptive circulation and template-guided restoration"
+    ],
+    "comparison": "Primordial Draconic Transfiguration expresses established draconic characteristics; Archdemon manifestation preserves two natural configurations; Origin manifestation permits dynamic reconfiguration. Transferability remains untested."
+  },
+  "knowledge": [
+    {
+      "name": "Origin Spiritual Template Architecture",
+      "principles": [
+        "Persistent spiritual representation of biological identity",
+        "Original racial characteristic preservation",
+        "Independent storage of alternative physiological configurations",
+        "Spiritual guidance of regeneration",
+        "Consciousness and memory continuity",
+        "Permanent versus temporary characteristic differentiation"
+      ]
+    },
+    {
+      "name": "Origin Adaptive Manifestation",
+      "principles": [
+        "Dynamic physiological reconfiguration",
+        "Independent structural manifestation",
+        "Voluntary adjustment of manifested characteristics",
+        "Original configuration preservation and restoration",
+        "Simultaneous expression of compatible racial characteristics",
+        "Transitions without complete transformation"
+      ]
+    },
+    {
+      "name": "Origin Mana-to-Matter Architecture",
+      "principles": [
+        "Magical energy to temporary biological mass",
+        "Genuine physical properties",
+        "Reversible manifested mass",
+        "Integration into existing physiology",
+        "Mana expenditure and structural stability relationships"
+      ]
+    },
+    {
+      "name": "Origin Mana Core Physiology",
+      "principles": [
+        "Autonomous mana regulation",
+        "Dynamic circulation restructuring",
+        "Distributed biological mana networks",
+        "Automatic integration of manifested structures",
+        "Adaptive mana distribution"
+      ]
+    },
+    {
+      "name": "Origin Regenerative Architecture",
+      "principles": [
+        "Spiritual template-guided regeneration",
+        "Original or current configuration restoration",
+        "Biological identity preservation",
+        "Adaptive restoration of manifested organs and tissues",
+        "Spiritual, biological and magical restoration coordination"
+      ]
+    },
+    {
+      "name": "Origin Biological Reinforcement",
+      "principles": [
+        "Adaptive muscular and skeletal reinforcement",
+        "Selective living crystalline armour",
+        "Dynamic durability adjustment",
+        "Environmental mana adaptation",
+        "Reversible specialised protective structures"
+      ]
+    }
+  ],
+  "proposed_projects": [
+    [
+      "Primordial Origin Transfiguration",
+      "Combine draconic transfiguration and Origin adaptability"
+    ],
+    [
+      "Sovereign Spiritual Template",
+      "Preserve original biological identity"
+    ],
+    [
+      "Universal Manifestation Architecture",
+      "Multiple independently configurable manifestations"
+    ],
+    [
+      "Origin Shikigami Physiology",
+      "Sapient shikigami with dynamic forms"
+    ],
+    [
+      "Adaptive Living Artefact",
+      "Voluntary multiple artefact and humanoid configurations"
+    ],
+    [
+      "Origin Regenerative Physiology",
+      "Template-guided restoration"
+    ],
+    [
+      "Sovereign Biological Manifestation",
+      "Voluntary compatible traits without permanent racial change"
+    ],
+    [
+      "Dual-Core Origin Architecture",
+      "Independent mana cores with adaptive manifestation"
+    ]
+  ],
+  "limitations": "Theoretical comprehension and direct observation only. No new mastered abilities, practical replication, or biological enhancements. Full species-wide limits unknown. All eight gifted specimen categories remain unconsumed in assets/sovereign_spatial_treasury.json. Existing Primordial Draconic Transfiguration and Cultivation unchanged."
+}
