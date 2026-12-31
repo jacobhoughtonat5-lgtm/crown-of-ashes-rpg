@@ -1,0 +1,39 @@
+{
+  "name": "Royal Fruit Plantation Programme",
+  "owner": "Crown of Dravenhold",
+  "start_day": 2773,
+  "completion_day": 2780,
+  "elapsed_days": 7,
+  "status": "Plantation establishment completed by Azra; crop maturity, yields and staffing not verified",
+  "purpose": "Supply Royal Premixed Dark Rum Collection",
+  "linked_asset": "assets/royal_premixed_dark_rum_collection.json",
+  "proposed_crop_area_ha": {
+    "Pineapple": 3000,
+    "Mango": 4000,
+    "Coconut": 5000,
+    "Lime": 2000,
+    "Blood orange": 4000,
+    "Raspberry": 3000,
+    "Pomegranate": 4000,
+    "Apple": 4000,
+    "Pear": 4000,
+    "Cherry": 4000,
+    "Blackberry": 3000,
+    "Cinnamon": 500,
+    "Vanilla": 500
+  },
+  "proposed_total_ha": 41000,
+  "infrastructure": [
+    "Magical climate regulation",
+    "Irrigation and soil nutrient management",
+    "Harvesting, sorting and processing",
+    "Magically preserved storage",
+    "Freight connections",
+    "Quality control laboratories"
+  ],
+  "annual_mixer_requirement_L": 591111111.1111,
+  "actual_harvest": null,
+  "capital_expenditure_G": null,
+  "workforce": null,
+  "notes": "Area allocation is Marcelle's provisional plan, not independently validated against recipe ratios or yields. No actual revenue or treasury debit inferred."
+}
