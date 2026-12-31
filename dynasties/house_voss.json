@@ -120,5 +120,15 @@
     "father_id": "garran_voss",
     "godfather_id": "azra_franks",
     "location": "Voss Manor — Private Bedroom"
+  },
+  "thunderpiercer": {
+    "record": "abilities/thunderpiercer.json",
+    "creator": "Azra Franks",
+    "authorised": true,
+    "first_master": "Garran Voss",
+    "mastery_day": 2730,
+    "hereditary_knowledge": false,
+    "formal_instruction_required": true,
+    "confidentiality": "Azra and House Voss; no outside instruction without permission"
   }
 }
