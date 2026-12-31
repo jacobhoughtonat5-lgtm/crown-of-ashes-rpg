@@ -107,6 +107,17 @@
     "actual_revenue_G": 0,
     "profit_destination": "Royal Treasury"
   },
-  "status": "Permanent product registration and production target approved; facility design, capital budget, supply contracts and commissioning pending. Equal allocation and domestic pricing proposed by Marcelle. Costs unaudited; no treasury debit or actual sales recorded.",
-  "rice_beer": "Not yet created; separate project."
+  "status": "Construction completed Day 2773; commissioning, ingredient deliveries, staffing and orders pending. Capital expenditure pending reconciliation.",
+  "rice_beer": "Not yet created; separate project.",
+  "construction": {
+    "start_day": 2766,
+    "completion_day": 2773,
+    "elapsed_days": 7,
+    "progress_percent": 100,
+    "installed_annual_bottles": 2000000000,
+    "installed_annual_L": 700000000,
+    "capital_expenditure_G": null,
+    "method": null,
+    "workforce": null
+  }
 }
