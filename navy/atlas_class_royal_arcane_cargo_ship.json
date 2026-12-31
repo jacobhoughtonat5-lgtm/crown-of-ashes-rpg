@@ -6,7 +6,7 @@
   "manufacturer": "Royal Arcane Construction Company (RACC)",
   "home_port": "Westhaven",
   "day": 2730,
-  "status": "Two additional vessels authorised; preparatory construction at Westhaven; prototype sea trials pending; commissioning conditional on successful validation.",
+  "status": "Three vessels completed and sea-trial validated Day 2760; operational, crew assignment pending",
   "research": {
     "internal_days": 14,
     "temporal_ratio": "1:10000",
@@ -65,7 +65,7 @@
     "preservation": "passed",
     "cargo_handling": "passed",
     "emergency_safety": "passed",
-    "sea_trials": "pending"
+    "sea_trials": "Passed Day 2760"
   },
   "production_estimates": {
     "currency": "G",
@@ -106,34 +106,40 @@
   "production_registry": {
     "prototype_count": 1,
     "serial_production_orders": 2,
-    "commissioned": 0,
+    "commissioned": 3,
     "vessels": [
       {
         "registration_id": "ATLAS-001",
         "name": null,
-        "status": "Completed prototype, remains in Chronos Laboratory awaiting deployment and sea trials",
+        "status": "Operational; crew assignment pending",
         "construction_day": 2730,
-        "owner": "Crown of Dravenhold"
+        "owner": "Crown of Dravenhold",
+        "completion_day": 2730,
+        "commissioning_day": 2760
       },
       {
         "registration_id": "ATLAS-002",
         "name": null,
-        "status": "Construction authorised; preparatory works",
+        "status": "Operational; crew assignment pending",
         "order_day": 2730,
         "target_day": 2802,
         "workers": 2500,
         "estimated_cost_G": 25000000,
-        "owner": "Crown of Dravenhold"
+        "owner": "Crown of Dravenhold",
+        "completion_day": 2760,
+        "commissioning_day": 2760
       },
       {
         "registration_id": "ATLAS-003",
         "name": null,
-        "status": "Construction authorised; preparatory works",
+        "status": "Operational; crew assignment pending",
         "order_day": 2730,
         "target_day": 2802,
         "workers": 2500,
         "estimated_cost_G": 25000000,
-        "owner": "Crown of Dravenhold"
+        "owner": "Crown of Dravenhold",
+        "completion_day": 2760,
+        "commissioning_day": 2760
       }
     ],
     "programme": {
@@ -142,8 +148,13 @@
       "estimated_budget_G": 50000000,
       "estimated_duration_days": 72,
       "target_day": 2802,
-      "financial_status": "Estimated commitment; cash disbursement and treasury reconciliation pending",
-      "validation_gate": "Prototype sea trials before full series production and commissioning"
+      "financial_status": "50 million G estimated commitment retained; actual expenditure pending audit",
+      "validation_gate": "Prototype sea trials before full series production and commissioning",
+      "completion_day": 2760,
+      "actual_calendar_days": 30,
+      "days_ahead_of_target": 42,
+      "workers_released": 5000,
+      "method": "Royal temporal magic assistance"
     }
   },
   "integration": {
