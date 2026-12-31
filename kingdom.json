@@ -346,6 +346,13 @@
       "whisky_litres": 200000000,
       "dark_rum_litres": 200000000,
       "total_litres": 2700000000
+    },
+    "royal_sugarcane_plantation": {
+      "record": "assets/royal_sugarcane_plantation.json",
+      "day": 2763,
+      "area_ha": 120000,
+      "annual_molasses_capacity_tonnes": 480000,
+      "status": "Physical plantation and processing infrastructure completed; staffing and commercial harvest scheduling pending"
     }
   },
   "latest_project_status": {
