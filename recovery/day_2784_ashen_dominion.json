@@ -1,0 +1,29 @@
+{
+  "day": 2784,
+  "time": "10:16",
+  "player": "Azra Franks",
+  "location": "Grand Imperial Archives, Ashen Dominion",
+  "active_eyes": [
+    "Genesis Eye",
+    "Nexus Eye"
+  ],
+  "temporal_field": "released",
+  "return_anchor": "stable",
+  "events": [
+    "Day2783 21:30 second sphere destination visited; twelve hellhounds defeated using spatial severance; teleported 3km from fortress",
+    "Met Seraphyra via spiritual communication; deactivated eyes 21:37; spoke Primordial Demon Language; entered palace 21:55",
+    "Gifted one whisky, one rum and four cases premixes; quantities per case unknown",
+    "Stayed in guest suite overnight; breakfast Day2784 08:15–08:45",
+    "Consensual physiological study with both eyes activated; observed two forms and reverse transition; declined samples",
+    "Selected 27 manuscripts across nine collections, excluding dimensional research; studied all at 1:10000 from 10:13 to 10:16"
+  ],
+  "records": [
+    "locations/ashen_dominion.json",
+    "characters/seraphyra_vhal_zareth.json",
+    "knowledge/primordial_demonic_research.json"
+  ],
+  "gold_change": 0,
+  "inventory_note": "beverage gifts recorded, inventory reconciliation pending",
+  "turn_counter": null,
+  "continuity": "Supplemental checkpoint; resume without time advance; central save not replaced."
+}
