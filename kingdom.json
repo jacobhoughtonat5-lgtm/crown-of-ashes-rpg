@@ -278,7 +278,29 @@
   },
   "data_notes": "Blackstone Keep counted separately as an administrative settlement; Ironhollow Mine is a resource site. Settlement names, allocation and economic details are GM-created initialization canon.",
   "royal_assets": {
-    "royal_moonveil_plantation": "assets/royal_moonveil_plantation.json"
+    "royal_moonveil_plantation": "assets/royal_moonveil_plantation.json",
+    "atlas_class_royal_arcane_cargo_ship": {
+      "record": "navy/atlas_class_royal_arcane_cargo_ship.json",
+      "record_day": 2730,
+      "owner": "Crown of Dravenhold",
+      "home_port": "Westhaven",
+      "prototype_count": 1,
+      "commissioned_count": 0,
+      "serial_production_orders": 0,
+      "prototype_registration": "ATLAS-001",
+      "status": "Completed Chronos Laboratory prototype; awaiting deployment and open-ocean trials",
+      "maximum_cargo_tonnes_per_vessel": 500000,
+      "expanded_cargo_volume_m3_per_vessel": 1000000,
+      "crew_per_vessel": 60,
+      "manufacturer": "Royal Arcane Construction Company",
+      "budget_status": "Planning estimates only; prototype materials pending ledger reconciliation; further construction not authorised",
+      "integration": [
+        "International and intercontinental commercial freight",
+        "Westhaven commercial warehouses",
+        "Royal Arcane Railway freight",
+        "Tsukihara trade route"
+      ]
+    }
   },
   "latest_project_status": {
     "day": 2149,
