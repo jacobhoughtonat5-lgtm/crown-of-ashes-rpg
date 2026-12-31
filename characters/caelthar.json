@@ -10,7 +10,7 @@
   "age_exact": null,
   "reported_isolation_years": 18462,
   "age_note": "Claims no living visitor entered Citadel for 18,462 years before Azra; not a verified exact age.",
-  "residence": "Celestial Grand Citadel, Aethyrium (Celestial Ruinlands; future dimensional sanctuary not yet transferred)",
+  "residence": "Celestial Grand Citadel, Aethyrium, within the Sovereign Celestial Dimension — Aethyrium",
   "location_record": "locations/celestial_grand_citadel.json",
   "appearance": {
     "form": "Translucent regal humanoid magical projection composed of astral mana",
@@ -63,7 +63,7 @@
         "knowledge_access": "Unrestricted access to surviving scholarly, imperial and restricted repositories within Caelthar's authority; permission to copy, translate, study, adapt and implement preserved knowledge.",
         "research_facilities": "Access to surviving laboratories, cultivation chambers and magical infrastructure.",
         "restoration": "Permission to restore damaged structures and magical systems.",
-        "dimensional_preservation": "Permission to relocate the surviving capital to independent stable dimension, contingent on preserving integrity; actual relocation remains pending.",
+        "dimensional_preservation": "Permission granted on Day 2329; actual capital relocation completed prior to Day 2783, exact date not reconciled. Preserve integrity and historic identity.",
         "knowledge_exchange": "Azra shares his own magical discoveries and acquired draconic knowledge at his discretion; exact transfer not yet recorded.",
         "historical_preservation": "Preserve Aethyrium's identity, history, knowledge and scholarly achievements.",
         "custodian": "Caelthar retains independent consciousness and role as Imperial Custodian; no automatic subordination or political annexation."
@@ -75,7 +75,7 @@
       "Offered private imperial research access and reciprocal knowledge exchange.",
       "Welcomed creation of preservation dimension and outer miniature world; looks forward to seeing Aethyrium flourish."
     ],
-    "knowledge_transfer_status": "Azra granted access and copied 12 Nexus crystals before meeting; no completed transfer of Azra's personal or draconic research to Caelthar yet specified."
+    "knowledge_transfer_status": "Azra granted access and copied 12 Nexus crystals before meeting; no completed transfer of Azra's personal or draconic research to Caelthar yet specified. By Day 2783, Azra reports collaborative artificial dungeon concept research with Caelthar and a dragon friend; exact transferred research inventory not established."
   },
   "history": [
     {
@@ -107,6 +107,11 @@
       "day": 2329,
       "turn": 1824,
       "event": "Witnessed miniature world and nested architecture; relocation remains pending."
+    },
+    {
+      "day": 2783,
+      "time": "21:20",
+      "event": "Reunited with Asterion in the Sovereign Celestial Dimension after the Celestial Nexus Repository was relocated. Eager to discuss artificial dungeon research."
     }
   ],
   "related_records": [
@@ -115,13 +120,22 @@
     "locations/sovereign_celestial_dimension_aethyrium.json",
     "locations/sovereign_celestial_world_aethyrium.json",
     "locations/celestial_mana_nexus.json",
-    "recovery/checkpoint_turn_1824.json"
+    "recovery/checkpoint_turn_1824.json",
+    "locations/celestial_nexus_repository.json",
+    "characters/asterion.json",
+    "recovery/day_2783_celestial_nexus.json"
   ],
   "continuity_rules": [
     "Retain independent sapience, personality and role; no automatic allegiance or ownership transfer.",
     "Do not invent exact age, combat power, full magical abilities or mana reserves.",
     "Retain initial appearance and all established relationships and agreement terms.",
-    "Do not make him or Citadel inhabit the miniature world physically until actual relocation.",
+    "Capital and Citadel now reside within the nested Sovereign Celestial Dimension; retain this established relocation.",
     "Registration advances neither day nor turn."
-  ]
+  ],
+  "relationships": {
+    "asterion": {
+      "record": "characters/asterion.json",
+      "status": "Fellow custodian known through historical research network; reunited Day 2783 after voluntary repository relocation. Friendly scholarly conversation and research exchange."
+    }
+  }
 }
