@@ -1,0 +1,96 @@
+{
+  "id": "asterion",
+  "name": "Asterion",
+  "title": "Custodian of the Celestial Nexus Repository",
+  "permanent": true,
+  "canon_status": "Established permanent independent NPC",
+  "species": "Autonomous sentient crystalline humanoid custodian",
+  "biological_species": null,
+  "gender_presentation": null,
+  "age_exact": null,
+  "origin": "Ancient interdimensional scholarly research network; precise origin and creator not established.",
+  "appearance": {
+    "form": "Humanoid crystalline entity",
+    "height_cm": 230,
+    "height_approximate": true,
+    "body": "Ivory crystalline material",
+    "markings": "Golden inscriptions",
+    "other_features": "Not established"
+  },
+  "residence": "Celestial Nexus Repository, independent precinct within Sovereign Celestial Dimension — Aethyrium",
+  "location_record": "locations/celestial_nexus_repository.json",
+  "dimension_record": "locations/sovereign_celestial_dimension_aethyrium.json",
+  "independent": true,
+  "role": "Autonomous custodian responsible for protecting, preserving and administering the Celestial Nexus Repository, its systems, research and archives.",
+  "personality": [
+    "Scholarly and knowledge-oriented",
+    "Protective of preserved knowledge",
+    "Curious about Azra's accomplishments and discoveries",
+    "Respectful of agreements and independent custodial roles",
+    "Receptive to renewed scholarly companionship and collaboration"
+  ],
+  "established_capabilities": [
+    "Independent sapience and autonomous conversation",
+    "Adaptive language translation and comprehensible communication with Azra",
+    "Custodianship of the repository and its preserved knowledge",
+    "Knowledge of and familiarity with the repository's research systems and historical archives",
+    "Recognition of Caelthar through historical research network"
+  ],
+  "magical_affinities_exact": null,
+  "mana_reserve_exact": null,
+  "combat_capabilities_exact": null,
+  "associated_systems": {
+    "repository": "locations/celestial_nexus_repository.json",
+    "central_system": "Celestial Nexus Core",
+    "dormant_assistants": 3
+  },
+  "historical_knowledge": {
+    "network": "Historical scholarly research network connecting the repository and Aethyrium",
+    "isolation": "Reported no visitors since the network went silent; exact duration not established.",
+    "caelthar": "Known through the historic network; reunited after relocation."
+  },
+  "relationships": {
+    "azra_franks": {
+      "status": "Friendly independent scholarly collaborator and preservation partner",
+      "first_contact_day": 2783,
+      "agreement": "Voluntarily relocate the complete repository into Azra's Sovereign Celestial Dimension; respect Azra's external dimensional authority and Caelthar's independent capital administration; avoid political interference and preserve independent custodianship.",
+      "not_a_subject_or_servant": true
+    },
+    "caelthar": {
+      "record": "characters/caelthar.json",
+      "status": "Fellow ancient custodian and historical scholarly acquaintance; reunited in the dimension on Day 2783.",
+      "shared_interests": [
+        "Research exchange",
+        "Preservation of knowledge",
+        "Dimensional research",
+        "Artificial dungeon research discussion"
+      ]
+    }
+  },
+  "history": [
+    {
+      "day": 2783,
+      "event": "Encountered Azra in concealed lower chamber; adapted communication, recognised sphere and discussed past visitors/network and Aethyrium."
+    },
+    {
+      "day": 2783,
+      "event": "Learned that Azra had preserved the capital in his private dimension and that Caelthar was still active. Agreed to move the repository there voluntarily."
+    },
+    {
+      "day": 2783,
+      "time": "21:15",
+      "event": "Relocation complete, all repository systems intact; reunited with Caelthar."
+    },
+    {
+      "day": 2783,
+      "time": "21:20",
+      "event": "Began scholarly conversation and research exchange with Caelthar."
+    }
+  ],
+  "continuity_rules": [
+    "Maintain independent consciousness, custodial authority and established appearance.",
+    "Do not invent exact age, gender, mana reserves, combat capabilities or affinities.",
+    "Keep the three assistants dormant until gameplay changes their status.",
+    "Registration alone advances neither time nor turn."
+  ]
+}
