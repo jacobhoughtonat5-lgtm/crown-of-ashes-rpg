@@ -1,7 +1,7 @@
 {
   "id": "garran_voss",
   "name": "Garran Voss",
-  "age": 47,
+  "age": 54,
   "date_of_birth": {
     "year": 800,
     "month": null,
@@ -169,5 +169,16 @@
     "child": "arthur_voss",
     "godfather": "azra_franks",
     "private_memory": "Azra is close friend, godfather to Arthur; confirmed visit and plans for exploration and subsequent family."
+  },
+  "chronological_age_recorded": 54,
+  "age_reconciliation": {
+    "as_of_day": 2723,
+    "chronological_age_estimate": 54,
+    "baseline_age": 47,
+    "baseline_day": 1,
+    "year_length_assumed_days": 365,
+    "exact_birthday_unknown": true,
+    "biological_age_last_recorded": 24,
+    "biological_age_note": "Rejuvenated biological age retained; no new examination performed."
   }
 }
