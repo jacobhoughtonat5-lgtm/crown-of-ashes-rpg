@@ -1,0 +1,69 @@
+{
+  "id": "malachar_vael_zorath",
+  "name": "Lord Malachar Vael'Zorath",
+  "permanent": true,
+  "independent_npc": true,
+  "race": "Origin Demon",
+  "gender": "male",
+  "age": "older than Seraphyra; exact unknown",
+  "rank": null,
+  "occupation": "Independent scholar and martial practitioner",
+  "residence": "Private estate, Eastern Volcanic Territories, Ashen Dominion",
+  "affinities": [
+    "Fire",
+    "Darkness",
+    "Gravity",
+    "Chaos",
+    "Spatial"
+  ],
+  "appearance": {
+    "humanoid": {
+      "height_cm": 235,
+      "hair": "long silver-black",
+      "eyes": "dark golden",
+      "horns": 4,
+      "skin": "ash-grey",
+      "clothing": "dark scholarly robes with golden inscriptions"
+    },
+    "origin": {
+      "height_cm": 420,
+      "wings": 4,
+      "wingspan_m": 16,
+      "horns": 6,
+      "tail_length_m": 5.8,
+      "eyes": "luminous gold with black concentric rings",
+      "armour": "living obsidian crystalline armour with golden mana channels"
+    }
+  },
+  "physiology": {
+    "cores": 1,
+    "full_transition_seconds_observed": 12,
+    "features": [
+      "Origin Mana Core",
+      "persistent spiritual identity template",
+      "dynamic adaptive manifestation",
+      "mana-supported additional biological mass",
+      "adaptive mana circulation",
+      "template-guided regeneration",
+      "distributed mana network",
+      "environmental adaptation",
+      "dynamic reinforcement"
+    ],
+    "preferred_full_form": "not exclusive; independent structural alterations demonstrated",
+    "limitations": "Exact mana capacity, combat rank, full limits and transferability unknown"
+  },
+  "personality": "refined, curious, scholarly, humorous, values knowledge and strength over political authority",
+  "relationships": {
+    "seraphyra": "ancient acquaintance; last personal visit approximately eighty years earlier; she reports never defeating his true manifestation in sparring",
+    "azra": "friendly scholarly acquaintance; voluntary research exchange"
+  },
+  "memories": [
+    "Day2785 08:48 introduced by Seraphyra",
+    "Discussed Dravenhold, Tsukihara, Aethyrium, artificial hereditary enhancements and ocular magic",
+    "Observed Azra's Primordial Draconic Transfiguration; learned it was taught by a dragon friend to help a Void Serpent friend visit his city; Azra also mastered Primordial Draconic Cultivation",
+    "Consented to dual ocular analysis of humanoid and full Origin manifestations; demonstrated independent alterations",
+    "Day2785 09:41 voluntarily gifted eight preserved specimen categories; no payment",
+    "Offered private manuscripts on Origin physiology, spiritual templates and adaptive manifestation; not yet studied"
+  ],
+  "sample_storage": "assets/sovereign_spatial_treasury.json"
+}
