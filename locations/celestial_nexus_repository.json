@@ -1,0 +1,136 @@
+{
+  "id": "celestial_nexus_repository",
+  "name": "Celestial Nexus Repository",
+  "permanent": true,
+  "canon_status": "Established permanent campaign location and independent primordial research repository",
+  "classification": "Ancient autonomous interdimensional research, cartography and knowledge-preservation complex",
+  "discovery": {
+    "day": 2783,
+    "discoverer": "Azra Franks",
+    "source_artefact": "Primordial Celestial Observatory Sphere",
+    "source_record": "assets/sovereign_spatial_treasury.json",
+    "source_coordinate_index": null,
+    "source_coordinate_note": "One of the sphere's 347 recorded coordinates was visited; exact index and coordinates not established.",
+    "original_dimension": {
+      "name": null,
+      "atmosphere": "Breathable",
+      "gravity_relative_to_dravenhold": 0.7,
+      "ambient_mana_relative_to_dravenhold": 8,
+      "dominant_affinities": [
+        "Astral",
+        "Spatial"
+      ],
+      "environment": [
+        "Naturally floating islands formed by gravitational anomalies",
+        "Silver flora"
+      ],
+      "temporal_ratio_approximate": "1:1"
+    },
+    "first_contact": "Azra explored the repository with both eyes active, entered its concealed lower chamber and encountered Asterion. Asterion adapted communication to a language Azra understood. Azra showed him the sphere and discussed Caelthar and the surviving Aethyrium capital."
+  },
+  "current_location": {
+    "name": "Sovereign Celestial Dimension — Aethyrium",
+    "record": "locations/sovereign_celestial_dimension_aethyrium.json",
+    "parent_world": "Sovereign Celestial World — Aethyrium",
+    "precinct": "Independent repository precinct, separate from the capital; exact coordinates not established."
+  },
+  "relocation": {
+    "day": 2783,
+    "start_time": "20:45",
+    "completion_time": "21:15",
+    "performed_by": "Azra Franks",
+    "consent": "Asterion voluntarily accepted relocation with the repository.",
+    "status": "Successfully transferred in its entirety; operational and intact.",
+    "systems_preserved": true,
+    "damage_to_capital": false,
+    "damage_to_repository": false,
+    "cost_gold": 0,
+    "notes": "The repository, underground complex, archives, laboratories, core and custodian were relocated together. No transfer of the original dimension itself."
+  },
+  "governance": {
+    "dimensional_authority": "Azra Franks — exclusive external access authority",
+    "custodian": "Asterion",
+    "custodian_record": "characters/asterion.json",
+    "capital_administrator": "Caelthar",
+    "capital_administrator_record": "characters/caelthar.json",
+    "agreement": "Asterion independently administers the repository; respects Azra's dimensional authority and Caelthar's independent administration of Aethyrium. No political involvement or automatic subordination. Scholarly collaboration and peaceful coexistence.",
+    "access": "Subject to Azra's external dimensional entry authority and Asterion's custodial safeguards; no public access established."
+  },
+  "architecture": {
+    "surface_form": "Circular complex",
+    "surface_diameter_m": 240,
+    "underground_levels": 8,
+    "subterranean_footprint_km2": 1.4,
+    "laboratories": 24,
+    "archive_galleries": 16,
+    "researcher_accommodation_capacity": 600,
+    "concealed_lower_chamber": true,
+    "central_core_chamber": {
+      "form": "Spherical",
+      "diameter_m": 80
+    },
+    "power": "Autonomous primordial mana systems",
+    "personnel": {
+      "active_custodian": "Asterion",
+      "dormant_assistants": 3,
+      "other_active_staff": 0
+    }
+  },
+  "celestial_nexus_core": {
+    "name": "Celestial Nexus Core",
+    "classification": "Central autonomous dimensional research and information system",
+    "form": "Suspended polyhedron",
+    "diameter_m": 3,
+    "chamber_diameter_m": 80,
+    "concentric_inscription_formations": 12,
+    "status": "Operational; preserved during relocation",
+    "capabilities": [
+      "Remote observation of compatible dimensions",
+      "Dimensional cartography",
+      "Coordinate calculation",
+      "Dimensional boundary analysis",
+      "Temporal flow comparison",
+      "Navigation support",
+      "Celestial mapping",
+      "Information preservation",
+      "Autonomous research"
+    ],
+    "limitations": "Remote observation depends on dimensional compatibility; no universal access, guaranteed present-day accuracy, or unrestricted coordinate traversal established."
+  },
+  "archives": {
+    "status": "Preserved intact",
+    "historical_inventory": {
+      "recorded_dimensional_coordinates": 8742,
+      "historically_explored_dimensions": 1386,
+      "recorded_anomalies": 37280,
+      "catalogued_celestial_bodies": 12846300,
+      "historical_research_manuscripts": 186420,
+      "magical_inscription_designs": 24680,
+      "dimensional_construction_blueprints": 1240,
+      "civilisation_records": 318
+    },
+    "verification_note": "Holdings are historical archive counts and records, not a verified survey of present conditions. Exact contents must be examined in play; not automatically mastered by Azra."
+  },
+  "research_disciplines": [
+    "Dimensional architecture",
+    "Dimensional cartography",
+    "Dimensional navigation",
+    "Astral research",
+    "Temporal research",
+    "Knowledge preservation",
+    "Magical automation",
+    "Dimensional ecology"
+  ],
+  "historical_connections": [
+    "Aethyrium's historical research network",
+    "Caelthar, Imperial Custodian of Aethyrium"
+  ],
+  "current_status": "Asterion and Caelthar reunited on Day 2783 and began exchanging research; Caelthar is eager to discuss artificial dungeon research developed with Azra and his dragon friend.",
+  "continuity_rules": [
+    "Preserve all architecture and historical archive quantities unless changed in gameplay.",
+    "Keep Celestial Nexus Repository and Celestial Nexus Core distinct from Aethyrium's existing Celestial Mana Nexus, Celestial Dimensional Observatory and Azra's portable Primordial Celestial Observatory Sphere.",
+    "Asterion retains independent sapience and custodianship; do not treat the repository as automatically annexed politically.",
+    "Historical information is not automatically current or learned.",
+    "Registration does not advance time, spend funds or grant additional abilities."
+  ]
+}
