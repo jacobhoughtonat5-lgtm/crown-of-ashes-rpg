@@ -121,5 +121,11 @@
     "progress_percent": 100,
     "commissioned_annual_litres": 200000000,
     "financial_status": "60 million G original planning estimate; actual material expenditure pending audit, no automatic cash debit or savings claim"
+  },
+  "domestic_feedstock": {
+    "record": "assets/royal_sugarcane_plantation.json",
+    "annual_molasses_capacity_tonnes": 480000,
+    "annual_reserved_tonnes": 400000,
+    "status": "Plantation completed; actual deliveries pending"
   }
 }
