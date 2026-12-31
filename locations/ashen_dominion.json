@@ -1,0 +1,88 @@
+{
+  "id": "ashen_dominion",
+  "name": "Ashen Dominion",
+  "permanent": true,
+  "type": "Demonic empire in independent hostile dimension",
+  "realm_name": null,
+  "discovered": {
+    "day": 2783,
+    "time": "21:30",
+    "method": "Primordial Celestial Observatory Sphere, second visited destination of 347",
+    "coordinate_index": null,
+    "return_anchor": "stable"
+  },
+  "environment": {
+    "sky": "dark crimson, amber at morning",
+    "terrain": "fractured obsidian, volcanic mountains, molten rivers, magical storms",
+    "atmosphere": "breathable",
+    "gravity_multiplier": 2.8,
+    "ambient_mana_multiplier": 26,
+    "temperature_c_initial": 64,
+    "dominant_affinities": [
+      "Fire",
+      "Darkness",
+      "Chaos"
+    ],
+    "stability": "stable",
+    "wilderness_hostility": "extreme"
+  },
+  "initial_detections": [
+    [
+      "Obsidian Hellhound",
+      "A+",
+      84
+    ],
+    [
+      "Abyssal Wyvern",
+      "S",
+      17
+    ],
+    [
+      "Infernal Behemoth",
+      "SS",
+      4
+    ],
+    [
+      "Ancient Infernal Dragon",
+      "SS+",
+      1
+    ],
+    [
+      "Unidentified primordial entity (subsequently encountered Seraphyra)",
+      "unconfirmed",
+      1
+    ]
+  ],
+  "detections_scope": "local estimates, not global census",
+  "ruler": "characters/seraphyra_vhal_zareth.json",
+  "capital": {
+    "name": null,
+    "width_km": 4.8,
+    "wall_height_m": 120,
+    "palace_height_m": 380,
+    "population_estimate": [
+      28000,
+      32000
+    ],
+    "architecture": "black crystalline stone, obsidian avenues, crimson mana crystals, golden horned skull on crimson banners, overlapping magical barriers",
+    "society": "organised demonic races, merchants, artisans, scholars, noble houses, imperial court",
+    "sites": [
+      "Imperial Palace private reception chamber",
+      "Private dining chamber",
+      "Private lounge",
+      "Imperial guest wing and suite",
+      "Private Imperial Training Domain: obsidian plain, volcanic mountains, stabilising formations, enchanted gateway",
+      "Grand Imperial Archives: seven floors, books, manuscripts, crystal records and tablets"
+    ]
+  },
+  "diplomacy": "Azra honoured personal guest; invited guests protected by imperial law; no treaty or ownership transfer",
+  "unknowns": [
+    "realm size",
+    "total population",
+    "capital name",
+    "exact coordinate",
+    "temporal differential",
+    "other sovereigns"
+  ],
+  "first_visit": "Day 2783–2784; twelve hostile hellhounds defeated, no other confirmed casualties"
+}
