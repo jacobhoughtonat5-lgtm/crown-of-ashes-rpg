@@ -1,0 +1,200 @@
+{
+  "name": "Sovereign Spatial Teleportation Devices",
+  "creator": "King Azra Franks",
+  "classification": "Legendary Personal Spatial Artefacts",
+  "quantity": 5,
+  "creation_day": 2765,
+  "presentation_day": null,
+  "status": "Manufactured; awaiting personal presentation",
+  "power": "Autonomous Mana Generation",
+  "activation": "Voluntary mental command",
+  "affinities": [
+    "Spatial",
+    "Dimensional"
+  ],
+  "materials": {
+    "per_device_g": {
+      "Primordial_Astralium": 2,
+      "Sovereign_Mana_Crystal": 2,
+      "decorative_precious_metals": 5
+    },
+    "total_g": {
+      "Primordial_Astralium": 10,
+      "Sovereign_Mana_Crystal": 10,
+      "decorative_precious_metals": 25,
+      "base_total": 45
+    },
+    "gemstones": "Additional; exact weights and stock deductions pending",
+    "crystals": "Concealed independent inscription power sources"
+  },
+  "devices": [
+    {
+      "name": "Imperial Sovereign Ring",
+      "recipient": "Emperor of Varkessia",
+      "appearance": "Masculine royal signet, polished obsidian-black and imperial gold, imperial crest face, concealed spatial inscriptions, ceremonial attire",
+      "destinations": [
+        "Varkessian Imperial Palace designated private teleportation chamber",
+        "Royal Castle of Dravenhold designated reception chamber",
+        "Westhaven designated royal arrival chamber"
+      ]
+    },
+    {
+      "name": "Imperial Radiance Bracelet",
+      "recipient": "Empress Lysandra",
+      "appearance": "Elegant platinum and gold, delicate floral engravings, flawless white diamond, refined imperial patterns, concealed inscriptions",
+      "destinations": [
+        "Varkessian Imperial Palace designated private teleportation chamber",
+        "Royal Castle of Dravenhold designated reception chamber",
+        "Westhaven designated royal arrival chamber"
+      ]
+    },
+    {
+      "name": "Sovereign Wayfarer Ring",
+      "recipient": "Crown Prince Adrian",
+      "appearance": "Masculine platinum-silver ring, polished obsidian-black detailing, subtle imperial crest, geometric engravings, everyday and training comfort",
+      "destinations": [
+        "Varkessian Imperial Palace designated private teleportation chamber",
+        "Royal Castle of Dravenhold designated reception chamber",
+        "Westhaven designated royal arrival chamber"
+      ]
+    },
+    {
+      "name": "Crimson Sovereign Bracelet",
+      "recipient": "Shuten-dōji",
+      "appearance": "Polished obsidian-black bracelet, crimson and gold detailing, central crimson gemstone, traditional Tsukiharan ornamental patterns complement Oni heritage",
+      "destinations": [
+        "Mount Ōeyama private residence and garden",
+        "Royal Castle of Dravenhold designated reception chamber"
+      ]
+    },
+    {
+      "name": "Eternal Moon Pendant",
+      "recipient": "Kōgyoku",
+      "appearance": "Platinum-white necklace, crescent moon pendant, central golden gemstone, nine golden tail markings, celestial and lunar engravings complement Kitsune heritage",
+      "destinations": [
+        "Private residence in Tsukihara",
+        "Royal Castle of Dravenhold designated reception chamber"
+      ],
+      "conditional_destination": "Mount Ōeyama only with Shuten-dōji permission"
+    }
+  ],
+  "inscriptions": {
+    "Sovereign Spatial Transportation": [
+      "Instantaneous registered destination teleportation",
+      "Intercontinental same-world travel without conventional distance limit",
+      "No personal spatial affinity required",
+      "Voluntary wearer and consenting passengers",
+      "Clothing and carried belongings",
+      "Automatic coordinates"
+    ],
+    "Sovereign Spatial Anchoring": [
+      "Permanent authorised destinations",
+      "Precise arrival stabilisation",
+      "Registered anchor recognition",
+      "Displacement error protection",
+      "Authorised royal barrier compatibility",
+      "Avoid solid objects and occupied spaces"
+    ],
+    "Sovereign Mana Generation": [
+      "Continuous autonomous generation",
+      "Independent reserves",
+      "Automatic replenishment",
+      "Regulated distribution",
+      "No continuous wearer or Azra contribution"
+    ],
+    "Sovereign Arcane Conduit": [
+      "Exceptional conductivity",
+      "Efficient circulation",
+      "Reduced dissipation",
+      "Inscription synchronisation"
+    ],
+    "Sovereign Soul Recognition": [
+      "Intended recipient spiritual signature",
+      "Exclusive activation",
+      "Loss and theft protection",
+      "Recognition through biological and spiritual development"
+    ],
+    "Sovereign Spatial Safety": [
+      "Destination safety assessment",
+      "Prevent accidental teleportation",
+      "Passenger safety",
+      "Cancel unsafe or inaccessible destination",
+      "Spatial instability protection",
+      "Emergency authorised safe return"
+    ],
+    "Eternal Indestructibility": [
+      "Physical and magical damage protection",
+      "Gemstone and decorative preservation",
+      "Permanent structural integrity",
+      "Inscription protection"
+    ],
+    "Eternal Preservation": [
+      "Appearance preservation",
+      "No corrosion tarnishing or deterioration",
+      "Self-cleaning",
+      "Engraving and gemstone brilliance"
+    ],
+    "Eternal Comfort": [
+      "Adaptive proportions",
+      "Prolonged comfort",
+      "Preserve aesthetics",
+      "Voluntary removal and replacement"
+    ],
+    "Sovereign Royal Scripture": [
+      "Permanent inscription protection and harmonisation",
+      "Autonomous architecture restoration",
+      "Prevent unauthorised modification",
+      "Long-term stability"
+    ]
+  },
+  "access": {
+    "additional": "Only personally authorised by Azra",
+    "excluded": [
+      "Confidential laboratories",
+      "Private royal chambers",
+      "Aethyrium",
+      "Restricted Crown facilities"
+    ],
+    "destination_activation": "Subject to authorised anchors and safe accessible arrival; conditional permissions not presumed"
+  },
+  "operation": [
+    "Spiritual identity authentication",
+    "Destination authorisation",
+    "Coordinate calculation",
+    "Safety assessment",
+    "Mana allocation",
+    "Spatial transportation",
+    "Arrival stabilisation",
+    "Autonomous replenishment"
+  ],
+  "performance": {
+    "intercontinental": true,
+    "independent": true,
+    "magical_proficiency_required": false,
+    "repeatable": "Subject to stored mana",
+    "deterioration": "None under normal usage",
+    "capacity": "Dependent on mana and validated architecture",
+    "numeric_mana_capacity": null,
+    "numeric_recovery_rate": null,
+    "numeric_passenger_capacity": null
+  },
+  "manufacturing": {
+    "location": "Chronos Laboratory",
+    "ratio": "1:10000",
+    "tools": [
+      "Primordial Celestial Artificer's Hammer",
+      "Primordial Celestial Forging Scripture",
+      "Primordial Scripture of Divine Yin–Yang Equilibrium",
+      "Sovereign Inscription Fingers",
+      "Genesis Eye",
+      "Nexus Eye",
+      "Advanced Primordial magical metallurgy",
+      "Spatial, Dimensional, Creation and Spiritual Magic"
+    ],
+    "process": "Personally forged, polished, decorated and inscribed by Azra",
+    "validation": "Fictional functional checks completed for autonomous generation, intercontinental transportation, authentication, destination security, passenger transportation and inscription stability; numerical limits not established"
+  },
+  "ownership": "Azra holds all five pending personal gifting; intended permanent ownership individually assigned upon presentation",
+  "storage": "Individual handcrafted presentation boxes in Sovereign Spatial Treasury",
+  "inventory_reconciliation": "Central treasury deductions pending; no invented numerical capacity or recovery rates."
+}
