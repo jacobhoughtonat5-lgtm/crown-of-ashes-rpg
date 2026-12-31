@@ -1,0 +1,41 @@
+{
+  "name": "Royal Sugarcane Plantation",
+  "owner": "Crown of Dravenhold",
+  "creator": "King Azra Franks",
+  "assistant": "Kage",
+  "territory": "Southern Territory",
+  "day": 2763,
+  "status": "Physical plantation and processing infrastructure completed; staffing and commercial harvest scheduling pending",
+  "construction": {
+    "external_duration": "Afternoon to sunset",
+    "temporal_ratio": "1:10000",
+    "RACC_workers": 0
+  },
+  "area_ha": {
+    "total": 120000,
+    "cultivation": 100000,
+    "supporting": 20000
+  },
+  "annual_design_output_tonnes": {
+    "sugarcane": 12000000,
+    "molasses": 480000,
+    "rum_allocation": 400000,
+    "surplus_molasses": 80000
+  },
+  "infrastructure": [
+    "Automated irrigation and drainage",
+    "Soil fertility restoration",
+    "Climate regulation and frost protection",
+    "Automated planting and harvesting constructs",
+    "Sugar and molasses processing",
+    "Preservation warehouses and bulk storage",
+    "Royal Arcane Railway freight connection",
+    "Agricultural research and quality control"
+  ],
+  "finance": {
+    "capital_material_cost": "Pending audit",
+    "operating_cost": "Pending staffing and operating plan",
+    "actual_revenue_G": 0
+  },
+  "notes": "New fictional planning assumptions; output is design capacity not harvested stock. Crown undeveloped land selected in narrative; precise boundaries and land suitability survey pending. No automatic treasury debit, no RACC reassignment."
+}
