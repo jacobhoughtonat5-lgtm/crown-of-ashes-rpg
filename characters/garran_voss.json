@@ -122,7 +122,7 @@
       "synchronisation": "Validated in living recipient, Day1187; ocular abilities unchanged"
     }
   },
-  "biological_age": 24,
+  "biological_age": 28,
   "innate_elemental_affinity": "Lightning and Fire",
   "latest_private_memory": "Day1804: voluntarily accepted Azra's upgraded Voss Warseer Physiology; stable dual affinities; existing skills and appearance preserved.",
   "innate_elemental_affinities": [
@@ -178,7 +178,17 @@
     "baseline_day": 1,
     "year_length_assumed_days": 365,
     "exact_birthday_unknown": true,
-    "biological_age_last_recorded": 24,
-    "biological_age_note": "Rejuvenated biological age retained; no new examination performed."
+    "biological_age_last_recorded": 28,
+    "biological_age_note": "Calculated assuming normal biological ageing after Day 1187 rejuvenation; exact ageing rate not independently established."
+  },
+  "biological_age_reconciliation": {
+    "as_of_day": 2723,
+    "treatment_day": 1187,
+    "post_treatment_age": 24,
+    "elapsed_days": 1536,
+    "elapsed_years": 4,
+    "remaining_days": 76,
+    "biological_age": 28,
+    "assumption": "365-day year and normal post-treatment ageing; historical treatment ages preserved"
   }
 }
