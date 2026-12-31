@@ -1,0 +1,30 @@
+{
+  "day": 2780,
+  "time": "18:40",
+  "location": "Kōgyoku's private residence, Tsukihara",
+  "turn_number": null,
+  "events": [
+    "Marcelle authorised to recruit and negotiate cocktail distribution; no completed contracts or actual sales established.",
+    "Shuten-dōji received Crimson Sovereign Bracelet and successfully tested return travel to Dravenhold reception chamber. Several dozen cases of each of four premixes gifted.",
+    "Kōgyoku received several cases of each premix; rated Dark Orchard 9/10 and Crimson Sunset 9.5/10.",
+    "Eternal Moon Pendant gifted to Kōgyoku; independent outbound and return activation successful at 09:45.",
+    "Azra spent day with Kōgyoku, grooming her nine tails, sharing meals and discussing future visit."
+  ],
+  "proposed_product": {
+    "name": "Sexy Vixen",
+    "ingredients": [
+      "Royal Dark Rum",
+      "white peach",
+      "lychee",
+      "honey",
+      "yuzu"
+    ],
+    "status": "concept only; recipe to be developed together; portrait subject to Kōgyoku approval"
+  },
+  "pending": [
+    "Reconcile central save and numbered turn counter",
+    "Update device registry",
+    "Reconcile treasury and elapsed project progress",
+    "Exact gift quantities unspecified"
+  ]
+}
