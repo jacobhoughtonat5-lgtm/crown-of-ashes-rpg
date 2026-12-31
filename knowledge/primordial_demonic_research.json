@@ -1,0 +1,170 @@
+{
+  "id": "primordial_demonic_research",
+  "permanent": true,
+  "owner": "Azra Franks",
+  "acquired": {
+    "day": 2784,
+    "time": "10:16",
+    "location": "Grand Imperial Archives, Ashen Dominion",
+    "manuscripts": 27,
+    "collections": 9,
+    "ratio": "1:10000",
+    "external_seconds": 180,
+    "internal_seconds": 1800000,
+    "internal_duration": "20 days 20 hours",
+    "comprehension": "complete available contents",
+    "practical_replication": false,
+    "samples_acquired": 0
+  },
+  "collections": [
+    [
+      "Primordial Demonic Physiology",
+      [
+        "Primordial Demonic Anatomical Compendium",
+        "Living Demonic Armour",
+        "Advanced Regenerative Architecture"
+      ],
+      [
+        "mana-reinforced muscles and bones",
+        "living armour and regeneration",
+        "environmental resistance",
+        "nervous and sensory architecture",
+        "mana circulation and cellular restoration"
+      ]
+    ],
+    [
+      "Origin Demon Records",
+      [
+        "Fragments of the First Demons",
+        "Origin Mana Architecture",
+        "Records of the First Manifestations"
+      ],
+      [
+        "fragmentary mana architecture",
+        "racial characteristics and manifestation",
+        "advanced biological mana integration",
+        "historical evolution theories; incomplete records"
+      ]
+    ],
+    [
+      "Demonic Racial Evolution",
+      [
+        "Principles of Demonic Ascension",
+        "Hereditary Mana Evolution",
+        "Preservation of Racial Identity"
+      ],
+      [
+        "natural and magically assisted ascension",
+        "hereditary trait preservation",
+        "biological adaptation",
+        "racial identity preservation",
+        "additional racial traits"
+      ]
+    ],
+    [
+      "Primordial Mana Cores",
+      [
+        "Primordial Core Architecture",
+        "Multiple Mana Core Integration",
+        "Autonomous Mana Generation"
+      ],
+      [
+        "independent interconnected cores",
+        "secondary reservoirs",
+        "independent regeneration",
+        "distribution, synchronisation and compatibility"
+      ]
+    ],
+    [
+      "Racial Manifestation",
+      [
+        "Dual-Form Biological Architecture",
+        "Selective Racial Manifestation",
+        "Preservation of Dormant Biological Forms"
+      ],
+      [
+        "distinct preserved configurations",
+        "voluntary transitions",
+        "selective manifestation",
+        "mana-supported mass",
+        "dormant configuration preservation",
+        "continuous consciousness"
+      ]
+    ],
+    [
+      "Draconic Demon Physiology",
+      [
+        "Draconic-Demonic Biological Integration",
+        "Hybrid Mana Circulation",
+        "Draconic Demonic Manifestations"
+      ],
+      [
+        "hybrid racial traits and mana architecture",
+        "regenerative compatibility",
+        "hybrid manifestations",
+        "inherited affinity preservation"
+      ]
+    ],
+    [
+      "Ancient Demonic Inscriptions",
+      [
+        "Primordial Demonic Inscription Scripture",
+        "Living Biological Inscriptions",
+        "Self-Sustaining Arcane Formations"
+      ],
+      [
+        "ancient inscription principles",
+        "living inscriptions",
+        "self-sustaining formations",
+        "mana-responsive biological integration"
+      ]
+    ],
+    [
+      "Spiritual Architecture",
+      [
+        "Primordial Spiritual Anatomy",
+        "Consciousness Preservation",
+        "Integration of Souls and Physical Vessels"
+      ],
+      [
+        "consciousness preservation",
+        "physical vessels",
+        "spiritual continuity",
+        "independent spiritual circulation",
+        "memory and identity preservation"
+      ]
+    ],
+    [
+      "Ancient Summoning Arts",
+      [
+        "Independent Sapient Summons",
+        "Eternal Spiritual Vessels",
+        "Dual-Manifestation Summoned Entities"
+      ],
+      [
+        "independent sapient summons",
+        "permanent vessels",
+        "multiple manifestations",
+        "autonomous mana generation",
+        "spiritual continuity"
+      ]
+    ]
+  ],
+  "direct_observation": {
+    "subject": "Seraphyra Vhal'Zareth",
+    "day": 2784,
+    "interval": "08:46–10:00",
+    "method": "consensual dual ocular analysis and physical examination of humanoid and primordial forms",
+    "findings": "single core, two preserved forms, eight-second activation observed, selective armour, wings and tail, horn regulation, reverse transition confirmed; distinct from conventional draconic transfiguration"
+  },
+  "proposed_research": [
+    "Dual-Core Shikigami",
+    "Living Artefact Manifestation",
+    "Primordial Ascension Form",
+    "Multiple Racial Manifestations",
+    "Autonomous Core Recovery",
+    "Living Inscription Physiology",
+    "Eternal Spiritual Continuity"
+  ],
+  "limitations": "Theoretical knowledge and observational understanding only; no new implemented abilities, no samples, no practical replication, no full Origin Demon physiology, dimensional collection not studied."
+}
