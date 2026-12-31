@@ -3,7 +3,7 @@
   "authority": "King Azra Franks",
   "day": 2662,
   "approved_option": 2,
-  "status": "Authorised; commencement ordered",
+  "status": "Under construction; workforce increased Day 2730",
   "budget_G": 295000000,
   "financial_status": "Allocated once; treasury reconciliation pending",
   "area_km2": {
@@ -81,11 +81,12 @@
     "unallocated": 0,
     "current_allocation": {
       "day": 2730,
-      "assigned": 10000,
+      "assigned": 25000,
+      "divisions": 100,
       "other_residential_project": 0,
-      "unallocated": 20000,
-      "total_RACC": 30000,
-      "note": "Residential expansion completed; no reassignment authorised."
+      "atlas_construction": 5000,
+      "unallocated": 0,
+      "total_RACC": 30000
     }
   },
   "schedule": {
@@ -93,7 +94,14 @@
     "target_day": 2932,
     "duration_days": 270,
     "estimate": true,
-    "acceleration_after_day_2752": "Requires separate reassignment approval"
+    "acceleration_after_day_2752": "Requires separate reassignment approval",
+    "revised": {
+      "day": 2730,
+      "progress_percent_estimated": 32,
+      "target_day": 2811,
+      "estimate": true,
+      "basis": "Linear workforce acceleration from original schedule; subject to logistics"
+    }
   },
   "materials": "Crown mines, forestry, industrial facilities and railway; existing payroll not duplicated",
   "scope": "Preserve existing central dungeon, guild HQ and plaza; no internal dungeon changes. Crown land ownership and private guild self-funded buildings retained.",
