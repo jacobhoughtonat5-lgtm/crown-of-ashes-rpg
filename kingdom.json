@@ -333,10 +333,19 @@
     "royal_dark_rum": {
       "record": "assets/royal_dark_rum.json",
       "day": 2760,
-      "status": "Product developed; industrial expansion proposed, not authorised",
+      "status": "Facility completed and commissioned",
       "export_price_G": 7,
       "proposed_annual_litres": 200000000,
-      "actual_revenue_G": 0
+      "actual_revenue_G": 0,
+      "completion_day": 2763,
+      "annual_capacity_litres": 200000000
+    },
+    "royal_brewery_capacity_day_2763": {
+      "premium_lager_litres": 1400000000,
+      "amber_lager_litres": 900000000,
+      "whisky_litres": 200000000,
+      "dark_rum_litres": 200000000,
+      "total_litres": 2700000000
     }
   },
   "latest_project_status": {
