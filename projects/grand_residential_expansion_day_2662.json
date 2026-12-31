@@ -2,7 +2,7 @@
   "name": "Grand Residential District — Grand Expansion",
   "day": 2662,
   "authority": "King Azra Franks",
-  "status": "Authorised; commencement ordered",
+  "status": "Completed and commissioned Day 2730",
   "budget_G": 65000000,
   "financial_status": "Allocated once; central treasury balance reconciliation pending",
   "additional_capacity": 400000,
@@ -18,7 +18,10 @@
     "commercial_public": 3000,
     "transport": 2000,
     "utilities": 2000,
-    "logistics": 1000
+    "logistics": 1000,
+    "current_assigned": 0,
+    "current_RACC_unallocated": 20000,
+    "current_other_project_assigned": 10000
   },
   "housing": {
     "affordable_family": 30000,
@@ -71,5 +74,17 @@
     "duration_days": 90,
     "estimate": true
   },
-  "note": "Capital capacity baseline is current council planning assumption; older records may differ. No unrelated construction authorised. Military rural aid engineers unaffected."
+  "note": "Capital capacity baseline is current council planning assumption; older records may differ. No unrelated construction authorised. Military rural aid engineers unaffected.",
+  "completion": {
+    "day": 2730,
+    "progress_percent": 100,
+    "elapsed_days_since_authorisation": 68,
+    "days_ahead_of_original_deadline": 22,
+    "method": "Royal magical assistance and RACC final completion works by player direction",
+    "additional_capacity": 400000,
+    "capital_planning_capacity": 700000,
+    "inspection": "Completed, utilities and facilities commissioned",
+    "financial_status": "Existing 65000000 G allocation retained pending final audited expenditure; no additional appropriation or automatic savings release",
+    "workers_released": 20000
+  }
 }
