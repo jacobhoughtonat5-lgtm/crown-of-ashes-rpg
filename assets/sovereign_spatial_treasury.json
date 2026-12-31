@@ -112,7 +112,15 @@
         "primordial_oni_bone_marrow_day2630",
         "primordial_empyrean_dragon_cultivation_core_day2633",
         "primordial_empyrean_spirit_dragon_eye_day2634",
-        "primordial_celestial_dragon_emperor_reproductive_cell_sample_day2634"
+        "primordial_celestial_dragon_emperor_reproductive_cell_sample_day2634",
+        "origin_demon_blood_malachar_day2785",
+        "origin_demon_muscular_tissue_malachar_day2785",
+        "origin_demon_neural_tissue_malachar_day2785",
+        "origin_demon_mana_bearing_tissue_malachar_day2785",
+        "origin_demon_living_armour_tissue_malachar_day2785",
+        "origin_demon_reproductive_cell_sample_malachar_day2785",
+        "origin_demon_wing_tissue_malachar_day2785",
+        "origin_demon_horn_tissue_malachar_day2785"
       ],
       "stasis": true,
       "isolated": true
@@ -2650,6 +2658,230 @@
         "Compatibility with donor sixfold celestial assimilation architecture"
       ],
       "preservation": "Complete primary organ independently preserved; original hereditary information retained"
+    },
+    {
+      "id": "origin_demon_blood_malachar_day2785",
+      "name": "Origin Demon Blood",
+      "quantity": 100,
+      "quantity_acquired": 100,
+      "quantity_remaining": 100,
+      "unit": "ml",
+      "source": "Lord Malachar Vael'Zorath",
+      "source_record": "characters/malachar_vael_zorath.json",
+      "source_affinities": [
+        "Fire",
+        "Darkness",
+        "Gravity",
+        "Chaos",
+        "Spatial"
+      ],
+      "condition": "Excellent, magically preserved; unconsumed",
+      "cost_gold": 0,
+      "owner": "Azra Franks",
+      "deposited_day": 2785,
+      "deposited_time": "09:41",
+      "compartment": "biological_research_specimens",
+      "current_storage": "Sovereign Spatial Treasury",
+      "temporal_stasis": true,
+      "consumed": false,
+      "consumption_record": null,
+      "form_allocation": "Collection represents both manifestations; per-sample allocation unspecified"
+    },
+    {
+      "id": "origin_demon_muscular_tissue_malachar_day2785",
+      "name": "Origin Demon Muscular Tissue",
+      "quantity": 20,
+      "quantity_acquired": 20,
+      "quantity_remaining": 20,
+      "unit": "g",
+      "source": "Lord Malachar Vael'Zorath",
+      "source_record": "characters/malachar_vael_zorath.json",
+      "source_affinities": [
+        "Fire",
+        "Darkness",
+        "Gravity",
+        "Chaos",
+        "Spatial"
+      ],
+      "condition": "Excellent, magically preserved; unconsumed",
+      "cost_gold": 0,
+      "owner": "Azra Franks",
+      "deposited_day": 2785,
+      "deposited_time": "09:41",
+      "compartment": "biological_research_specimens",
+      "current_storage": "Sovereign Spatial Treasury",
+      "temporal_stasis": true,
+      "consumed": false,
+      "consumption_record": null,
+      "form_allocation": "Collection represents both manifestations; per-sample allocation unspecified"
+    },
+    {
+      "id": "origin_demon_neural_tissue_malachar_day2785",
+      "name": "Origin Demon Neural Tissue",
+      "quantity": 5,
+      "quantity_acquired": 5,
+      "quantity_remaining": 5,
+      "unit": "g",
+      "source": "Lord Malachar Vael'Zorath",
+      "source_record": "characters/malachar_vael_zorath.json",
+      "source_affinities": [
+        "Fire",
+        "Darkness",
+        "Gravity",
+        "Chaos",
+        "Spatial"
+      ],
+      "condition": "Excellent, magically preserved; unconsumed",
+      "cost_gold": 0,
+      "owner": "Azra Franks",
+      "deposited_day": 2785,
+      "deposited_time": "09:41",
+      "compartment": "biological_research_specimens",
+      "current_storage": "Sovereign Spatial Treasury",
+      "temporal_stasis": true,
+      "consumed": false,
+      "consumption_record": null,
+      "form_allocation": "Collection represents both manifestations; per-sample allocation unspecified"
+    },
+    {
+      "id": "origin_demon_mana_bearing_tissue_malachar_day2785",
+      "name": "Origin Demon Mana-Bearing Tissue",
+      "quantity": 20,
+      "quantity_acquired": 20,
+      "quantity_remaining": 20,
+      "unit": "g",
+      "source": "Lord Malachar Vael'Zorath",
+      "source_record": "characters/malachar_vael_zorath.json",
+      "source_affinities": [
+        "Fire",
+        "Darkness",
+        "Gravity",
+        "Chaos",
+        "Spatial"
+      ],
+      "condition": "Excellent, magically preserved; unconsumed",
+      "cost_gold": 0,
+      "owner": "Azra Franks",
+      "deposited_day": 2785,
+      "deposited_time": "09:41",
+      "compartment": "biological_research_specimens",
+      "current_storage": "Sovereign Spatial Treasury",
+      "temporal_stasis": true,
+      "consumed": false,
+      "consumption_record": null,
+      "form_allocation": "Collection represents both manifestations; per-sample allocation unspecified"
+    },
+    {
+      "id": "origin_demon_living_armour_tissue_malachar_day2785",
+      "name": "Origin Demon Living Armour Tissue",
+      "quantity": 30,
+      "quantity_acquired": 30,
+      "quantity_remaining": 30,
+      "unit": "g",
+      "source": "Lord Malachar Vael'Zorath",
+      "source_record": "characters/malachar_vael_zorath.json",
+      "source_affinities": [
+        "Fire",
+        "Darkness",
+        "Gravity",
+        "Chaos",
+        "Spatial"
+      ],
+      "condition": "Excellent, magically preserved; unconsumed",
+      "cost_gold": 0,
+      "owner": "Azra Franks",
+      "deposited_day": 2785,
+      "deposited_time": "09:41",
+      "compartment": "biological_research_specimens",
+      "current_storage": "Sovereign Spatial Treasury",
+      "temporal_stasis": true,
+      "consumed": false,
+      "consumption_record": null,
+      "form_allocation": "Collection represents both manifestations; per-sample allocation unspecified"
+    },
+    {
+      "id": "origin_demon_reproductive_cell_sample_malachar_day2785",
+      "name": "Origin Demon Reproductive Cell Sample",
+      "quantity": 1,
+      "quantity_acquired": 1,
+      "quantity_remaining": 1,
+      "unit": "vial",
+      "source": "Lord Malachar Vael'Zorath",
+      "source_record": "characters/malachar_vael_zorath.json",
+      "source_affinities": [
+        "Fire",
+        "Darkness",
+        "Gravity",
+        "Chaos",
+        "Spatial"
+      ],
+      "condition": "Excellent, magically preserved; unconsumed",
+      "cost_gold": 0,
+      "owner": "Azra Franks",
+      "deposited_day": 2785,
+      "deposited_time": "09:41",
+      "compartment": "biological_research_specimens",
+      "current_storage": "Sovereign Spatial Treasury",
+      "temporal_stasis": true,
+      "consumed": false,
+      "consumption_record": null,
+      "form_allocation": "Collection represents both manifestations; per-sample allocation unspecified"
+    },
+    {
+      "id": "origin_demon_wing_tissue_malachar_day2785",
+      "name": "Origin Demon Wing Tissue",
+      "quantity": 10,
+      "quantity_acquired": 10,
+      "quantity_remaining": 10,
+      "unit": "g",
+      "source": "Lord Malachar Vael'Zorath",
+      "source_record": "characters/malachar_vael_zorath.json",
+      "source_affinities": [
+        "Fire",
+        "Darkness",
+        "Gravity",
+        "Chaos",
+        "Spatial"
+      ],
+      "condition": "Excellent, magically preserved; unconsumed",
+      "cost_gold": 0,
+      "owner": "Azra Franks",
+      "deposited_day": 2785,
+      "deposited_time": "09:41",
+      "compartment": "biological_research_specimens",
+      "current_storage": "Sovereign Spatial Treasury",
+      "temporal_stasis": true,
+      "consumed": false,
+      "consumption_record": null,
+      "form_allocation": "Collection represents both manifestations; per-sample allocation unspecified"
+    },
+    {
+      "id": "origin_demon_horn_tissue_malachar_day2785",
+      "name": "Origin Demon Horn Tissue",
+      "quantity": 5,
+      "quantity_acquired": 5,
+      "quantity_remaining": 5,
+      "unit": "g",
+      "source": "Lord Malachar Vael'Zorath",
+      "source_record": "characters/malachar_vael_zorath.json",
+      "source_affinities": [
+        "Fire",
+        "Darkness",
+        "Gravity",
+        "Chaos",
+        "Spatial"
+      ],
+      "condition": "Excellent, magically preserved; unconsumed",
+      "cost_gold": 0,
+      "owner": "Azra Franks",
+      "deposited_day": 2785,
+      "deposited_time": "09:41",
+      "compartment": "biological_research_specimens",
+      "current_storage": "Sovereign Spatial Treasury",
+      "temporal_stasis": true,
+      "consumed": false,
+      "consumption_record": null,
+      "form_allocation": "Collection represents both manifestations; per-sample allocation unspecified"
     }
   ],
   "transactions": [
@@ -3898,6 +4130,58 @@
       "other_organs_retained": false,
       "prior_personal_currency_balance": null,
       "notes": "Receipts are a personal Ryō transaction delta, not a reconciled lifetime balance. No exchange into G. No duplicate whole-body inventory."
+    },
+    {
+      "id": "malachar_origin_demon_gift_day2785",
+      "type": "gift_and_deposit",
+      "day": 2785,
+      "time": "09:41",
+      "from": "Lord Malachar Vael'Zorath",
+      "to": "Azra Franks",
+      "items": [
+        {
+          "item_id": "origin_demon_blood_malachar_day2785",
+          "quantity": 100,
+          "unit": "ml"
+        },
+        {
+          "item_id": "origin_demon_muscular_tissue_malachar_day2785",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "item_id": "origin_demon_neural_tissue_malachar_day2785",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "item_id": "origin_demon_mana_bearing_tissue_malachar_day2785",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "item_id": "origin_demon_living_armour_tissue_malachar_day2785",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "item_id": "origin_demon_reproductive_cell_sample_malachar_day2785",
+          "quantity": 1,
+          "unit": "vial"
+        },
+        {
+          "item_id": "origin_demon_wing_tissue_malachar_day2785",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "item_id": "origin_demon_horn_tissue_malachar_day2785",
+          "quantity": 5,
+          "unit": "g"
+        }
+      ],
+      "crown_treasury_debit_G": 0,
+      "source_record": "characters/malachar_vael_zorath.json"
     }
   ],
   "integration_rules": [
