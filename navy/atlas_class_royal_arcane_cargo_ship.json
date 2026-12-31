@@ -1,0 +1,129 @@
+{
+  "name": "Atlas-Class — Royal Arcane Cargo Ship",
+  "classification": "Heavy Arcane Commercial Cargo Vessel",
+  "designer": "King Azra Franks",
+  "ownership": "Crown of Dravenhold",
+  "manufacturer": "Royal Arcane Construction Company (RACC)",
+  "home_port": "Westhaven",
+  "day": 2730,
+  "status": "Full-scale prototype constructed in Chronos Laboratory; laboratory validation passed; open-ocean trial and commissioning pending; no series production authorised.",
+  "research": {
+    "internal_days": 14,
+    "temporal_ratio": "1:10000",
+    "external_seconds": 120.96,
+    "location": "Chronos Laboratory"
+  },
+  "specifications": {
+    "length_m": 300,
+    "beam_m": 55,
+    "height_above_waterline_m": 35,
+    "standard_draught_m": 12,
+    "maximum_displacement_tonnes": 200000,
+    "crew": 60,
+    "internal_decks": 6,
+    "spatial_expansion_factor": 5,
+    "maximum_cargo_mass_tonnes": 500000,
+    "expanded_cargo_volume_m3": 1000000,
+    "cruising_speed_knots": 60,
+    "maximum_speed_knots": 100,
+    "reactors": 6,
+    "range": "Effectively unlimited with maintenance and resupply",
+    "conventional_fuel": false,
+    "armaments": [],
+    "surface_only": true
+  },
+  "cargo_compartments_m3": {
+    "general": 400000,
+    "agricultural": 200000,
+    "industrial_mineral": 200000,
+    "refrigerated_preserved": 100000,
+    "liquid": 50000,
+    "secure": 50000
+  },
+  "reactor_allocation": {
+    "propulsion": 2,
+    "spatial": 1,
+    "gravity": 1,
+    "environmental_auxiliary": 1,
+    "emergency": 1
+  },
+  "decks": {
+    "1": "crew accommodation",
+    "2": "general cargo",
+    "3": "agricultural and preserved cargo",
+    "4": "industrial and mineral cargo",
+    "5": "liquid and secure cargo",
+    "6": "reactors, engineering and propulsion",
+    "superstructure": "bridge, administration and navigation"
+  },
+  "validation": {
+    "maximum_cargo_load": "passed in laboratory at 500000 tonnes; magical gravity regulation limits effective displacement to rated maximum",
+    "spatial_stability": "passed",
+    "gravity_regulation": "passed",
+    "mana_network": "passed",
+    "simulated_propulsion": "passed",
+    "preservation": "passed",
+    "cargo_handling": "passed",
+    "emergency_safety": "passed",
+    "sea_trials": "pending"
+  },
+  "production_estimates": {
+    "currency": "G",
+    "per_vessel_cost_G": 25000000,
+    "materials_tonnes_estimated": {
+      "royal_enchanted_naval_steel": 70000,
+      "reinforced_structural_and_deck_materials": 12000,
+      "interior_and_system_materials": 8000
+    },
+    "reactor_assemblies": 6,
+    "construction_days_per_vessel": 90,
+    "shipyard_workforce_per_vessel": 2000,
+    "annual_maintenance_G": 600000,
+    "annual_other_operating_cost_G": 1500000,
+    "annual_total_running_cost_G": 2100000,
+    "estimate_basis": "New in-game planning assumptions, not historical procurement figures; Crown internal material sourcing to be costed by Marcelle; no cash debit posted; prototype material ledger quantities and source to be reconciled."
+  },
+  "commercial_planning": {
+    "route": "Westhaven–Tsukihara",
+    "one_way_km": 32000,
+    "one_way_days_at_60_knots": 11.999040076793856,
+    "one_way_days_at_75_knots": 9.599232061435083,
+    "round_trips_per_year_target": 12,
+    "maximum_annual_tonnes_one_direction": 6000000,
+    "maximum_annual_tonnes_both_directions": 12000000,
+    "illustrative_profitability": {
+      "load_factor": 0.5,
+      "annual_tonnes_both_directions": 6000000,
+      "assumed_freight_G_per_tonne": 0.7,
+      "annual_freight_revenue_G": 4200000,
+      "annual_net_before_capital_cost_G": 2100000,
+      "notes": "Illustrative third-party freight only; actual freight contracts and load factor not yet agreed. Crown-owned export freight is an internal service, not additional revenue."
+    },
+    "tsukihara_annual_beverage_volume_litres": 310000000,
+    "average_monthly_beverage_liquid_equivalent_m3": 25833.333333333332,
+    "notes": "Actual packaged cargo volume and mass will differ; cargo capacity subject to both weight and volume constraints and port handling."
+  },
+  "production_registry": {
+    "prototype_count": 1,
+    "serial_production_orders": 0,
+    "commissioned": 0,
+    "vessels": [
+      {
+        "registration_id": "ATLAS-001",
+        "name": null,
+        "status": "Completed prototype, remains in Chronos Laboratory awaiting deployment and sea trials",
+        "construction_day": 2730,
+        "owner": "Crown of Dravenhold"
+      }
+    ]
+  },
+  "integration": {
+    "commercial": "Crown international and intercontinental freight; prospective Tsukihara line",
+    "maritime": "Westhaven commercial harbor; dedicated civilian fleet",
+    "industrial": "RACC standardized production from Crown materials",
+    "intermodal": "Westhaven warehouses and Royal Arcane Railway freight",
+    "financial": "Pending treasury reconciliation; no production programme or freight prices approved"
+  },
+  "original_user_design_brief": "# Atlas-Class — Royal Arcane Cargo Ship\n\n**Designer:** King Azra Franks  \n**Classification:** Heavy Arcane Commercial Cargo Vessel  \n**Ownership:** Crown of Dravenhold  \n**Manufacturer:** Royal Arcane Construction Company  \n**Primary Port:** Westhaven  \n**Purpose:** International and intercontinental maritime commerce  \n\n## 1. General Specifications\n\n| Specification | Details |\n|---|---:|\n| Length | 300 metres |\n| Beam | 55 metres |\n| Height above waterline | 35 metres |\n| Standard draught | 12 metres |\n| Maximum displacement | 200,000 tonnes |\n| Standard crew | 60 |\n| Internal decks | 6 |\n| Spatial expansion | Fivefold |\n| Maximum cargo capacity | 500,000 tonnes |\n| Expanded cargo volume | 1,000,000 m³ |\n| Cruising speed | 60 knots |\n| Maximum speed | 100 knots |\n| Mana reactors | 6 |\n| Operational range | Effectively unlimited with maintenance and resupply |\n\nThe maximum cargo capacity shall be subject to successful validation of the vessel's magical gravity regulation and structural architecture.\n\n## 2. Physical Appearance\n\n- Streamlined obsidian-black hull.\n- White and platinum detailing.\n- Reinforced angular bow.\n- Broad, unobstructed commercial cargo deck.\n- Rear-mounted navigation and accommodation superstructure.\n- Large crowned white eagle of House Franks displayed on both sides.\n- Royal commercial maritime identification markings.\n- Integrated automated cargo loading cranes.\n- No conventional chimneys, sails or exposed propulsion machinery.\n\nThe Atlas-Class shall possess a refined, imposing and distinctly commercial appearance.\n\n## 3. Hull Construction\n\nConstruct the vessel using Royal Enchanted Naval Steel and existing advanced arcane shipbuilding technologies.\n\n### Structural Properties\n\n- Enhanced tensile and compressive strength.\n- Saltwater corrosion resistance.\n- Magical structural reinforcement.\n- Automatic structural stress distribution.\n- Watertight compartmentalisation.\n- Impact absorption.\n- Autonomous minor structural repair.\n- Long-term material preservation.\n- Gravity-based structural stabilisation.\n\n## 4. Sovereign Mana Reactor Network\n\nInstall six independent self-recharging mana reactors.\n\n| Allocation | Quantity |\n|---|---:|\n| Primary propulsion | 2 |\n| Spatial cargo architecture | 1 |\n| Gravity regulation | 1 |\n| Environmental and auxiliary systems | 1 |\n| Emergency reserve | 1 |\n| **Total** | **6** |\n\nEach reactor shall possess autonomous ambient mana absorption, refinement, storage, regulated distribution and overload protection.\n\nThe vessel shall not require conventional fuel or continuous mana contributions from onboard personnel.\n\n## 5. Arcane Naval Propulsion\n\nUtilise Dravenhold's existing Gravity, Water and Wind Magic propulsion technologies.\n\n### Gravity Architecture\n\n- Adjustable effective vessel weight.\n- Automatic cargo weight distribution.\n- Reduced draught under heavy loading.\n- Internal gravitational stabilisation.\n- Reduced structural stress.\n\n### Water Architecture\n\n- Directional magical water propulsion.\n- Hydrodynamic resistance reduction.\n- Precise harbour manoeuvring.\n- Controlled acceleration and deceleration.\n- Automatic ocean current compensation.\n\n### Wind Architecture\n\n- Atmospheric resistance reduction.\n- Protection against severe maritime winds.\n- Airflow regulation.\n- Storm stabilisation.\n\nThe Atlas-Class shall operate exclusively as a surface maritime vessel.\n\n## 6. Sovereign Spatial Cargo Architecture\n\nIntegrate permanent fivefold spatial expansion throughout designated cargo compartments.\n\n**Total expanded cargo volume:** 1,000,000 m³.\n\n| Cargo Compartment | Volume |\n|---|---:|\n| General commercial cargo | 400,000 m³ |\n| Agricultural products | 200,000 m³ |\n| Industrial materials and minerals | 200,000 m³ |\n| Refrigerated and preserved goods | 100,000 m³ |\n| Liquid cargo | 50,000 m³ |\n| Secure high-value cargo | 50,000 m³ |\n| **Total** | **1,000,000 m³** |\n\nEach compartment shall possess independent spatial anchoring, environmental regulation, cargo stabilisation and emergency isolation.\n\nCargo compartments may be reconfigured according to commercial requirements.\n\n## 7. Sovereign Cargo Preservation\n\nEstablish specialised preservation enchantments throughout appropriate cargo compartments.\n\n- Temperature regulation.\n- Humidity regulation.\n- Refrigeration and freezing.\n- Food preservation.\n- Prevention of premature agricultural deterioration.\n- Protection against contamination.\n- Biological material preservation.\n- Protection against moisture and saltwater.\n- Automatic environmental monitoring.\n- Independent preservation settings for individual compartments.\n\nEnable long-distance transportation of fresh produce, meat, seafood, medicinal ingredients, beverages and other perishable commodities.\n\n## 8. Automated Cargo Handling\n\nIntegrate advanced magical cargo handling infrastructure.\n\n- Automated gravity-assisted loading cranes.\n- Spatial cargo transfer platforms.\n- Automated cargo transportation constructs.\n- Cargo sorting and categorisation.\n- Automatic inventory registration.\n- Magical cargo weighing and volume measurement.\n- Secure cargo identification.\n- Automated loading and unloading.\n- Direct compatibility with Westhaven's commercial warehouses.\n- Compatibility with Royal Arcane Railway freight infrastructure.\n\nCargo operations shall require minimal manual labour while retaining human supervision.\n\n## 9. Internal Deck Arrangement\n\n| Deck | Primary Function |\n|---|---|\n| Superstructure | Bridge, navigation and administration |\n| Deck 1 | Crew accommodation and facilities |\n| Deck 2 | General commercial cargo |\n| Deck 3 | Agricultural and preserved cargo |\n| Deck 4 | Industrial and mineral cargo |\n| Deck 5 | Liquid and secure cargo |\n| Deck 6 | Mana reactors, engineering and propulsion |\n\nSpatially expanded compartments, maintenance corridors and emergency access routes shall be integrated throughout the vessel.\n\n## 10. Crew Accommodation\n\nProvide permanent accommodation for 60 personnel.\n\n- Captain's private suite.\n- Officer accommodation.\n- Individual crew cabins.\n- Dining hall and kitchen.\n- Recreation lounge.\n- Medical facility.\n- Bathing facilities.\n- Mana cultivation chamber.\n- Engineering workshops.\n- Food and freshwater reserves.\n- Panoramic ocean observation lounge.\n\nAll accommodation shall possess independent environmental regulation and internal gravity stabilisation.\n\n## 11. Protective Architecture\n\nInstall independent magical protection systems designed for safe commercial maritime operations.\n\n- Environmental protection barrier.\n- Physical impact dispersion barrier.\n- Spatial stabilisation barrier.\n- Storm protection.\n- Sea monster detection.\n- Collision avoidance.\n- Automatic compartment isolation.\n- Emergency flotation enchantments.\n- Automatic fire suppression.\n- Emergency spatial evacuation chambers.\n- Independent emergency mana reserves.\n- Redundant propulsion and navigation systems.\n\nThe Atlas-Class shall remain a dedicated commercial vessel rather than a warship.\n\n## 12. Autonomous Vessel Operation\n\nIntegrate advanced magical automation throughout the vessel.\n\n- Navigation and route management.\n- Weather and ocean current monitoring.\n- Propulsion regulation.\n- Gravity stabilisation.\n- Cargo inventory management.\n- Cargo preservation.\n- Mana reactor monitoring.\n- Structural condition monitoring.\n- Environmental regulation.\n- Cleaning and maintenance.\n- Emergency response.\n- Secure maritime communications.\n\nThe captain and crew retain supervisory authority over all autonomous systems.\n\n## 13. Independent Environmental Systems\n\n- Seawater desalination.\n- Water purification and recycling.\n- Continuous air purification.\n- Temperature and humidity regulation.\n- Waste processing.\n- Automated cleaning.\n- Independent emergency life support.\n\nThese systems shall support prolonged intercontinental voyages without requiring frequent port visits.\n\n## 14. Commercial Applications\n\nThe Atlas-Class shall support the transportation of:\n\n- Agricultural produce.\n- Royal brewery products.\n- Industrial machinery.\n- Construction materials.\n- Refined metals.\n- Minerals and mana crystals.\n- Luxury commercial goods.\n- Alchemical products.\n- Medicinal supplies.\n- Magical equipment.\n- International imports and exports.\n\nThe vessel shall support commercial trade between Dravenhold, allied nations and distant continents, including the Sovereign Isles of Tsukihara.\n\n## 15. Standardised Mass Production\n\nDevelop the Atlas-Class as a standardised commercial vessel suitable for large-scale production at Westhaven.\n\n- Modular hull construction.\n- Standardised mana reactors.\n- Interchangeable propulsion components.\n- Standardised spatial cargo compartments.\n- Reduced manufacturing and maintenance costs.\n- Simplified crew training.\n- Compatibility with future technological upgrades.\n- Simultaneous construction of multiple vessels.\n- Shared components with existing Dravenhold naval technologies.\n\nAll proprietary magical technologies shall remain under Crown ownership.\n\n## 16. Research and Construction\n\nAzra shall utilise existing naval technologies developed for the Eternal Sovereign, Harbinger-Class and Wayfarer-Class vessels.\n\nDetermine:\n\n- Construction cost per vessel.\n- Required material quantities.\n- Construction duration.\n- Shipyard workforce requirements.\n- Annual maintenance expenditure.\n- Operational expenditure.\n- Commercial transportation capacity.\n- Estimated commercial profitability.\n\nValidate maximum cargo capacity, spatial stability, gravity regulation, propulsion performance and emergency safety before commencing mass production.\n\n## 17. Permanent Implementation\n\nUpon successful development, permanently register the Atlas-Class Royal Arcane Cargo Ship within the Crown of Ashes RPG GitHub repository.\n\nPreserve its complete specifications, construction requirements, magical architecture, cargo capacities, operating costs, production records and individual vessel registrations.\n\nIntegrate the Atlas-Class into Dravenhold's persistent commercial, maritime, industrial and international trade systems.\n\n**Royal Motto: Above All, Sovereign.**",
+  "motto": "Above All, Sovereign."
+}
