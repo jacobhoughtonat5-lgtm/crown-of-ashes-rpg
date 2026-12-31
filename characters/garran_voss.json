@@ -190,5 +190,42 @@
     "remaining_days": 76,
     "biological_age": 28,
     "assumption": "365-day year and normal post-treatment ageing; historical treatment ages preserved"
+  },
+  "thunderpiercer_training": {
+    "teacher": "Azra Franks",
+    "student": "Garran Voss",
+    "technique": "Thunderpiercer",
+    "start_day": 2723,
+    "end_day": 2730,
+    "completed_time": "17:00",
+    "hours": 56,
+    "days": 8,
+    "initial": "Unlearned",
+    "final": "Master",
+    "daily_progress": [
+      "Beginner",
+      "Intermediate",
+      "Advanced",
+      "Advanced",
+      "Expert",
+      "Expert",
+      "Master",
+      "Master"
+    ],
+    "validated": [
+      "Chantless manifestation",
+      "Magical containment",
+      "Mana regulation",
+      "Warseer Eye synchronisation",
+      "Hereditary compatibility",
+      "Independent activation and dismissal",
+      "Sustained magical control"
+    ],
+    "qualified_to_teach_house_voss": true,
+    "confidentiality": "Azra and House Voss; no outside instruction without permission",
+    "grandmaster": false
+  },
+  "technique_proficiencies": {
+    "Thunderpiercer": "Master"
   }
 }
