@@ -2882,6 +2882,63 @@
       "consumed": false,
       "consumption_record": null,
       "form_allocation": "Collection represents both manifestations; per-sample allocation unspecified"
+    },
+    {
+      "id": "zerathul_the_fallen_complete_body_day2785",
+      "name": "Zerathul the Fallen — Complete Origin Demon Body",
+      "quantity": 1,
+      "quantity_acquired": 1,
+      "quantity_remaining": 1,
+      "unit": "complete body",
+      "owner": "Azra Franks",
+      "source": "Forsaken Dominion, outskirts of Vhal'Kareth",
+      "deposited_day": 2785,
+      "deposited_time": "10:53",
+      "condition": "Deceased; physically restored and intact; consciousness absent",
+      "compartment": "biological_research_specimens",
+      "current_storage": "Sovereign Spatial Treasury",
+      "temporal_stasis": true,
+      "consumed": false,
+      "consumption_record": null,
+      "cost_gold": 0,
+      "source_affinities": [
+        "Fire",
+        "Darkness",
+        "Gravity",
+        "Chaos",
+        "Spatial",
+        "Void"
+      ],
+      "origin_core": {
+        "count": 1,
+        "condition": "Intact, severely depleted, unextracted"
+      },
+      "manifestations": [
+        {
+          "name": "Humanoid",
+          "height_cm": 265
+        },
+        {
+          "name": "Greater Origin",
+          "height_cm": 480,
+          "wings": 6
+        },
+        {
+          "name": "Compressed Origin",
+          "height_cm": 290,
+          "observed_transition_seconds": 18
+        }
+      ],
+      "preserved_properties": [
+        "Biological tissues",
+        "Hereditary information",
+        "Residual spiritual template",
+        "Adaptive manifestation architecture",
+        "Mana compression architecture"
+      ],
+      "research_status": "Examined Day 2785 10:37–10:52; no extraction or implementation",
+      "exact_age": null,
+      "exact_mass": null
     }
   ],
   "transactions": [
@@ -4182,6 +4239,21 @@
       ],
       "crown_treasury_debit_G": 0,
       "source_record": "characters/malachar_vael_zorath.json"
+    },
+    {
+      "id": "zerathul_body_deposit_day2785",
+      "type": "acquisition_and_deposit",
+      "day": 2785,
+      "time": "10:53",
+      "to": "Azra Franks",
+      "items": [
+        {
+          "item_id": "zerathul_the_fallen_complete_body_day2785",
+          "quantity": 1,
+          "unit": "complete body"
+        }
+      ],
+      "crown_treasury_debit_G": 0
     }
   ],
   "integration_rules": [
